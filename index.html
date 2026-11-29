@@ -144,6 +144,20 @@
             .hw-panel-inner { padding: 0 12px 14px; grid-template-columns: 1fr; }
         }
 
+        /* Cyber Monday weekend callout */
+        .sale-weekend { display: flex; gap: 22px; align-items: center; margin: 0 0 48px; padding: 16px; background: var(--surface); border: 1px solid rgba(0, 242, 254, 0.22); border-radius: 12px; }
+        .sale-weekend-media { flex: 0 0 280px; aspect-ratio: 16 / 9; border-radius: 8px; overflow: hidden; display: block; }
+        .sale-weekend-media img { width: 100%; height: 100%; object-fit: cover; display: block; }
+        .sale-weekend-copy { min-width: 0; }
+        .sale-weekend-copy h2 { margin: 0 0 8px; font-size: 1.25em; line-height: 1.3; letter-spacing: 0.4px; }
+        .sale-weekend-copy h2 a { color: var(--text); text-decoration: none; }
+        .sale-weekend-copy h2 a:hover { color: var(--accent1); }
+        .sale-weekend-copy p { margin: 0 0 14px; color: var(--subtext); font-size: 0.95em; line-height: 1.55; font-family: 'Inter', sans-serif; text-transform: none; }
+        @media (max-width: 768px) {
+            .sale-weekend { flex-direction: column; align-items: stretch; padding: 12px; }
+            .sale-weekend-media { flex: none; width: 100%; }
+        }
+
         /* Hero CTAs */
         .hero-ctas { display: flex; justify-content: center; align-items: center; gap: 14px; margin-top: 36px; flex-wrap: wrap; }
         .hero-ctas .btn-table { font-size: 1em; padding: 16px 28px; }
@@ -247,6 +261,17 @@
         </div>
     </header>
     <main>
+        <aside class="sale-weekend" aria-label="Cyber Monday monitor light bar deals">
+            <a class="sale-weekend-media" href="/articles/cyber-monday-monitor-light-bar-deals-2026.html">
+                <img src="/cyber-monday-monitor-light-bar-hero.jpg" alt="Monitor light bar on a desk at night" width="1600" height="900">
+            </a>
+            <div class="sale-weekend-copy">
+                <span class="featured-badge">Cyber Monday</span>
+                <h2><a href="/articles/cyber-monday-monitor-light-bar-deals-2026.html">Monitor light bar deals: which badges are worth it</a></h2>
+                <p>Prices observed November 28, 2026. Quntis and Yeelight when they sit under the usual range. BenQ Halo 2 and ScreenBar Pro only under the recent normal price. Check the live Amazon price.</p>
+                <a href="/articles/cyber-monday-monitor-light-bar-deals-2026.html" class="btn-table">Read the deal guide</a>
+            </div>
+        </aside>
         <h2 class="section-title" id="dojo-essentials">DOJO ESSENTIALS</h2>
         <p style="color: var(--subtext); margin-bottom: 25px;">Start here. These are the pieces every battlestation builder should read ,  our most referenced, most shared, highest-impact work.</p>
         <div class="featured-grid">
@@ -298,6 +323,13 @@
             <button type="button" class="filter-chip" data-filter="lighting" aria-pressed="false">Lighting &amp; Cables</button>
         </div>
         <div class="grid" id="intel-grid">
+            <a href="/articles/cyber-monday-monitor-light-bar-deals-2026.html" class="card" data-category="lighting" aria-label="Read Cyber Monday Monitor Light Bar Deals 2026">
+                <div class="card-img" style="background-image: url('/cyber-monday-monitor-light-bar-hero.jpg');"></div>
+                <div class="card-content">
+                    <h3>CYBER MONDAY MONITOR LIGHT BAR DEALS 2026</h3>
+                    <p class="card-desc">Prices observed November 28, 2026. Which BenQ, Quntis, Yeelight, and Xiaomi badges sit under a recent selling price.</p>
+                </div>
+            </a>
             <a href="/articles/logitech-mx-vertical-vs-protoarc-em11-nl-2026.html" class="card" data-category="keyboards" aria-label="Read Logitech MX Vertical vs ProtoArc EM11 NL (2026)">
                 <div class="card-img" style="background-image: url('/mx-vertical-vs-protoarc-em11-hero.jpg'); background-position: center 60%;"></div>
                 <div class="card-content">
