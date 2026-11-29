@@ -1,0 +1,10 @@
+# Static HTML site. Jekyll is enabled so GitHub Pages can exclude
+# unpublished notes. HTML files have no front matter and are copied as-is.
+exclude:
+  - README.md
+  - research
+  - _research
+  - vendor
+  - node_modules
+  - Gemfile
+  - Gemfile.lock
