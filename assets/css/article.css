@@ -208,9 +208,15 @@ a.buy-btn:hover {
     box-shadow: 0 0 20px rgba(0, 242, 254, 0.2);
 }
 
-/* Article images */
+/* Article images.
+   The width and height attributes are presentational hints. Width is
+   overridden to the column, so height must be auto. Leaving the hint
+   in place locks the box to the attribute's pixel height and the
+   default object-fit (fill) stretches the photo. */
 .article-img {
     width: 100%;
+    height: auto;
+    object-fit: contain;
     border-radius: 8px;
     margin: 25px 0;
     border: 1px solid rgba(255,255,255,0.08);
