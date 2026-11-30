@@ -174,55 +174,55 @@
 
             <h2>CABLE SLACK MATH FOR YOUR DESK</h2>
             <p>Your desk travels from ${deskSeated}" to ${deskStand}" — a ${cableSlack}" vertical range. Every cable crossing below the desk surface needs at least ${cableSlack}" of managed slack plus 6 inches of strain relief at each end. That means:</p>
-            <table>
+            <div class="table-scroll" tabindex="0"><table>
                 <tr><th>Cable</th><th>Minimum Length</th><th>Why</th></tr>
                 <tr><td>Power strip cord</td><td>${parseInt(cableSlack) + 30}"</td><td>Wall outlet to under-desk tray at full standing height</td></tr>
                 <tr><td>Monitor power + display</td><td>${parseInt(cableSlack) + 18}"</td><td>Monitor arm cable channel to under-desk power strip</td></tr>
                 <tr><td>PC power cord</td><td>${parseInt(cableSlack) + 24}"</td><td>Floor PC to under-desk tray at full standing height</td></tr>
                 <tr><td>USB hub / dock</td><td>${parseInt(cableSlack) + 12}"</td><td>Desktop to under-desk mounting point</td></tr>
-            </table>
-            <p>Mount your power strip in a <a href="https://www.amazon.com/s?k=under+desk+cable+tray+steel&tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored">steel under-desk cable tray</a> so it rises with the desk. Only one cable crosses to the wall. For the complete cable management breakdown: <a href="/articles/standing-desk-cable-management-guide-2026.html">Standing Desk Cable Management Guide</a>.</p>
+            </table></div>
+            <p>Mount your power strip in a <a class="buy-btn text-link" href="https://www.amazon.com/s?k=under+desk+cable+tray+steel&tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored">steel under-desk cable tray</a> so it rises with the desk. Only one cable crosses to the wall. For the complete cable management breakdown: <a href="/articles/standing-desk-cable-management-guide-2026.html">Standing Desk Cable Management Guide</a>.</p>
 
             <h2>YOUR RECOMMENDED HARDWARE</h2>
-            <table>
+            <div class="table-scroll" tabindex="0"><table>
                 <tr><th>Component</th><th>Best Match</th><th style="text-align: center;">Buy</th><th>Guide</th></tr>
                 <tr>
                     <td style="color: var(--text); font-weight: 600;">Desk</td>
                     <td>${deskType}</td>
-                    <td style="text-align: center;"><a href="${parseFloat(deskStand) >= 45 ? 'https://www.amazon.com/dp/B07RVD52XW?tag=smartdeskdojo-20' : 'https://www.amazon.com/s?k=flexispot+e7+pro+standing+desk&tag=smartdeskdojo-20'}" target="_blank" rel="noopener sponsored" class="btn-outline" style="font-size: 0.8em; padding: 8px 16px;">Check Price</a></td>
+                    <td style="text-align: center;"><a href="https://www.amazon.com/dp/B07RVD52XW?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" class="buy-btn btn-outline" style="font-size: 0.8em; padding: 8px 16px;">Check Price</a></td>
                     <td><a href="/articles/standing-desk-revolution-2026.html">Full Guide</a></td>
                 </tr>
                 <tr>
                     <td style="color: var(--text); font-weight: 600;">Chair</td>
                     <td>${chairType}</td>
-                    <td style="text-align: center;"><a href="${w >= 260 ? 'https://www.amazon.com/s?k=heavy+duty+ergonomic+office+chair+400+lbs&tag=smartdeskdojo-20' : 'https://www.amazon.com/dp/B0D9HYZ2TG?tag=smartdeskdojo-20'}" target="_blank" rel="noopener sponsored" class="btn-outline" style="font-size: 0.8em; padding: 8px 16px;">Check Price</a></td>
+                    <td style="text-align: center;"><a href="https://www.amazon.com/dp/B0D9HYZ2TG?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" class="buy-btn btn-outline" style="font-size: 0.8em; padding: 8px 16px;">Check Price</a></td>
                     <td><a href="/articles/best-ergonomic-chairs-under-500-2026.html">Full Guide</a></td>
                 </tr>
                 <tr>
                     <td style="color: var(--text); font-weight: 600;">Monitor Arm</td>
                     <td>${armType}</td>
-                    <td style="text-align: center;"><a href="${parseFloat(deskStand) >= 45 ? 'https://www.amazon.com/dp/B0959D7XDM?tag=smartdeskdojo-20' : 'https://www.amazon.com/s?k=huanuo+dual+monitor+arm&tag=smartdeskdojo-20'}" target="_blank" rel="noopener sponsored" class="btn-outline" style="font-size: 0.8em; padding: 8px 16px;">Check Price</a></td>
+                    <td style="text-align: center;"><a href="https://www.amazon.com/dp/B0959D7XDM?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" class="buy-btn btn-outline" style="font-size: 0.8em; padding: 8px 16px;">Check Price</a></td>
                     <td><a href="/articles/best-monitor-arms-2026.html">Full Guide</a></td>
                 </tr>
                 <tr>
                     <td style="color: var(--text); font-weight: 600;">Cable Management</td>
                     <td>Steel under-desk tray + velcro ties</td>
-                    <td style="text-align: center;"><a href="https://www.amazon.com/s?k=under+desk+cable+tray+steel&tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" class="btn-outline" style="font-size: 0.8em; padding: 8px 16px;">Check Price</a></td>
+                    <td style="text-align: center;"><a href="https://www.amazon.com/s?k=under+desk+cable+tray+steel&tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" class="buy-btn btn-outline" style="font-size: 0.8em; padding: 8px 16px;">Check Price</a></td>
                     <td><a href="/articles/standing-desk-cable-management-guide-2026.html">Full Guide</a></td>
                 </tr>
                 <tr>
                     <td style="color: var(--text); font-weight: 600;">Keyboard</td>
                     <td>Royal Kludge C98 Magnetic</td>
-                    <td style="text-align: center;"><a href="https://www.amazon.com/s?k=royal+kludge+c98+magnetic+keyboard&tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" class="btn-outline" style="font-size: 0.8em; padding: 8px 16px;">Check Price</a></td>
+                    <td style="text-align: center;"><a href="https://www.amazon.com/s?k=royal+kludge+c98+magnetic+keyboard&tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" class="buy-btn btn-outline" style="font-size: 0.8em; padding: 8px 16px;">Check Price</a></td>
                     <td><a href="/articles/hall-effect-keyboards-productivity-2026.html">Full Guide</a></td>
                 </tr>
                 <tr>
                     <td style="color: var(--text); font-weight: 600;">Mouse</td>
                     <td>Logitech MX Master 3S</td>
-                    <td style="text-align: center;"><a href="https://www.amazon.com/dp/B09HM94VDS?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" class="btn-outline" style="font-size: 0.8em; padding: 8px 16px;">Check Price</a></td>
+                    <td style="text-align: center;"><a href="https://www.amazon.com/dp/B0FB21526X?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" class="buy-btn btn-outline" style="font-size: 0.8em; padding: 8px 16px;">Check Price</a></td>
                     <td><a href="/articles/ai-mice-vs-traditional-productivity-2026.html">Full Guide</a></td>
                 </tr>
-            </table>
+            </table></div>
 
             <h2>DEPTH CHECK: IS YOUR DESK DEEP ENOUGH?</h2>
             <p>With a monitor at 20-28 inches from your eyes, a standard 24-inch deep desk puts the back of your monitor nearly flush with the front edge. That leaves no room for a keyboard, wrists, or anything else.</p>

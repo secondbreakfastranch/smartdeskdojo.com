@@ -105,15 +105,51 @@ h3 { color: var(--accent1); margin-top: 30px; }
 
 p { font-size: 1.05em; }
 
-/* Tables */
+/* Tables. The scroll wrapper, not the table, owns overflow so the last
+   column stays reachable instead of being clipped. */
 table {
     width: 100%;
     border-collapse: collapse;
     margin: 30px 0;
     background: rgba(255,255,255,0.02);
     border-radius: 8px;
-    overflow: hidden;
     border: 1px solid rgba(255,255,255,0.05);
+}
+.table-scroll,
+.spec-scroll {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    max-width: 100%;
+    margin: 24px 0 8px;
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 8px;
+    background:
+        linear-gradient(to left, rgba(0, 242, 254, 0.22), rgba(0, 242, 254, 0)) right center / 36px 100% no-repeat,
+        linear-gradient(to right, rgba(9, 9, 11, 0.55), rgba(9, 9, 11, 0)) left center / 18px 100% no-repeat;
+}
+.table-scroll table,
+.spec-scroll table {
+    margin: 0;
+    width: max-content;
+    min-width: 100%;
+    border: none;
+    border-radius: 0;
+}
+.table-scroll::after,
+.spec-scroll::after {
+    content: "Swipe sideways to see every column";
+    display: block;
+    padding: 8px 12px 10px;
+    color: var(--accent1);
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.72em;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+@media (min-width: 801px) {
+    .table-scroll::after,
+    .spec-scroll::after { display: none; }
 }
 
 th, td {
@@ -210,6 +246,30 @@ a.buy-btn {
 a.buy-btn:hover {
     background: rgba(0, 242, 254, 0.1);
     box-shadow: 0 0 20px rgba(0, 242, 254, 0.2);
+}
+/* Inline product names keep text styling. The buy-btn class is still present. */
+a.buy-btn.text-link {
+    display: inline;
+    margin: 0;
+    padding: 0;
+    border: none;
+    border-radius: 0;
+    background: none;
+    box-shadow: none;
+    color: var(--accent1);
+    font-family: inherit;
+    font-size: inherit;
+    font-weight: inherit;
+    letter-spacing: inherit;
+    line-height: inherit;
+    text-transform: none;
+    text-align: inherit;
+    white-space: normal;
+}
+a.buy-btn.text-link:hover {
+    background: none;
+    box-shadow: none;
+    text-decoration: underline;
 }
 
 /* Article images.
@@ -357,6 +417,20 @@ a.buy-btn:hover {
 @media (max-width: 480px) {
     nav > a:first-child span { font-size: 0.9em !important; }
     h1.hero-title { font-size: 1.8em !important; }
+    /* Short hero so a Quick Picks row fits on a 390px-wide phone screen. */
+    .hero { height: 132px; }
+    main {
+        margin: -24px 10px 24px !important;
+        padding: 16px 14px 22px !important;
+    }
+    main h1 {
+        font-size: 1.42em !important;
+        letter-spacing: 0;
+        margin-bottom: 6px;
+    }
+    .affiliate-note { margin: 6px 0 10px; }
+    .quick-picks { margin: 8px 0 16px; }
+    .feature-block { margin: 10px 0; padding: 12px 14px; }
 }
 
 /* === Quick Picks (above-the-fold buyer's guide summary) === */
