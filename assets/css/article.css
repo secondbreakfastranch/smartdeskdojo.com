@@ -76,6 +76,10 @@ main {
     box-shadow: 0 20px 40px rgba(0,0,0,0.5);
     border: 1px solid rgba(255,255,255,0.05);
     position: relative;
+    /* The card overlaps the hero by 100px. The title uses background-clip:
+       text, and without a stacking context that line composites against the
+       photo instead of this card. */
+    z-index: 1;
 }
 
 h1 {
