@@ -203,7 +203,24 @@
                 <a href="https://www.amazon.com/dp/B0D4Y3LY4H?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Keychron Q1 HE" data-placement="quick_picks" aria-label="Check Keychron Q1 HE on Amazon (Opens in a new tab)">View on Amazon</a>
             </div>
         </aside>
-        
+
+        <aside class="setup-report-box" aria-labelledby="setup-report-heading">
+            <h2 id="setup-report-heading">Your setup report</h2>
+            <p>Enter height in inches and weight in pounds. Both are required. This opens a personal report you can send to someone else.</p>
+            <form class="setup-report-form" action="/setup-report.html" method="get" novalidate>
+                <div class="setup-report-fields">
+                    <label for="setup-height">Height (inches)
+                        <input id="setup-height" name="h" type="number" inputmode="decimal" min="40" max="90" step="any" required autocomplete="off" placeholder="e.g. 70">
+                    </label>
+                    <label for="setup-weight">Weight (pounds)
+                        <input id="setup-weight" name="w" type="number" inputmode="decimal" min="50" max="450" step="any" required autocomplete="off" placeholder="e.g. 185">
+                    </label>
+                </div>
+                <button type="submit">Open my report</button>
+                <p class="setup-report-error" role="alert" hidden></p>
+            </form>
+        </aside>
+
         <p>Buying your first mechanical keyboard in 2026? You might want to skip mechanical entirely. Hall Effect (HE) keyboards ,  once a $200+ gaming niche ,  have crashed into the $40-80 mainstream. The question has shifted from "is magnetic sensing worth it?" to "why buy anything else?" But even the best keyboard won't compensate for a poorly configured <a href="/articles/ultimate-ergonomic-desk-setup.html" style="color: var(--accent1);">ergonomic desk setup</a> ,  your keyboard, desk, and monitor must work together.</p>
 
         <p>Adjustable actuation points let you tune key sensitivity for coding versus email. Zero-contact magnetic sensors eliminate chatter after 50 million keystrokes. And the config software varies wildly between brands. The comparison below separates productivity tools from gaming toys using published actuation specs and owner reports.</p>
@@ -508,6 +525,7 @@
 </div>
 </footer>
 
+    <script src="/js/setup-report-link.js"></script>
     <script src="/js/affiliate-tracking.js"></script>
     <script src="/js/search.js"></script>
 </body>

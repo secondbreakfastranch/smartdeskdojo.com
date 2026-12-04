@@ -34,6 +34,10 @@
         .btn:hover { transform: scale(1.03); }
         .btn-outline { display: inline-block; background: transparent; border: 2px solid var(--accent1); color: var(--text); padding: 12px 24px; text-decoration: none; border-radius: 4px; font-weight: 700; font-family: 'Montserrat', sans-serif; text-transform: uppercase; font-size: 0.9em; letter-spacing: 1px; transition: all 0.2s; }
         .btn-outline:hover { background: rgba(0,242,254,0.1); }
+        .copy-link-row { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 16px; margin: 4px 0 22px; }
+        .copy-link-row .btn-outline { margin: 0; cursor: pointer; background: transparent; }
+        .copy-link-row .btn-outline:focus-visible { outline: 2px solid var(--accent1); outline-offset: 3px; }
+        .copy-status { margin: 0; min-height: 1.2em; color: var(--accent1); font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 0.85em; letter-spacing: 1px; text-transform: uppercase; }
         a { color: var(--accent1); }
         @media (max-width: 768px) {
             nav { padding: 15px; justify-content: center; }
@@ -41,6 +45,8 @@
             h1 { font-size: 1.6em; }
             .big-num { font-size: 2.4em; }
             .results-grid { grid-template-columns: 1fr 1fr; }
+            .copy-link-row { align-items: stretch; }
+            .copy-link-row .btn-outline { text-align: center; }
         }
             /* Search Bar */
         #dojo-search { position: relative; min-width: 240px; max-width: 320px; width: 100%; }
@@ -140,12 +146,20 @@
         const deskStand = (h * 0.62).toFixed(1);
         const cableSlack = (parseFloat(deskStand) - parseFloat(deskSeated) + 12).toFixed(0);
         const armType = parseFloat(deskStand) >= 45 ? 'Ergotron HX or monTEK Ultrawide arm' : 'Amazon Basics Single or HUANUO Dual arm';
-        const deskType = parseFloat(deskStand) >= 45 ? 'Uplift V3 (3-stage, 535 lb capacity, crossbar)' : 'FlexiSpot E7 Pro (dual-motor, 2-stage, stable at standard heights)';
+        const tallDesk = parseFloat(deskStand) >= 45;
+        const deskType = tallDesk ? 'Uplift V3 (3-stage, 535 lb capacity, crossbar)' : 'FlexiSpot E7 Pro (dual-motor, 2-stage, stable at standard heights)';
+        const deskUrl = tallDesk
+            ? 'https://www.amazon.com/dp/B07RVD52XW?tag=smartdeskdojo-20'
+            : 'https://www.amazon.com/s?k=FlexiSpot+E7+Pro+standing+desk&tag=smartdeskdojo-20';
         const chairType = w >= 260 ? 'Haworth Breck (weight-activated recline, 12-year warranty)' : 'Haworth Breck or Steelcase Series 1';
 
         document.getElementById('report').innerHTML = `
             <p style="color: var(--subtext); font-weight: 600; text-transform: uppercase; font-size: 0.8em; letter-spacing: 1px; margin-bottom: 5px;">PERSONALIZED SETUP REPORT</p>
             <h1>YOUR BATTLE<span class="highlight">STATION</span> BLUEPRINT</h1>
+            <div class="copy-link-row">
+                <button type="button" class="btn-outline" id="copy-report-link">Copy link</button>
+                <p id="copy-report-status" class="copy-status" role="status" aria-live="polite"></p>
+            </div>
             <p style="color: var(--subtext);">Based on your ${h}" height and ${w} lb weight. Every number below is derived from your exact anthropometric measurements using established ergonomic formulas. No guesswork.</p>
 
             <h2>YOUR OPTIMAL DIMENSIONS</h2>
@@ -189,7 +203,7 @@
                 <tr>
                     <td style="color: var(--text); font-weight: 600;">Desk</td>
                     <td>${deskType}</td>
-                    <td style="text-align: center;"><a href="https://www.amazon.com/dp/B07RVD52XW?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" class="buy-btn btn-outline" style="font-size: 0.8em; padding: 8px 16px;">Check Price</a></td>
+                    <td style="text-align: center;"><a href="${deskUrl}" target="_blank" rel="noopener sponsored" class="buy-btn btn-outline" style="font-size: 0.8em; padding: 8px 16px;">Check Price</a></td>
                     <td><a href="/articles/standing-desk-revolution-2026.html">Full Guide</a></td>
                 </tr>
                 <tr>
@@ -213,7 +227,7 @@
                 <tr>
                     <td style="color: var(--text); font-weight: 600;">Keyboard</td>
                     <td>Royal Kludge C98 Magnetic</td>
-                    <td style="text-align: center;"><a href="https://www.amazon.com/s?k=royal+kludge+c98+magnetic+keyboard&tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" class="buy-btn btn-outline" style="font-size: 0.8em; padding: 8px 16px;">Check Price</a></td>
+                    <td style="text-align: center;"><a href="https://www.amazon.com/dp/B0FF8YDXVR?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" class="buy-btn btn-outline" style="font-size: 0.8em; padding: 8px 16px;">Check Price</a></td>
                     <td><a href="/articles/hall-effect-keyboards-productivity-2026.html">Full Guide</a></td>
                 </tr>
                 <tr>
@@ -236,6 +250,37 @@
                 &nbsp;
                 <a href="/calculator.html" class="btn-outline">Recalculate</a>
             </div>`;
+    }
+
+    var copyButton = document.getElementById('copy-report-link');
+    if (copyButton) {
+        var copyStatus = document.getElementById('copy-report-status');
+        copyButton.addEventListener('click', function () {
+            var url = window.location.href;
+            function showCopied() {
+                copyStatus.textContent = 'Copied';
+            }
+            function fallbackCopy() {
+                var field = document.createElement('textarea');
+                field.value = url;
+                field.setAttribute('readonly', '');
+                field.style.position = 'fixed';
+                field.style.left = '-9999px';
+                document.body.appendChild(field);
+                field.focus();
+                field.select();
+                var ok = false;
+                try { ok = document.execCommand('copy'); } catch (err) { ok = false; }
+                document.body.removeChild(field);
+                if (ok) showCopied();
+                else copyStatus.textContent = 'Copy this link: ' + url;
+            }
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(url).then(showCopied).catch(fallbackCopy);
+            } else {
+                fallbackCopy();
+            }
+        });
     }
     </script>
 

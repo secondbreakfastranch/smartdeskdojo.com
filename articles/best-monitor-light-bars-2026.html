@@ -180,6 +180,23 @@
             </div>
         </aside>
 
+        <aside class="setup-report-box" aria-labelledby="setup-report-heading">
+            <h2 id="setup-report-heading">Your setup report</h2>
+            <p>Enter height in inches and weight in pounds. Both are required. This opens a personal report you can send to someone else.</p>
+            <form class="setup-report-form" action="/setup-report.html" method="get" novalidate>
+                <div class="setup-report-fields">
+                    <label for="setup-height">Height (inches)
+                        <input id="setup-height" name="h" type="number" inputmode="decimal" min="40" max="90" step="any" required autocomplete="off" placeholder="e.g. 70">
+                    </label>
+                    <label for="setup-weight">Weight (pounds)
+                        <input id="setup-weight" name="w" type="number" inputmode="decimal" min="50" max="450" step="any" required autocomplete="off" placeholder="e.g. 185">
+                    </label>
+                </div>
+                <button type="submit">Open my report</button>
+                <p class="setup-report-error" role="alert" hidden></p>
+            </form>
+        </aside>
+
         <aside class="feature-block" style="border-left-color: var(--accent1);">
             <strong>December gift pick:</strong> The comparison below is the standing guide: seven bars on published CRI, color temperature, stated lux, clamp fit, and USB power. For a lamp that sits on the desk instead, see the <a href="/articles/best-desk-lamps-task-lighting-2026.html" style="color: var(--accent1);">desk lamp guide</a>. Prices change, so check the live Amazon price before you order.
         </aside>
@@ -504,6 +521,7 @@
 </div>
 </footer>
 
+    <script src="/js/setup-report-link.js"></script>
     <script src="/js/affiliate-tracking.js"></script>
     <script src="/js/search.js"></script>
 </body>

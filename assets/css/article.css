@@ -526,3 +526,98 @@ a.buy-btn.text-link:hover {
         white-space: normal;
     }
 }
+
+/* Height and weight box that opens a shareable setup report. */
+.setup-report-box {
+    box-sizing: border-box;
+    max-width: 100%;
+    margin: 8px 0 28px;
+    padding: 18px 18px 16px;
+    background: linear-gradient(135deg, rgba(0,242,254,0.08), rgba(79,172,254,0.08));
+    border: 1px solid rgba(0,242,254,0.25);
+    border-radius: 12px;
+}
+.setup-report-box,
+.setup-report-box * { box-sizing: border-box; }
+.setup-report-box h2 {
+    margin: 0 0 8px;
+    padding: 0;
+    border: none;
+    color: var(--accent1);
+    font-size: 1.05em;
+    letter-spacing: 0.6px;
+    line-height: 1.3;
+}
+.setup-report-box p {
+    margin: 0 0 14px;
+    color: var(--subtext);
+    font-size: 0.95em;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+.setup-report-fields {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin: 0 0 12px;
+}
+.setup-report-box label {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    min-width: 0;
+    color: var(--subtext);
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.75em;
+    font-weight: 800;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+}
+.setup-report-box input {
+    width: 100%;
+    min-width: 0;
+    margin: 0;
+    padding: 12px;
+    background: rgba(0,0,0,0.35);
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 6px;
+    color: var(--text);
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    letter-spacing: 0;
+    line-height: 1.3;
+    text-transform: none;
+}
+.setup-report-box input:focus {
+    outline: 2px solid var(--accent1);
+    outline-offset: 1px;
+    border-color: var(--accent1);
+}
+.setup-report-box button {
+    display: inline-block;
+    max-width: 100%;
+    margin: 0;
+    padding: 12px 22px;
+    background: linear-gradient(90deg, var(--accent1), var(--accent2));
+    color: #09090b;
+    border: none;
+    border-radius: 6px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    font-size: 0.85em;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+.setup-report-box button:focus-visible {
+    outline: 2px solid var(--text);
+    outline-offset: 3px;
+}
+.setup-report-error { margin: 10px 0 0; color: #f87171; }
+.setup-report-error[hidden] { display: none; }
+@media (max-width: 480px) {
+    .setup-report-box { margin: 4px 0 16px; padding: 14px 12px; }
+    .setup-report-fields { grid-template-columns: 1fr; }
+    .setup-report-box button { width: 100%; }
+}
