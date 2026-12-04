@@ -174,7 +174,24 @@
                 <a href="https://www.amazon.com/dp/B0FCF8CZ13?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="BreezyLife S8 Pro" data-placement="quick_picks" aria-label="Check BreezyLife S8 Pro on Amazon (Opens in a new tab)">View on Amazon</a>
             </div>
         </aside>
-        
+
+        <aside class="setup-report-box" aria-labelledby="setup-report-heading">
+            <h2 id="setup-report-heading">Your setup report</h2>
+            <p>Enter height in inches and weight in pounds. Both are required. This opens a personal report you can send to someone else.</p>
+            <form class="setup-report-form" action="/setup-report.html" method="get" novalidate>
+                <div class="setup-report-fields">
+                    <label for="setup-height">Height (inches)
+                        <input id="setup-height" name="h" type="number" inputmode="decimal" min="40" max="90" step="any" required autocomplete="off" placeholder="e.g. 70">
+                    </label>
+                    <label for="setup-weight">Weight (pounds)
+                        <input id="setup-weight" name="w" type="number" inputmode="decimal" min="50" max="450" step="any" required autocomplete="off" placeholder="e.g. 185">
+                    </label>
+                </div>
+                <button type="submit">Open my report</button>
+                <p class="setup-report-error" role="alert" hidden></p>
+            </form>
+        </aside>
+
         <p>A laptop screen extender turns a single laptop display into a multi-screen setup that packs up with the computer. You'll still want a <a href="/articles/best-ergonomic-chairs-under-500-2026.html" style="color: var(--accent1);">proper ergonomic chair</a> for the hours in front of those panels. Not every extender is built the same.</p>
 
         <p>This guide compares five of the most-discussed models using Amazon listings and published reviews. It is not a hands-on test.</p>
@@ -435,6 +452,7 @@
 </div>
 </footer>
 
+    <script src="/js/setup-report-link.js"></script>
     <script src="/js/affiliate-tracking.js"></script>
     <script src="/js/search.js"></script>
 </body>
