@@ -145,7 +145,18 @@
         const deskSeated = (h * 0.40).toFixed(1);
         const deskStand = (h * 0.62).toFixed(1);
         const cableSlack = (parseFloat(deskStand) - parseFloat(deskSeated) + 12).toFixed(0);
-        const armType = parseFloat(deskStand) >= 45 ? 'Ergotron HX or monTEK Ultrawide arm' : 'Amazon Basics Single or HUANUO Dual arm';
+        const tallStandingHeight = parseFloat(deskStand) >= 45;
+        const monitorArm = tallStandingHeight
+            ? {
+                text: 'Ergotron HX or monTEK Ultrawide arm',
+                url: 'https://www.amazon.com/dp/B0959D7XDM?tag=smartdeskdojo-20',
+                label: 'Check Price'
+            }
+            : {
+                text: 'HUANUO FlowLift monitor arm',
+                url: 'https://www.amazon.com/dp/B07T3KCQ94?tag=smartdeskdojo-20',
+                label: 'Check Price'
+            };
         const tallDesk = parseFloat(deskStand) >= 45;
         const deskType = tallDesk ? 'Uplift V3 (3-stage, 535 lb capacity, crossbar)' : 'FlexiSpot E7 Pro (dual-motor, 2-stage, stable at standard heights)';
         const deskUrl = tallDesk
@@ -214,8 +225,8 @@
                 </tr>
                 <tr>
                     <td style="color: var(--text); font-weight: 600;">Monitor Arm</td>
-                    <td>${armType}</td>
-                    <td style="text-align: center;"><a href="https://www.amazon.com/dp/B0959D7XDM?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" class="buy-btn btn-outline" style="font-size: 0.8em; padding: 8px 16px;">Check Price</a></td>
+                    <td>${monitorArm.text}</td>
+                    <td style="text-align: center;"><a href="${monitorArm.url}" target="_blank" rel="noopener sponsored" class="buy-btn btn-outline" style="font-size: 0.8em; padding: 8px 16px;">${monitorArm.label}</a></td>
                     <td><a href="/articles/best-monitor-arms-2026.html">Full Guide</a></td>
                 </tr>
                 <tr>
