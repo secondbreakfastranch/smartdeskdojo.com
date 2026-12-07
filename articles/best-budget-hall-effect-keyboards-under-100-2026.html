@@ -87,20 +87,6 @@
     <link rel="stylesheet" href="/assets/css/article.css">
     <style>
         :root { --hero-image: url('/budget-hall-effect-keyboards-hero.jpg'); }
-        /* The shared hero box is a fixed height with the photo absolutely
-           filled. That crops this 1600×900 frame. Height: auto keeps the
-           ratio. The card still overlaps it, and main keeps z-index: 1. */
-        .hero { height: auto; }
-        .hero > img {
-            position: static;
-            width: 100%;
-            height: auto;
-            object-fit: contain;
-            display: block;
-        }
-        @media (max-width: 480px) {
-            .hero { height: auto; }
-        }
         .table-scroll a.buy-btn {
             margin-top: 0;
             margin-left: 8px;
