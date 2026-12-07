@@ -40,7 +40,13 @@ header a:hover { color: var(--accent1); }
 
 .hero {
     width: 100%;
+    /* Cap the band. A 16:9 hero at desktop width is taller than a laptop
+       screen and hides the title. min() keeps the usual 450px banner on
+       tall windows and shrinks it when the viewport is short. The photo
+       is cover-cropped inside the band, so the ratio stays undistorted. */
     height: 450px;
+    height: min(450px, calc(100svh - 320px));
+    max-height: 450px;
     position: relative;
     overflow: hidden;
     background: var(--bg);
@@ -417,8 +423,12 @@ a.buy-btn.text-link:hover {
 @media (max-width: 480px) {
     nav > a:first-child span { font-size: 0.9em !important; }
     h1.hero-title { font-size: 1.8em !important; }
-    /* Short hero so a Quick Picks row fits on a 390px-wide phone screen. */
-    .hero { height: 132px; }
+    /* Short cap so a Quick Picks row fits on a 390px-wide phone screen.
+       Cover-crop, same as desktop: the photo is not stretched. */
+    .hero {
+        height: 132px;
+        max-height: 132px;
+    }
     main {
         margin: -24px 10px 24px !important;
         padding: 16px 14px 22px !important;
