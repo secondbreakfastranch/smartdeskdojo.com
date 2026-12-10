@@ -117,33 +117,28 @@
 </head>
 <body>
 
-<nav>
-    <a href="/">
-        <img src="/logo-nav.webp" alt="SmartDeskDojo Logo" onerror="this.style.display='none'">
-        <span>SMARTDESKDOJO</span>
+<nav style="display: flex; justify-content: space-between; align-items: center; padding: 20px 40px; background: var(--surface); border-bottom: 1px solid rgba(255,255,255,0.05); flex-wrap: wrap; gap: 20px;">
+    <a href="/index.html" style="display: flex; align-items: center; gap: 15px; font-family: 'Montserrat', sans-serif; font-size: 1.5em; font-weight: 900; color: var(--text); text-decoration: none; letter-spacing: 1px;">
+        <img src="/logo-nav.webp" alt="SmartDeskDojo Logo" style="height: 40px; border-radius: 8px;" onerror="this.style.display='none'">
+        <span>SMARTDESK<span style="color: var(--accent1);">DOJO</span></span>
     </a>
-    <div>
-        <a href="/">Home</a>
-        <a href="/reviews.html">Reviews</a>
-        <a href="/guides.html">Guides</a>
-        <a href="/calculator.html">Calculator</a>
-        <a href="/about.html">About</a>
-    </div>
-    <div id="dojo-search">
-        <div class="ds-wrap">
-            <span class="ds-icon">&#x1F50D;</span>
-            <input type="text" class="ds-input" id="ds-input" placeholder="Search articles..." autocomplete="off">
-            <button class="ds-clear" id="ds-clear">&times;</button>
-        </div>
-        <div class="ds-drop" id="ds-drop"></div>
+    <div style="display: flex; gap: 20px; flex-wrap: wrap;">
+        <a href="/index.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Home</a>
+        <a href="/reviews.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Reviews</a>
+        <a href="/guides.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Guides</a>
+        <a href="/calculator.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Calculator</a>
+        <a href="/about.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">About</a>
     </div>
 </nav>
 
 <div class="hero"><img src="/monitor-arm-weight-hero.jpg" alt="Monitor Arm Weight Capacity: Will It Hold Your Ultrawide? (2026)" width="1200" height="600" fetchpriority="high"></div>
 
 <main>
-    <p class="meta">DEPLOYED: AUGUST 2026 &bull; SECTOR: MONITOR ARMS &amp; ERGONOMICS</p>
     <h1>Monitor Arm Weight Capacity: Will It Hold Your Ultrawide? (2026)</h1>
+    <p style="color: var(--subtext); font-weight: 600; text-transform: uppercase; font-size: 0.85em; letter-spacing: 1px;">
+        DEPLOYED: AUGUST 2026 &bull; SECTOR: MONITOR ARMS &amp; ERGONOMICS<br>
+        <span style="color: var(--accent1); margin-top: 5px; display: block;">BY: <a href="../about.html" style="color: var(--accent1); text-decoration: underline;">SMARTDESKDOJO</a></span>
+    </p>
         <p class="affiliate-note">As an Amazon Associate I earn from qualifying purchases.</p>
 
         <aside class="quick-picks" aria-label="Quick picks">
