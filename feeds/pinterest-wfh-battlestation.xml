@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Smart Desk Dojo: WFH Battlestation</title>
+    <link>https://smartdeskdojo.com/</link>
+    <description>Research guides to monitor light bars, monitor arms, USB-C monitors, and laptop screen extenders from Smart Desk Dojo.</description>
+    <language>en-us</language>
+    <lastBuildDate>Fri, 11 Dec 2026 12:15:00 GMT</lastBuildDate>
+    <atom:link href="https://smartdeskdojo.com/feeds/pinterest-wfh-battlestation.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Best Monitor Light Bars 2026: BenQ Halo 2 vs Quntis PRO+</title>
+      <link>https://smartdeskdojo.com/articles/best-monitor-light-bars-2026.html</link>
+      <guid isPermaLink="true">https://smartdeskdojo.com/articles/best-monitor-light-bars-2026.html</guid>
+      <pubDate>Fri, 11 Dec 2026 12:15:00 GMT</pubDate>
+      <description>BenQ ScreenBar Halo 2 and Quntis ScreenLinear PRO+ compared on published CRI, color temperature, and lighting pattern. A research guide to monitor light bars from budget bars to backlight models.</description>
+      <enclosure url="https://smartdeskdojo.com/images/pins/pin-monitor-light-bars-2026.jpg" length="326631" type="image/jpeg"/>
+      <media:content url="https://smartdeskdojo.com/images/pins/pin-monitor-light-bars-2026.jpg" medium="image" type="image/jpeg" width="1000" height="1500"/>
+    </item>
+    <item>
+      <title>Best Monitor Arms 2026: Ultrawide Weight &amp; Stability Guide</title>
+      <link>https://smartdeskdojo.com/articles/best-monitor-arms-2026.html</link>
+      <guid isPermaLink="true">https://smartdeskdojo.com/articles/best-monitor-arms-2026.html</guid>
+      <pubDate>Fri, 11 Dec 2026 12:10:00 GMT</pubDate>
+      <description>Single, dual, and ultrawide monitor arms compared on rated weight, sag, and range of motion. Manufacturer capacity notes for heavy panels and a sit-stand eyeline.</description>
+      <enclosure url="https://smartdeskdojo.com/images/pins/pin-monitor-arms-2026.jpg" length="263874" type="image/jpeg"/>
+      <media:content url="https://smartdeskdojo.com/images/pins/pin-monitor-arms-2026.jpg" medium="image" type="image/jpeg" width="1000" height="1500"/>
+    </item>
+    <item>
+      <title>Best USB-C Monitors for WFH &amp; Coding (2026)</title>
+      <link>https://smartdeskdojo.com/articles/best-monitors-work-from-home-coding-2026.html</link>
+      <guid isPermaLink="true">https://smartdeskdojo.com/articles/best-monitors-work-from-home-coding-2026.html</guid>
+      <pubDate>Fri, 11 Dec 2026 12:05:00 GMT</pubDate>
+      <description>Seven work-from-home and coding monitors compared on USB-C charging watts, resolution, and text sharpness. One-cable picks matched to the wattage printed on the laptop charger.</description>
+      <enclosure url="https://smartdeskdojo.com/images/pins/pin-usbc-monitors-2026.jpg" length="221316" type="image/jpeg"/>
+      <media:content url="https://smartdeskdojo.com/images/pins/pin-usbc-monitors-2026.jpg" medium="image" type="image/jpeg" width="1000" height="1500"/>
+    </item>
+    <item>
+      <title>Turn One Laptop Into a Triple-Screen Setup (2026 Guide)</title>
+      <link>https://smartdeskdojo.com/articles/laptop-screen-extenders-2026.html</link>
+      <guid isPermaLink="true">https://smartdeskdojo.com/articles/laptop-screen-extenders-2026.html</guid>
+      <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Dual, triple, and quad laptop screen extenders compared on panel size, single-cable power, and hinge design. A 2026 research guide to a multi-screen laptop setup.</description>
+      <enclosure url="https://smartdeskdojo.com/images/pins/pin-laptop-screen-extenders-2026.jpg" length="322183" type="image/jpeg"/>
+      <media:content url="https://smartdeskdojo.com/images/pins/pin-laptop-screen-extenders-2026.jpg" medium="image" type="image/jpeg" width="1000" height="1500"/>
+    </item>
+  </channel>
+</rss>

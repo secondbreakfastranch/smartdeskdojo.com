@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Smart Desk Dojo: Standing Desks</title>
+    <link>https://smartdeskdojo.com/</link>
+    <description>Research guides to standing desks and sit-stand cable routing from Smart Desk Dojo.</description>
+    <language>en-us</language>
+    <lastBuildDate>Fri, 11 Dec 2026 12:05:00 GMT</lastBuildDate>
+    <atom:link href="https://smartdeskdojo.com/feeds/pinterest-standing-desks.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Best Standing Desks 2026: Top 3 Compared</title>
+      <link>https://smartdeskdojo.com/articles/standing-desk-revolution-2026.html</link>
+      <guid isPermaLink="true">https://smartdeskdojo.com/articles/standing-desk-revolution-2026.html</guid>
+      <pubDate>Fri, 11 Dec 2026 12:05:00 GMT</pubDate>
+      <description>Uplift V3, FlexiSpot E7 Pro, and Branch Duo compared on lift capacity, height range, noise, and warranty. A 2026 research shortlist of sit-stand desks, including published notes on stability.</description>
+      <enclosure url="https://smartdeskdojo.com/images/pins/pin-standing-desks-2026.jpg" length="161742" type="image/jpeg"/>
+      <media:content url="https://smartdeskdojo.com/images/pins/pin-standing-desks-2026.jpg" medium="image" type="image/jpeg" width="1000" height="1500"/>
+    </item>
+    <item>
+      <title>Standing Desk Cable Management: Slack Math &amp; Clean Routing</title>
+      <link>https://smartdeskdojo.com/articles/standing-desk-cable-management-guide-2026.html</link>
+      <guid isPermaLink="true">https://smartdeskdojo.com/articles/standing-desk-cable-management-guide-2026.html</guid>
+      <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
+      <description>How much slack a sit-stand desk needs so cables stay connected across the full height range. Trays, clips, and raceways, from reusable ties to an enclosed channel.</description>
+      <enclosure url="https://smartdeskdojo.com/images/pins/pin-cable-management-2026.jpg" length="183859" type="image/jpeg"/>
+      <media:content url="https://smartdeskdojo.com/images/pins/pin-cable-management-2026.jpg" medium="image" type="image/jpeg" width="1000" height="1500"/>
+    </item>
+  </channel>
+</rss>
