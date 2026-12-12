@@ -7,7 +7,8 @@ Copy stays spec-based: no testing claims on the images or in the feeds.
 Run from anywhere:
     python3 scripts/generate_pinterest_pins.py
     python3 scripts/generate_pinterest_pins.py --contact-sheet /path/sheet.png
-"""
+    python3 scripts/generate_pinterest_pins.py --contact-sheet /path/sheet.png --slugs slug-a slug-b
+    """
 
 from __future__ import annotations
 
@@ -50,11 +51,109 @@ BANNED = (
     "hours of testing",
     "spilled coffees",
     "spilled coffee",
+    "noise tests",
+    "noise test",
 )
 
 # Explicit breaks reconstruct the pin title exactly when joined with spaces.
 # Widths were measured against Montserrat 900 at TITLE_SIZE.
 PINS = [
+    {
+        "slug": "pin-hall-effect-keyboards-2026",
+        "article": "articles/hall-effect-keyboards-productivity-2026.html",
+        "image": "hall-effect-keyboard-hero.webp",
+        "eyebrow": "HALL EFFECT KEYBOARDS",
+        "title": "Best Hall Effect Keyboards 2026",
+        "lines": ["Best Hall Effect", "Keyboards 2026"],
+        "subtitle": "Actuation range, layout, and software",
+        "description": (
+            "Hall effect keyboards compared on actuation range, layout, and software. "
+            "Published ranges span 0.01 mm to 4.0 mm across 60%, 75%, and 98-key boards, "
+            "with a named driver for each model."
+        ),
+        "pub": "Sat, 12 Dec 2026 16:00:00 GMT",
+        "feed": "battlestation",
+    },
+    {
+        "slug": "pin-desk-shelves-2026",
+        "article": "articles/best-desk-shelves-monitor-risers-2026.html",
+        "image": "desk-shelf-hero.jpg",
+        "eyebrow": "DESK SHELVES",
+        "title": "Best Desk Shelves & Monitor Risers 2026",
+        "lines": ["Best Desk Shelves &", "Monitor Risers 2026"],
+        "subtitle": "Weight capacity, clearance, and material",
+        "description": (
+            "Desk shelves and monitor risers compared on listed weight capacity, "
+            "under-shelf clearance, and material. Clearance runs from 2.5 to 6 inches "
+            "across walnut, aluminum, veneer, and laminate."
+        ),
+        "pub": "Sat, 12 Dec 2026 16:05:00 GMT",
+        "feed": "standing",
+    },
+    {
+        "slug": "pin-ultrawide-desk-depth-2026",
+        "article": "articles/depth-dilemma-ultrawide-desks.html",
+        "image": "depth-dilemma-ultrawide.jpg",
+        "eyebrow": "DESK DEPTH",
+        "title": "Best Desk Depth for 49-Inch Ultrawides",
+        "lines": ["Best Desk Depth for", "49-Inch Ultrawides"],
+        "subtitle": "24-, 28-, and 30-inch desks compared",
+        "description": (
+            "24-, 28-, and 30-inch desks compared for a 49-inch ultrawide. "
+            "Eye-to-screen distance runs about 12 to 20 inches, and the 28- and "
+            "30-inch profiles call for a monitor arm."
+        ),
+        "pub": "Sat, 12 Dec 2026 16:00:00 GMT",
+        "feed": "standing",
+    },
+    {
+        "slug": "pin-vertical-ergonomic-mice-2026",
+        "article": "articles/best-vertical-ergonomic-mice-2026.html",
+        "image": "ergonomic-mouse-hero.jpg",
+        "eyebrow": "VERTICAL MICE",
+        "title": "Best Vertical & Ergonomic Mice 2026",
+        "lines": ["Best Vertical &", "Ergonomic Mice 2026"],
+        "subtitle": "Vertical angle, hand size, and DPI",
+        "description": (
+            "Vertical and ergonomic mice compared on vertical angle, hand size, and DPI. "
+            "Listed angles run from 57 to 71.7 degrees, with sensors from 1,600 to 16,000 DPI."
+        ),
+        "pub": "Sat, 12 Dec 2026 16:05:00 GMT",
+        "feed": "ergonomic",
+    },
+    {
+        "slug": "pin-ergonomic-chairs-under-500-2026",
+        "article": "articles/best-ergonomic-chairs-under-500-2026.html",
+        "image": "ergonomic-chair-hero.jpg",
+        "centering": (0.18, 0.5),
+        "eyebrow": "ERGONOMIC CHAIRS",
+        "title": "Best Ergonomic Chairs Under $500 (2026)",
+        "lines": ["Best Ergonomic Chairs", "Under $500 (2026)"],
+        "subtitle": "Mesh backrests, warranties, and adjustability",
+        "description": (
+            "Ergonomic chairs under $500 compared on mesh backrests, warranty length, "
+            "and adjustability. Haworth and Steelcase list 12-year warranties; Sihoo "
+            "lists 5 years with 4D armrests."
+        ),
+        "pub": "Sat, 12 Dec 2026 16:00:00 GMT",
+        "feed": "ergonomic",
+    },
+    {
+        "slug": "pin-walking-pad-clearance-2026",
+        "article": "articles/under-desk-treadmills-walking-pads-standing-desk.html",
+        "image": "walking-pad-under-desk-hero.jpg",
+        "eyebrow": "WALKING PADS",
+        "title": "Will a Walking Pad Fit Under Your Standing Desk?",
+        "lines": ["Will a Walking Pad", "Fit Under Your", "Standing Desk?"],
+        "subtitle": "Pad height, max speed, and desk clearance",
+        "description": (
+            "Under-desk walking pads compared on pad height, max speed, and "
+            "standing-desk clearance. Listed heights run from 5.4 to 7.0 inches, and "
+            "a 6-foot user needs a desk near 49 to 52 inches."
+        ),
+        "pub": "Sat, 12 Dec 2026 16:00:00 GMT",
+        "feed": "walking",
+    },
     {
         "slug": "pin-standing-desks-2026",
         "article": "articles/standing-desk-revolution-2026.html",
@@ -215,8 +314,8 @@ FEEDS = [
         "filename": "pinterest-standing-desks.xml",
         "title": "Smart Desk Dojo: Standing Desks",
         "description": (
-            "Research guides to standing desks and sit-stand cable routing "
-            "from Smart Desk Dojo."
+            "Research guides to standing desks, sit-stand cable routing, desk shelves, "
+            "and ultrawide desk depth from Smart Desk Dojo."
         ),
     },
     {
@@ -224,8 +323,8 @@ FEEDS = [
         "filename": "pinterest-ergonomic-home-office.xml",
         "title": "Smart Desk Dojo: Ergonomic Home Office",
         "description": (
-            "Research guides to desk mats, mousepads, and office chair mats "
-            "from Smart Desk Dojo."
+            "Research guides to desk mats, mousepads, office chair mats, vertical mice, "
+            "and ergonomic chairs from Smart Desk Dojo."
         ),
     },
     {
@@ -234,7 +333,7 @@ FEEDS = [
         "title": "Smart Desk Dojo: WFH Battlestation",
         "description": (
             "Research guides to monitor light bars, monitor arms, USB-C monitors, "
-            "and laptop screen extenders from Smart Desk Dojo."
+            "laptop screen extenders, and hall effect keyboards from Smart Desk Dojo."
         ),
     },
     {
@@ -242,7 +341,7 @@ FEEDS = [
         "filename": "pinterest-walking-pads.xml",
         "title": "Smart Desk Dojo: Walking Pads",
         "description": (
-            "Research guides to under-desk walking pads for standing desks "
+            "Research guides to under-desk walking pads and standing-desk clearance "
             "from Smart Desk Dojo."
         ),
     },
@@ -593,7 +692,10 @@ def validate(feeds: list[Path]) -> None:
     print(f"validated {len(feeds)} feeds, {seen} items, enclosure lengths match files")
 
 
-def contact_sheet(images: dict[str, Path], dest: Path) -> None:
+def contact_sheet(images: dict[str, Path], dest: Path, pins: list[dict] | None = None) -> None:
+    pins = list(PINS if pins is None else pins)
+    if not pins:
+        die("contact sheet has no pins")
     font = load_face(REPO / "assets/fonts/montserrat-latin-800.woff2", 18)
     small = load_face(REPO / "assets/fonts/montserrat-latin-800.woff2", 15)
     thumb_w, thumb_h = 400, 600
@@ -601,12 +703,12 @@ def contact_sheet(images: dict[str, Path], dest: Path) -> None:
     gap = 24
     pad = 32
     cols = 3
-    rows = 3
+    rows = (len(pins) + cols - 1) // cols
     sheet_w = pad * 2 + cols * thumb_w + (cols - 1) * gap
     sheet_h = pad * 2 + rows * (thumb_h + label_h) + (rows - 1) * gap
     sheet = Image.new("RGB", (sheet_w, sheet_h), BG)
     draw = ImageDraw.Draw(sheet)
-    for index, pin in enumerate(PINS):
+    for index, pin in enumerate(pins):
         col, row = index % cols, index // cols
         x = pad + col * (thumb_w + gap)
         y = pad + row * (thumb_h + label_h + gap)
@@ -625,7 +727,12 @@ def main() -> None:
     parser.add_argument(
         "--contact-sheet",
         type=Path,
-        help="Write a labeled 3x3 PNG of the nine pins",
+        help="Write a labeled 3-column PNG of the pins",
+    )
+    parser.add_argument(
+        "--slugs",
+        nargs="+",
+        help="Limit the contact sheet to these pin slugs, in the given order",
     )
     args = parser.parse_args()
 
@@ -643,7 +750,15 @@ def main() -> None:
     feeds = write_feeds(images)
     validate(feeds)
     if args.contact_sheet:
-        contact_sheet(images, args.contact_sheet)
+        selected = PINS
+        if args.slugs:
+            by_slug = {pin["slug"]: pin for pin in PINS}
+            selected = []
+            for slug in args.slugs:
+                if slug not in by_slug:
+                    die(f"unknown pin slug: {slug}")
+                selected.append(by_slug[slug])
+        contact_sheet(images, args.contact_sheet, selected)
 
 
 if __name__ == "__main__":
