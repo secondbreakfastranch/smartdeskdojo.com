@@ -75,17 +75,17 @@ PINS = [
         "feed": "battlestation",
     },
     {
-        "slug": "pin-desk-shelves-2026",
-        "article": "articles/best-desk-shelves-monitor-risers-2026.html",
-        "image": "desk-shelf-hero.jpg",
-        "eyebrow": "DESK SHELVES",
-        "title": "Best Desk Shelves & Monitor Risers 2026",
-        "lines": ["Best Desk Shelves &", "Monitor Risers 2026"],
-        "subtitle": "Weight capacity, clearance, and material",
+        "slug": "pin-budget-standing-desks-2026",
+        "article": "articles/best-budget-standing-desks-under-300-2026.html",
+        "image": "budget-standing-desks-hero.jpg",
+        "eyebrow": "BUDGET DESKS",
+        "title": "Best Budget Standing Desks Under $300 (2026)",
+        "lines": ["Best Budget Standing", "Desks Under $300 (2026)"],
+        "subtitle": "Motor count, height range, and capacity",
         "description": (
-            "Desk shelves and monitor risers compared on listed weight capacity, "
-            "under-shelf clearance, and material. Clearance runs from 2.5 to 6 inches "
-            "across walnut, aluminum, veneer, and laminate."
+            "Amazon standing desks under $300 compared on motor count, listed height "
+            "range, and weight capacity. Single-motor frames cluster near 28 to 47 inches; "
+            "the FlexiSpot E6 lists 23.6 to 48.8 inches and 220 lb."
         ),
         "pub": "Sat, 12 Dec 2026 16:05:00 GMT",
         "feed": "standing",
@@ -105,6 +105,22 @@ PINS = [
         ),
         "pub": "Sat, 12 Dec 2026 16:00:00 GMT",
         "feed": "standing",
+    },
+    {
+        "slug": "pin-anc-headphones-2026",
+        "article": "articles/best-noise-canceling-headphones-wfh-2026.html",
+        "image": "headphones-hero.jpg",
+        "eyebrow": "ANC HEADPHONES",
+        "title": "Best ANC Headphones for WFH (2026)",
+        "lines": ["Best ANC Headphones", "for WFH (2026)"],
+        "subtitle": "Battery life, ANC, and call mics",
+        "description": (
+            "Noise-canceling headphones compared on adaptive ANC, battery life, and "
+            "call microphones. The Sony WH-1000XM6 samples the room 700 times a second, "
+            "and the Soundcore Space One lists 40 hours."
+        ),
+        "pub": "Sat, 12 Dec 2026 16:10:00 GMT",
+        "feed": "ergonomic",
     },
     {
         "slug": "pin-vertical-ergonomic-mice-2026",
@@ -137,22 +153,6 @@ PINS = [
         ),
         "pub": "Sat, 12 Dec 2026 16:00:00 GMT",
         "feed": "ergonomic",
-    },
-    {
-        "slug": "pin-walking-pad-clearance-2026",
-        "article": "articles/under-desk-treadmills-walking-pads-standing-desk.html",
-        "image": "walking-pad-under-desk-hero.jpg",
-        "eyebrow": "WALKING PADS",
-        "title": "Will a Walking Pad Fit Under Your Standing Desk?",
-        "lines": ["Will a Walking Pad", "Fit Under Your", "Standing Desk?"],
-        "subtitle": "Pad height, max speed, and desk clearance",
-        "description": (
-            "Under-desk walking pads compared on pad height, max speed, and "
-            "standing-desk clearance. Listed heights run from 5.4 to 7.0 inches, and "
-            "a 6-foot user needs a desk near 49 to 52 inches."
-        ),
-        "pub": "Sat, 12 Dec 2026 16:00:00 GMT",
-        "feed": "walking",
     },
     {
         "slug": "pin-standing-desks-2026",
@@ -314,8 +314,8 @@ FEEDS = [
         "filename": "pinterest-standing-desks.xml",
         "title": "Smart Desk Dojo: Standing Desks",
         "description": (
-            "Research guides to standing desks, sit-stand cable routing, desk shelves, "
-            "and ultrawide desk depth from Smart Desk Dojo."
+            "Research guides to standing desks, sit-stand cable routing, budget desks "
+            "under $300, and ultrawide desk depth from Smart Desk Dojo."
         ),
     },
     {
@@ -324,7 +324,7 @@ FEEDS = [
         "title": "Smart Desk Dojo: Ergonomic Home Office",
         "description": (
             "Research guides to desk mats, mousepads, office chair mats, vertical mice, "
-            "and ergonomic chairs from Smart Desk Dojo."
+            "ergonomic chairs, and noise-canceling headphones from Smart Desk Dojo."
         ),
     },
     {
@@ -341,7 +341,7 @@ FEEDS = [
         "filename": "pinterest-walking-pads.xml",
         "title": "Smart Desk Dojo: Walking Pads",
         "description": (
-            "Research guides to under-desk walking pads and standing-desk clearance "
+            "Research guides to under-desk walking pads for standing desks "
             "from Smart Desk Dojo."
         ),
     },
