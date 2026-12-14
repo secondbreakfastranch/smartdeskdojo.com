@@ -59,6 +59,22 @@ BANNED = (
 # Widths were measured against Montserrat 900 at TITLE_SIZE.
 PINS = [
     {
+        "slug": "pin-portable-desk-setup-2026",
+        "article": "articles/portable-desk-setup-work-from-anywhere-2026.html",
+        "image": "portable-desk-setup-hero.webp",
+        "eyebrow": "PORTABLE DESK",
+        "title": "Portable Desk Setup 2026",
+        "lines": ["Portable Desk", "Setup 2026"],
+        "subtitle": "Eye-level stand, second screen",
+        "description": (
+            "A packable kit for a kitchen table or a hotel desk. Fold-flat stand, "
+            "15.6-inch portable monitor, slim keyboard, and one 100W charger. "
+            "Listings checked December 14, 2026."
+        ),
+        "pub": "Mon, 14 Dec 2026 16:00:00 GMT",
+        "feed": "battlestation",
+    },
+    {
         "slug": "pin-hall-effect-keyboards-2026",
         "article": "articles/hall-effect-keyboards-productivity-2026.html",
         "image": "hall-effect-keyboard-hero.webp",
