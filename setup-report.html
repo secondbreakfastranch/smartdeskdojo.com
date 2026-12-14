@@ -38,6 +38,9 @@
         .copy-link-row .btn-outline { margin: 0; cursor: pointer; background: transparent; }
         .copy-link-row .btn-outline:focus-visible { outline: 2px solid var(--accent1); outline-offset: 3px; }
         .copy-status { margin: 0; min-height: 1.2em; color: var(--accent1); font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 0.85em; letter-spacing: 1px; text-transform: uppercase; }
+        .upgrade-pick { margin-top: 36px; padding: 18px 18px 8px; border: 1px solid rgba(0,242,254,0.28); border-radius: 12px; background: rgba(0,0,0,0.25); }
+        .upgrade-pick h2 { margin-top: 0; font-size: 1em; }
+        .upgrade-pick p { color: var(--subtext); }
         a { color: var(--accent1); }
         @media (max-width: 768px) {
             nav { padding: 15px; justify-content: center; }
@@ -99,6 +102,14 @@
     </nav>
     <main>
         <div id="report"></div>
+        <aside class="upgrade-pick" aria-label="Upgrade pick">
+            <h2>Upgrade pick</h2>
+            <p><strong>FlexiSpot E7 Pro, 48×30.</strong> A 3-stage dual-motor desk with a solid slab, height 22.8–48.4 in, up to 355 lb, and under 45 dB. Three memory heights. Frame and motors carry a 5-year warranty. Amazon showed $279.99 on December 14, 2026. Check the live price.</p>
+            <p><a href="https://www.amazon.com/dp/B08B3SNBF8?tag=smartdeskdojo-20" class="buy-btn btn" target="_blank" rel="noopener sponsored">View the E7 Pro on Amazon</a></p>
+            <p><strong>Steelcase Series 1.</strong> A black mesh chair with carpet casters, adjustable seat depth, and a seat height of 16.5–21.5 in. The arms adjust for height. Amazon showed $569.92 on December 14, 2026. Check the live price.</p>
+            <p><a href="https://www.amazon.com/dp/B095MR9M99?tag=smartdeskdojo-20" class="buy-btn btn" target="_blank" rel="noopener sponsored">View the Series 1 on Amazon</a></p>
+        </aside>
+
     </main>
     <footer style="background: var(--surface); padding: 40px 20px; text-align: center; border-top: 1px solid rgba(255,255,255,0.05);">
         <p style="color: var(--subtext); font-size: 0.85em; max-width: 800px; margin: 0 auto 20px;">
@@ -158,10 +169,10 @@
                 label: 'Check Price'
             };
         const tallDesk = parseFloat(deskStand) >= 45;
-        const deskType = tallDesk ? 'Uplift V3 (3-stage, 535 lb capacity, crossbar)' : 'FlexiSpot E7 Pro (dual-motor, 2-stage, stable at standard heights)';
+        const deskType = tallDesk ? 'Uplift V3 (3-stage, 535 lb capacity, crossbar)' : 'FlexiSpot E7 Pro (3-stage dual motor, 48×30, 22.8–48.4 in, up to 355 lb)';
         const deskUrl = tallDesk
             ? 'https://www.amazon.com/dp/B07RVD52XW?tag=smartdeskdojo-20'
-            : 'https://www.amazon.com/s?k=FlexiSpot+E7+Pro+standing+desk&tag=smartdeskdojo-20';
+            : 'https://www.amazon.com/dp/B08B3SNBF8?tag=smartdeskdojo-20';
         const chairType = w >= 260 ? 'Haworth Breck (weight-activated recline, 12-year warranty)' : 'Haworth Breck or Steelcase Series 1';
 
         document.getElementById('report').innerHTML = `
