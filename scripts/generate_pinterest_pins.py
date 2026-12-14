@@ -68,8 +68,8 @@ PINS = [
         "subtitle": "Eye-level stand, second screen",
         "description": (
             "A packable kit for a kitchen table or a hotel desk. Fold-flat stand, "
-            "15.6-inch portable monitor, slim keyboard, and one 100W charger. "
-            "Listings checked December 14, 2026."
+            "15.6-inch portable monitor, slim keyboard, and one 100W charger "
+            "for a week away from your own desk."
         ),
         "pub": "Mon, 14 Dec 2026 16:00:00 GMT",
         "feed": "battlestation",
