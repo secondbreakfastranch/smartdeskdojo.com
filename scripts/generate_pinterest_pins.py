@@ -17,6 +17,7 @@ import io
 import re
 import sys
 import xml.etree.ElementTree as ET
+from email.utils import parsedate_to_datetime
 from pathlib import Path
 
 import brotli  # noqa: F401  -- fontTools needs it to read woff2
@@ -55,9 +56,249 @@ BANNED = (
     "noise test",
 )
 
+# Extra claims that are fine to leave in older feed copy ("noise ratings")
+# but are not allowed on new spec pins.
+SPEC_BANNED = ("our pick", "stars", "rating")
+
 # Explicit breaks reconstruct the pin title exactly when joined with spaces.
 # Widths were measured against Montserrat 900 at TITLE_SIZE.
+# setup-report.html has no hero and no og:image, so it is not pinned.
 PINS = [
+    {
+        "slug": "pin-budget-hall-effect-keyboards-2026",
+        "article": "articles/best-budget-hall-effect-keyboards-under-100-2026.html",
+        "image": "budget-hall-effect-keyboards-hero.jpg",
+        "centering": (0.5, 0.58),
+        "photo_h": 740,
+        "layout": "band",
+        "accent": "cyan",
+        "eyebrow": "UNDER $100",
+        "title": "Hall Effect Under $100",
+        "lines": ["Hall Effect", "Under $100"],
+        "bullets": [
+            "Magnetic switches under $100",
+            "Rapid trigger on these boards",
+            "8,000 Hz polling on most",
+            "Layouts from 60% to 98 keys",
+        ],
+        "description": (
+            "Hall effect keyboards under $100 on this page list magnetic switches and "
+            "rapid trigger, and most list 8,000 Hz wired polling. Layouts run from a "
+            "60 percent board to the 98-key Royal Kludge C98 HE."
+        ),
+        "pub": "Mon, 21 Dec 2026 16:00:00 GMT",
+        "feed": "battlestation",
+        "guid": "smartdeskdojo-pin-budget-hall-effect-keyboards-20261215",
+    },
+    {
+        "slug": "pin-under-desk-heaters-2026",
+        "article": "articles/best-under-desk-heaters-cold-home-office-2026.html",
+        "image": "best-under-desk-heaters-hero.webp",
+        "centering": (0.85, 0.62),
+        "photo_h": 760,
+        "layout": "rail",
+        "accent": "blue",
+        "eyebrow": "COLD OFFICE",
+        "title": "Cold Office, Warm Feet",
+        "lines": ["Cold Office,", "Warm Feet"],
+        "bullets": [
+            "Warm the person, not the room",
+            "Desk panels list 105 to 235W",
+            "500W ceramic: tip-over shutoff",
+            "DREO lists tip-over and overheat",
+        ],
+        "description": (
+            "A cold home office on this page is often cold feet, and the desk-shaped "
+            "listings publish about 105 to 235 watts. The 500W ceramic listing includes "
+            "tip-over shutoff, and the DREO 1500W listing includes tip-over and overheat protection."
+        ),
+        "pub": "Sun, 20 Dec 2026 16:00:00 GMT",
+        "feed": "ergonomic",
+        "guid": "smartdeskdojo-pin-under-desk-heaters-20261215",
+    },
+    {
+        "slug": "pin-budget-standing-desk-who-for-2026",
+        "article": "articles/best-budget-standing-desks-under-300-2026.html",
+        "image": "budget-standing-desks-hero.jpg",
+        "centering": (0.0, 0.5),
+        "photo_h": 700,
+        "layout": "band",
+        "accent": "blue",
+        "eyebrow": "UNDER $300",
+        "title": "Standing Desk on a Budget?",
+        "lines": ["Standing Desk", "on a Budget?"],
+        "subtitle": "What under $300 gets you",
+        "bullets": [
+            "Most listings are single-motor",
+            "Heights cluster near 28 to 47 in",
+            "E6: dual motor, 23.6 to 48.8 in",
+            "E6 lists a 220 lb capacity",
+        ],
+        "description": (
+            "Under $300, most of these standing desks are single-motor frames with a "
+            "listed height near 28 to 47 inches. The FlexiSpot E6 Essential is the "
+            "confirmed dual-motor listing, at 23.6 to 48.8 inches and 220 lb."
+        ),
+        "pub": "Sat, 19 Dec 2026 16:00:00 GMT",
+        "feed": "standing",
+        "guid": "smartdeskdojo-pin-budget-standing-desk-who-for-20261215",
+    },
+    {
+        "slug": "pin-monitor-light-bars-checklist-2026",
+        "article": "articles/best-monitor-light-bars-2026.html",
+        "image": "monitor-light-bar-hero.webp",
+        "centering": (1.0, 0.5),
+        "photo_h": 760,
+        "layout": "rail",
+        "accent": "blue",
+        "eyebrow": "LIGHT BAR SPECS",
+        "title": "Light Bar Spec Checklist",
+        "lines": ["Light Bar", "Spec Checklist"],
+        "bullets": [
+            "1000R needs a foldable bar",
+            "Auto-dimming or a motion sensor",
+            "Ranges include 2700K to 6500K",
+            "Puck, touch, or USB-C power",
+        ],
+        "description": (
+            "Before buying, check curved-monitor fit, auto-dimming or a motion sensor, "
+            "color temperature, the controller, and USB power. Published spans include "
+            "2700K to 6500K, and a 1000R curve needs a foldable bar."
+        ),
+        "pub": "Fri, 18 Dec 2026 16:00:00 GMT",
+        "feed": "battlestation",
+        "guid": "smartdeskdojo-pin-monitor-light-bars-checklist-20261215",
+    },
+    {
+        "slug": "pin-hall-effect-vs-mechanical-2026",
+        "article": "articles/hall-effect-keyboards-productivity-2026.html",
+        "image": "hall-effect-keyboard-hero.webp",
+        "centering": (0.5, 0.0),
+        "photo_h": 560,
+        "layout": "ink",
+        "accent": "cyan",
+        "eyebrow": "HALL VS MECHANICAL",
+        "title": "Hall Effect vs Mechanical",
+        "lines": ["Hall Effect vs", "Mechanical"],
+        "bullets": [
+            "Mechanical: two metal contacts",
+            "Hall effect: magnet and sensor",
+            "Actuation from 0.1 to 4.0 mm",
+            "Rapid trigger resets on lift",
+        ],
+        "description": (
+            "Mechanical switches close two metal contacts. Hall effect switches use a "
+            "magnet and a sensor, with adjustable actuation from 0.1 mm to 4.0 mm and "
+            "rapid trigger that resets as the finger lifts."
+        ),
+        "pub": "Thu, 17 Dec 2026 16:00:00 GMT",
+        "feed": "battlestation",
+        "guid": "smartdeskdojo-pin-hall-effect-vs-mechanical-20261215",
+    },
+    {
+        "slug": "pin-desk-shelves-monitor-risers-2026",
+        "article": "articles/best-desk-shelves-monitor-risers-2026.html",
+        "image": "desk-shelf-hero.jpg",
+        "centering": (1.0, 0.5),
+        "photo_h": 600,
+        "layout": "ink",
+        "accent": "blue",
+        "eyebrow": "EYE-LEVEL SCREEN",
+        "title": "Raise the Monitor, Free the Desk",
+        "lines": ["Raise the Monitor,", "Free the Desk"],
+        "bullets": [
+            "Screen to eye level, no clamp",
+            "Risers lift about 4 to 6 inches",
+            "Storage in the gap underneath",
+            "Clearance runs 2.5 to 6 inches",
+        ],
+        "description": (
+            "A monitor riser or desk shelf raises the screen to eye level and opens "
+            "storage underneath, with no clamp and no drilling. Listed lift is about "
+            "4 to 6 inches, and under-shelf clearance runs from 2.5 to 6 inches."
+        ),
+        "pub": "Wed, 16 Dec 2026 16:00:00 GMT",
+        "feed": "ergonomic",
+        "guid": "smartdeskdojo-pin-desk-shelves-monitor-risers-20261215",
+    },
+    {
+        "slug": "pin-laptop-screen-extenders-travel-2026",
+        "article": "articles/laptop-screen-extenders-2026.html",
+        "image": "screen-extender-hero.jpg",
+        "centering": (0.0, 0.5),
+        "photo_h": 600,
+        "layout": "rail",
+        "accent": "cyan",
+        "eyebrow": "TRAVEL SCREENS",
+        "title": "Dual Screens Anywhere",
+        "lines": ["Dual Screens", "Anywhere"],
+        "bullets": [
+            "Dual, triple, or quad panels",
+            "Hyangin fits 13.3 to 17.3 in",
+            "Midrange tier: WFH plus travel",
+            "KYY X90G quad lists 4.8 lb",
+        ],
+        "description": (
+            "Screen extenders give hybrid and traveling laptop workers dual, triple, "
+            "or quad panels that clamp to the lid. The Hyangin triple lists a 13.3 to "
+            "17.3 inch fit, and the KYY X90G quad lists 4.8 lb."
+        ),
+        "pub": "Wed, 16 Dec 2026 16:00:00 GMT",
+        "feed": "battlestation",
+        "guid": "smartdeskdojo-pin-laptop-screen-extenders-travel-20261215",
+    },
+    {
+        "slug": "pin-standing-desk-buying-checklist-2026",
+        "article": "articles/standing-desk-revolution-2026.html",
+        "image": "standing-desk-hero.jpg",
+        "centering": (0.5, 0.0),
+        "photo_h": 760,
+        "layout": "rail",
+        "accent": "cyan",
+        "eyebrow": "BUYING CHECKLIST",
+        "title": "Standing Desk Buying Checklist",
+        "lines": ["Standing Desk", "Buying Checklist"],
+        "bullets": [
+            "V3 standing height: 46.5 in",
+            "E7 Pro and Duo: dual motors",
+            "V3 535 lb, E7 355, Duo 275",
+            "Cheaper desks wobble above 43 in",
+        ],
+        "description": (
+            "Check height, motors, capacity, stability, and desktop size. This page "
+            "lists a 46.5-inch V3 standing height, dual motors on the 48-inch E7 Pro "
+            "and the 36-inch Duo, and lift figures of 535, 355, and 275 lb."
+        ),
+        "pub": "Tue, 15 Dec 2026 16:00:00 GMT",
+        "feed": "standing",
+        "guid": "smartdeskdojo-pin-standing-desk-buying-checklist-20261215",
+    },
+    {
+        "slug": "pin-monitor-light-bars-glare-2026",
+        "article": "articles/best-monitor-light-bars-2026.html",
+        "image": "monitor-light-bar-hero.webp",
+        "centering": (0.0, 0.5),
+        "photo_h": 700,
+        "layout": "band",
+        "accent": "cyan",
+        "eyebrow": "GLARE AT NIGHT",
+        "title": "Glare on Your Monitor at Night?",
+        "lines": ["Glare on Your", "Monitor at Night?"],
+        "bullets": [
+            "Asymmetric light on the desk",
+            "Screen stays glare-free",
+            "Halo 2 backlight fills the wall",
+            "A desk lamp cannot match it",
+        ],
+        "description": (
+            "A monitor light bar casts asymmetric light onto the desk and leaves the "
+            "screen glare-free, which a desk lamp does not. The BenQ Halo 2 adds a "
+            "rear backlight for the wall behind the monitor and a motion sensor."
+        ),
+        "pub": "Tue, 15 Dec 2026 16:00:00 GMT",
+        "feed": "battlestation",
+        "guid": "smartdeskdojo-pin-monitor-light-bars-glare-20261215",
+    },
     {
         "slug": "pin-portable-desk-setup-2026",
         "article": "articles/portable-desk-setup-work-from-anywhere-2026.html",
@@ -340,7 +581,8 @@ FEEDS = [
         "title": "Smart Desk Dojo: Ergonomic Home Office",
         "description": (
             "Research guides to desk mats, mousepads, office chair mats, vertical mice, "
-            "ergonomic chairs, and noise-canceling headphones from Smart Desk Dojo."
+            "ergonomic chairs, noise-canceling headphones, desk shelves, and "
+            "under-desk heaters from Smart Desk Dojo."
         ),
     },
     {
@@ -411,21 +653,35 @@ def cover(src: Image.Image, size: tuple[int, int], centering: tuple[float, float
     )
 
 
+def cover_checked(
+    src: Image.Image,
+    size: tuple[int, int],
+    centering: tuple[float, float],
+    label: str,
+) -> Image.Image:
+    """Cover crop that refuses to upscale. Spec pins use this."""
+    scale = max(size[0] / src.width, size[1] / src.height)
+    if scale > 1.001:
+        die(f"{label}: refusing upscale {src.size} -> {size} (x{scale:.3f})")
+    return cover(src, size, centering)
+
+
 def smoothstep(t: float) -> float:
     return t * t * (3 - 2 * t)
 
 
 def build_canvas(photo: Image.Image) -> Image.Image:
+    photo_h = photo.height
     canvas = Image.new("RGBA", (W, H), (*BG, 255))
     canvas.paste(photo.convert("RGBA"), (0, 0))
-    fade = 200
+    fade = min(200, photo_h)
     overlay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     draw = ImageDraw.Draw(overlay)
     for i in range(fade):
-        t = smoothstep(i / (fade - 1))
-        y = PHOTO_H - fade + i
+        t = smoothstep(i / (fade - 1)) if fade > 1 else 1
+        y = photo_h - fade + i
         draw.line([(0, y), (W, y)], fill=(*BG, int(255 * t)))
-    draw.rectangle([0, PHOTO_H, W, H], fill=(*BG, 255))
+    draw.rectangle([0, photo_h, W, H], fill=(*BG, 255))
     return Image.alpha_composite(canvas, overlay).convert("RGB")
 
 
@@ -442,10 +698,12 @@ def draw_tracked(
     font: ImageFont.FreeTypeFont,
     fill: tuple[int, int, int],
     tracking: int,
+    align: str = "center",
+    left: int = 0,
 ) -> int:
     widths = [text_width(draw, ch, font) for ch in text]
     total = sum(widths) + tracking * (len(text) - 1)
-    x = center_x - total / 2
+    x = (center_x - total / 2) if align == "center" else left
     height = 0
     for ch, width in zip(text, widths):
         box = draw.textbbox((x, y), ch, font=font, anchor="lt")
@@ -467,6 +725,188 @@ def draw_rule(draw: ImageDraw.ImageDraw, cx: int, y: int, width: int = 88, heigh
         draw.line([(left + i, y), (left + i, y + height)], fill=color)
 
 
+def text_size(draw: ImageDraw.ImageDraw, text: str, font: ImageFont.FreeTypeFont) -> tuple[int, int]:
+    box = draw.textbbox((0, 0), text, font=font)
+    return box[2] - box[0], box[3] - box[1]
+
+
+def make_spec_pin(pin: dict) -> Path:
+    """Headline plus 2-4 spec bullets. Layouts differ so variations are not duplicates."""
+    bullets = list(pin["bullets"])
+    layout = pin.get("layout")
+    if layout not in {"band", "rail", "ink"}:
+        die(f"{pin['slug']}: layout must be band, rail, or ink")
+    if not 2 <= len(bullets) <= 4:
+        die(f"{pin['slug']}: expected 2-4 bullets, got {len(bullets)}")
+    if not pin.get("guid"):
+        die(f"{pin['slug']}: spec pin needs a non-permalink guid")
+    if joined_title(pin["lines"]) != pin["title"]:
+        die(f"{pin['slug']}: line breaks do not rebuild the title")
+    fields = [
+        ("title", pin["title"]),
+        ("subtitle", pin.get("subtitle") or ""),
+        ("eyebrow", pin["eyebrow"]),
+        ("description", pin["description"]),
+        ("bullets", " ".join(bullets)),
+    ]
+    for label, text in fields:
+        if text:
+            reject_banned(f"{pin['slug']} {label}", text)
+            lowered = text.lower()
+            for phrase in SPEC_BANNED:
+                if phrase in lowered:
+                    die(f"{pin['slug']} {label} contains banned phrase {phrase!r}: {text}")
+    if len(pin["description"]) > 400:
+        die(f"{pin['slug']} description is {len(pin['description'])} chars")
+
+    fonts = REPO / "assets/fonts"
+    title_size = int(pin.get("title_size", 70))
+    bullet_size = int(pin.get("bullet_size", 38))
+    title_font = load_face(fonts / "montserrat-latin-900.woff2", title_size)
+    bullet_font = load_face(fonts / "montserrat-latin-800.woff2", bullet_size)
+    sub_font = load_face(fonts / "montserrat-latin-800.woff2", 32)
+    eyebrow_font = load_face(fonts / "montserrat-latin-800.woff2", EYEBROW_SIZE)
+    badge_font = load_face(fonts / "montserrat-latin-800.woff2", BADGE_SIZE)
+    accent = BLUE if pin.get("accent") == "blue" else CYAN
+    photo_h = int(pin["photo_h"])
+    if not 480 <= photo_h <= 980:
+        die(f"{pin['slug']}: photo_h {photo_h} is outside 480-980")
+
+    src = Image.open(local_image(pin["image"]))
+    centering = tuple(pin.get("centering", (0.5, 0.5)))
+    photo = cover_checked(src, (W, photo_h), centering, pin["slug"])
+    canvas = build_canvas(photo)
+    draw = ImageDraw.Draw(canvas)
+    probe = ImageDraw.Draw(Image.new("RGB", (W, H), BG))
+
+    left = 72
+    marker = 16
+    marker_gap = 14
+    max_bullet = W - 56 - left - marker - marker_gap
+    title_limit = (W - 72) if layout == "band" else (W - 56 - left)
+    for line in pin["lines"]:
+        tw, _ = text_size(probe, line, title_font)
+        if tw > title_limit:
+            die(f"{pin['slug']} title line is {tw}px (limit {title_limit}): {line}")
+    for bullet in bullets:
+        tw, _ = text_size(probe, bullet, bullet_font)
+        if tw > max_bullet:
+            die(f"{pin['slug']} bullet is {tw}px (limit {max_bullet}): {bullet}")
+    subtitle = pin.get("subtitle") or ""
+    sub_h = 0
+    if subtitle:
+        sub_w, sub_h = text_size(probe, subtitle, sub_font)
+        if sub_w > W - 80:
+            die(f"{pin['slug']} subtitle is {sub_w}px wide")
+
+    _, eyebrow_h = text_size(probe, pin["eyebrow"], eyebrow_font)
+    eyebrow_h = max(eyebrow_h, 24)
+    title_line_h = max(text_size(probe, line, title_font)[1] for line in pin["lines"]) + 4
+    bullet_h = max(text_size(probe, bullet, bullet_font)[1] for bullet in bullets)
+    bullet_step = bullet_h + 18
+    if layout == "band":
+        band_h = title_line_h * len(pin["lines"]) + 32
+        head_h = band_h
+    else:
+        band_h = 0
+        head_h = title_line_h * len(pin["lines"])
+
+    block = eyebrow_h + 14 + head_h + 20
+    if layout == "ink":
+        block += 20
+    elif layout == "rail":
+        block += 18
+    if subtitle:
+        block += sub_h + 18
+    block += bullet_step * len(bullets) - 18
+
+    badge_text = "SMARTDESKDOJO.COM"
+    badge_tw, _ = text_size(probe, badge_text, badge_font)
+    badge_h = 44
+    badge_w = badge_tw + 44
+    badge_top = H - 36 - badge_h
+    top_bound = photo_h + 28
+    bottom_bound = badge_top - 24
+    room = bottom_bound - top_bound
+    if block > room:
+        die(f"{pin['slug']} text block is {block}px and the panel has {room}px")
+    # Short photos leave a tall panel. Sit the type under the picture instead
+    # of floating it in the middle of the black field.
+    if photo_h <= 640:
+        y = top_bound
+    else:
+        y = top_bound + max(0, (room - block) // 2)
+
+    if layout == "rail":
+        draw.rectangle([28, top_bound, 46, badge_top - 10], fill=accent)
+
+    if layout == "band":
+        draw_tracked(draw, W // 2, y, pin["eyebrow"], eyebrow_font, accent, tracking=3)
+    else:
+        draw_tracked(
+            draw, 0, y, pin["eyebrow"], eyebrow_font, accent, tracking=3, align="left", left=left
+        )
+    y += eyebrow_h + 14
+
+    if layout == "ink":
+        draw.rectangle([left, y, W - 56, y + 10], fill=accent)
+        y += 22
+    elif layout == "rail":
+        draw.rectangle([left, y, left + 84, y + 6], fill=accent)
+        y += 18
+
+    if layout == "band":
+        draw.rectangle([0, y, W, y + band_h], fill=accent)
+        ty = y + 16
+        for line in pin["lines"]:
+            draw.text((W // 2, ty), line, font=title_font, fill=BG, anchor="mt")
+            ty += title_line_h
+        y += band_h + 22
+    else:
+        for line in pin["lines"]:
+            draw.text((left, y), line, font=title_font, fill=WHITE, anchor="lt")
+            y += title_line_h
+        y += 10
+
+    if subtitle:
+        anchor_x = W // 2 if layout == "band" else left
+        anchor = "mt" if layout == "band" else "lt"
+        draw.text((anchor_x, y), subtitle, font=sub_font, fill=accent, anchor=anchor)
+        y += sub_h + 18
+
+    for bullet in bullets:
+        box = draw.textbbox((left + marker + marker_gap, y), bullet, font=bullet_font, anchor="lt")
+        text_h = box[3] - y
+        my = y + max(0, (text_h - marker) // 2)
+        draw.rounded_rectangle([left, my, left + marker, my + marker], radius=4, fill=accent)
+        draw.text((left + marker + marker_gap, y), bullet, font=bullet_font, fill=WHITE, anchor="lt")
+        y += bullet_step
+
+    badge_left = (W - badge_w) // 2
+    draw.rounded_rectangle(
+        [badge_left, badge_top, badge_left + badge_w, badge_top + badge_h],
+        radius=badge_h // 2,
+        outline=accent,
+        width=2,
+    )
+    draw.text(
+        (W // 2, badge_top + badge_h // 2),
+        badge_text,
+        font=badge_font,
+        fill=MUTED,
+        anchor="mm",
+    )
+
+    OUT_DIR.mkdir(parents=True, exist_ok=True)
+    dest = OUT_DIR / f"{pin['slug']}.jpg"
+    canvas.save(dest, "JPEG", quality=90, subsampling=0, optimize=True)
+    saved = Image.open(dest)
+    if saved.size != (W, H) or saved.format != "JPEG":
+        die(f"{dest.name} saved as {saved.format} {saved.size}")
+    print(f"  {dest.relative_to(REPO)}  {dest.stat().st_size} bytes  from {pin['image']}")
+    return dest
+
+
 def make_pin(
     pin: dict,
     title_font: ImageFont.FreeTypeFont,
@@ -474,6 +914,8 @@ def make_pin(
     eyebrow_font: ImageFont.FreeTypeFont,
     badge_font: ImageFont.FreeTypeFont,
 ) -> Path:
+    if pin.get("bullets") is not None:
+        return make_spec_pin(pin)
     if joined_title(pin["lines"]) != pin["title"]:
         die(f"{pin['slug']}: line breaks do not rebuild the title")
     for label, text in (
@@ -563,6 +1005,18 @@ def xml_escape(text: str) -> str:
     )
 
 
+def article_url(pin: dict) -> str:
+    article = pin["article"].lstrip("/")
+    return f"{SITE}/{article}"
+
+
+def pub_datetime(pin: dict):
+    parsed = parsedate_to_datetime(pin["pub"])
+    if parsed is None:
+        die(f"{pin['slug']}: bad pubDate {pin['pub']}")
+    return parsed
+
+
 def write_feeds(images: dict[str, Path]) -> list[Path]:
     FEED_DIR.mkdir(parents=True, exist_ok=True)
     written = []
@@ -571,7 +1025,7 @@ def write_feeds(images: dict[str, Path]) -> list[Path]:
         by_feed[pin["feed"]].append(pin)
 
     for feed in FEEDS:
-        items = by_feed[feed["id"]]
+        items = sorted(by_feed[feed["id"]], key=pub_datetime, reverse=True)
         if not items:
             die(f"feed {feed['filename']} has no items")
         reject_banned(feed["filename"], feed["description"])
@@ -592,15 +1046,19 @@ def write_feeds(images: dict[str, Path]) -> list[Path]:
         for pin in items:
             image = images[pin["slug"]]
             length = image.stat().st_size
-            url = f"{SITE}/articles/{Path(pin['article']).name}"
+            url = article_url(pin)
             image_url = f"{SITE}/images/pins/{pin['slug']}.jpg"
             reject_banned(pin["slug"], pin["description"])
+            if pin.get("guid"):
+                guid_xml = f'      <guid isPermaLink="false">{xml_escape(pin["guid"])}</guid>'
+            else:
+                guid_xml = f'      <guid isPermaLink="true">{url}</guid>'
             lines.extend(
                 [
                     "    <item>",
                     f"      <title>{xml_escape(pin['title'])}</title>",
                     f"      <link>{url}</link>",
-                    f'      <guid isPermaLink="true">{url}</guid>',
+                    guid_xml,
                     f"      <pubDate>{pin['pub']}</pubDate>",
                     f"      <description>{xml_escape(pin['description'])}</description>",
                     (
@@ -638,6 +1096,8 @@ def validate(feeds: list[Path]) -> None:
     atom = "{http://www.w3.org/2005/Atom}"
     date_re = re.compile(r"^[A-Z][a-z]{2}, \d{2} [A-Z][a-z]{2} \d{4} \d{2}:\d{2}:\d{2} GMT$")
     seen = 0
+    seen_guids: set[str] = set()
+    by_slug = {pin["slug"]: pin for pin in PINS}
     for feed_path in feeds:
         raw = feed_path.read_text(encoding="utf-8")
         if 'xmlns:media="http://search.yahoo.com/mrss/"' not in raw:
@@ -663,20 +1123,43 @@ def validate(feeds: list[Path]) -> None:
             media_el = item.find(f"{media}content")
             if not title or not link or guid is None or not pub or not description:
                 die(f"{feed_path.name} item is missing a required field")
-            if not link.startswith(f"{SITE}/articles/") or not link.endswith(".html"):
+            if not link.startswith(f"{SITE}/") or not link.endswith(".html"):
                 die(f"bad link: {link}")
-            if guid.attrib.get("isPermaLink") != "true" or (guid.text or "").strip() != link:
+            gtext = (guid.text or "").strip()
+            if gtext in seen_guids:
+                die(f"duplicate guid: {gtext}")
+            seen_guids.add(gtext)
+            perma = guid.attrib.get("isPermaLink")
+            filename = ""
+            enclosure_peek = item.find("enclosure")
+            if enclosure_peek is not None:
+                filename = enclosure_peek.attrib.get("url", "").rsplit("/", 1)[-1]
+            slug = filename[:-4] if filename.endswith(".jpg") else ""
+            pin = by_slug.get(slug)
+            if pin is None:
+                die(f"feed image {filename} is not in PINS")
+            if link != article_url(pin):
+                die(f"link {link} does not match {article_url(pin)}")
+            if pin.get("guid"):
+                if perma != "false" or gtext != pin["guid"]:
+                    die(f"guid mismatch for {slug}: {gtext}")
+            elif perma != "true" or gtext != link:
                 die(f"guid does not match link: {link}")
             if not date_re.match(pub):
                 die(f"bad pubDate: {pub}")
             pubs.append(pub)
             if len(description) > 400 or len(description) < 40:
                 die(f"description length {len(description)} for {link}")
-            reject_banned(link, f"{title} {description}")
+            blob = f"{title} {description}"
+            reject_banned(link, blob)
+            if pin.get("bullets") is not None:
+                lowered = blob.lower()
+                for phrase in SPEC_BANNED:
+                    if phrase in lowered:
+                        die(f"{link} contains banned phrase {phrase!r}")
             if enclosure is None or media_el is None:
                 die(f"missing enclosure or media:content for {link}")
             image_url = enclosure.attrib.get("url", "")
-            filename = image_url.rsplit("/", 1)[-1]
             image_path = OUT_DIR / filename
             if not image_path.is_file():
                 die(f"missing image {filename}")
@@ -696,7 +1179,10 @@ def validate(feeds: list[Path]) -> None:
             with Image.open(image_path) as img:
                 if img.size != (1000, 1500) or img.format != "JPEG":
                     die(f"{filename} is {img.format} {img.size}")
-        if pubs != sorted(pubs, reverse=True):
+        parsed_pubs = [parsedate_to_datetime(pub) for pub in pubs]
+        if any(stamp is None for stamp in parsed_pubs):
+            die(f"{feed_path.name} has an unparseable pubDate")
+        if parsed_pubs != sorted(parsed_pubs, reverse=True):
             die(f"{feed_path.name} pubDates are not strictly newest-first")
         if len(set(pubs)) != len(pubs):
             die(f"{feed_path.name} has duplicate pubDates")
@@ -708,15 +1194,31 @@ def validate(feeds: list[Path]) -> None:
     print(f"validated {len(feeds)} feeds, {seen} items, enclosure lengths match files")
 
 
+def wrap_label(text: str, font: ImageFont.FreeTypeFont, max_w: int) -> list[str]:
+    probe = ImageDraw.Draw(Image.new("RGB", (8, 8)))
+    if text_width(probe, text, font) <= max_w:
+        return [text]
+    # Break on hyphens so long filenames stay inside the column.
+    chunks = text.split("-")
+    lines = [chunks[0]]
+    for chunk in chunks[1:]:
+        trial = f"{lines[-1]}-{chunk}"
+        if text_width(probe, trial, font) <= max_w:
+            lines[-1] = trial
+        else:
+            lines.append(chunk)
+    return lines[:3]
+
+
 def contact_sheet(images: dict[str, Path], dest: Path, pins: list[dict] | None = None) -> None:
     pins = list(PINS if pins is None else pins)
     if not pins:
         die("contact sheet has no pins")
-    font = load_face(REPO / "assets/fonts/montserrat-latin-800.woff2", 18)
-    small = load_face(REPO / "assets/fonts/montserrat-latin-800.woff2", 15)
+    font = load_face(REPO / "assets/fonts/montserrat-latin-800.woff2", 15)
+    small = load_face(REPO / "assets/fonts/montserrat-latin-800.woff2", 14)
     thumb_w, thumb_h = 400, 600
-    label_h = 72
-    gap = 24
+    label_h = 96
+    gap = 28
     pad = 32
     cols = 3
     rows = (len(pins) + cols - 1) // cols
@@ -731,8 +1233,22 @@ def contact_sheet(images: dict[str, Path], dest: Path, pins: list[dict] | None =
         thumb = cover(Image.open(images[pin["slug"]]), (thumb_w, thumb_h), (0.5, 0.5))
         sheet.paste(thumb, (x, y))
         name = f"{pin['slug']}.jpg"
-        draw.text((x + thumb_w / 2, y + thumb_h + 16), name, font=font, fill=WHITE, anchor="mt")
-        draw.text((x + thumb_w / 2, y + thumb_h + 42), pin["eyebrow"], font=small, fill=CYAN, anchor="mt")
+        lines = wrap_label(name, font, thumb_w - 8)
+        for line_i, line in enumerate(lines):
+            draw.text(
+                (x + thumb_w / 2, y + thumb_h + 12 + line_i * 18),
+                line,
+                font=font,
+                fill=WHITE,
+                anchor="mt",
+            )
+        draw.text(
+            (x + thumb_w / 2, y + thumb_h + 12 + len(lines) * 18 + 4),
+            pin["eyebrow"],
+            font=small,
+            fill=CYAN,
+            anchor="mt",
+        )
     dest.parent.mkdir(parents=True, exist_ok=True)
     sheet.save(dest, "PNG", optimize=True)
     print(f"  contact sheet {dest}  {dest.stat().st_size} bytes")
@@ -761,7 +1277,16 @@ def main() -> None:
     print("pins")
     images = {}
     for pin in PINS:
-        images[pin["slug"]] = make_pin(pin, title_font, subtitle_font, eyebrow_font, badge_font)
+        dest = OUT_DIR / f"{pin['slug']}.jpg"
+        # Spec pins are new. Classic pins keep their committed JPEG so old
+        # enclosure lengths do not change.
+        if pin.get("bullets") is not None or not dest.is_file():
+            images[pin["slug"]] = make_pin(
+                pin, title_font, subtitle_font, eyebrow_font, badge_font
+            )
+        else:
+            images[pin["slug"]] = dest
+            print(f"  keep {dest.relative_to(REPO)}")
     print("feeds")
     feeds = write_feeds(images)
     validate(feeds)
