@@ -236,7 +236,7 @@ PINS = [
         "subtitle": "Polycarbonate for hardwood and carpet",
         "description": (
             "Polycarbonate chair mats for hardwood and studded mats for carpet, "
-            "with the size and thickness printed on each listing. Floortex, Amazon "
+            "with the size and thickness of each mat. Floortex, Amazon "
             "Basics, Gorilla Grip, and OFM Essentials sorted by floor."
         ),
         "pub": "Fri, 11 Dec 2026 12:00:00 GMT",
