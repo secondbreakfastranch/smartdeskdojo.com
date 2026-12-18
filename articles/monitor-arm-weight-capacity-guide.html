@@ -1,3 +1,6 @@
+---
+layout: null
+---
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -114,52 +117,54 @@
       gtag('js', new Date());
       gtag('config', 'G-CRVBLPKT84');
     </script>
+    <link rel="stylesheet" href="/assets/css/site.css">
 </head>
 <body>
 
-<nav style="display: flex; justify-content: space-between; align-items: center; padding: 20px 40px; background: var(--surface); border-bottom: 1px solid rgba(255,255,255,0.05); flex-wrap: wrap; gap: 20px;">
-    <a href="/index.html" style="display: flex; align-items: center; gap: 15px; font-family: 'Montserrat', sans-serif; font-size: 1.5em; font-weight: 900; color: var(--text); text-decoration: none; letter-spacing: 1px;">
-        <img src="/logo-nav.webp" alt="SmartDeskDojo Logo" style="height: 40px; border-radius: 8px;" onerror="this.style.display='none'">
-        <span>SMARTDESK<span style="color: var(--accent1);">DOJO</span></span>
-    </a>
-    <div style="display: flex; gap: 20px; flex-wrap: wrap;">
-        <a href="/index.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Home</a>
-        <a href="/reviews.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Reviews</a>
-        <a href="/guides.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Guides</a>
-        <a href="/calculator.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Calculator</a>
-        <a href="/about.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">About</a>
-    </div>
-</nav>
+{% include site-header.html %}
 
-<div class="hero"><img src="/monitor-arm-weight-hero.jpg" alt="Monitor Arm Weight Capacity: Will It Hold Your Ultrawide? (2026)" width="1200" height="600" fetchpriority="high"></div>
 
-<main>
+
+
+<main id="main-content" class="site-main">
+<div class="hero"><img src="/monitor-arm-weight-hero.jpg" alt="At full extension, leverage multiplies the effective load on the arm's gas spring far beyond what the rating suggests." width="1200" height="600" fetchpriority="high"></div>
+<div class="article-body">
     <h1>Monitor Arm Weight Capacity: Will It Hold Your Ultrawide? (2026)</h1>
-    <p style="color: var(--subtext); font-weight: 600; text-transform: uppercase; font-size: 0.85em; letter-spacing: 1px;">
-        DEPLOYED: AUGUST 2026 &bull; SECTOR: MONITOR ARMS &amp; ERGONOMICS<br>
-        <span style="color: var(--accent1); margin-top: 5px; display: block;">BY: <a href="../about.html" style="color: var(--accent1); text-decoration: underline;">SMARTDESKDOJO</a></span>
-    </p>
+    <p class="byline">By <a href="/about.html">SmartDeskDojo</a> · Updated December 2026</p>
         <p class="affiliate-note">As an Amazon Associate I earn from qualifying purchases.</p>
+<aside class="quick-picks" aria-label="Quick Picks">
+<h2 class="qp-kicker">Quick Picks</h2>
+<article class="qp-card qp-card-best">
+<img class="qp-thumb" src="/monitor-arm-weight-hero.jpg" alt="" width="640" height="400">
+<div class="qp-copy">
+<span class="qp-badge">Up to 34 in</span>
+<h3 class="qp-name">Ergotron LX</h3>
+<p class="qp-why">Listing: 7–25 lb, up to 34 in, VESA 75×75 and 100×100.</p>
+<ul class="qp-specs">
+<li>Listing: 7–25 lb, up to 34 in, VESA 75×75 and 100×100</li>
+<li>Desk clamp and grommet mount are in the box</li>
+</ul>
+</div>
+<a href="https://www.amazon.com/dp/B004VYMYI2?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Ergotron LX" data-placement="quick_picks" aria-label="Check price on Amazon — Ergotron LX">Check price on Amazon</a>
+</article>
+<article class="qp-card">
+<img class="qp-thumb" src="/monitor-arm-weight-hero.jpg" alt="" width="640" height="400">
+<div class="qp-copy">
+<span class="qp-badge">Heavy ultrawide</span>
+<h3 class="qp-name">Ergotron HX</h3>
+<p class="qp-why">Measure your monitor's weight (spec sheet or a bathroom scale), check the VESA pattern, and look up your desk type.</p>
+<ul class="qp-specs">
+<li>Listing: 20–42 lb, up to 49 in</li>
+<li>Depth over 6 in drops capacity to 28 lb</li>
+<li>A 49 in G9 needs the separate heavy-duty tilt pivot</li>
+</ul>
+</div>
+<a href="https://www.amazon.com/dp/B08RD4FJ3Q?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Ergotron HX" data-placement="quick_picks" aria-label="Check price on Amazon — Ergotron HX">Check price on Amazon</a>
+</article>
+</aside>
 
-        <aside class="quick-picks" aria-label="Quick picks">
-            <span class="qp-kicker">Quick Picks</span>
-            <div class="qp-row">
-                <div class="qp-copy">
-                    <span class="qp-badge">Up to 34 in</span>
-                    <p class="qp-name">Ergotron LX</p>
-                    <p class="qp-why">Listing: 7–25 lb, up to 34 in, VESA 75×75 and 100×100. Desk clamp and grommet mount are in the box.</p>
-                </div>
-                <a href="https://www.amazon.com/dp/B004VYMYI2?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Ergotron LX" data-placement="quick_picks" aria-label="Check Ergotron LX on Amazon (Opens in a new tab)">View on Amazon</a>
-            </div>
-            <div class="qp-row">
-                <div class="qp-copy">
-                    <span class="qp-badge">Heavy ultrawide</span>
-                    <p class="qp-name">Ergotron HX</p>
-                    <p class="qp-why">Listing: 20–42 lb, up to 49 in. Depth over 6 in drops capacity to 28 lb. A 49 in G9 needs the separate heavy-duty tilt pivot.</p>
-                </div>
-                <a href="https://www.amazon.com/dp/B08RD4FJ3Q?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Ergotron HX" data-placement="quick_picks" aria-label="Check Ergotron HX on Amazon (Opens in a new tab)">View on Amazon</a>
-            </div>
-        </aside>
+
+        
 
     <p>A monitor arm's rated capacity is measured in a favorable position, usually with the arm pulled in. Extend it to where you actually work and a monitor near that rating can sag. Match the arm to the monitor's real weight, with room to spare.</p>
 
@@ -178,12 +183,12 @@
         <strong>Rule of thumb:</strong> Buy an arm rated for at least 30% more than your monitor's actual weight. A 15-lb monitor needs a 20-lb rated arm minimum. For heavy use at full extension, go 50% over.
     </div>
 
-    <div class="table-scroll" tabindex="0"><table>
-        <tr><th>Arm Price Tier</th><th>Typical Rated Capacity</th><th>Real-World Safe Limit</th></tr>
-        <tr><td>Budget ($25-50)</td><td>13-17 lbs</td><td>9-12 lbs</td></tr>
-        <tr><td>Mid-Range ($50-100)</td><td>17-26 lbs</td><td>13-20 lbs</td></tr>
-        <tr><td>Premium ($100-200)</td><td>26-33 lbs</td><td>20-26 lbs</td></tr>
-        <tr><td>Heavy-Duty ($200+)</td><td>33-44 lbs</td><td>26-35 lbs</td></tr>
+    <div class="table-scroll" tabindex="0"><table><caption>Comparison</caption>
+        <tr><th scope="col">Arm Price Tier</th><th scope="col">Typical Rated Capacity</th><th scope="col">Real-World Safe Limit</th></tr>
+        <tr><th scope="row">Budget (Check live price)</th><td>13-17 lbs</td><td>9-12 lbs</td></tr>
+        <tr><th scope="row">Mid-Range (Check live price)</th><td>17-26 lbs</td><td>13-20 lbs</td></tr>
+        <tr><th scope="row">Premium (Check live price)</th><td>26-33 lbs</td><td>20-26 lbs</td></tr>
+        <tr><th scope="row">Heavy-Duty (Check live price+)</th><td>33-44 lbs</td><td>26-35 lbs</td></tr>
     </table></div>
 
     <p>If you are wondering whether your setup passes, plug your measurements into the <a href="/calculator.html" style="color: var(--accent1);">ergonomic calculator</a> ,  it cross-references monitor size, arm rating, and desk depth.</p>
@@ -192,14 +197,14 @@
 
     <p>Most people have no idea what their monitor weighs because the spec sheet lists "weight with stand" ,  which you are removing before mounting. The panel itself (without the stand) is usually 30-40% lighter. Here are real weights pulled from spec sheets across common sizes:</p>
 
-    <div class="table-scroll" tabindex="0"><table>
-        <tr><th>Monitor Size</th><th>Panel Weight (No Stand)</th><th>Example Models</th></tr>
-        <tr><td>24" 1080p</td><td>7-10 lbs</td><td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B08DWQ4JYF?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Dell S2421H</a>, HP X24ih</td></tr>
-        <tr><td>27" 1440p</td><td>10-15 lbs</td><td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B093MTSTKD?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">LG 27GP850</a>, Dell S2722QC</td></tr>
-        <tr><td>32" 4K</td><td>15-20 lbs</td><td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B09WNG9QWR?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Dell G3223Q</a>, LG 32UN650</td></tr>
-        <tr><td>34" Ultrawide</td><td>15-22 lbs</td><td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B08DWD38VX?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">LG 34GP83A</a>, Alienware AW3423DWF</td></tr>
-        <tr><td>38" Ultrawide</td><td>18-25 lbs</td><td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0892MHG9H?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">LG 38WN95C</a>, Dell U3824DW</td></tr>
-        <tr><td>49" Super Ultrawide</td><td>25-35 lbs</td><td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0DHJ7VBJ4?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Samsung G9</a>, LG 49GR85DC</td></tr>
+    <div class="table-scroll" tabindex="0"><table><caption>02. How Much Does Your Monitor Actually Weigh?</caption>
+        <tr><th scope="col">Monitor Size</th><th scope="col">Panel Weight (No Stand)</th><th scope="col">Example Models</th></tr>
+        <tr><th scope="row">24" 1080p</th><td>7-10 lbs</td><td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B08DWQ4JYF?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Dell S2421H</a>, HP X24ih</td></tr>
+        <tr><th scope="row">27" 1440p</th><td>10-15 lbs</td><td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B093MTSTKD?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">LG 27GP850</a>, Dell S2722QC</td></tr>
+        <tr><th scope="row">32" 4K</th><td>15-20 lbs</td><td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B09WNG9QWR?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Dell G3223Q</a>, LG 32UN650</td></tr>
+        <tr><th scope="row">34" Ultrawide</th><td>15-22 lbs</td><td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B08DWD38VX?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">LG 34GP83A</a>, Alienware AW3423DWF</td></tr>
+        <tr><th scope="row">38" Ultrawide</th><td>18-25 lbs</td><td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0892MHG9H?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">LG 38WN95C</a>, Dell U3824DW</td></tr>
+        <tr><th scope="row">49" Super Ultrawide</th><td>25-35 lbs</td><td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0DHJ7VBJ4?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Samsung G9</a>, LG 49GR85DC</td></tr>
     </table></div>
 
     <p>Check the spec sheet for "weight without stand." The Dell S2421H manual lists 7.5 lb without the stand. LG lists the 27GP850-B at 4.2 kg (about 9.3 lb) without the stand, under the 10–15 lb band in that row. Display specification pages list the G3223Q at about 13.3 lb without the stand and the 34GP83A at about 12 lb without the stand. The Amazon page for the 34GP83A lists an item weight of 16.8 lb and does not say the stand is removed. The Odyssey G9 (G95SD) listing's item weight is 28.4 lb, and that field does not say whether the stand is included. A product block for the 38WN95C-W lists 14.2 lb without the stand, under the 18–25 lb band in that row.</p>
@@ -211,11 +216,11 @@
 
     <p>Weight capacity means nothing if the bolt pattern does not match. VESA (Video Electronics Standards Association) defines the mounting hole spacing on the back of displays. Three patterns cover basically everything:</p>
 
-    <div class="table-scroll" tabindex="0"><table>
-        <tr><th>VESA Pattern</th><th>Hole Spacing</th><th>Common On</th></tr>
-        <tr><td>75 x 75mm</td><td>75mm square</td><td>Small monitors (under 22"), older LCDs</td></tr>
-        <tr><td>100 x 100mm</td><td>100mm square</td><td>Most monitors 24-32", standard for nearly all modern arms</td></tr>
-        <tr><td>200 x 100mm</td><td>200mm wide x 100mm tall</td><td>Large ultrawides (34"+), some curved VA panels</td></tr>
+    <div class="table-scroll" tabindex="0"><table><caption>03. VESA Standards: Will It Even Fit?</caption>
+        <tr><th scope="col">VESA Pattern</th><th scope="col">Hole Spacing</th><th scope="col">Common On</th></tr>
+        <tr><th scope="row">75 x 75mm</th><td>75mm square</td><td>Small monitors (under 22"), older LCDs</td></tr>
+        <tr><th scope="row">100 x 100mm</th><td>100mm square</td><td>Most monitors 24-32", standard for nearly all modern arms</td></tr>
+        <tr><th scope="row">200 x 100mm</th><td>200mm wide x 100mm tall</td><td>Large ultrawides (34"+), some curved VA panels</td></tr>
     </table></div>
 
     <p>Nearly every monitor arm on the market supports 75x75 and 100x100 out of the box. The 200x100 pattern is where things get tricky ,  budget arms often skip it. If your 34-inch ultrawide uses 200x100 (check the manual or measure the mounting holes), make sure the arm explicitly lists VESA 200x100 in its compatibility.</p>
@@ -230,7 +235,7 @@
 
     <div class="pros-cons">
         <div class="pros">
-            <h4>C-Clamp Mount</h4>
+            <h3>C-Clamp Mount</h3>
             <ul>
                 <li>Easy to install and reposition</li>
                 <li>Works on desks 0.5-3.5 inches thick</li>
@@ -238,7 +243,7 @@
             </ul>
         </div>
         <div class="cons">
-            <h4>C-Clamp Mount</h4>
+            <h3>C-Clamp Mount</h3>
             <ul>
                 <li>Concentrates all weight on a small clamp area</li>
                 <li>Can crush hollow-core desktops</li>
@@ -255,7 +260,7 @@
 
     <div class="pros-cons">
         <div class="pros">
-            <h4>Gas Spring Arms</h4>
+            <h3>Gas Spring Arms</h3>
             <ul>
                 <li>Smooth, one-touch height adjustment</li>
                 <li>Counterbalance feels effortless</li>
@@ -263,7 +268,7 @@
             </ul>
         </div>
         <div class="cons">
-            <h4>Gas Spring Arms</h4>
+            <h3>Gas Spring Arms</h3>
             <ul>
                 <li>Lose tension over time (2-3 years typical)</li>
                 <li>More sensitive to being under-rated</li>
@@ -287,46 +292,24 @@
 
     <p>Still not sure? Measure your monitor's weight (spec sheet or a bathroom scale), check the VESA pattern, and look up your desk type. Then browse <a href="/articles/best-monitor-arms-2026.html" style="color: var(--accent1);">our monitor arm comparison</a> for weight-rated picks. The LX and HX choice, including the 20–25 lb overlap and the HD pivot for a deep 1000R screen, is in <a href="/articles/ergotron-lx-vs-hx-monitor-arm-2026.html" style="color: var(--accent1);">Ergotron LX vs HX</a>. If you are running dual monitors, the <a href="/articles/dual-monitor-setup-measurements-ergonomics.html" style="color: var(--accent1);">dual monitor measurement guide</a> has arm placement and viewing angle data. Heavy ultrawide? Make sure your <a href="/articles/depth-dilemma-ultrawide-desks.html" style="color: var(--accent1);">desk depth</a> can handle the arm's reach plus the monitor's curvature.</p>
 
-    <a href="https://www.amazon.com/dp/B08RD4FJ3Q?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored">Check the Ergotron HX on Amazon</a>
+    <a href="https://www.amazon.com/dp/B08RD4FJ3Q?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored">Check price on Amazon</a>
 
         <!-- Related Reading -->
         <section class="related-reading" style="margin-top: 50px; padding-top: 30px; border-top: 2px solid rgba(255,255,255,0.1);">
             <h2 style="font-size: 1.3em; border-bottom: none; margin-bottom: 20px;">RELATED READING</h2>
             <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px;">
-                <a href="/articles/best-monitor-arms-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em; transition: all 0.2s;">Best Monitor Arms 2026</a>
-                <a href="/articles/ergotron-lx-vs-hx-monitor-arm-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em; transition: all 0.2s;">Ergotron LX vs HX (2026): Which Arm Holds Your Ultrawide?</a>
-                <a href="/articles/best-monitor-light-bars-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em; transition: all 0.2s;">Best Monitor Light Bars 2026: BenQ Halo 2 vs Quntis</a>
-                <a href="/articles/dual-monitor-setup-measurements-ergonomics.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em; transition: all 0.2s;">Dual Monitor Setup Measurements: Exact Ergonomic Specs for 2026</a>
+                <a href="/articles/best-monitor-arms-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em; transition: all 0.2s;">Best Monitor Arms 2026</a>
+                <a href="/articles/ergotron-lx-vs-hx-monitor-arm-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em; transition: all 0.2s;">Ergotron LX vs HX (2026): Which Arm Holds Your Ultrawide?</a>
+                <a href="/articles/best-monitor-light-bars-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em; transition: all 0.2s;">Best Monitor Light Bars 2026: BenQ Halo 2 vs Quntis</a>
+                <a href="/articles/dual-monitor-setup-measurements-ergonomics.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em; transition: all 0.2s;">Dual Monitor Setup Measurements: Exact Ergonomic Specs for 2026</a>
             </div>
         </section>
 
-    </main>
+    </div>
+</main>
 
-<footer>
-    <p><strong>Affiliate Disclosure:</strong> As an Amazon Associate, SmartDeskDojo earns from qualifying purchases. Product links are tagged with our affiliate ID. This does not affect pricing or our recommendations.</p>
-    <p>&copy; 2026 SmartDeskDojo &bull; <a href="/privacy.html">Privacy Policy</a></p>
-<div style="max-width: 500px; margin: 0 auto 20px; background: rgba(0,242,254,0.03); border: 1px solid rgba(0,242,254,0.15); border-radius: 8px; padding: 20px; text-align: center;">
-    <p style="color: var(--accent1); font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 0.9em; margin: 0 0 8px; text-transform: uppercase; letter-spacing: 1px;">Join the Dojo</p>
-    <p style="color: var(--subtext); font-size: 0.85em; margin: 0 0 15px;">Weekly battlestation gear picks. No spam, ever.</p>
-    <script src="https://f.convertkit.com/ckjs/ck.5.js"></script>
-    <form action="https://app.kit.com/forms/9480715/subscriptions" class="seva-form formkit-form" method="post" data-sv-form="9480715" data-uid="d163dc87e2" data-format="inline" data-version="5" data-options="{&quot;settings&quot;:{&quot;after_subscribe&quot;:{&quot;action&quot;:&quot;message&quot;,&quot;success_message&quot;:&quot;Success! Now check your email to confirm your subscription.&quot;},&quot;recaptcha&quot;:{&quot;enabled&quot;:false}}}" style="max-width: 500px; margin: 0 auto; width: 100%;">
-        <div data-style="full" style="display: block; width: 100%;">
-            <div data-element="column" class="formkit-column" style="padding: 0;">
-                <ul class="formkit-alert formkit-alert-error" data-element="errors" data-group="alert"></ul>
-                <div data-element="fields" class="seva-fields formkit-fields" style="display: flex; gap: 8px; justify-content: center; flex-wrap: wrap;">
-                    <div class="formkit-field" style="flex: 1; min-width: 160px;">
-                        <input class="formkit-input" name="email_address" aria-label="Email Address" placeholder="Your email" required type="email" style="width: 100%; padding: 10px 14px; background: var(--bg); border: 1px solid rgba(255,255,255,0.15); border-radius: 4px; color: var(--text); font-size: 0.9em; font-family: 'Inter', sans-serif;">
-                    </div>
-                    <button data-element="submit" class="formkit-submit" style="padding: 10px 20px; background: linear-gradient(90deg, var(--accent1), var(--accent2)); color: #000; border: none; border-radius: 4px; font-weight: 800; font-size: 0.85em; font-family: 'Montserrat', sans-serif; text-transform: uppercase; cursor: pointer; white-space: nowrap;">
-                        <div class="formkit-spinner" style="display: none;"><div></div><div></div><div></div></div>
-                        <span>Subscribe</span>
-                    </button>
-                </div>
-            </div>
-        </div>
-    </form>
-</div>
-</footer>
+{% include site-footer.html %}
+
 
 <script src="/js/affiliate-tracking.js"></script>
 <script src="/js/search.js"></script>

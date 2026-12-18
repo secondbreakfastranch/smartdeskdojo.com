@@ -1,3 +1,6 @@
+---
+layout: null
+---
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -121,57 +124,66 @@
       ]
     }
     </script>
+    <link rel="stylesheet" href="/assets/css/site.css">
 </head>
 <body>
-    <nav style="display: flex; justify-content: space-between; align-items: center; padding: 20px 40px; background: var(--surface); border-bottom: 1px solid rgba(255,255,255,0.05); flex-wrap: wrap; gap: 20px;">
-    <a href="/index.html" style="display: flex; align-items: center; gap: 15px; font-family: 'Montserrat', sans-serif; font-size: 1.5em; font-weight: 900; color: var(--text); text-decoration: none; letter-spacing: 1px;">
-        <img src="/logo-nav.webp" alt="SmartDeskDojo Logo" style="height: 40px; border-radius: 8px;" onerror="this.style.display='none'">
-        <span>SMARTDESK<span style="color: var(--accent1);">DOJO</span></span>
-    </a>
-    <div style="display: flex; gap: 20px; flex-wrap: wrap;">
-        <a href="/index.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Home</a>
-        <a href="/reviews.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Reviews</a>
-        <a href="/guides.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Guides</a>
-        <a href="/calculator.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Calculator</a>
-        <a href="/about.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">About</a>
-    </div>
-</nav>
-    <div class="hero"><img src="/ergonomic-chair-hero.jpg" alt="Best Office Chairs Under $500 (2026): Ergonomic Picks" width="1600" height="800" fetchpriority="high"></div>
-    <main>
-        <h1>Best Office Chairs Under $500 (2026): Ergonomic Picks</h1>
-        <p style="color: var(--subtext); font-weight: 600; text-transform: uppercase; font-size: 0.85em; letter-spacing: 1px;">
-            DEPLOYED: MAY 2026 • SECTOR: ERGONOMIC SEATING<br>
-            <span style="color: var(--accent1); margin-top: 5px; display: block;">BY: <a href="../about.html" style="color: var(--accent1); text-decoration: underline;">SMARTDESKDOJO</a></span>
-        </p>
-        <p class="affiliate-note">As an Amazon Associate I earn from qualifying purchases.</p>
+    {% include site-header.html %}
 
-                <aside class="quick-picks" aria-label="Quick picks">
-            <span class="qp-kicker">Quick Picks</span>
-            <div class="qp-row">
-                <div class="qp-copy">
-                    <span class="qp-badge">Best Overall</span>
-                    <p class="qp-name">Haworth Breck</p>
-                    <p class="qp-why">Weight-activated recline and a 12-year warranty. The chair the major outlets agree on.</p>
-                </div>
-                <a href="https://www.amazon.com/dp/B0D9HYZ2TG?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Haworth Breck" data-placement="quick_picks" aria-label="Check Haworth Breck on Amazon (Opens in a new tab)">View on Amazon</a>
-            </div>
-            <div class="qp-row">
-                <div class="qp-copy">
-                    <span class="qp-badge">Best Budget</span>
-                    <p class="qp-name">Sihoo Doro C300 Pro</p>
-                    <p class="qp-why">Full suspension mesh, 4D arms, a headrest, and a sliding seat. The most adjustment in this budget.</p>
-                </div>
-                <a href="https://www.amazon.com/dp/B0FQ5KDNHQ?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Sihoo Doro C300 Pro" data-placement="quick_picks" aria-label="Check Sihoo Doro C300 Pro on Amazon (Opens in a new tab)">View on Amazon</a>
-            </div>
-            <div class="qp-row">
-                <div class="qp-copy">
-                    <span class="qp-badge">Best for the Office</span>
-                    <p class="qp-name">Steelcase Series 1</p>
-                    <p class="qp-why">CNN Underscored's overall best, with a 3D-knit mesh back and a 12-year warranty.</p>
-                </div>
-                <a href="https://www.amazon.com/dp/B095MR9M99?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Steelcase Series 1" data-placement="quick_picks" aria-label="Check Steelcase Series 1 on Amazon (Opens in a new tab)">View on Amazon</a>
-            </div>
-        </aside>
+    
+    <main id="main-content" class="site-main">
+<div class="hero"><img src="/ergonomic-chair-hero.jpg" alt="A well-configured ergonomic chair is the foundation of any battlestation. Pair it with a properly calibrated desk height from our Ergonomic Calculator and you eliminate the two." width="1600" height="800" fetchpriority="high"></div>
+<div class="article-body">
+        <h1>Best Office Chairs Under $500 (2026): Ergonomic Picks</h1>
+        <p class="byline">By <a href="/about.html">SmartDeskDojo</a> · Updated December 2026</p>
+        <p class="affiliate-note">As an Amazon Associate I earn from qualifying purchases.</p>
+<aside class="quick-picks" aria-label="Quick Picks">
+<h2 class="qp-kicker">Quick Picks</h2>
+<article class="qp-card qp-card-best">
+<img class="qp-thumb" src="/ergonomic-chair-hero.jpg" alt="" width="640" height="400">
+<div class="qp-copy">
+<span class="qp-badge">Best Overall</span>
+<h3 class="qp-name">Haworth Breck</h3>
+<p class="qp-why">Weight-activated recline and a 12-year warranty.</p>
+<ul class="qp-specs">
+<li>12 years</li>
+<li>Mesh, upholstered option</li>
+<li>Most people in this budget</li>
+</ul>
+</div>
+<a href="https://www.amazon.com/dp/B0D9HYZ2TG?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Haworth Breck" data-placement="quick_picks" aria-label="Check price on Amazon — Haworth Breck">Check price on Amazon</a>
+</article>
+<article class="qp-card">
+<img class="qp-thumb" src="/ergonomic-chair-hero.jpg" alt="" width="640" height="400">
+<div class="qp-copy">
+<span class="qp-badge">Best Budget</span>
+<h3 class="qp-name">Sihoo Doro C300 Pro</h3>
+<p class="qp-why">Full suspension mesh, 4D arms, a headrest, and a sliding seat.</p>
+<ul class="qp-specs">
+<li>5 years</li>
+<li>Full suspension mesh</li>
+<li>Most adjustments</li>
+</ul>
+</div>
+<a href="https://www.amazon.com/dp/B0FQ5KDNHQ?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Sihoo Doro C300 Pro" data-placement="quick_picks" aria-label="Check price on Amazon — Sihoo Doro C300 Pro">Check price on Amazon</a>
+</article>
+<article class="qp-card">
+<img class="qp-thumb" src="/ergonomic-chair-hero.jpg" alt="" width="640" height="400">
+<div class="qp-copy">
+<span class="qp-badge">Best for the Office</span>
+<h3 class="qp-name">Steelcase Series 1</h3>
+<p class="qp-why">CNN Underscored's overall best, with a 3D-knit mesh back and a 12-year warranty.</p>
+<ul class="qp-specs">
+<li>12 years</li>
+<li>3D-knit mesh</li>
+<li>Sliding seat depth</li>
+</ul>
+</div>
+<a href="https://www.amazon.com/dp/B095MR9M99?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Steelcase Series 1" data-placement="quick_picks" aria-label="Check price on Amazon — Steelcase Series 1">Check price on Amazon</a>
+</article>
+</aside>
+
+
+                
 
         
         <p>The chair is the piece that decides whether a sit-stand desk actually helps. Match seat height to the <a href="/calculator.html" style="color: var(--accent1);">Ergonomic Calculator</a> before you buy. A chair that is too high or too deep undoes a correct monitor and elbow setup. If the desk is not chosen yet, start with the <a href="/articles/standing-desk-revolution-2026.html" style="color: var(--accent1);">standing desk guide</a>.</p>
@@ -184,51 +196,51 @@
         <h2>01 // What You Get Under $500</h2>
         <p>This budget splits in two. Haworth and Steelcase sell mesh chairs with 4D arms and 12-year warranties. Sihoo and Secretlab sell more adjustments, or a foam seat, on a shorter warranty. Once the chair fits, a <a href="/articles/active-workstation-walking-pads-2026.html" style="color: var(--accent1);">walking pad</a> is the next add if you want to move during the day.</p>
 
-        <div class="table-scroll" tabindex="0"><table>
+        <div class="table-scroll" tabindex="0"><table><caption>Chair features compared</caption>
             <tr>
-                <th>Chair</th>
-                <th>Warranty</th>
-                <th>Backrest</th>
-                <th>Best for</th>
+                <th scope="col">Chair</th>
+                <th scope="col">Warranty</th>
+                <th scope="col">Backrest</th>
+                <th scope="col">Best for</th>
             </tr>
             <tr>
-                <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0D9HYZ2TG?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored">Haworth Breck</a></td>
+                <th scope="row"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0D9HYZ2TG?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored">Haworth Breck</a></th>
                 <td>12 years</td>
                 <td>Mesh, upholstered option</td>
-                <td>Most people under $500</td>
+                <td>Most people in this budget</td>
             </tr>
             <tr>
-                <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B095MR9M99?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored">Steelcase Series 1</a></td>
+                <th scope="row"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B095MR9M99?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored">Steelcase Series 1</a></th>
                 <td>12 years</td>
                 <td>3D-knit mesh</td>
                 <td>Sliding seat depth</td>
             </tr>
             <tr>
-                <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0FQ5KDNHQ?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored">Sihoo Doro C300 Pro</a></td>
+                <th scope="row"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0FQ5KDNHQ?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored">Sihoo Doro C300 Pro</a></th>
                 <td>5 years</td>
                 <td>Full suspension mesh</td>
                 <td>Most adjustments</td>
             </tr>
             <tr>
-                <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B08PPVCCST?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored">Crandall Leap V2 (reman.)</a></td>
+                <th scope="row"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B08PPVCCST?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored">Crandall Leap V2 (reman.)</a></th>
                 <td>12 years</td>
                 <td>Upholstered foam</td>
                 <td>Rebuilt Steelcase Leap</td>
             </tr>
             <tr>
-                <td>Eurotech Vera</td>
+                <th scope="row">Eurotech Vera</th>
                 <td>Lifetime</td>
                 <td>3D-knit mesh</td>
                 <td>Longest warranty</td>
             </tr>
             <tr>
-                <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0B3RG3MD9?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored">Secretlab Titan Evo</a></td>
+                <th scope="row"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0B3RG3MD9?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored">Secretlab Titan Evo</a></th>
                 <td>5 years</td>
                 <td>Cold-cure foam</td>
                 <td>Foam seat, cooler rooms</td>
             </tr>
             <tr>
-                <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B07ZNYMY2X?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored">Ticova Ergonomic Chair</a></td>
+                <th scope="row"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B07ZNYMY2X?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored">Ticova Ergonomic Chair</a></th>
                 <td>1 year</td>
                 <td>Mesh</td>
                 <td>Chair plus a full desk budget</td>
@@ -248,7 +260,7 @@
 
         <div class="pros-cons">
             <div class="pros">
-                <h4>THE UPGRADES (PROS)</h4>
+                <h3>THE UPGRADES (PROS)</h3>
                 <ul>
                     <li>Weight-activated recline ,  zero manual tuning</li>
                     <li>4D armrests with padded tops standard</li>
@@ -257,7 +269,7 @@
                 </ul>
             </div>
             <div class="cons">
-                <h4>THE TRADEOFFS (CONS)</h4>
+                <h3>THE TRADEOFFS (CONS)</h3>
                 <ul>
                     <li>Seat depth is fixed ,  no sliding seat pan</li>
                     <li>Headrest is an add-on, not included in base price</li>
@@ -266,39 +278,39 @@
             </div>
         </div>
         
-        <p><a href="https://www.amazon.com/dp/B0D9HYZ2TG?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check Haworth Breck stock on Amazon (Opens in a new tab)">CHECK BRECK STOCK ON AMAZON</a></p>
+        <p><a href="https://www.amazon.com/dp/B0D9HYZ2TG?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — Haworth Breck" data-product="Haworth Breck">Check price on Amazon</a></p>
 
         <h2>03 // Steelcase Series 1</h2>
         <p>CNN Underscored's 2026 chair test named the Steelcase Series 1 its overall best office chair, ahead of models well above this budget. The back is 3D-knit mesh with LiveBack ribs that flex as you shift. The sliding seat pan is the spec the Breck does not have.</p>
 
-        <div class="table-scroll" tabindex="0"><table>
+        <div class="table-scroll" tabindex="0"><table><caption>Steelcase Series 1</caption>
             <tr>
-                <th>Specification</th>
-                <th><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0D9HYZ2TG?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Haworth Breck</a></th>
-                <th><a class="buy-btn text-link" href="https://www.amazon.com/dp/B095MR9M99?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Steelcase Series 1</a></th>
+                <th scope="col">Specification</th>
+                <th scope="col"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0D9HYZ2TG?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Haworth Breck</a></th>
+                <th scope="col"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B095MR9M99?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Steelcase Series 1</a></th>
             </tr>
             <tr>
-                <td>Weight Capacity</td>
+                <th scope="row">Weight Capacity</th>
                 <td>300 lbs</td>
                 <td>300 lbs</td>
             </tr>
             <tr>
-                <td>Armrest Adjustability</td>
+                <th scope="row">Armrest Adjustability</th>
                 <td>4D (height, depth, width, pivot)</td>
                 <td>4D (height, depth, width, pivot)</td>
             </tr>
             <tr>
-                <td>Lumbar Support</td>
+                <th scope="row">Lumbar Support</th>
                 <td>Adjustable height + depth</td>
                 <td>LiveBack flexors (passive)</td>
             </tr>
             <tr>
-                <td>Seat Depth Adjustment</td>
+                <th scope="row">Seat Depth Adjustment</th>
                 <td>Fixed</td>
                 <td>Adjustable (sliding)</td>
             </tr>
             <tr>
-                <td>Warranty</td>
+                <th scope="row">Warranty</th>
                 <td>12 Years</td>
                 <td>12 Years</td>
             </tr>
@@ -306,7 +318,7 @@
 
         <div class="pros-cons">
             <div class="pros">
-                <h4>THE UPGRADES (PROS)</h4>
+                <h3>THE UPGRADES (PROS)</h3>
                 <ul>
                     <li>LiveBack flexors adapt to spinal movement passively</li>
                     <li>Sliding seat pan accommodates different leg lengths</li>
@@ -314,7 +326,7 @@
                 </ul>
             </div>
             <div class="cons">
-                <h4>THE TRADEOFFS (CONS)</h4>
+                <h3>THE TRADEOFFS (CONS)</h3>
                 <ul>
                     <li>No active lumbar tension adjustment</li>
                     <li>Armrests feel plasticky compared to Breck's padded tops</li>
@@ -323,39 +335,39 @@
             </div>
         </div>
 
-        <p><a href="https://www.amazon.com/dp/B095MR9M99?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check Steelcase Series 1 stock on Amazon (Opens in a new tab)">CHECK SERIES 1 STOCK ON AMAZON</a></p>
+        <p><a href="https://www.amazon.com/dp/B095MR9M99?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — Steelcase Series 1" data-product="Steelcase Series 1">Check price on Amazon</a></p>
 
         <h2>04 // Mesh vs. Foam: The 2026 Decision Guide</h2>
         <p>Mesh or foam is the real split under $500. It changes heat, pressure, and how the seat feels after a few years.</p>
 
-        <div class="table-scroll" tabindex="0"><table>
+        <div class="table-scroll" tabindex="0"><table><caption>Mesh vs. Foam: The 2026 Decision Guide</caption>
             <tr>
-                <th>Factor</th>
-                <th>Mesh Backrest</th>
-                <th>Upholstered Foam</th>
+                <th scope="col">Factor</th>
+                <th scope="col">Mesh Backrest</th>
+                <th scope="col">Upholstered Foam</th>
             </tr>
             <tr>
-                <td>Heat Management</td>
+                <th scope="row">Heat Management</th>
                 <td>Excellent ,  constant airflow prevents sweat buildup</td>
                 <td>Moderate ,  traps heat during 4+ hour sessions</td>
             </tr>
             <tr>
-                <td>Pressure Distribution</td>
+                <th scope="row">Pressure Distribution</th>
                 <td>Good ,  but tension must match body weight</td>
                 <td>Superior ,  foam conforms to pressure points</td>
             </tr>
             <tr>
-                <td>Durability (5yr+)</td>
+                <th scope="row">Durability (5yr+)</th>
                 <td>Excellent ,  mesh doesn't sag or degrade</td>
                 <td>Variable ,  budget foam compresses over time</td>
             </tr>
             <tr>
-                <td>Aesthetic</td>
+                <th scope="row">Aesthetic</th>
                 <td>Modern, technical, "engineer's choice"</td>
                 <td>Executive, plush, "boardroom classic"</td>
             </tr>
             <tr>
-                <td>Best For</td>
+                <th scope="row">Best For</th>
                 <td>Warm climates, long sessions, back-pain users</td>
                 <td>Cool climates, shorter sessions, comfort-first users</td>
             </tr>
@@ -368,7 +380,7 @@
 
         <div class="pros-cons">
             <div class="pros">
-                <h4>THE UPGRADES (PROS)</h4>
+                <h3>THE UPGRADES (PROS)</h3>
                 <ul>
                     <li>Lumbar depth, seat depth, headrest, and 4D arms</li>
                     <li>Mesh back for long sessions in a warm room</li>
@@ -376,7 +388,7 @@
                 </ul>
             </div>
             <div class="cons">
-                <h4>THE TRADEOFFS (CONS)</h4>
+                <h3>THE TRADEOFFS (CONS)</h3>
                 <ul>
                     <li>5-year warranty, shorter than Haworth or Steelcase</li>
                     <li>Mesh tension is fixed, not tuned to body weight</li>
@@ -385,7 +397,7 @@
             </div>
         </div>
 
-        <p><a href="https://www.amazon.com/dp/B0FQ5KDNHQ?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check Sihoo Doro C300 Pro stock on Amazon (Opens in a new tab)">CHECK DORO C300 PRO ON AMAZON</a></p>
+        <p><a href="https://www.amazon.com/dp/B0FQ5KDNHQ?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — Sihoo Doro C300 Pro" data-product="Sihoo Doro C300 Pro">Check price on Amazon</a></p>
 
         <h2>06 // The BIFL Path: Crandall Remanufactured Leap V2</h2>
         <p>Crandall Office Furniture rebuilds used Steelcase Leap V2 chairs with new fabric, new foam, new arm pads, and a new gas cylinder, and covers them with a 12-year warranty. The Leap is the chair Steelcase sells far above this budget when it is new.</p>
@@ -394,7 +406,7 @@
             <strong>Why it is here:</strong> The Leap V2 LiveBack uses flexors that follow the spine, with resistance as you recline. A rebuilt one stays inside this budget. You are buying a remanufactured frame, not a new-in-box Steelcase.
         </div>
 
-        <p><a href="https://www.steelcase.com/products/office-chairs/leap/" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="See the Steelcase Leap at Steelcase (Opens in a new tab)">SEE THE LEAP AT STEELCASE</a></p>
+        <p><a href="https://www.steelcase.com/products/office-chairs/leap/" class="btn-table" target="_blank" rel="noopener sponsored">SEE THE LEAP AT STEELCASE</a></p>
 
         <h2>07 // When to Buy</h2>
         <p>Chair listings move with coupons and brand sitewide sales. That is not a reason to wait for a named weekend. If the Breck, Series 1, or Sihoo Doro C300 Pro is in stock and the seat height fits your calculator result, buy it. Check the live price on the product page. Waiting helps only when your current chair is still fine to sit in.</p>
@@ -405,7 +417,7 @@
             <a href="/calculator.html">LAUNCH ERGONOMIC CALCULATOR</a>
         </div>
 
-        <p><a href="https://www.flexispot.com/category/chairs" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Browse ergonomic chairs at FlexiSpot (Opens in a new tab)">BROWSE CHAIRS AT FLEXISPOT</a></p>
+        <p><a href="https://www.flexispot.com/category/chairs" class="btn-table" target="_blank" rel="noopener sponsored">BROWSE CHAIRS AT FLEXISPOT</a></p>
 
         <h2>08 // Tall Users (Over 6'2")</h2>
         <p>Above 6'2", a short backrest ends between the shoulder blades and a low lumbar pad hits mid-back. Look for a back that reaches about 25 inches above the seat pan, and skip a fixed lumbar bump that sits under 9 inches from the seat.</p>
@@ -425,39 +437,15 @@
         <section class="related-reading" style="margin-top: 50px; padding-top: 30px; border-top: 2px solid rgba(255,255,255,0.1);">
             <h2 style="font-size: 1.3em; border-bottom: none; margin-bottom: 20px;">RELATED READING</h2>
             <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px;">
-                <a href="/articles/complete-amazon-desk-setup-under-500-cyber-monday-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em; transition: all 0.2s;">Complete Amazon Desk Setup Under $500 (Cyber Monday 2026)</a>
-                <a href="/articles/best-seat-cushions-lumbar-support-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em; transition: all 0.2s;">Best Seat Cushions & Lumbar Supports 2026</a>
+                <a href="/articles/complete-amazon-desk-setup-under-500-cyber-monday-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em; transition: all 0.2s;">Complete Amazon Desk Setup Under $500 (Cyber Monday 2026)</a>
+                <a href="/articles/best-seat-cushions-lumbar-support-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em; transition: all 0.2s;">Best Seat Cushions & Lumbar Supports 2026</a>
             </div>
         </section>
 
-    </main>
-<footer style="background: var(--surface); padding: 40px 20px; text-align: center; border-top: 1px solid rgba(255,255,255,0.05); margin-top: 60px;">
-    <p style="color: var(--subtext); font-size: 0.9em; max-width: 800px; margin: 0 auto 20px; line-height: 1.6;">
-        <strong>Affiliate Disclosure:</strong> SmartDeskDojo.com is a participant in the Amazon Services LLC Associates Program. As an Amazon Associate I earn from qualifying purchases. We also participate in other affiliate programs and are compensated for referring traffic and business to these companies.
-    </p>
-    <p style="color: var(--subtext); font-size: 0.85em; margin: 0;">&copy; 2026 SmartDeskDojo. Built for the Grind. | <a href='/privacy.html' style='color: var(--accent1); text-decoration: none;'>Privacy Policy</a></p>
-<div style="max-width: 500px; margin: 0 auto 20px; background: rgba(0,242,254,0.03); border: 1px solid rgba(0,242,254,0.15); border-radius: 8px; padding: 20px; text-align: center;">
-    <p style="color: var(--accent1); font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 0.9em; margin: 0 0 8px; text-transform: uppercase; letter-spacing: 1px;">Join the Dojo</p>
-    <p style="color: var(--subtext); font-size: 0.85em; margin: 0 0 15px;">Weekly battlestation gear picks. No spam, ever.</p>
-    <script src="https://f.convertkit.com/ckjs/ck.5.js"></script>
-    <form action="https://app.kit.com/forms/9480715/subscriptions" class="seva-form formkit-form" method="post" data-sv-form="9480715" data-uid="d163dc87e2" data-format="inline" data-version="5" data-options="{&quot;settings&quot;:{&quot;after_subscribe&quot;:{&quot;action&quot;:&quot;message&quot;,&quot;success_message&quot;:&quot;Success! Now check your email to confirm your subscription.&quot;},&quot;recaptcha&quot;:{&quot;enabled&quot;:false}}}" style="max-width: 500px; margin: 0 auto; width: 100%;">
-        <div data-style="full" style="display: block; width: 100%;">
-            <div data-element="column" class="formkit-column" style="padding: 0;">
-                <ul class="formkit-alert formkit-alert-error" data-element="errors" data-group="alert"></ul>
-                <div data-element="fields" class="seva-fields formkit-fields" style="display: flex; gap: 8px; justify-content: center; flex-wrap: wrap;">
-                    <div class="formkit-field" style="flex: 1; min-width: 160px;">
-                        <input class="formkit-input" name="email_address" aria-label="Email Address" placeholder="Your email" required type="email" style="width: 100%; padding: 10px 14px; background: var(--bg); border: 1px solid rgba(255,255,255,0.15); border-radius: 4px; color: var(--text); font-size: 0.9em; font-family: 'Inter', sans-serif;">
-                    </div>
-                    <button data-element="submit" class="formkit-submit" style="padding: 10px 20px; background: linear-gradient(90deg, var(--accent1), var(--accent2)); color: #000; border: none; border-radius: 4px; font-weight: 800; font-size: 0.85em; font-family: 'Montserrat', sans-serif; text-transform: uppercase; cursor: pointer; white-space: nowrap;">
-                        <div class="formkit-spinner" style="display: none;"><div></div><div></div><div></div></div>
-                        <span>Subscribe</span>
-                    </button>
-                </div>
-            </div>
-        </div>
-    </form>
-</div>
-</footer>
+    </div>
+</main>
+{% include site-footer.html %}
+
 
     <script src="/js/affiliate-tracking.js"></script>
     <script src="/js/search.js"></script>

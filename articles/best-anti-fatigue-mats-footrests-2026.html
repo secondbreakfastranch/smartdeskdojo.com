@@ -1,3 +1,6 @@
+---
+layout: null
+---
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -120,29 +123,62 @@
       ]
     }
     </script>
+    <link rel="stylesheet" href="/assets/css/site.css">
 </head>
 <body>
-    <nav style="display: flex; justify-content: space-between; align-items: center; padding: 20px 40px; background: var(--surface); border-bottom: 1px solid rgba(255,255,255,0.05); flex-wrap: wrap; gap: 20px;">
-    <a href="/index.html" style="display: flex; align-items: center; gap: 15px; font-family: 'Montserrat', sans-serif; font-size: 1.5em; font-weight: 900; color: var(--text); text-decoration: none; letter-spacing: 1px;">
-        <img src="/logo-nav.webp" alt="SmartDeskDojo Logo" style="height: 40px; border-radius: 8px;" onerror="this.style.display='none'">
-        <span>SMARTDESK<span style="color: var(--accent1);">DOJO</span></span>
-    </a>
-    <div style="display: flex; gap: 20px; flex-wrap: wrap;">
-        <a href="/index.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Home</a>
-        <a href="/reviews.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Reviews</a>
-        <a href="/guides.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Guides</a>
-        <a href="/calculator.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Calculator</a>
-        <a href="/about.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">About</a>
-    </div>
-</nav>
-    <div class="hero"><img src="/anti-fatigue-mat-hero.jpg" alt="Best Anti-Fatigue Mats &amp; Footrests 2026" width="983" height="600" fetchpriority="high"></div>
-    <main>
+    {% include site-header.html %}
+
+    
+    <main id="main-content" class="site-main">
+<div class="hero"><img src="/anti-fatigue-mat-hero.jpg" alt="Best Anti-Fatigue Mats &amp; Footrests 2026" width="983" height="600" fetchpriority="high"></div>
+<div class="article-body">
         <h1>BEST ANTI-FATIGUE MATS & FOOTRESTS FOR STANDING DESK USERS (2026 BUYER'S GUIDE)</h1>
-        <p style="color: var(--subtext); font-weight: 600; text-transform: uppercase; font-size: 0.85em; letter-spacing: 1px;">
-            DEPLOYED: JUNE 2026 • SECTOR: ERGONOMIC ACCESSORIES<br>
-            <span style="color: var(--accent1); margin-top: 5px; display: block;">BY: <a href="../about.html" style="color: var(--accent1); text-decoration: underline;">SMARTDESKDOJO</a></span>
-        </p>
+        <p class="byline">By <a href="/about.html">SmartDeskDojo</a> · Updated November 2026</p>
         <p class="affiliate-note">As an Amazon Associate I earn from qualifying purchases.</p>
+<aside class="quick-picks" aria-label="Quick Picks">
+<h2 class="qp-kicker">Quick Picks</h2>
+<article class="qp-card qp-card-best">
+<img class="qp-thumb" src="/anti-fatigue-mat-hero.jpg" alt="" width="640" height="400">
+<div class="qp-copy">
+<span class="qp-badge">Best Overall</span>
+<h3 class="qp-name">Topo by Ergodriven</h3>
+<p class="qp-why">If you pair a Topo with a walking pad for active standing sessions, alternate between the two, the mat for focused work, the walking pad for meetings and calls.</p>
+<ul class="qp-specs">
+<li>Polyurethane Foam</li>
+<li>26.2 × 29 × 2.5</li>
+</ul>
+</div>
+<a href="https://www.amazon.com/dp/B00V3TO9HW?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Topo by Ergodriven" data-placement="quick_picks" aria-label="Check price on Amazon — Topo by Ergodriven">Check price on Amazon</a>
+</article>
+<article class="qp-card">
+<img class="qp-thumb" src="/anti-fatigue-mat-hero.jpg" alt="" width="640" height="400">
+<div class="qp-copy">
+<span class="qp-badge">Best Value</span>
+<h3 class="qp-name">ComfiLife mat</h3>
+<p class="qp-why">Most buyers land here and the ComfiLife is the default Amazon pick for good reason.</p>
+<ul class="qp-specs">
+<li>ComfiLife Anti-Fatigue Mat</li>
+<li>High-Density Foam</li>
+<li>20 × 32 × 0.75</li>
+</ul>
+</div>
+<a href="https://www.amazon.com/dp/B0797Q5HL7?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="ComfiLife mat" data-placement="quick_picks" aria-label="Check price on Amazon — ComfiLife mat">Check price on Amazon</a>
+</article>
+<article class="qp-card">
+<img class="qp-thumb" src="/anti-fatigue-mat-hero.jpg" alt="" width="640" height="400">
+<div class="qp-copy">
+<span class="qp-badge">Also consider</span>
+<h3 class="qp-name">Gorilla Grip Mat Set</h3>
+<p class="qp-why">Gorilla Grip Mat Set is one of the researched options in this guide.</p>
+<ul class="qp-specs">
+<li>Memory foam, two mats</li>
+<li>17 × 59 and 17 × 29</li>
+</ul>
+</div>
+<a href="https://www.amazon.com/dp/B0BZWXGVXD?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Gorilla Grip Mat Set" data-placement="quick_picks" aria-label="Check price on Amazon — Gorilla Grip Mat Set">Check price on Amazon</a>
+</article>
+</aside>
+
         
         <p>You spent $500+ on a <a href="/articles/standing-desk-revolution-2026.html" style="color: var(--accent1);">motorized standing desk</a> and within week one your lower back is screaming. The desk is fine. Your floor is the problem. Hard surfaces transmit impact straight into your joints, and the number one reason people abandon standing desks is foot and back pain that a $35 mat would have prevented. Every major publisher refreshed their anti-fatigue mat guides in 2026 for a reason.</p></p>
         
@@ -154,36 +190,36 @@
         <h2>01 // Anti-Fatigue Mats: The Four Contenders</h2>
         <p>The anti-fatigue mat market splits into contoured terrain mats that promote active movement and flat foam mats that provide passive cushioning. Here is how the four top picks stack up on spec:</p>
 
-        <div class="table-scroll" tabindex="0"><table>
+        <div class="table-scroll" tabindex="0"><table><caption>Anti-Fatigue Mats: The Four Contenders</caption>
             <tr>
-                <th>Product</th>
-                <th>Material</th>
-                <th>Size (inches)</th>
-                <th>Price</th>
+                <th scope="col">Product</th>
+                <th scope="col">Material</th>
+                <th scope="col">Size (inches)</th>
+                <th scope="col">Price</th>
             </tr>
             <tr>
-                <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B00V3TO9HW?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Topo by Ergodriven</a></td>
+                <th scope="row"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B00V3TO9HW?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Topo by Ergodriven</a></th>
                 <td>Polyurethane Foam</td>
                 <td>26.2 × 29 × 2.5</td>
-                <td>$99</td>
+                <td>Check live price</td>
             </tr>
             <tr>
-                <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0797Q5HL7?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">ComfiLife Anti-Fatigue Mat</a></td>
+                <th scope="row"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0797Q5HL7?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">ComfiLife Anti-Fatigue Mat</a></th>
                 <td>High-Density Foam</td>
                 <td>20 × 32 × 0.75</td>
-                <td>$35–$45</td>
+                <td>Check live price</td>
             </tr>
             <tr>
-                <td>Sky Solutions Anti-Fatigue Mat</td>
+                <th scope="row">Sky Solutions Anti-Fatigue Mat</th>
                 <td>High-Density Foam</td>
                 <td>20 × 32 × 0.75</td>
-                <td>$30–$40</td>
+                <td>Check live price</td>
             </tr>
             <tr>
-                <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0BZWXGVXD?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Gorilla Grip Mat Set</a></td>
+                <th scope="row"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0BZWXGVXD?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Gorilla Grip Mat Set</a></th>
                 <td>Memory foam, two mats</td>
                 <td>17 × 59 and 17 × 29</td>
-                <td>$50–$70</td>
+                <td>Check live price</td>
             </tr>
         </table></div>
 
@@ -194,7 +230,7 @@
 
         <div class="pros-cons">
             <div class="pros">
-                <h4>THE UPGRADES (PROS)</h4>
+                <h3>THE UPGRADES (PROS)</h3>
                 <ul>
                     <li>Contoured terrain promotes active foot movement</li>
                     <li>2.5-inch thickness with excellent rebound</li>
@@ -202,7 +238,7 @@
                 </ul>
             </div>
             <div class="cons">
-                <h4>THE TRADEOFFS (CONS)</h4>
+                <h3>THE TRADEOFFS (CONS)</h3>
                 <ul>
                     <li>$99 is steep for a floor mat</li>
                     <li>Texture takes a week to break in</li>
@@ -210,7 +246,7 @@
             </div>
         </div>
 
-        <p><a href="https://www.amazon.com/dp/B00V3TO9HW?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check Topo by Ergodriven on Amazon (Opens in a new tab)">CHECK TOPO ON AMAZON</a></p>
+        <p><a href="https://www.amazon.com/dp/B00V3TO9HW?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — Topo by Ergodriven" data-product="Topo by Ergodriven">Check price on Amazon</a></p>
 
         <h2>03 // The $35-45 Tier: ComfiLife vs Sky Solutions</h2>
         <p>Most buyers land here and the ComfiLife is the default Amazon pick for good reason. Its high-density foam core compresses less over time than the Sky Solutions, which develops a visible foot-shaped depression after about six months. Both use a non-slip bottom that grips hardwood and low-pile carpet.</p>
@@ -220,34 +256,34 @@
         <img src="/anti-fatigue-mat-body-02.jpg" alt="Person standing comfortably on an anti-fatigue mat at a height-adjustable standing desk with monitor and window light" class="article-img" loading="lazy" width="1200" height="1800">
         <p class="article-img-caption">A proper anti-fatigue mat turns a standing desk from a 20-minute experiment into an all-day workstation ,  the cushioning reduces joint compression while the surface texture keeps your feet from sliding.</p>
 
-        <div class="table-scroll" tabindex="0"><table>
+        <div class="table-scroll" tabindex="0"><table><caption>Comparison</caption>
             <tr>
-                <th>Specification</th>
-                <th><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0797Q5HL7?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">ComfiLife</a></th>
-                <th>Sky Solutions</th>
+                <th scope="col">Specification</th>
+                <th scope="col"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0797Q5HL7?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">ComfiLife</a></th>
+                <th scope="col">Sky Solutions</th>
             </tr>
             <tr>
-                <td>Price</td>
-                <td>$35–$45</td>
-                <td>$30–$40</td>
+                <th scope="row">Price</th>
+                <td>Check live price</td>
+                <td>Check live price</td>
             </tr>
             <tr>
-                <td>Thickness</td>
+                <th scope="row">Thickness</th>
                 <td>0.75 inches</td>
                 <td>0.75 inches</td>
             </tr>
             <tr>
-                <td>Core Material</td>
+                <th scope="row">Core Material</th>
                 <td>High-density PU foam</td>
                 <td>Standard PU foam</td>
             </tr>
             <tr>
-                <td>Edge Design</td>
+                <th scope="row">Edge Design</th>
                 <td>Beveled, non-curling</td>
                 <td>Tapered, occasional curl</td>
             </tr>
             <tr>
-                <td>Durability (daily use)</td>
+                <th scope="row">Durability (daily use)</th>
                 <td>2–3 years</td>
                 <td>1–2 years</td>
             </tr>
@@ -255,7 +291,7 @@
 
         <div class="pros-cons">
             <div class="pros">
-                <h4>THE UPGRADES (PROS)</h4>
+                <h3>THE UPGRADES (PROS)</h3>
                 <ul>
                     <li>ComfiLife's dense foam resists permanent compression</li>
                     <li>Both mats grip hard floor and low-pile carpet securely</li>
@@ -263,7 +299,7 @@
                 </ul>
             </div>
             <div class="cons">
-                <h4>THE TRADEOFFS (CONS)</h4>
+                <h3>THE TRADEOFFS (CONS)</h3>
                 <ul>
                     <li>Sky Solutions develops foot-shaped depression after ~6 months</li>
                     <li>0.75-inch thickness insufficient for all-day standing</li>
@@ -271,35 +307,35 @@
             </div>
         </div>
 
-        <p><a href="https://www.amazon.com/dp/B0797Q5HL7?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check ComfiLife mat on Amazon (Opens in a new tab)">CHECK COMFILIFE ON AMAZON</a></p>
+        <p><a href="https://www.amazon.com/dp/B0797Q5HL7?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — ComfiLife mat" data-product="ComfiLife mat">Check price on Amazon</a></p>
 
         <h2>04 // Under-Desk Footrests: Seated Support</h2>
         <p>Standing desk users spend roughly 60% of the day seated. A footrest keeps knees at the proper 90-degree angle when your chair is raised to match desk height ,  critical for <a href="/articles/best-ergonomic-chairs-under-500-2026.html" style="color: var(--accent1);">ergonomic chair users</a> with shorter inseams. Here are the three footrests that actually stay put:</p>
 
-        <div class="table-scroll" tabindex="0"><table>
+        <div class="table-scroll" tabindex="0"><table><caption>Under-Desk Footrests: Seated Support</caption>
             <tr>
-                <th>Product</th>
-                <th>Material</th>
-                <th>Adjustability</th>
-                <th>Price</th>
+                <th scope="col">Product</th>
+                <th scope="col">Material</th>
+                <th scope="col">Adjustability</th>
+                <th scope="col">Price</th>
             </tr>
             <tr>
-                <td>Cushion Lab Ergonomic Footrest</td>
+                <th scope="row">Cushion Lab Ergonomic Footrest</th>
                 <td>Memory Foam + Velvet Cover</td>
                 <td>Fixed angle, 2 heights</td>
-                <td>$60–$80</td>
+                <td>Check live price</td>
             </tr>
             <tr>
-                <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B07L3RVF7C?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">HUANUO Adjustable Footrest</a></td>
+                <th scope="row"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B07L3RVF7C?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">HUANUO Adjustable Footrest</a></th>
                 <td>Plastic + Foam Pad</td>
                 <td>3 height levels, rocking</td>
-                <td>$30–$40</td>
+                <td>Check live price</td>
             </tr>
             <tr>
-                <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B07C8836PN?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">ErgoFoam Adjustable Footrest</a></td>
+                <th scope="row"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B07C8836PN?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">ErgoFoam Adjustable Footrest</a></th>
                 <td>High-Density Foam</td>
                 <td>Fixed angle, removable cover</td>
-                <td>$40–$50</td>
+                <td>Check live price</td>
             </tr>
         </table></div>
 
@@ -314,7 +350,7 @@
 
         <div class="pros-cons">
             <div class="pros">
-                <h4>THE UPGRADES (PROS)</h4>
+                <h3>THE UPGRADES (PROS)</h3>
                 <ul>
                     <li>Memory foam core with removable washable cover</li>
                     <li>Non-slip bottom stays planted on hard floors</li>
@@ -322,7 +358,7 @@
                 </ul>
             </div>
             <div class="cons">
-                <h4>THE TRADEOFFS (CONS)</h4>
+                <h3>THE TRADEOFFS (CONS)</h3>
                 <ul>
                     <li>$60–$80 is premium pricing for a footrest</li>
                     <li>Fixed angle ,  no rocking mechanism</li>
@@ -336,7 +372,7 @@
         <div class="calc-promo">
             <h3>MEASURE YOUR STANDING DESK ZONE</h3>
             <p style="color: var(--subtext); font-size: 1em; max-width: 600px; margin: 15px auto;">Anti-fatigue mats and footrests only work when placed at the correct height and depth relative to your desk. Enter your height and desk dimensions in the Ergonomic Calculator to confirm proper mat placement and footrest clearance before ordering.</p>
-            <a href="/calculator.html" class="buy-btn" style="margin-top: 10px;">LAUNCH ERGONOMIC CALCULATOR</a>
+            <a href="/calculator.html" class="btn-table" style="margin-top: 10px;">LAUNCH ERGONOMIC CALCULATOR</a>
         </div>
 
         <h2>07 // Final Verdict</h2>
@@ -348,47 +384,23 @@
 
         <p><strong>Best Under-Desk Footrest:</strong> <strong>Cushion Lab Ergonomic Footrest</strong> ($60–$80). Memory foam with a washable cover makes this the only footrest that feels like furniture rather than a plastic accessory. The <strong>HUANUO Adjustable</strong> ($30–$40) is the budget alternative if you want rocking motion and height adjustability over premium materials.</p>
 
-        <p style="margin-top: 30px;"><a href="https://www.amazon.com/dp/B00V3TO9HW?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Shop Topo by Ergodriven on Amazon (Opens in a new tab)">SHOP TOP PICK: TOPO BY ERGODRIVEN</a></p>
+        <p style="margin-top: 30px;"><a href="https://www.amazon.com/dp/B00V3TO9HW?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — Shop Topo by Ergodriven" data-product="Shop Topo by Ergodriven">Check price on Amazon</a></p>
 
     
         <!-- Related Reading -->
         <section class="related-reading" style="margin-top: 50px; padding-top: 30px; border-top: 2px solid rgba(255,255,255,0.1);">
             <h2 style="font-size: 1.3em; border-bottom: none; margin-bottom: 20px;">RELATED READING</h2>
             <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px;">
-                <a href="/articles/active-workstation-walking-pads-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em; transition: all 0.2s;">Best Walking Pads 2026: Goplus, WalkingPad, Yagud</a>
-                <a href="/articles/walking-pad-30-day-data-results.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em; transition: all 0.2s;">Walking Pad After a Month: Noise, Novelty, and Belt Tracking</a>
-                <a href="/articles/best-under-desk-exercise-equipment-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em; transition: all 0.2s;">Best Under-Desk Bikes & Ellipticals 2026 Review</a>
+                <a href="/articles/active-workstation-walking-pads-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em; transition: all 0.2s;">Best Walking Pads 2026: Goplus, WalkingPad, Yagud</a>
+                <a href="/articles/walking-pad-30-day-data-results.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em; transition: all 0.2s;">Walking Pad After a Month: Noise, Novelty, and Belt Tracking</a>
+                <a href="/articles/best-under-desk-exercise-equipment-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em; transition: all 0.2s;">Best Under-Desk Bikes & Ellipticals 2026 Review</a>
             </div>
         </section>
 
-    </main>
-<footer style="background: var(--surface); padding: 40px 20px; text-align: center; border-top: 1px solid rgba(255,255,255,0.05); margin-top: 60px;">
-    <p style="color: var(--subtext); font-size: 0.9em; max-width: 800px; margin: 0 auto 20px; line-height: 1.6;">
-        <strong>Affiliate Disclosure:</strong> SmartDeskDojo.com is a participant in the Amazon Services LLC Associates Program. As an Amazon Associate I earn from qualifying purchases. We also participate in other affiliate programs and are compensated for referring traffic and business to these companies.
-    </p>
-    <p style="color: var(--subtext); font-size: 0.85em; margin: 0;">&copy; 2026 SmartDeskDojo. Built for the Grind. | <a href='/privacy.html' style='color: var(--accent1); text-decoration: none;'>Privacy Policy</a></p>
-<div style="max-width: 500px; margin: 0 auto 20px; background: rgba(0,242,254,0.03); border: 1px solid rgba(0,242,254,0.15); border-radius: 8px; padding: 20px; text-align: center;">
-    <p style="color: var(--accent1); font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 0.9em; margin: 0 0 8px; text-transform: uppercase; letter-spacing: 1px;">Join the Dojo</p>
-    <p style="color: var(--subtext); font-size: 0.85em; margin: 0 0 15px;">Weekly battlestation gear picks. No spam, ever.</p>
-    <script src="https://f.convertkit.com/ckjs/ck.5.js"></script>
-    <form action="https://app.kit.com/forms/9480715/subscriptions" class="seva-form formkit-form" method="post" data-sv-form="9480715" data-uid="d163dc87e2" data-format="inline" data-version="5" data-options="{&quot;settings&quot;:{&quot;after_subscribe&quot;:{&quot;action&quot;:&quot;message&quot;,&quot;success_message&quot;:&quot;Success! Now check your email to confirm your subscription.&quot;},&quot;recaptcha&quot;:{&quot;enabled&quot;:false}}}" style="max-width: 500px; margin: 0 auto; width: 100%;">
-        <div data-style="full" style="display: block; width: 100%;">
-            <div data-element="column" class="formkit-column" style="padding: 0;">
-                <ul class="formkit-alert formkit-alert-error" data-element="errors" data-group="alert"></ul>
-                <div data-element="fields" class="seva-fields formkit-fields" style="display: flex; gap: 8px; justify-content: center; flex-wrap: wrap;">
-                    <div class="formkit-field" style="flex: 1; min-width: 160px;">
-                        <input class="formkit-input" name="email_address" aria-label="Email Address" placeholder="Your email" required type="email" style="width: 100%; padding: 10px 14px; background: var(--bg); border: 1px solid rgba(255,255,255,0.15); border-radius: 4px; color: var(--text); font-size: 0.9em; font-family: 'Inter', sans-serif;">
-                    </div>
-                    <button data-element="submit" class="formkit-submit" style="padding: 10px 20px; background: linear-gradient(90deg, var(--accent1), var(--accent2)); color: #000; border: none; border-radius: 4px; font-weight: 800; font-size: 0.85em; font-family: 'Montserrat', sans-serif; text-transform: uppercase; cursor: pointer; white-space: nowrap;">
-                        <div class="formkit-spinner" style="display: none;"><div></div><div></div><div></div></div>
-                        <span>Subscribe</span>
-                    </button>
-                </div>
-            </div>
-        </div>
-    </form>
-</div>
-</footer>
+    </div>
+</main>
+{% include site-footer.html %}
+
 
     <script src="/js/affiliate-tracking.js"></script>
     <script src="/js/search.js"></script>

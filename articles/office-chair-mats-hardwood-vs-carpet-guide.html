@@ -1,3 +1,6 @@
+---
+layout: null
+---
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -123,57 +126,58 @@
       ]
     }
     </script>
+    <link rel="stylesheet" href="/assets/css/site.css">
 </head>
 <body>
-    <nav style="display: flex; justify-content: space-between; align-items: center; padding: 20px 40px; background: var(--surface); border-bottom: 1px solid rgba(255,255,255,0.05); flex-wrap: wrap; gap: 20px;">
-    <a href="/index.html" style="display: flex; align-items: center; gap: 15px; font-family: 'Montserrat', sans-serif; font-size: 1.5em; font-weight: 900; color: var(--text); text-decoration: none; letter-spacing: 1px;">
-        <img src="/logo-nav.webp" alt="SmartDeskDojo Logo" style="height: 40px; border-radius: 8px;" onerror="this.style.display='none'">
-        <span>SMARTDESK<span style="color: var(--accent1);">DOJO</span></span>
-    </a>
-    <div style="display: flex; gap: 20px; flex-wrap: wrap;">
-        <a href="/index.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Home</a>
-        <a href="/reviews.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Reviews</a>
-        <a href="/guides.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Guides</a>
-        <a href="/calculator.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Calculator</a>
-        <a href="/about.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">About</a>
-    </div>
-</nav>
-    <div class="hero"><img src="/chair-mat-hero.jpg" alt="Best Office Chair Mats for Hardwood and Carpet (2026)" width="1600" height="1127" fetchpriority="high"></div>
-    <main>
-        <h1>Best Office Chair Mats for Hardwood &amp; Carpet (2026)</h1>
-        <p style="color: var(--subtext); font-weight: 600; text-transform: uppercase; font-size: 0.85em; letter-spacing: 1px;">
-            DEPLOYED: AUGUST 2026 &bull; SECTOR: FLOOR PROTECTION<br>
-            <span style="color: var(--accent1); margin-top: 5px; display: block;">BY: <a href="../about.html" style="color: var(--accent1); text-decoration: underline;">SMARTDESKDOJO</a></span>
-        </p>
-        <p class="affiliate-note">As an Amazon Associate I earn from qualifying purchases.</p>
+    {% include site-header.html %}
 
-        <aside class="quick-picks" aria-label="Quick picks">
-            <span class="qp-kicker">Quick Picks</span>
-            <div class="qp-row">
-                <div class="qp-copy">
-                    <span class="qp-badge">Hardwood</span>
-                    <p class="qp-name">Floortex Cleartex Ultimat</p>
-                    <p class="qp-why">48×60 in polycarbonate for hard floors, 0.07 in thick, smooth back. It is made to resist cracking and curling.</p>
-                </div>
-                <a href="https://www.amazon.com/dp/B001AJS4S0?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Floortex Cleartex Ultimat" data-placement="quick_picks" aria-label="Check Floortex Cleartex Ultimat on Amazon (Opens in a new tab)">View on Amazon</a>
-            </div>
-            <div class="qp-row">
-                <div class="qp-copy">
-                    <span class="qp-badge">Carpet</span>
-                    <p class="qp-name">Gorilla Grip studded</p>
-                    <p class="qp-why">36×48 in polycarbonate with studs and a lip, for carpet including high pile, over 3 mm thick.</p>
-                </div>
-                <a href="https://www.amazon.com/dp/B07GNNGXNK?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Gorilla Grip studded chair mat" data-placement="quick_picks" aria-label="Check Gorilla Grip chair mat on Amazon (Opens in a new tab)">View on Amazon</a>
-            </div>
-            <div class="qp-row">
-                <div class="qp-copy">
-                    <span class="qp-badge">Budget hardwood</span>
-                    <p class="qp-name">Amazon Basics polycarbonate</p>
-                    <p class="qp-why">35×47 in polycarbonate for hard floors. It stays flat and is not for carpet.</p>
-                </div>
-                <a href="https://www.amazon.com/dp/B07SHVY81N?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Amazon Basics polycarbonate chair mat" data-placement="quick_picks" aria-label="Check Amazon Basics chair mat on Amazon (Opens in a new tab)">View on Amazon</a>
-            </div>
-        </aside>
+    
+    <main id="main-content" class="site-main">
+<div class="hero"><img src="/chair-mat-hero.jpg" alt="Best Office Chair Mats for Hardwood and Carpet (2026)" width="1600" height="1127" fetchpriority="high"></div>
+<div class="article-body">
+        <h1>Best Office Chair Mats for Hardwood &amp; Carpet (2026)</h1>
+        <p class="byline">By <a href="/about.html">SmartDeskDojo</a> · Updated December 2026</p>
+        <p class="affiliate-note">As an Amazon Associate I earn from qualifying purchases.</p>
+<aside class="quick-picks" aria-label="Quick Picks">
+<h2 class="qp-kicker">Quick Picks</h2>
+<article class="qp-card qp-card-best">
+<img class="qp-thumb" src="/chair-mat-hero.jpg" alt="" width="640" height="400">
+<div class="qp-copy">
+<span class="qp-badge">Hardwood</span>
+<h3 class="qp-name">Floortex Cleartex Ultimat</h3>
+<p class="qp-why">48×60 in polycarbonate for hard floors, 0.07 in thick, smooth back.</p>
+<ul class="qp-specs">
+<li>Floortex Ultimat Low-Pile</li>
+<li>Polycarbonate or Studded Vinyl</li>
+<li>1/8 inch</li>
+</ul>
+</div>
+<a href="https://www.amazon.com/dp/B001AJS4S0?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Floortex Cleartex Ultimat" data-placement="quick_picks" aria-label="Check price on Amazon — Floortex Cleartex Ultimat">Check price on Amazon</a>
+</article>
+<article class="qp-card">
+<img class="qp-thumb" src="/chair-mat-hero.jpg" alt="" width="640" height="400">
+<div class="qp-copy">
+<span class="qp-badge">Carpet</span>
+<h3 class="qp-name">Gorilla Grip studded</h3>
+<p class="qp-why">36×48 in polycarbonate with studs and a lip, for carpet including high pile, over 3 mm thick.</p>
+<ul class="qp-specs"><li>36×48 in polycarbonate with studs</li><li>For carpet including high pile</li><li>Over 3 mm thick</li></ul>
+</div>
+<a href="https://www.amazon.com/dp/B07GNNGXNK?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Gorilla Grip studded" data-placement="quick_picks" aria-label="Check price on Amazon — Gorilla Grip studded">Check price on Amazon</a>
+</article>
+<article class="qp-card">
+<img class="qp-thumb" src="/chair-mat-hero.jpg" alt="" width="640" height="400">
+<div class="qp-copy">
+<span class="qp-badge">Budget hardwood</span>
+<h3 class="qp-name">Amazon Basics polycarbonate</h3>
+<p class="qp-why">35×47 in polycarbonate for hard floors.</p>
+<ul class="qp-specs"><li>35×47 in polycarbonate for hard floors</li><li>Polycarbonate</li><li>Hard floors</li></ul>
+</div>
+<a href="https://www.amazon.com/dp/B07SHVY81N?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Amazon Basics polycarbonate" data-placement="quick_picks" aria-label="Check price on Amazon — Amazon Basics polycarbonate">Check price on Amazon</a>
+</article>
+</aside>
+
+
+        
 
         <p>Every home office guide tells you to buy a standing desk, an ergonomic chair, and a monitor arm. Nobody mentions the thing that keeps your floor from looking like a rally cross track after six months of rolling casters. The chair mat is the least-sexy, most-essential purchase in any battlestation.</p>
 
@@ -187,34 +191,34 @@
 
         <p>Floortex says the Cleartex Ultimat polycarbonate has double the impact strength of PVC and will not crack, curl, discolor, or smell. That is the maker's claim.</p>
 
-        <div class="table-scroll" tabindex="0"><table>
+        <div class="table-scroll" tabindex="0"><table><caption>The Hardwood Floor Rule: Polycarbonate Only</caption>
             <tr>
-                <th>Material</th>
-                <th>Best Floor Type</th>
-                <th>Edge Curling</th>
-                <th>Lifespan</th>
-                <th>Price Range</th>
+                <th scope="col">Material</th>
+                <th scope="col">Best Floor Type</th>
+                <th scope="col">Edge Curling</th>
+                <th scope="col">Lifespan</th>
+                <th scope="col">Price Range</th>
             </tr>
             <tr>
-                <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B001AJS4S0?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Floortex Polycarbonate</a></td>
+                <th scope="row"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B001AJS4S0?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Floortex Polycarbonate</a></th>
                 <td>Hardwood, Laminate, Tile</td>
                 <td>Never</td>
                 <td>5+ years</td>
-                <td>$30-65</td>
+                <td>Check live price</td>
             </tr>
             <tr>
-                <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0DRYKS2HD?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Studded Vinyl Chair Mat</a></td>
+                <th scope="row"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0DRYKS2HD?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Studded Vinyl Chair Mat</a></th>
                 <td>Carpet Only</td>
                 <td>After 12-18 months</td>
                 <td>2-3 years</td>
-                <td>$25-45</td>
+                <td>Check live price</td>
             </tr>
             <tr>
-                <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B07K95V7X2?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Lorell Glass Chair Mat</a></td>
+                <th scope="row"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B07K95V7X2?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Lorell Glass Chair Mat</a></th>
                 <td>Hardwood, Low-Pile Carpet</td>
                 <td>Never (rigid)</td>
                 <td>10+ years</td>
-                <td>$70-150</td>
+                <td>Check live price</td>
             </tr>
         </table></div>
 
@@ -227,27 +231,27 @@
 
         <p>The fix on carpet is a studded or cleated back. The <a class="buy-btn text-link" href="https://www.amazon.com/dp/B086CT8YCX?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">OFM Essentials Collection</a> (ESS-8802C) is 46×60 in, polyurethane, 2.2 mm thick, with gripper cleats for low-pile carpet up to 1/4 in. It is not a 1/4-inch-thick mat. For low-pile commercial carpet, a flat polycarbonate mat can work when the product is made for that floor.</p>
 
-        <div class="table-scroll" tabindex="0"><table>
+        <div class="table-scroll" tabindex="0"><table><caption>Comparison</caption>
             <tr>
-                <th>Carpet Type</th>
-                <th>Recommended Mat</th>
-                <th>Minimum Thickness</th>
-                <th>Key Concern</th>
+                <th scope="col">Carpet Type</th>
+                <th scope="col">Recommended Mat</th>
+                <th scope="col">Minimum Thickness</th>
+                <th scope="col">Key Concern</th>
             </tr>
             <tr>
-                <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0GXZMQWZY?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Floortex Ultimat Low-Pile</a></td>
+                <th scope="row"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0GXZMQWZY?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Floortex Ultimat Low-Pile</a></th>
                 <td>Polycarbonate or Studded Vinyl</td>
                 <td>1/8 inch</td>
                 <td>Caster glide, minimal sinking</td>
             </tr>
             <tr>
-                <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B08928VRRY?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Studded Carpet Chair Mat</a></td>
+                <th scope="row"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B08928VRRY?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Studded Carpet Chair Mat</a></th>
                 <td>Studded Vinyl</td>
                 <td>1/4 inch</td>
                 <td>Caster sinking, mat sliding</td>
             </tr>
             <tr>
-                <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0D96KCL9P?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Marvelux Plush Chair Mat</a></td>
+                <th scope="row"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0D96KCL9P?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Marvelux Plush Chair Mat</a></th>
                 <td>Heavy-Duty Studded Vinyl</td>
                 <td>1/4 inch minimum</td>
                 <td>Severe sinking, needs aggressive studs</td>
@@ -260,24 +264,24 @@
         <img class="article-img" src="/chair-mat-body-02.jpg" alt="A clean home office desk setup with laptop and chair, demonstrating the kind of workspace where proper chair mat sizing matters for floor protection" width="1200" height="809">
         <p class="article-img-caption">A clean desk workspace. For standing desk setups, a 48-by-60-inch mat covers the full sit-stand range so you never roll off the edge.</p>
 
-        <div class="table-scroll" tabindex="0"><table>
+        <div class="table-scroll" tabindex="0"><table><caption>Comparison</caption>
             <tr>
-                <th>Mat Size</th>
-                <th>Best For</th>
-                <th>Covers Sit-Stand Range?</th>
+                <th scope="col">Mat Size</th>
+                <th scope="col">Best For</th>
+                <th scope="col">Covers Sit-Stand Range?</th>
             </tr>
             <tr>
-                <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0CLLN6TF9?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">36x48 Carpet Chair Mat</a></td>
+                <th scope="row"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0CLLN6TF9?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">36x48 Carpet Chair Mat</a></th>
                 <td>Fixed desk, compact space</td>
                 <td>No</td>
             </tr>
             <tr>
-                <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0FNMJR61N?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Kuyal 48x60 Chair Mat</a></td>
+                <th scope="row"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0FNMJR61N?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Kuyal 48x60 Chair Mat</a></th>
                 <td>Standing desk, standard setup</td>
                 <td>Yes</td>
             </tr>
             <tr>
-                <td>53" &times; 60"</td>
+                <th scope="row">53" &times; 60"</th>
                 <td>Large desk, executive setup</td>
                 <td>Yes, with margin</td>
             </tr>
@@ -294,51 +298,51 @@
 
         <h2>05 // Product Comparison: Top Picks by Floor Type</h2>
         
-        <div class="table-scroll" tabindex="0"><table>
+        <div class="table-scroll" tabindex="0"><table><caption>Product Comparison: Top Picks by Floor Type</caption>
             <tr>
-                <th>Product</th>
-                <th>Price</th>
-                <th>Material</th>
-                <th>Best Floor</th>
-                <th>Size Options</th>
+                <th scope="col">Product</th>
+                <th scope="col">Price</th>
+                <th scope="col">Material</th>
+                <th scope="col">Best Floor</th>
+                <th scope="col">Size Options</th>
             </tr>
             <tr>
-                <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B07GNNGXNK?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Gorilla Grip studded</a></td>
+                <th scope="row"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B07GNNGXNK?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Gorilla Grip studded</a></th>
                 <td>Check price</td>
                 <td>Polycarbonate</td>
                 <td>Carpet</td>
                 <td>36×48 with lip</td>
             </tr>
             <tr>
-                <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B001AJS4S0?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Floortex Cleartex Ultimat</a></td>
+                <th scope="row"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B001AJS4S0?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Floortex Cleartex Ultimat</a></th>
                 <td>Check price</td>
                 <td>Polycarbonate</td>
                 <td>Hard floors</td>
                 <td>48×60</td>
             </tr>
             <tr>
-                <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B07SHVY81N?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Amazon Basics Polycarbonate</a></td>
+                <th scope="row"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B07SHVY81N?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Amazon Basics Polycarbonate</a></th>
                 <td>Check price</td>
                 <td>Polycarbonate</td>
                 <td>Hard floors</td>
                 <td>35×47</td>
             </tr>
             <tr>
-                <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B086CT8YCX?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">OFM Essentials Collection</a></td>
+                <th scope="row"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B086CT8YCX?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">OFM Essentials Collection</a></th>
                 <td>Check price</td>
                 <td>Polyurethane, cleats</td>
                 <td>Low-pile carpet</td>
                 <td>46×60, 2.2 mm</td>
             </tr>
             <tr>
-                <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B01N36Z2PD?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Marvelux 48" &times; 60"</a></td>
+                <th scope="row"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B01N36Z2PD?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Marvelux 48" &times; 60"</a></th>
                 <td>Not published</td>
                 <td>PVC</td>
                 <td>Hard floors</td>
                 <td>48×60</td>
             </tr>
             <tr>
-                <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B086CT8YCX?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">OFM Chair Mat</a></td>
+                <th scope="row"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B086CT8YCX?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">OFM Chair Mat</a></th>
                 <td>—</td>
                 <td>Carpet chair mat</td>
                 <td>Low-pile carpet</td>
@@ -351,14 +355,14 @@
 
         <div class="pros-cons">
             <div class="pros">
-                <h4>THE UPGRADES (PROS)</h4>
+                <h3>THE UPGRADES (PROS)</h3>
                 <ul>
                     <li>Studded polycarbonate for carpet, over 3 mm, ships flat</li>
                     <li>The studs are made to hold most carpets, including high pile</li>
                 </ul>
             </div>
             <div class="cons">
-                <h4>THE TRADEOFFS (CONS)</h4>
+                <h3>THE TRADEOFFS (CONS)</h3>
                 <ul>
                     <li>This mat is 36×48 with a lip, not a size range up to 53×60</li>
                     <li>Surface recommendation is carpet, not hardwood</li>
@@ -366,7 +370,7 @@
             </div>
         </div>
 
-        <p><a href="https://www.amazon.com/dp/B07GNNGXNK?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check Gorilla Grip Chair Mat on Amazon (Opens in a new tab)">CHECK GORILLA GRIP PRICE</a></p>
+        <p><a href="https://www.amazon.com/dp/B07GNNGXNK?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — Gorilla Grip Chair Mat" data-product="Gorilla Grip Chair Mat">Check price on Amazon</a></p>
 
         <p>The mat also dampens high-frequency caster noise that cheap plastic wheels generate on hard surfaces, <a href="/articles/desktop-speakers-vs-headphones-wfh-audio.html" style="color: var(--accent1);">noticeable on calls with a quality WFH audio setup</a>.</p>
 
@@ -375,14 +379,14 @@
 
         <div class="pros-cons">
             <div class="pros">
-                <h4>THE UPGRADES (PROS)</h4>
+                <h3>THE UPGRADES (PROS)</h3>
                 <ul>
                     <li>Polycarbonate for hard floors, 48×60 in</li>
                     <li>It lies flat and resists cracking, chipping, and cupping</li>
                 </ul>
             </div>
             <div class="cons">
-                <h4>THE TRADEOFFS (CONS)</h4>
+                <h3>THE TRADEOFFS (CONS)</h3>
                 <ul>
                     <li>0.07 in thick, under the 1/8 in figure used earlier on this page</li>
                     <li>Smooth back for hard floors, not a studded carpet mat</li>
@@ -390,11 +394,11 @@
             </div>
         </div>
 
-        <p><a href="https://www.amazon.com/dp/B001AJS4S0?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check Floortex Cleartex Chair Mat on Amazon (Opens in a new tab)">CHECK FLOORTEX CLEARTEX PRICE</a></p>
+        <p><a href="https://www.amazon.com/dp/B001AJS4S0?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — Floortex Cleartex Chair Mat" data-product="Floortex Cleartex Chair Mat">Check price on Amazon</a></p>
 
         <p>Budget pick: the <strong>Amazon Basics polycarbonate</strong> mat is 35×47 in for hard floors. It stays flat, will not curl, and is not for carpet. It is not the same sheet as the Cleartex, and this size is not 48×60.</p>
 
-        <p><a href="https://www.amazon.com/dp/B07SHVY81N?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check Amazon Basics Chair Mat on Amazon (Opens in a new tab)">CHECK AMAZON BASICS PRICE</a></p>
+        <p><a href="https://www.amazon.com/dp/B07SHVY81N?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — Amazon Basics Chair Mat" data-product="Amazon Basics Chair Mat">Check price on Amazon</a></p>
 
         <h2>08 // The Anti-Fatigue Hybrid (OFM Combo Mat)</h2>
         <p>A hybrid with a cushioned standing zone and a hard rolling zone is not in this comparison. A soft standing mat is a poor surface for casters. <a href="/articles/active-workstation-walking-pads-2026.html" style="color: var(--accent1);">The walking pad comparison</a> covers the active workstation setup.</p>
@@ -407,48 +411,24 @@
         <div class="calc-promo" style="margin-top: 40px; padding: 25px 20px; background: linear-gradient(135deg, rgba(0,242,254,0.08), rgba(79,172,254,0.05)); border: 1px solid rgba(0,242,254,0.25); border-radius: 12px; text-align: center;">
             <p style="font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 1.1em; color: var(--accent1); margin: 0 0 8px;">THE ERGONOMIC BIOMETRIC CALCULATOR</p>
             <p style="color: var(--subtext); font-size: 0.9em; margin: 0 0 15px;">Enter your height and desk depth to get exact desk height, monitor distance, and chair mat size recommendations matched to your body.</p>
-            <a href="/calculator.html" style="display: inline-block; padding: 10px 25px; background: linear-gradient(90deg, var(--accent1), var(--accent2)); color: #000; text-decoration: none; font-weight: 800; font-family: 'Montserrat', sans-serif; border-radius: 6px; font-size: 0.9em; letter-spacing: 1px;">RUN YOUR CALCULATION</a>
+            <a href="/calculator.html" style="display: inline-block; padding: 10px 25px; background: linear-gradient(90deg, var(--accent1), var(--accent2)); color: #000;  font-weight: 800; font-family: 'Montserrat', sans-serif; border-radius: 6px; font-size: 0.9em; letter-spacing: 1px;">RUN YOUR CALCULATION</a>
         </div>
 
         <!-- Related Reading -->
         <section class="related-reading" style="margin-top: 50px; padding-top: 30px; border-top: 2px solid rgba(255,255,255,0.1);">
             <h2 style="font-size: 1.3em; border-bottom: none; margin-bottom: 20px;">RELATED READING</h2>
             <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px;">
-                <a href="/articles/best-ergonomic-chairs-under-500-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em; transition: all 0.2s;">Best Ergonomic Chairs Under $500 (2026)</a>
-                <a href="/articles/best-desk-mats-mousepads-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em; transition: all 0.2s;">Best Desk Mats &amp; Mousepads 2026</a>
-                <a href="/articles/best-anti-fatigue-mats-footrests-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em; transition: all 0.2s;">Best Anti-Fatigue Mats &amp; Footrests 2026</a>
-                <a href="/articles/standing-desk-revolution-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em; transition: all 0.2s;">Standing Desk Revolution 2026</a>
+                <a href="/articles/best-ergonomic-chairs-under-500-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em; transition: all 0.2s;">Best Ergonomic Chairs Under $500 (2026)</a>
+                <a href="/articles/best-desk-mats-mousepads-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em; transition: all 0.2s;">Best Desk Mats &amp; Mousepads 2026</a>
+                <a href="/articles/best-anti-fatigue-mats-footrests-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em; transition: all 0.2s;">Best Anti-Fatigue Mats &amp; Footrests 2026</a>
+                <a href="/articles/standing-desk-revolution-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em; transition: all 0.2s;">Standing Desk Revolution 2026</a>
             </div>
         </section>
 
-    </main>
-<footer style="background: var(--surface); padding: 40px 20px; text-align: center; border-top: 1px solid rgba(255,255,255,0.05); margin-top: 60px;">
-    <p style="color: var(--subtext); font-size: 0.9em; max-width: 800px; margin: 0 auto 20px; line-height: 1.6;">
-        <strong>Affiliate Disclosure:</strong> SmartDeskDojo.com is a participant in the Amazon Services LLC Associates Program. As an Amazon Associate I earn from qualifying purchases. We also participate in other affiliate programs and are compensated for referring traffic and business to these companies.
-    </p>
-    <p style="color: var(--subtext); font-size: 0.85em; margin: 0;">&copy; 2026 SmartDeskDojo. Built for the Grind. | <a href='/privacy.html' style='color: var(--accent1); text-decoration: none;'>Privacy Policy</a></p>
-<div style="max-width: 500px; margin: 0 auto 20px; background: rgba(0,242,254,0.03); border: 1px solid rgba(0,242,254,0.15); border-radius: 8px; padding: 20px; text-align: center;">
-    <p style="color: var(--accent1); font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 0.9em; margin: 0 0 8px; text-transform: uppercase; letter-spacing: 1px;">Join the Dojo</p>
-    <p style="color: var(--subtext); font-size: 0.85em; margin: 0 0 15px;">Weekly battlestation gear picks. No spam, ever.</p>
-    <script src="https://f.convertkit.com/ckjs/ck.5.js"></script>
-    <form action="https://app.kit.com/forms/9480715/subscriptions" class="seva-form formkit-form" method="post" data-sv-form="9480715" data-uid="d163dc87e2" data-format="inline" data-version="5" data-options="{&quot;settings&quot;:{&quot;after_subscribe&quot;:{&quot;action&quot;:&quot;message&quot;,&quot;success_message&quot;:&quot;Success! Now check your email to confirm your subscription.&quot;},&quot;recaptcha&quot;:{&quot;enabled&quot;:false}}}" style="max-width: 500px; margin: 0 auto; width: 100%;">
-        <div data-style="full" style="display: block; width: 100%;">
-            <div data-element="column" class="formkit-column" style="padding: 0;">
-                <ul class="formkit-alert formkit-alert-error" data-element="errors" data-group="alert"></ul>
-                <div data-element="fields" class="seva-fields formkit-fields" style="display: flex; gap: 8px; justify-content: center; flex-wrap: wrap;">
-                    <div class="formkit-field" style="flex: 1; min-width: 160px;">
-                        <input class="formkit-input" name="email_address" aria-label="Email Address" placeholder="Your email" required type="email" style="width: 100%; padding: 10px 14px; background: var(--bg); border: 1px solid rgba(255,255,255,0.15); border-radius: 4px; color: var(--text); font-size: 0.9em; font-family: 'Inter', sans-serif;">
-                    </div>
-                    <button data-element="submit" class="formkit-submit" style="padding: 10px 20px; background: linear-gradient(90deg, var(--accent1), var(--accent2)); color: #000; border: none; border-radius: 4px; font-weight: 800; font-size: 0.85em; font-family: 'Montserrat', sans-serif; text-transform: uppercase; cursor: pointer; white-space: nowrap;">
-                        <div class="formkit-spinner" style="display: none;"><div></div><div></div><div></div></div>
-                        <span>Subscribe</span>
-                    </button>
-                </div>
-            </div>
-        </div>
-    </form>
-</div>
-</footer>
+    </div>
+</main>
+{% include site-footer.html %}
+
 
     <script src="/js/affiliate-tracking.js"></script>
     <script src="/js/search.js"></script>

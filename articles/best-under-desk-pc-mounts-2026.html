@@ -1,3 +1,6 @@
+---
+layout: null
+---
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -120,29 +123,32 @@
       ]
     }
     </script>
+    <link rel="stylesheet" href="/assets/css/site.css">
 </head>
 <body>
-    <nav style="display: flex; justify-content: space-between; align-items: center; padding: 20px 40px; background: var(--surface); border-bottom: 1px solid rgba(255,255,255,0.05); flex-wrap: wrap; gap: 20px;">
-    <a href="/index.html" style="display: flex; align-items: center; gap: 15px; font-family: 'Montserrat', sans-serif; font-size: 1.5em; font-weight: 900; color: var(--text); text-decoration: none; letter-spacing: 1px;">
-        <img src="/logo-nav.webp" alt="SmartDeskDojo Logo" style="height: 40px; border-radius: 8px;" onerror="this.style.display='none'">
-        <span>SMARTDESK<span style="color: var(--accent1);">DOJO</span></span>
-    </a>
-    <div style="display: flex; gap: 20px; flex-wrap: wrap;">
-        <a href="/index.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Home</a>
-        <a href="/reviews.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Reviews</a>
-        <a href="/guides.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Guides</a>
-        <a href="/calculator.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Calculator</a>
-        <a href="/about.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">About</a>
-    </div>
-</nav>
-    <div class="hero"><img src="/pc-mount-hero.jpg" alt="Best Under-Desk PC Mounts 2026: VIVO vs Dezctop" width="1200" height="600" fetchpriority="high"></div>
-    <main>
+    {% include site-header.html %}
+
+    
+    <main id="main-content" class="site-main">
+<div class="hero"><img src="/pc-mount-hero.jpg" alt="Best Under-Desk PC Mounts 2026: VIVO vs Dezctop" width="1200" height="600" fetchpriority="high"></div>
+<div class="article-body">
         <h1>BEST UNDER-DESK PC MOUNTS 2026: FREE YOUR DESK SURFACE WITHOUT SACRIFICING COOLING</h1>
-        <p style="color: var(--subtext); font-weight: 600; text-transform: uppercase; font-size: 0.85em; letter-spacing: 1px;">
-            DEPLOYED: MAY 2026 • SECTOR: HARDWARE COMPARISON<br>
-            <span style="color: var(--accent1); margin-top: 5px; display: block;">BY: <a href="../about.html" style="color: var(--accent1); text-decoration: underline;">SMARTDESKDOJO</a></span>
-        </p>
+        <p class="byline">By <a href="/about.html">SmartDeskDojo</a> · Updated November 2026</p>
         <p class="affiliate-note">As an Amazon Associate I earn from qualifying purchases.</p>
+<aside class="quick-picks" aria-label="Quick Picks">
+<h2 class="qp-kicker">Quick Picks</h2>
+<article class="qp-card qp-card-best">
+<img class="qp-thumb" src="/pc-mount-hero.jpg" alt="" width="640" height="400">
+<div class="qp-copy">
+<span class="qp-badge">Best Overall</span>
+<h3 class="qp-name">VIVO PC Mount</h3>
+<p class="qp-why">A mid-tower PC suspended securely under a height-adjustable desk, the mount frees the entire desktop surface above.</p>
+<ul class="qp-specs"><li>Mid-tower PC suspended securely under a height-adjustable desk</li><li>Mount frees the entire desktop surface above</li><li>VIVO MOUNT-PC01</li></ul>
+</div>
+<a href="https://www.amazon.com/dp/B01MEDE9WO?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="VIVO PC Mount" data-placement="quick_picks" aria-label="Check price on Amazon — VIVO PC Mount">Check price on Amazon</a>
+</article>
+</aside>
+
         
         <p>Your PC tower eats roughly two square feet of desk surface. On a standard 60-inch <a href="/articles/standing-desk-revolution-2026.html" style="color: var(--accent1);">standing desk</a>, that is prime real estate you could use for a second monitor, a document tray, or just breathing room. Suspending your tower beneath the desktop with a purpose-built mount reclaims that space instantly ,  but not all mounts are created equal.</p>
 
@@ -153,48 +159,48 @@
 
         <h2>01 // COMPARISON TABLE: SPECS AT A GLANCE</h2>
 
-        <div class="table-scroll" tabindex="0"><table>
+        <div class="table-scroll" tabindex="0"><table><caption>COMPARISON TABLE: SPECS AT A GLANCE</caption>
             <tr>
-                <th>Specification</th>
-                <th><a href="https://www.vivo-us.com/collections/pc-mounts" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">VIVO MOUNT-PC01</a></th>
-                <th><a href="https://dezctop.com/products/other-accessories/pc-mount" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Dezctop Bifrost Pro</a></th>
-                <th><a href="https://www.kendallhoward.com/product/adjustable-cpu-holder/" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Kendall Howard</a></th>
-                <th><a class="buy-btn text-link" href="https://www.amazon.com/dp/B01MEDE9WO?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">VIVO PC Mount</a></th>
+                <th scope="col">Specification</th>
+                <th scope="col"><a href="https://www.vivo-us.com/collections/pc-mounts" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">VIVO MOUNT-PC01</a></th>
+                <th scope="col"><a href="https://dezctop.com/products/other-accessories/pc-mount" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Dezctop Bifrost Pro</a></th>
+                <th scope="col"><a href="https://www.kendallhoward.com/product/adjustable-cpu-holder/" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Kendall Howard</a></th>
+                <th scope="col"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B01MEDE9WO?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">VIVO PC Mount</a></th>
             </tr>
             <tr>
-                <td>Max Weight</td>
+                <th scope="row">Max Weight</th>
                 <td>66 lbs</td>
                 <td>44 lbs</td>
                 <td>50 lbs</td>
                 <td>33 lbs</td>
             </tr>
             <tr>
-                <td>Width Range</td>
+                <th scope="row">Width Range</th>
                 <td>12.6" - 21.25"</td>
                 <td>11" - 21.5"</td>
                 <td>12" - 22"</td>
                 <td>10.5" - 18.5"</td>
             </tr>
             <tr>
-                <td>Swivel</td>
+                <th scope="row">Swivel</th>
                 <td>None (fixed)</td>
                 <td>360° rotation</td>
                 <td>None (fixed)</td>
                 <td>None (fixed)</td>
             </tr>
             <tr>
-                <td>Airflow Clearance</td>
+                <th scope="row">Airflow Clearance</th>
                 <td>~2.5" from floor</td>
                 <td>Adjustable 1.5"-4"</td>
                 <td>~2" from floor</td>
                 <td>~1.5" from floor</td>
             </tr>
             <tr>
-                <td>Price Range</td>
-                <td>$25 - $35</td>
-                <td>$50 - $70</td>
-                <td>$40 - $60</td>
-                <td>$20 - $30</td>
+                <th scope="row">Price Range</th>
+                <td>Check live price</td>
+                <td>Check live price</td>
+                <td>Check live price</td>
+                <td>Check live price</td>
             </tr>
         </table></div>
 
@@ -210,7 +216,7 @@
 
         <div class="pros-cons">
             <div class="pros">
-                <h4>THE UPGRADES (PROS)</h4>
+                <h3>THE UPGRADES (PROS)</h3>
                 <ul>
                     <li>66-lb capacity ,  highest in class</li>
                     <li>Tool-free width adjustment with thumb screws</li>
@@ -218,7 +224,7 @@
                 </ul>
             </div>
             <div class="cons">
-                <h4>THE TRADEOFFS (CONS)</h4>
+                <h3>THE TRADEOFFS (CONS)</h3>
                 <ul>
                     <li>Fixed bracket ,  no swivel for rear I/O access</li>
                     <li>Support straps can block bottom intake fans</li>
@@ -226,7 +232,7 @@
             </div>
         </div>
 
-        <p><a href="https://www.vivo-us.com/collections/pc-mounts" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Browse under-desk PC mounts at VIVO (Opens in a new tab)">BROWSE VIVO PC MOUNTS</a></p>
+        <p><a href="https://www.vivo-us.com/collections/pc-mounts" class="btn-table" target="_blank" rel="noopener sponsored">BROWSE VIVO PC MOUNTS</a></p>
 
         <h2>03 // DEEP DIVE: DEZCTOP BIFROST PRO (BEST FEATURES)</h2>
 
@@ -239,7 +245,7 @@
 
         <div class="pros-cons">
             <div class="pros">
-                <h4>THE UPGRADES (PROS)</h4>
+                <h3>THE UPGRADES (PROS)</h3>
                 <ul>
                     <li>360° swivel ,  access rear ports in seconds</li>
                     <li>Tool-free height adjustment for airflow tuning</li>
@@ -247,7 +253,7 @@
                 </ul>
             </div>
             <div class="cons">
-                <h4>THE TRADEOFFS (CONS)</h4>
+                <h3>THE TRADEOFFS (CONS)</h3>
                 <ul>
                     <li>44-lb limit ,  tight for loaded full towers</li>
                     <li>Premium price bracket ($50-70)</li>
@@ -255,41 +261,41 @@
             </div>
         </div>
 
-        <p><a href="https://dezctop.com/products/other-accessories/pc-mount" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check the Dezctop under-desk PC mount at Dezctop (Opens in a new tab)">CHECK PRICE AT DEZCTOP</a></p>
+        <p><a href="https://dezctop.com/products/other-accessories/pc-mount" class="btn-table" target="_blank" rel="noopener sponsored">CHECK PRICE AT DEZCTOP</a></p>
 
         <h2>04 // FEATURE COMPARISON: INSTALL & AIRFLOW</h2>
 
-        <div class="table-scroll" tabindex="0"><table>
+        <div class="table-scroll" tabindex="0"><table><caption>FEATURE COMPARISON: INSTALL &amp; AIRFLOW</caption>
             <tr>
-                <th>Feature</th>
-                <th><a href="https://www.vivo-us.com/collections/pc-mounts" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">VIVO MOUNT-PC01</a></th>
-                <th><a href="https://dezctop.com/products/other-accessories/pc-mount" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Dezctop Bifrost Pro</a></th>
-                <th><a href="https://www.kendallhoward.com/product/adjustable-cpu-holder/" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Kendall Howard</a></th>
-                <th><a class="buy-btn text-link" href="https://www.amazon.com/dp/B01MEDE9WO?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">VIVO PC Mount</a></th>
+                <th scope="col">Feature</th>
+                <th scope="col"><a href="https://www.vivo-us.com/collections/pc-mounts" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">VIVO MOUNT-PC01</a></th>
+                <th scope="col"><a href="https://dezctop.com/products/other-accessories/pc-mount" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Dezctop Bifrost Pro</a></th>
+                <th scope="col"><a href="https://www.kendallhoward.com/product/adjustable-cpu-holder/" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Kendall Howard</a></th>
+                <th scope="col"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B01MEDE9WO?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">VIVO PC Mount</a></th>
             </tr>
             <tr>
-                <td>Install Method</td>
+                <th scope="row">Install Method</th>
                 <td>Clamp + straps</td>
                 <td>Clamp or grommet</td>
                 <td>Screw-in bracket</td>
                 <td>Clamp only</td>
             </tr>
             <tr>
-                <td>Drilling Required?</td>
+                <th scope="row">Drilling Required?</th>
                 <td>Only if crossbar blocks</td>
                 <td>Only for grommet mode</td>
                 <td>Yes (4 pilot holes)</td>
                 <td>No (clamp only)</td>
             </tr>
             <tr>
-                <td>Bottom Fan Clearance</td>
+                <th scope="row">Bottom Fan Clearance</th>
                 <td>Blocked by straps</td>
                 <td>Fully open</td>
                 <td>Partially open</td>
                 <td>Partially open</td>
             </tr>
             <tr>
-                <td>Install Time (Est.)</td>
+                <th scope="row">Install Time (Est.)</th>
                 <td>20-30 min</td>
                 <td>15-25 min</td>
                 <td>25-40 min</td>
@@ -303,40 +309,40 @@
 
         <p>The Kendall Howard mount is the choice of IT departments and server-room admins. Its 50-pound rating with a 22-inch maximum width accommodates wider server chassis that consumer mounts cannot handle. The screw-in design means zero wobble or sag over years of daily use ,  but you are committing to four permanent holes in your desk. For a <a href="/articles/best-ergonomic-chairs-under-500-2026.html" style="color: var(--accent1);">complete ergonomic setup</a> where the tower will stay mounted for years, this level of permanence is a feature, not a bug.</p>
 
-        <div class="table-scroll" tabindex="0"><table>
+        <div class="table-scroll" tabindex="0"><table><caption>THE KENDALL HOWARD: INSTITUTIONAL-GRADE OPTION</caption>
             <tr>
-                <th>Use Case</th>
-                <th>Best Mount</th>
-                <th>Reason</th>
+                <th scope="col">Use Case</th>
+                <th scope="col">Best Mount</th>
+                <th scope="col">Reason</th>
             </tr>
             <tr>
-                <td>Heavy Full Tower (40-60 lbs)</td>
+                <th scope="row">Heavy Full Tower (40-60 lbs)</th>
                 <td>VIVO MOUNT-PC01</td>
                 <td>66-lb rating, steel construction</td>
             </tr>
             <tr>
-                <td>Frequent Cable Swapping</td>
+                <th scope="row">Frequent Cable Swapping</th>
                 <td>Dezctop Bifrost Pro</td>
                 <td>360° swivel, instant rear access</td>
             </tr>
             <tr>
-                <td>Rental / No-Drill Desk</td>
+                <th scope="row">Rental / No-Drill Desk</th>
                 <td>VIVO or Generic</td>
                 <td>Clamp-only, reversible in minutes</td>
             </tr>
             <tr>
-                <td>Wide Server Chassis</td>
+                <th scope="row">Wide Server Chassis</th>
                 <td>Kendall Howard</td>
                 <td>22" max width, screw-in stability</td>
             </tr>
         </table></div>
 
-        <p><a href="https://www.kendallhoward.com/product/adjustable-cpu-holder/" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check the Kendall Howard CPU holder at Kendall Howard (Opens in a new tab)">CHECK PRICE AT KENDALL HOWARD</a></p>
+        <p><a href="https://www.kendallhoward.com/product/adjustable-cpu-holder/" class="btn-table" target="_blank" rel="noopener sponsored">CHECK PRICE AT KENDALL HOWARD</a></p>
 
         <div class="calc-promo">
             <h3>MEASURE BEFORE YOU MOUNT</h3>
             <p>Your case width and desk thickness determine which mount fits. Use the <strong>Battlestation Ergonomic Calculator</strong> to map your desk dimensions, sitting knee clearance, and ideal monitor height ,  then choose a mount that leaves at least 2 inches of airflow clearance beneath the tower.</p>
-            <a href="/calculator.html" class="buy-btn" style="background: linear-gradient(90deg, var(--accent1), var(--accent2)); color: #000; border: none;">LAUNCH CALCULATOR</a>
+            <a href="/calculator.html" class="btn-table" style="background: linear-gradient(90deg, var(--accent1), var(--accent2)); color: #000; border: none;">LAUNCH CALCULATOR</a>
         </div>
 
         <h2>06 // CABLE MANAGEMENT SYNERGY</h2>
@@ -352,40 +358,16 @@
         <section class="related-reading" style="margin-top: 50px; padding-top: 30px; border-top: 2px solid rgba(255,255,255,0.1);">
             <h2 style="font-size: 1.3em; border-bottom: none; margin-bottom: 20px;">RELATED READING</h2>
             <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px;">
-                <a href="/articles/best-desk-mats-mousepads-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em; transition: all 0.2s;">Best Desk Mats & Mousepads 2026</a>
-                <a href="/articles/best-desk-shelves-monitor-risers-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em; transition: all 0.2s;">Best Desk Shelves & Monitor Risers 2026</a>
-                <a href="/articles/best-desk-lamps-task-lighting-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em; transition: all 0.2s;">Best Desk Lamps & Task Lighting 2026</a>
+                <a href="/articles/best-desk-mats-mousepads-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em; transition: all 0.2s;">Best Desk Mats & Mousepads 2026</a>
+                <a href="/articles/best-desk-shelves-monitor-risers-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em; transition: all 0.2s;">Best Desk Shelves & Monitor Risers 2026</a>
+                <a href="/articles/best-desk-lamps-task-lighting-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em; transition: all 0.2s;">Best Desk Lamps & Task Lighting 2026</a>
             </div>
         </section>
 
-    </main>
-<footer style="background: var(--surface); padding: 40px 20px; text-align: center; border-top: 1px solid rgba(255,255,255,0.05); margin-top: 60px;">
-    <p style="color: var(--subtext); font-size: 0.9em; max-width: 800px; margin: 0 auto 20px; line-height: 1.6;">
-        <strong>Affiliate Disclosure:</strong> SmartDeskDojo.com is a participant in the Amazon Services LLC Associates Program. As an Amazon Associate I earn from qualifying purchases. We also participate in other affiliate programs and are compensated for referring traffic and business to these companies.
-    </p>
-    <p style="color: var(--subtext); font-size: 0.85em; margin: 0;">&copy; 2026 SmartDeskDojo. Built for the Grind. | <a href='/privacy.html' style='color: var(--accent1); text-decoration: none;'>Privacy Policy</a></p>
-<div style="max-width: 500px; margin: 0 auto 20px; background: rgba(0,242,254,0.03); border: 1px solid rgba(0,242,254,0.15); border-radius: 8px; padding: 20px; text-align: center;">
-    <p style="color: var(--accent1); font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 0.9em; margin: 0 0 8px; text-transform: uppercase; letter-spacing: 1px;">Join the Dojo</p>
-    <p style="color: var(--subtext); font-size: 0.85em; margin: 0 0 15px;">Weekly battlestation gear picks. No spam, ever.</p>
-    <script src="https://f.convertkit.com/ckjs/ck.5.js"></script>
-    <form action="https://app.kit.com/forms/9480715/subscriptions" class="seva-form formkit-form" method="post" data-sv-form="9480715" data-uid="d163dc87e2" data-format="inline" data-version="5" data-options="{&quot;settings&quot;:{&quot;after_subscribe&quot;:{&quot;action&quot;:&quot;message&quot;,&quot;success_message&quot;:&quot;Success! Now check your email to confirm your subscription.&quot;},&quot;recaptcha&quot;:{&quot;enabled&quot;:false}}}" style="max-width: 500px; margin: 0 auto; width: 100%;">
-        <div data-style="full" style="display: block; width: 100%;">
-            <div data-element="column" class="formkit-column" style="padding: 0;">
-                <ul class="formkit-alert formkit-alert-error" data-element="errors" data-group="alert"></ul>
-                <div data-element="fields" class="seva-fields formkit-fields" style="display: flex; gap: 8px; justify-content: center; flex-wrap: wrap;">
-                    <div class="formkit-field" style="flex: 1; min-width: 160px;">
-                        <input class="formkit-input" name="email_address" aria-label="Email Address" placeholder="Your email" required type="email" style="width: 100%; padding: 10px 14px; background: var(--bg); border: 1px solid rgba(255,255,255,0.15); border-radius: 4px; color: var(--text); font-size: 0.9em; font-family: 'Inter', sans-serif;">
-                    </div>
-                    <button data-element="submit" class="formkit-submit" style="padding: 10px 20px; background: linear-gradient(90deg, var(--accent1), var(--accent2)); color: #000; border: none; border-radius: 4px; font-weight: 800; font-size: 0.85em; font-family: 'Montserrat', sans-serif; text-transform: uppercase; cursor: pointer; white-space: nowrap;">
-                        <div class="formkit-spinner" style="display: none;"><div></div><div></div><div></div></div>
-                        <span>Subscribe</span>
-                    </button>
-                </div>
-            </div>
-        </div>
-    </form>
-</div>
-</footer>
+    </div>
+</main>
+{% include site-footer.html %}
+
 
     <script src="/js/affiliate-tracking.js"></script>
     <script src="/js/search.js"></script>

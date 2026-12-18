@@ -1,3 +1,6 @@
+---
+layout: null
+---
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -120,57 +123,54 @@
       ]
     }
     </script>
+    <link rel="stylesheet" href="/assets/css/site.css">
 </head>
 <body>
-    <nav style="display: flex; justify-content: space-between; align-items: center; padding: 20px 40px; background: var(--surface); border-bottom: 1px solid rgba(255,255,255,0.05); flex-wrap: wrap; gap: 20px;">
-    <a href="/index.html" style="display: flex; align-items: center; gap: 15px; font-family: 'Montserrat', sans-serif; font-size: 1.5em; font-weight: 900; color: var(--text); text-decoration: none; letter-spacing: 1px;">
-        <img src="/logo-nav.webp" alt="SmartDeskDojo Logo" style="height: 40px; border-radius: 8px;" onerror="this.style.display='none'">
-        <span>SMARTDESK<span style="color: var(--accent1);">DOJO</span></span>
-    </a>
-    <div style="display: flex; gap: 20px; flex-wrap: wrap;">
-        <a href="/index.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Home</a>
-        <a href="/reviews.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Reviews</a>
-        <a href="/guides.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Guides</a>
-        <a href="/calculator.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Calculator</a>
-        <a href="/about.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">About</a>
-    </div>
-</nav>
-    <div class="hero"><img src="/docking-station-hero.webp" alt="Best USB-C Dock 2026: Skip Thunderbolt 5?" width="1600" height="2133" fetchpriority="high"></div>
-    <main>
-        <h1>Best USB-C Dock 2026: Skip Thunderbolt 5?</h1>
-        <p style="color: var(--subtext); font-weight: 600; text-transform: uppercase; font-size: 0.85em; letter-spacing: 1px;">
-            DEPLOYED: JUNE 2026 • SECTOR: PERIPHERALS & CONNECTIVITY<br>
-            <span style="color: var(--accent1); margin-top: 5px; display: block;">BY: <a href="../about.html" style="color: var(--accent1); text-decoration: underline;">SMARTDESKDOJO</a></span>
-        </p>
-        <p class="affiliate-note">As an Amazon Associate I earn from qualifying purchases.</p>
+    {% include site-header.html %}
 
-                <aside class="quick-picks" aria-label="Quick picks">
-            <span class="qp-kicker">Quick Picks</span>
-            <div class="qp-row">
-                <div class="qp-copy">
-                    <span class="qp-badge">Best Overall</span>
-                    <p class="qp-name">CalDigit TS4</p>
-                    <p class="qp-why">18 ports and 2.5GbE. The battle-tested dock to buy for the next five years.</p>
-                </div>
-                <a href="https://www.amazon.com/dp/B09GK8LBWS?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="CalDigit TS4" data-placement="quick_picks" aria-label="Check CalDigit TS4 on Amazon (Opens in a new tab)">View on Amazon</a>
-            </div>
-            <div class="qp-row">
-                <div class="qp-copy">
-                    <span class="qp-badge">Best Budget</span>
-                    <p class="qp-name">Anker PowerExpand 5-in-1</p>
-                    <p class="qp-why">Anker 332 5-in-1, HDMI up to 4K@30Hz, pass-through charging. Check the live price.</p>
-                </div>
-                <a href="https://www.amazon.com/dp/B0CH9JN4R4?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Anker 332 5-in-1" data-placement="quick_picks" aria-label="Check Anker 332 5-in-1 on Amazon (Opens in a new tab)">View on Amazon</a>
-            </div>
-            <div class="qp-row">
-                <div class="qp-copy">
-                    <span class="qp-badge">Future-Proof</span>
-                    <p class="qp-name">CalDigit TS5</p>
-                    <p class="qp-why">10GbE, 140W power delivery, and triple 4K for a Thunderbolt 5 laptop.</p>
-                </div>
-                <a href="https://www.amazon.com/dp/B0F2GMPJYB?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="CalDigit TS5" data-placement="quick_picks" aria-label="Check CalDigit TS5 on Amazon (Opens in a new tab)">View on Amazon</a>
-            </div>
-        </aside>
+    
+    <main id="main-content" class="site-main">
+<div class="hero"><img src="/docking-station-hero.webp" alt="The single-cable dream: one Thunderbolt connection handles display, power, Ethernet, and all peripherals. No dongle chaos." width="1600" height="2133" fetchpriority="high"></div>
+<div class="article-body">
+        <h1>Best USB-C Dock 2026: Skip Thunderbolt 5?</h1>
+        <p class="byline">By <a href="/about.html">SmartDeskDojo</a> · Updated December 2026</p>
+        <p class="affiliate-note">As an Amazon Associate I earn from qualifying purchases.</p>
+<aside class="quick-picks" aria-label="Quick Picks">
+<h2 class="qp-kicker">Quick Picks</h2>
+<article class="qp-card qp-card-best">
+<img class="qp-thumb" src="/docking-station-hero.webp" alt="" width="640" height="400">
+<div class="qp-copy">
+<span class="qp-badge">Best Overall</span>
+<h3 class="qp-name">CalDigit TS4</h3>
+<p class="qp-why">The battle-tested dock to buy for the next five years.</p>
+<ul class="qp-specs"><li>Battle-tested dock to buy for the next five years</li><li>Plugable UD-6950PDZ</li><li>Dell WD22TB4</li></ul>
+</div>
+<a href="https://www.amazon.com/dp/B09GK8LBWS?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="CalDigit TS4" data-placement="quick_picks" aria-label="Check price on Amazon — CalDigit TS4">Check price on Amazon</a>
+</article>
+<article class="qp-card">
+<img class="qp-thumb" src="/docking-station-hero.webp" alt="" width="640" height="400">
+<div class="qp-copy">
+<span class="qp-badge">Best Budget</span>
+<h3 class="qp-name">Anker PowerExpand 5-in-1</h3>
+<p class="qp-why">Anker 332 5-in-1, HDMI up to 4K@30Hz, pass-through charging.</p>
+<ul class="qp-specs"><li>Anker 332 5-in-1</li><li>HDMI up to 4K@30Hz</li><li>Pass-through charging</li></ul>
+</div>
+<a href="https://www.amazon.com/dp/B0CH9JN4R4?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Anker PowerExpand 5-in-1" data-placement="quick_picks" aria-label="Check price on Amazon — Anker PowerExpand 5-in-1">Check price on Amazon</a>
+</article>
+<article class="qp-card">
+<img class="qp-thumb" src="/docking-station-hero.webp" alt="" width="640" height="400">
+<div class="qp-copy">
+<span class="qp-badge">Future-Proof</span>
+<h3 class="qp-name">CalDigit TS5</h3>
+<p class="qp-why">10GbE, 140W power delivery, and triple 4K for a Thunderbolt 5 laptop.</p>
+<ul class="qp-specs"><li>140W power delivery</li><li>Triple 4K for a Thunderbolt 5 laptop</li></ul>
+</div>
+<a href="https://www.amazon.com/dp/B0F2GMPJYB?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="CalDigit TS5" data-placement="quick_picks" aria-label="Check price on Amazon — CalDigit TS5">Check price on Amazon</a>
+</article>
+</aside>
+
+
+                
 
         
         <p>Every laptop user at a desk hits the same wall: one USB-C port, three things to plug in, and a monitor that won't wake up. A docking station solves this with a single cable. But June 2026 just dropped a plot twist ,  Thunderbolt 5 docks are shipping from CalDigit, Kensington, Anker, and iVanky, promising 80Gbps bandwidth and triple 4K support.</p>
@@ -192,42 +192,42 @@
         <h2>02 // Thunderbolt 5 ,  The New Frontier</h2>
         <p>The TB5 ecosystem is small but shipping. Three docks define the launch lineup, spanning $180 to $400.</p>
 
-        <div class="table-scroll" tabindex="0"><table>
+        <div class="table-scroll" tabindex="0"><table><caption>Thunderbolt 5, The New Frontier</caption>
             <tr>
-                <th>Specification</th>
-                <th><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0F2GMPJYB?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">CalDigit TS5</a></th>
-                <th><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0DGTCXHZX?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Kensington SD5000T5</a></th>
-                <th><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0G34RFDG8?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">iVanky FusionDock Max 2</a></th>
+                <th scope="col">Specification</th>
+                <th scope="col"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0F2GMPJYB?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">CalDigit TS5</a></th>
+                <th scope="col"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0DGTCXHZX?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Kensington SD5000T5</a></th>
+                <th scope="col"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0G34RFDG8?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">iVanky FusionDock Max 2</a></th>
             </tr>
             <tr>
-                <td>Port Count</td>
+                <th scope="row">Port Count</th>
                 <td>18+ ports</td>
                 <td>14 ports</td>
                 <td>23 ports</td>
             </tr>
             <tr>
-                <td>Max Display</td>
+                <th scope="row">Max Display</th>
                 <td>Triple 4K@144Hz / Dual 8K@60Hz</td>
                 <td>Triple 4K@60Hz</td>
                 <td>Chip-dependent. Listing: up to 3 displays, 6K on some Max chips. Not a flat triple 4K@144Hz.</td>
             </tr>
             <tr>
-                <td>Power Delivery</td>
+                <th scope="row">Power Delivery</th>
                 <td>140W</td>
                 <td>100W</td>
                 <td>140W</td>
             </tr>
             <tr>
-                <td>Ethernet</td>
+                <th scope="row">Ethernet</th>
                 <td>10GbE</td>
                 <td>2.5GbE</td>
                 <td>2.5GbE</td>
             </tr>
             <tr>
-                <td>Price Range</td>
-                <td>$350-400</td>
-                <td>$180-220</td>
-                <td>$399.99 on Dec 9, 2026</td>
+                <th scope="row">Price Range</th>
+                <td>Check live price</td>
+                <td>Check live price</td>
+                <td>Check live price on Dec 9, 2026</td>
             </tr>
         </table></div>
 
@@ -239,7 +239,7 @@
         <h3>CalDigit TS5 ,  Premium Future-Proof</h3>
         <div class="pros-cons">
             <div class="pros">
-                <h4>THE UPGRADES (PROS)</h4>
+                <h3>THE UPGRADES (PROS)</h3>
                 <ul>
                     <li>10GbE for NAS and creative workflows</li>
                     <li>140W PD charges any laptop at full speed</li>
@@ -247,54 +247,54 @@
                 </ul>
             </div>
             <div class="cons">
-                <h4>THE TRADEOFFS (CONS)</h4>
+                <h3>THE TRADEOFFS (CONS)</h3>
                 <ul>
                     <li>Highest price in the TB5 category</li>
                     <li>Overkill for single 1080p setups</li>
                 </ul>
             </div>
         </div>
-        <p><a href="https://www.amazon.com/dp/B0F2GMPJYB?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored">CHECK CALDIGIT TS5 PRICE</a></p>
+        <p><a href="https://www.amazon.com/dp/B0F2GMPJYB?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — THE TRADEOFFS (CONS)" data-product="THE TRADEOFFS (CONS)">Check price on Amazon</a></p>
 
         <h2>03 // Thunderbolt 4 ,  The Proven Workhorses</h2>
         <p>For 90% of WFH setups, Thunderbolt 4 is the sweet spot: years of firmware polish, broad OS compatibility, prices that make sense. The CalDigit TS4 remains the benchmark with 18 ports and bulletproof macOS/Windows support, now discounted as TB5 takes the spotlight.</p>
 
-        <div class="table-scroll" tabindex="0"><table>
+        <div class="table-scroll" tabindex="0"><table><caption>Thunderbolt 4, The Proven Workhorses</caption>
             <tr>
-                <th>Specification</th>
-                <th><a class="buy-btn text-link" href="https://www.amazon.com/dp/B09GK8LBWS?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">CalDigit TS4</a></th>
-                <th><a class="buy-btn text-link" href="https://www.amazon.com/dp/B09NQQ1G1N?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Plugable UD-6950PDZ</a></th>
-                <th><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0B13Y2QVW?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Dell WD22TB4</a></th>
+                <th scope="col">Specification</th>
+                <th scope="col"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B09GK8LBWS?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">CalDigit TS4</a></th>
+                <th scope="col"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B09NQQ1G1N?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Plugable UD-6950PDZ</a></th>
+                <th scope="col"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0B13Y2QVW?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Dell WD22TB4</a></th>
             </tr>
             <tr>
-                <td>Port Count</td>
+                <th scope="row">Port Count</th>
                 <td>18 ports</td>
                 <td>12 ports</td>
                 <td>11 ports named on the listing</td>
             </tr>
             <tr>
-                <td>Max Display</td>
+                <th scope="row">Max Display</th>
                 <td>Dual 4K@60Hz / Single 8K</td>
                 <td>Triple 4K@60Hz; DisplayLink on Macs</td>
                 <td>Multiple 4K. The listing does not say quad.</td>
             </tr>
             <tr>
-                <td>Power Delivery</td>
+                <th scope="row">Power Delivery</th>
                 <td>98W</td>
                 <td>100W</td>
                 <td>130W (Dell ExpressCharge)</td>
             </tr>
             <tr>
-                <td>Special Feature</td>
+                <th scope="row">Special Feature</th>
                 <td>2.5GbE, SD 4.0 UHS-II</td>
                 <td>DisplayLink required on Macs</td>
                 <td>Modular design, user-replaceable module</td>
             </tr>
             <tr>
-                <td>Price Range</td>
-                <td>$350-400</td>
-                <td>$130-150</td>
-                <td>$200-250</td>
+                <th scope="row">Price Range</th>
+                <td>Check live price</td>
+                <td>Check live price</td>
+                <td>Check live price</td>
             </tr>
         </table></div>
 
@@ -303,36 +303,36 @@
         <h2>04 // USB-C Budget Docks ,  $25-90 That Just Works</h2>
         <p>If you run a single 4K monitor with a few USB-A devices, a $30 USB-C hub handles everything. These are also the best travel docks ,  small enough to throw in a laptop sleeve.</p>
 
-        <div class="table-scroll" tabindex="0"><table>
+        <div class="table-scroll" tabindex="0"><table><caption>USB-C Budget Docks, -90 That Just Works</caption>
             <tr>
-                <th>Specification</th>
-                <th><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0CH9JN4R4?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Anker 332 5-in-1</a></th>
-                <th><a class="buy-btn text-link" href="https://www.amazon.com/dp/B07F7NBVJK?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Satechi USB-C Slim V2</a></th>
+                <th scope="col">Specification</th>
+                <th scope="col"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0CH9JN4R4?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Anker 332 5-in-1</a></th>
+                <th scope="col"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B07F7NBVJK?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Satechi USB-C Slim V2</a></th>
             </tr>
             <tr>
-                <td>Ports</td>
+                <th scope="row">Ports</th>
                 <td>1 HDMI, 2 USB-A, 1 USB-C PD, 1 USB-C data</td>
                 <td>1 HDMI 4K, 2 USB-A, 1 USB-C PD, SD reader</td>
             </tr>
             <tr>
-                <td>Max Display</td>
+                <th scope="row">Max Display</th>
                 <td>4K@30Hz</td>
                 <td>4K@60Hz</td>
             </tr>
             <tr>
-                <td>Power Delivery</td>
+                <th scope="row">Power Delivery</th>
                 <td>Up to 85W pass-through</td>
                 <td>Chart says up to 60W; bullets say up to 75W out</td>
             </tr>
             <tr>
-                <td>Best For</td>
+                <th scope="row">Best For</th>
                 <td>Travel, single-monitor WFH</td>
                 <td>MacBook desktop setup</td>
             </tr>
             <tr>
-                <td>Price</td>
+                <th scope="row">Price</th>
                 <td>Check price</td>
-                <td>$70-90</td>
+                <td>Check live price</td>
             </tr>
         </table></div>
 
@@ -370,39 +370,15 @@
         <section class="related-reading" style="margin-top: 50px; padding-top: 30px; border-top: 2px solid rgba(255,255,255,0.1);">
             <h2 style="font-size: 1.3em; border-bottom: none; margin-bottom: 20px;">RELATED READING</h2>
             <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px;">
-                <a href="/articles/laptop-screen-extenders-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em; transition: all 0.2s;">Laptop Screen Extenders 2026</a>
-                <a href="/articles/best-monitors-work-from-home-coding-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em; transition: all 0.2s;">One-Cable Monitors for Work and Code</a>
+                <a href="/articles/laptop-screen-extenders-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em; transition: all 0.2s;">Laptop Screen Extenders 2026</a>
+                <a href="/articles/best-monitors-work-from-home-coding-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em; transition: all 0.2s;">One-Cable Monitors for Work and Code</a>
             </div>
         </section>
 
-    </main>
-<footer style="background: var(--surface); padding: 40px 20px; text-align: center; border-top: 1px solid rgba(255,255,255,0.05); margin-top: 60px;">
-    <p style="color: var(--subtext); font-size: 0.9em; max-width: 800px; margin: 0 auto 20px; line-height: 1.6;">
-        <strong>Affiliate Disclosure:</strong> SmartDeskDojo.com is a participant in the Amazon Services LLC Associates Program. As an Amazon Associate I earn from qualifying purchases. We also participate in other affiliate programs and are compensated for referring traffic and business to these companies.
-    </p>
-    <p style="color: var(--subtext); font-size: 0.85em; margin: 0;">&copy; 2026 SmartDeskDojo. Built for the Grind. | <a href='/privacy.html' style='color: var(--accent1); text-decoration: none;'>Privacy Policy</a></p>
-<div style="max-width: 500px; margin: 0 auto 20px; background: rgba(0,242,254,0.03); border: 1px solid rgba(0,242,254,0.15); border-radius: 8px; padding: 20px; text-align: center;">
-    <p style="color: var(--accent1); font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 0.9em; margin: 0 0 8px; text-transform: uppercase; letter-spacing: 1px;">Join the Dojo</p>
-    <p style="color: var(--subtext); font-size: 0.85em; margin: 0 0 15px;">Weekly battlestation gear picks. No spam, ever.</p>
-    <script src="https://f.convertkit.com/ckjs/ck.5.js"></script>
-    <form action="https://app.kit.com/forms/9480715/subscriptions" class="seva-form formkit-form" method="post" data-sv-form="9480715" data-uid="d163dc87e2" data-format="inline" data-version="5" data-options="{&quot;settings&quot;:{&quot;after_subscribe&quot;:{&quot;action&quot;:&quot;message&quot;,&quot;success_message&quot;:&quot;Success! Now check your email to confirm your subscription.&quot;},&quot;recaptcha&quot;:{&quot;enabled&quot;:false}}}" style="max-width: 500px; margin: 0 auto; width: 100%;">
-        <div data-style="full" style="display: block; width: 100%;">
-            <div data-element="column" class="formkit-column" style="padding: 0;">
-                <ul class="formkit-alert formkit-alert-error" data-element="errors" data-group="alert"></ul>
-                <div data-element="fields" class="seva-fields formkit-fields" style="display: flex; gap: 8px; justify-content: center; flex-wrap: wrap;">
-                    <div class="formkit-field" style="flex: 1; min-width: 160px;">
-                        <input class="formkit-input" name="email_address" aria-label="Email Address" placeholder="Your email" required type="email" style="width: 100%; padding: 10px 14px; background: var(--bg); border: 1px solid rgba(255,255,255,0.15); border-radius: 4px; color: var(--text); font-size: 0.9em; font-family: 'Inter', sans-serif;">
-                    </div>
-                    <button data-element="submit" class="formkit-submit" style="padding: 10px 20px; background: linear-gradient(90deg, var(--accent1), var(--accent2)); color: #000; border: none; border-radius: 4px; font-weight: 800; font-size: 0.85em; font-family: 'Montserrat', sans-serif; text-transform: uppercase; cursor: pointer; white-space: nowrap;">
-                        <div class="formkit-spinner" style="display: none;"><div></div><div></div><div></div></div>
-                        <span>Subscribe</span>
-                    </button>
-                </div>
-            </div>
-        </div>
-    </form>
-</div>
-</footer>
+    </div>
+</main>
+{% include site-footer.html %}
+
 
     <script src="/js/affiliate-tracking.js"></script>
     <script src="/js/search.js"></script>

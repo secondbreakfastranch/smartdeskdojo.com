@@ -1,3 +1,6 @@
+---
+layout: null
+---
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -109,33 +112,39 @@
       ]
     }
     </script>
+    <link rel="stylesheet" href="/assets/css/site.css">
 </head>
 <body>
-    <nav style="display: flex; justify-content: space-between; align-items: center; padding: 20px 40px; background: var(--surface); border-bottom: 1px solid rgba(255,255,255,0.05); flex-wrap: wrap; gap: 20px;">
-        <a href="/index.html" style="display: flex; align-items: center; gap: 15px; font-family: 'Montserrat', sans-serif; font-size: 1.5em; font-weight: 900; color: var(--text); text-decoration: none; letter-spacing: 1px;">
-            <img src="/logo-nav.webp" alt="SmartDeskDojo Logo" style="height: 40px; border-radius: 8px;" onerror="this.style.display='none'">
-            <span>SMARTDESK<span style="color: var(--accent1);">DOJO</span></span>
-        </a>
-        <div style="display: flex; gap: 20px; flex-wrap: wrap;">
-            <a href="/index.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase;">Home</a>
-            <a href="/reviews.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase;">Reviews</a>
-            <a href="/guides.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase;">Guides</a>
-            <a href="/calculator.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase;">Calculator</a>
-            <a href="/about.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase;">About</a>
-        </div>
-    </nav>
+    {% include site-header.html %}
 
-    <div class="hero">
-        <img src="/dual-monitor-hero.jpg" alt="Dual Monitor Setup Measurements: Exact Ergonomic Specs for 2026" width="1280" height="720" fetchpriority="high">
+
+    
+
+    <main id="main-content" class="site-main">
+<div class="hero">
+        <img src="/dual-monitor-hero.jpg" alt="Measuring the center-to-center distance between two 27-inch monitors gives you the baseline for optimal viewing angle." width="1280" height="720" fetchpriority="high">
         <div class="hero-content">
             <h1>DUAL MONITOR SETUP: EXACT MEASUREMENTS FOR ERGONOMICS</h1>
-            <p class="meta-line">DEPLOYED: JUNE 2026 &bull; SECTOR: ERGONOMICS &amp; SETUP SCIENCE &bull; <a href="/about.html" style="color: var(--accent1);">SMARTDESKDOJO</a></p>
+            <p class="byline">By <a href="/about.html">SmartDeskDojo</a> · Updated November 2026</p>
         </div>
     </div>
 
-    <main>
-        <div class="content-card">
+        <div class="content-card article-body">
             <p class="affiliate-note">As an Amazon Associate I earn from qualifying purchases.</p>
+<aside class="quick-picks" aria-label="Quick Picks">
+<h2 class="qp-kicker">Quick Picks</h2>
+<article class="qp-card qp-card-best">
+<img class="qp-thumb" src="/dual-monitor-hero.jpg" alt="" width="640" height="400">
+<div class="qp-copy">
+<span class="qp-badge">Best Overall</span>
+<h3 class="qp-name">HUANUO dual monitor arm</h3>
+<p class="qp-why">Monitor stands steal 4-6 inches of desk depth.</p>
+<ul class="qp-specs"><li>Monitor stands steal 4-6 inches of desk depth</li><li>Published specs in the comparison</li></ul>
+</div>
+<a href="https://www.amazon.com/dp/B07T5SY43L?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="HUANUO dual monitor arm" data-placement="quick_picks" aria-label="Check price on Amazon — HUANUO dual monitor arm">Check price on Amazon</a>
+</article>
+</aside>
+
             <p>Every dual monitor guide on the internet says the same thing: "put your screens at arm's length." That advice is lazy. Arm's length varies by 6 inches between a 5'4" developer and a 6'2" gamer. Your monitors do not care about your wingspan. They care about pixel density, field of view, and the exact geometry of how your eyes track across two panels.</p>
 
             <p>This guide gives you the actual numbers. No rules of thumb. No "it depends." Just measurements you can tape out on your desk before you buy a single piece of hardware.</p>
@@ -148,15 +157,15 @@
             <p>The math changes with every diagonal inch. A 24-inch dual setup needs fundamentally different spacing than a 32-inch dual setup. Here is the data:</p>
 
             <div class="table-wrapper">
-                <div class="table-scroll" tabindex="0"><table>
-                    <tr><th>Specification</th><th>Dual 24-inch</th><th>Dual 27-inch</th><th>Dual 32-inch</th></tr>
-                    <tr><td class="highlight">Viewing distance</td><td>20-22 in</td><td>22-26 in</td><td>26-30 in</td></tr>
-                    <tr><td class="highlight">Center-to-center spacing</td><td>20-21 in</td><td>22-24 in</td><td>26-28 in</td></tr>
-                    <tr><td class="highlight">Screen angle (inward)</td><td>20-25 deg</td><td>22-28 deg</td><td>25-30 deg</td></tr>
-                    <tr><td class="highlight">Min desk depth (on stands)</td><td>22 in</td><td>26 in</td><td>30 in</td></tr>
-                    <tr><td class="highlight">Min desk depth (on arms)</td><td>18 in</td><td>22 in</td><td>26 in</td></tr>
-                    <tr><td class="highlight">Total width occupied</td><td>42-44 in</td><td>46-50 in</td><td>54-58 in</td></tr>
-                    <tr><td class="highlight">Recommended desk width</td><td>48 in min</td><td>55 in min</td><td>60 in min</td></tr>
+                <div class="table-scroll" tabindex="0"><table><caption>THE EXACT NUMBERS BY SCREEN SIZE</caption>
+                    <tr><th scope="col">Specification</th><th scope="col">Dual 24-inch</th><th scope="col">Dual 27-inch</th><th scope="col">Dual 32-inch</th></tr>
+                    <tr><th scope="row" class="highlight">Viewing distance</th><td>20-22 in</td><td>22-26 in</td><td>26-30 in</td></tr>
+                    <tr><th scope="row" class="highlight">Center-to-center spacing</th><td>20-21 in</td><td>22-24 in</td><td>26-28 in</td></tr>
+                    <tr><th scope="row" class="highlight">Screen angle (inward)</th><td>20-25 deg</td><td>22-28 deg</td><td>25-30 deg</td></tr>
+                    <tr><th scope="row" class="highlight">Min desk depth (on stands)</th><td>22 in</td><td>26 in</td><td>30 in</td></tr>
+                    <tr><th scope="row" class="highlight">Min desk depth (on arms)</th><td>18 in</td><td>22 in</td><td>26 in</td></tr>
+                    <tr><th scope="row" class="highlight">Total width occupied</th><td>42-44 in</td><td>46-50 in</td><td>54-58 in</td></tr>
+                    <tr><th scope="row" class="highlight">Recommended desk width</th><td>48 in min</td><td>55 in min</td><td>60 in min</td></tr>
                 </table></div>
             </div>
 
@@ -239,13 +248,13 @@
             <p>Before you order a single monitor arm or rearrange your desk, verify these five numbers:</p>
 
             <div class="table-wrapper">
-                <div class="table-scroll" tabindex="0"><table>
-                    <tr><th>#</th><th>Measurement</th><th>Your Number</th><th>Target Range</th></tr>
-                    <tr><td class="highlight">1</td><td>Desk width</td><td>___ in</td><td>48-60+ in (depends on monitor size)</td></tr>
-                    <tr><td class="highlight">2</td><td>Desk depth</td><td>___ in</td><td>24-30+ in</td></tr>
-                    <tr><td class="highlight">3</td><td>Eye-to-screen distance</td><td>___ in</td><td>20-28 in</td></tr>
-                    <tr><td class="highlight">4</td><td>Screen angle (each)</td><td>___ deg</td><td>20-30 deg</td></tr>
-                    <tr><td class="highlight">5</td><td>Monitor height (top bezel)</td><td>___ in</td><td>At or slightly below eye level</td></tr>
+                <div class="table-scroll" tabindex="0"><table><caption>THE MEASUREMENT CHECKLIST</caption>
+                    <tr><th scope="col">#</th><th scope="col">Measurement</th><th scope="col">Your Number</th><th scope="col">Target Range</th></tr>
+                    <tr><th scope="row" class="highlight">1</th><td>Desk width</td><td>___ in</td><td>48-60+ in (depends on monitor size)</td></tr>
+                    <tr><th scope="row" class="highlight">2</th><td>Desk depth</td><td>___ in</td><td>24-30+ in</td></tr>
+                    <tr><th scope="row" class="highlight">3</th><td>Eye-to-screen distance</td><td>___ in</td><td>20-28 in</td></tr>
+                    <tr><th scope="row" class="highlight">4</th><td>Screen angle (each)</td><td>___ deg</td><td>20-30 deg</td></tr>
+                    <tr><th scope="row" class="highlight">5</th><td>Monitor height (top bezel)</td><td>___ in</td><td>At or slightly below eye level</td></tr>
                 </table></div>
             </div>
 
@@ -257,42 +266,17 @@
         <section class="related-reading" style="margin-top: 50px; padding-top: 30px; border-top: 2px solid rgba(255,255,255,0.1);">
             <h2 style="font-size: 1.3em; border-bottom: none; margin-bottom: 20px;">RELATED READING</h2>
             <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px;">
-                <a href="/articles/complete-amazon-desk-setup-under-500-cyber-monday-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em; transition: all 0.2s;">Complete Amazon Desk Setup Under $500 (Cyber Monday 2026)</a>
-                <a href="/articles/best-monitor-arms-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em; transition: all 0.2s;">Best Monitor Arms 2026</a>
-                <a href="/articles/best-monitor-light-bars-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em; transition: all 0.2s;">Best Monitor Light Bars 2026: BenQ Halo 2 vs Quntis</a>
-                <a href="/articles/monitor-arm-weight-capacity-guide.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em; transition: all 0.2s;">Monitor Arm Weight Limits: Will Your Arm Hold That Ultrawide?</a>
+                <a href="/articles/complete-amazon-desk-setup-under-500-cyber-monday-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em; transition: all 0.2s;">Complete Amazon Desk Setup Under $500 (Cyber Monday 2026)</a>
+                <a href="/articles/best-monitor-arms-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em; transition: all 0.2s;">Best Monitor Arms 2026</a>
+                <a href="/articles/best-monitor-light-bars-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em; transition: all 0.2s;">Best Monitor Light Bars 2026: BenQ Halo 2 vs Quntis</a>
+                <a href="/articles/monitor-arm-weight-capacity-guide.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em; transition: all 0.2s;">Monitor Arm Weight Limits: Will Your Arm Hold That Ultrawide?</a>
             </div>
         </section>
 
     </main>
 
-    <footer style="background: var(--surface); padding: 40px 20px; text-align: center; border-top: 1px solid rgba(255,255,255,0.05); margin-top: 60px;">
-        <p style="color: var(--subtext); font-size: 0.9em; max-width: 800px; margin: 0 auto 20px; line-height: 1.6;">
-            <strong>Affiliate Disclosure:</strong> SmartDeskDojo.com is a participant in the Amazon Services LLC Associates Program. As an Amazon Associate I earn from qualifying purchases.
-        </p>
-        <p style="color: var(--subtext); font-size: 0.85em; margin: 0;">&copy; 2026 SmartDeskDojo. Built for the Grind. | <a href="/privacy.html" style="color: var(--accent1); text-decoration: none;">Privacy Policy</a></p>
-    <div style="max-width: 500px; margin: 0 auto 20px; background: rgba(0,242,254,0.03); border: 1px solid rgba(0,242,254,0.15); border-radius: 8px; padding: 20px; text-align: center;">
-    <p style="color: var(--accent1); font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 0.9em; margin: 0 0 8px; text-transform: uppercase; letter-spacing: 1px;">Join the Dojo</p>
-    <p style="color: var(--subtext); font-size: 0.85em; margin: 0 0 15px;">Weekly battlestation gear picks. No spam, ever.</p>
-    <script src="https://f.convertkit.com/ckjs/ck.5.js"></script>
-    <form action="https://app.kit.com/forms/9480715/subscriptions" class="seva-form formkit-form" method="post" data-sv-form="9480715" data-uid="d163dc87e2" data-format="inline" data-version="5" data-options="{&quot;settings&quot;:{&quot;after_subscribe&quot;:{&quot;action&quot;:&quot;message&quot;,&quot;success_message&quot;:&quot;Success! Now check your email to confirm your subscription.&quot;},&quot;recaptcha&quot;:{&quot;enabled&quot;:false}}}" style="max-width: 500px; margin: 0 auto; width: 100%;">
-        <div data-style="full" style="display: block; width: 100%;">
-            <div data-element="column" class="formkit-column" style="padding: 0;">
-                <ul class="formkit-alert formkit-alert-error" data-element="errors" data-group="alert"></ul>
-                <div data-element="fields" class="seva-fields formkit-fields" style="display: flex; gap: 8px; justify-content: center; flex-wrap: wrap;">
-                    <div class="formkit-field" style="flex: 1; min-width: 160px;">
-                        <input class="formkit-input" name="email_address" aria-label="Email Address" placeholder="Your email" required type="email" style="width: 100%; padding: 10px 14px; background: var(--bg); border: 1px solid rgba(255,255,255,0.15); border-radius: 4px; color: var(--text); font-size: 0.9em; font-family: 'Inter', sans-serif;">
-                    </div>
-                    <button data-element="submit" class="formkit-submit" style="padding: 10px 20px; background: linear-gradient(90deg, var(--accent1), var(--accent2)); color: #000; border: none; border-radius: 4px; font-weight: 800; font-size: 0.85em; font-family: 'Montserrat', sans-serif; text-transform: uppercase; cursor: pointer; white-space: nowrap;">
-                        <div class="formkit-spinner" style="display: none;"><div></div><div></div><div></div></div>
-                        <span>Subscribe</span>
-                    </button>
-                </div>
-            </div>
-        </div>
-    </form>
-</div>
-</footer>
+    {% include site-footer.html %}
+
 
     <script src="/js/affiliate-tracking.js"></script>
     <script src="/js/search.js"></script>

@@ -1,3 +1,6 @@
+---
+layout: null
+---
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -120,29 +123,64 @@
       ]
     }
     </script>
+    <link rel="stylesheet" href="/assets/css/site.css">
 </head>
 <body>
-    <nav style="display: flex; justify-content: space-between; align-items: center; padding: 20px 40px; background: var(--surface); border-bottom: 1px solid rgba(255,255,255,0.05); flex-wrap: wrap; gap: 20px;">
-    <a href="/index.html" style="display: flex; align-items: center; gap: 15px; font-family: 'Montserrat', sans-serif; font-size: 1.5em; font-weight: 900; color: var(--text); text-decoration: none; letter-spacing: 1px;">
-        <img src="/logo-nav.webp" alt="SmartDeskDojo Logo" style="height: 40px; border-radius: 8px;" onerror="this.style.display='none'">
-        <span>SMARTDESK<span style="color: var(--accent1);">DOJO</span></span>
-    </a>
-    <div style="display: flex; gap: 20px; flex-wrap: wrap;">
-        <a href="/index.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Home</a>
-        <a href="/reviews.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Reviews</a>
-        <a href="/guides.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Guides</a>
-        <a href="/calculator.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Calculator</a>
-        <a href="/about.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">About</a>
-    </div>
-</nav>
-    <div class="hero"><img src="/macropad-stream-deck-hero.jpg" alt="Best Macropads &amp; Stream Decks 2026: Elgato vs Mountain vs QMK" width="1600" height="1067" fetchpriority="high"></div>
-    <main>
+    {% include site-header.html %}
+
+    
+    <main id="main-content" class="site-main">
+<div class="hero"><img src="/macropad-stream-deck-hero.jpg" alt="LCD icons vs mechanical switches: the central decision when choosing a macropad for productivity." width="1600" height="1067" fetchpriority="high"></div>
+<div class="article-body">
         <h1>BEST MACROPADS & STREAM DECKS 2026: ELGATO VS MOUNTAIN VS BUDGET QMK</h1>
-        <p style="color: var(--subtext); font-weight: 600; text-transform: uppercase; font-size: 0.85em; letter-spacing: 1px;">
-            DEPLOYED: JUNE 2026 • SECTOR: PRODUCTIVITY PERIPHERALS<br>
-            <span style="color: var(--accent1); margin-top: 5px; display: block;">BY: <a href="../about.html" style="color: var(--accent1); text-decoration: underline;">SMARTDESKDOJO</a></span>
-        </p>
+        <p class="byline">By <a href="/about.html">SmartDeskDojo</a> · Updated November 2026</p>
         <p class="affiliate-note">As an Amazon Associate I earn from qualifying purchases.</p>
+<aside class="quick-picks" aria-label="Quick Picks">
+<h2 class="qp-kicker">Quick Picks</h2>
+<article class="qp-card qp-card-best">
+<img class="qp-thumb" src="/macropad-stream-deck-hero.jpg" alt="" width="640" height="400">
+<div class="qp-copy">
+<span class="qp-badge">Best Overall</span>
+<h3 class="qp-name">Elgato Stream Deck MK.2</h3>
+<p class="qp-why">Fifteen LCD keys with chunky scissor-switch feedback.</p>
+<ul class="qp-specs">
+<li>Feature</li>
+<li>LCD Macropads (Stream Deck, DisplayPad)</li>
+<li>Mechanical Macropads (Megalodon, Double Knob KB16)</li>
+</ul>
+</div>
+<a href="https://www.amazon.com/dp/B09738CV2G?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Elgato Stream Deck MK.2" data-placement="quick_picks" aria-label="Check price on Amazon — Elgato Stream Deck MK.2">Check price on Amazon</a>
+</article>
+<article class="qp-card">
+<img class="qp-thumb" src="/macropad-stream-deck-hero.jpg" alt="" width="640" height="400">
+<div class="qp-copy">
+<span class="qp-badge">Best Value</span>
+<h3 class="qp-name">Elgato Stream Deck Plus</h3>
+<p class="qp-why">The Plus adds four rotary encoders with push-button functionality and a touch strip for volume, scrolling, and parameter tweaking.</p>
+<ul class="qp-specs">
+<li>Feature</li>
+<li>LCD Macropads (Stream Deck, DisplayPad)</li>
+<li>Mechanical Macropads (Megalodon, Double Knob KB16)</li>
+</ul>
+</div>
+<a href="https://www.amazon.com/dp/B0BJL8SJ59?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Elgato Stream Deck Plus" data-placement="quick_picks" aria-label="Check price on Amazon — Elgato Stream Deck Plus">Check price on Amazon</a>
+</article>
+<article class="qp-card">
+<img class="qp-thumb" src="/macropad-stream-deck-hero.jpg" alt="" width="640" height="400">
+<div class="qp-copy">
+<span class="qp-badge">Also consider</span>
+<h3 class="qp-name">Megalodon Triple Knob</h3>
+<p class="qp-why">The Megalodon Triple Knob Macro Pad: three rotary encoders on a machined chassis with QMK programmability.</p>
+<ul class="qp-specs">
+<li>Feature</li>
+<li>LCD Macropads (Stream Deck, DisplayPad)</li>
+<li>Mechanical Macropads (Megalodon, Double Knob KB16)</li>
+</ul>
+</div>
+<a href="https://www.amazon.com/dp/B0C1STYFFS?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Megalodon Triple Knob" data-placement="quick_picks" aria-label="Check price on Amazon — Megalodon Triple Knob">Check price on Amazon</a>
+</article>
+</aside>
+
 
         <p>You don't need to be a streamer to benefit from a macro pad. If you've hit Ctrl+Shift+Esc three times trying to open Task Manager, or Alt-Tabbed past the window you wanted for the fourth time, a $40 macropad fixes that permanently. The only real question is LCD screens versus mechanical switches.</p>
 
@@ -156,41 +194,41 @@
 
         <p>Programmable mouse side buttons scratch the same itch ,  see our <a href="/articles/ai-mice-vs-traditional-productivity-2026.html" style="color: var(--accent1);">AI mice vs traditional comparison</a> ,  but a dedicated macropad scales far beyond three buttons.</p>
 
-        <div class="table-scroll" tabindex="0"><table>
+        <div class="table-scroll" tabindex="0"><table><caption>LCD vs Mechanical: The Core Decision</caption>
             <tr>
-                <th>Feature</th>
-                <th>LCD Macropads (Stream Deck, DisplayPad)</th>
-                <th>Mechanical Macropads (Megalodon, Double Knob KB16)</th>
+                <th scope="col">Feature</th>
+                <th scope="col">LCD Macropads (Stream Deck, DisplayPad)</th>
+                <th scope="col">Mechanical Macropads (Megalodon, Double Knob KB16)</th>
             </tr>
             <tr>
-                <td>Visual Feedback</td>
+                <th scope="row">Visual Feedback</th>
                 <td>Dynamic icons per profile</td>
                 <td>Fixed or blank keycaps</td>
             </tr>
             <tr>
-                <td>Switch Feel</td>
+                <th scope="row">Switch Feel</th>
                 <td>Scissor or dome switches</td>
                 <td>Hot-swappable mechanical switches</td>
             </tr>
             <tr>
-                <td>Software</td>
+                <th scope="row">Software</th>
                 <td>Drag-and-drop GUI (instantly intuitive)</td>
                 <td>QMK/VIA firmware (steep learning curve)</td>
             </tr>
             <tr>
-                <td>Plugin Ecosystem</td>
+                <th scope="row">Plugin Ecosystem</th>
                 <td>Thousands (Elgato Marketplace)</td>
                 <td>Community-sourced QMK configs</td>
             </tr>
             <tr>
-                <td>Desk Presence</td>
+                <th scope="row">Desk Presence</th>
                 <td>Modern, screen-forward</td>
                 <td>Industrial, keyboard-adjacent</td>
             </tr>
             <tr>
-                <td>Price Range</td>
-                <td>$80 - $200</td>
-                <td>$40 - $120</td>
+                <th scope="row">Price Range</th>
+                <td>Check live price</td>
+                <td>Check live price</td>
             </tr>
         </table></div>
 
@@ -201,42 +239,42 @@
         <h2>02 // The Elgato Ecosystem Deep-Dive</h2>
         <p>Elgato owns the macropad category the way Logitech owns office mice. Three devices cover every price tier, and thousands of community plugins for Photoshop, OBS, Spotify, Zoom, and VS Code mean your Stream Deck is useful immediately, not after an hour of config file editing.</p>
 
-        <div class="table-scroll" tabindex="0"><table>
+        <div class="table-scroll" tabindex="0"><table><caption>The Elgato Ecosystem Deep-Dive</caption>
             <tr>
-                <th>Specification</th>
-                <th><a href="https://www.elgato.com/us/en/p/stream-deck-neo" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Stream Deck Neo</a></th>
-                <th><a class="buy-btn text-link" href="https://www.amazon.com/dp/B09738CV2G?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Stream Deck MK.2</a></th>
-                <th><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0BJL8SJ59?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Stream Deck Plus</a></th>
+                <th scope="col">Specification</th>
+                <th scope="col"><a href="https://www.elgato.com/us/en/p/stream-deck-neo" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Stream Deck Neo</a></th>
+                <th scope="col"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B09738CV2G?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Stream Deck MK.2</a></th>
+                <th scope="col"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0BJL8SJ59?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Stream Deck Plus</a></th>
             </tr>
             <tr>
-                <td>LCD Keys</td>
+                <th scope="row">LCD Keys</th>
                 <td>8 + info bar</td>
                 <td>15</td>
                 <td>8 + 4 rotary knobs + touch strip</td>
             </tr>
             <tr>
-                <td>Switch Type</td>
+                <th scope="row">Switch Type</th>
                 <td>Scissor-switch</td>
                 <td>Scissor-switch</td>
                 <td>Scissor-switch (keys) + stepper (knobs)</td>
             </tr>
             <tr>
-                <td>Knobs</td>
+                <th scope="row">Knobs</th>
                 <td>None</td>
                 <td>None</td>
                 <td>4 programmable + touch strip</td>
             </tr>
             <tr>
-                <td>USB Hub</td>
+                <th scope="row">USB Hub</th>
                 <td>No</td>
                 <td>No</td>
                 <td>USB 2.0 pass-through port</td>
             </tr>
             <tr>
-                <td>Price</td>
-                <td>$80 - $100</td>
-                <td>$140 - $150</td>
-                <td>$160</td>
+                <th scope="row">Price</th>
+                <td>Check live price</td>
+                <td>Check live price</td>
+                <td>Check live price</td>
             </tr>
         </table></div>
 
@@ -245,7 +283,7 @@
 
         <div class="pros-cons">
             <div class="pros">
-                <h4>THE UPGRADES (PROS)</h4>
+                <h3>THE UPGRADES (PROS)</h3>
                 <ul>
                     <li>Industry-leading plugin ecosystem with thousands of integrations</li>
                     <li>Removable USB-C cable with included right-angle connector</li>
@@ -253,7 +291,7 @@
                 </ul>
             </div>
             <div class="cons">
-                <h4>THE TRADEOFFS (CONS)</h4>
+                <h3>THE TRADEOFFS (CONS)</h3>
                 <ul>
                     <li>Scissor switches degrade over 2-3 years of daily use</li>
                     <li>Fixed-angle stand (flat or one tilt position only)</li>
@@ -261,14 +299,14 @@
             </div>
         </div>
 
-        <p><a href="https://www.amazon.com/dp/B09738CV2G?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check Elgato Stream Deck MK.2 stock on Amazon (Opens in a new tab)">CHECK MK.2 STOCK ON AMAZON</a></p>
+        <p><a href="https://www.amazon.com/dp/B09738CV2G?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — Elgato Stream Deck MK.2\" data-product="Elgato Stream Deck MK.2\">Check price on Amazon</a></p>
 
         <h3>Stream Deck Plus ,  The Knob Upgrade</h3>
         <p>The Plus adds four rotary encoders with push-button functionality and a touch strip for volume, scrolling, and parameter tweaking. The built-in USB 2.0 pass-through saves a port on your PC, which matters on laptop-first setups.</p>
 
         <div class="pros-cons">
             <div class="pros">
-                <h4>THE UPGRADES (PROS)</h4>
+                <h3>THE UPGRADES (PROS)</h3>
                 <ul>
                     <li>Rotary knobs for audio, scrolling, and parameter tweaking</li>
                     <li>USB pass-through port saves a USB slot</li>
@@ -276,7 +314,7 @@
                 </ul>
             </div>
             <div class="cons">
-                <h4>THE TRADEOFFS (CONS)</h4>
+                <h3>THE TRADEOFFS (CONS)</h3>
                 <ul>
                     <li>Only 8 LCD keys (fewer than MK.2's 15)</li>
                     <li>Larger footprint on a desk mat</li>
@@ -284,7 +322,7 @@
             </div>
         </div>
 
-        <p><a href="https://www.amazon.com/dp/B0BJL8SJ59?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check Elgato Stream Deck Plus stock on Amazon (Opens in a new tab)">CHECK PLUS STOCK ON AMAZON</a></p>
+        <p><a href="https://www.amazon.com/dp/B0BJL8SJ59?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — Elgato Stream Deck Plus\" data-product="Elgato Stream Deck Plus\">Check price on Amazon</a></p>
 
         <h2>03 // The Mechanical Alternative: Megalodon vs Double Knob KB16</h2>
         <p>The QMK mechanical macropad world is the anti-Stream Deck. No screens, no plugins, no drag-and-drop. What you get: hot-swappable mechanical switches, an aluminum chassis that could survive a drop from standing height, and firmware-level programming that works on any OS without driver installs.</p>
@@ -292,36 +330,36 @@
         <img class="article-img" src="/macropad-body-02.jpg" alt="Mechanical macropad with aluminum chassis and rotary knobs on a dark desk mat" width="1200" height="1500">
         <p class="article-img-caption">The Megalodon Triple Knob Macro Pad: three rotary encoders on a machined chassis with QMK programmability.</p>
 
-        <div class="table-scroll" tabindex="0"><table>
+        <div class="table-scroll" tabindex="0"><table><caption>Comparison</caption>
             <tr>
-                <th>Specification</th>
-                <th><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0C1STYFFS?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Megalodon Triple Knob</a></th>
-                <th><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0CP5F4L34?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Double Knob KB16</a></th>
+                <th scope="col">Specification</th>
+                <th scope="col"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0C1STYFFS?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Megalodon Triple Knob</a></th>
+                <th scope="col"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0CP5F4L34?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Double Knob KB16</a></th>
             </tr>
             <tr>
-                <td>Keys + Knobs</td>
+                <th scope="row">Keys + Knobs</th>
                 <td>12 keys + 3 rotary knobs</td>
                 <td>16 keys and two knobs, with a screen</td>
             </tr>
             <tr>
-                <td>Chassis</td>
+                <th scope="row">Chassis</th>
                 <td>CNC aluminum</td>
                 <td>CNC aluminum</td>
             </tr>
             <tr>
-                <td>Switches</td>
+                <th scope="row">Switches</th>
                 <td>Hot-swappable (3/5-pin)</td>
                 <td>Hot-swappable (3/5-pin)</td>
             </tr>
             <tr>
-                <td>Firmware</td>
+                <th scope="row">Firmware</th>
                 <td>QMK (no VIA GUI)</td>
                 <td>QMK + VIA (GUI remapping)</td>
             </tr>
             <tr>
-                <td>Price</td>
-                <td>$40 - $60</td>
-                <td>$60 - $80</td>
+                <th scope="row">Price</th>
+                <td>Check live price</td>
+                <td>Check live price</td>
             </tr>
         </table></div>
 
@@ -332,14 +370,14 @@
 
         <div class="pros-cons">
             <div class="pros">
-                <h4>THE UPGRADES (PROS)</h4>
+                <h3>THE UPGRADES (PROS)</h3>
                 <ul>
                     <li>Mechanical switches with per-key LCD screens ,  best of both worlds</li>
                     <li>Aluminum construction at a mid-range $70-90 price</li>
                 </ul>
             </div>
             <div class="cons">
-                <h4>THE TRADEOFFS (CONS)</h4>
+                <h3>THE TRADEOFFS (CONS)</h3>
                 <ul>
                     <li>Software ecosystem is new and much smaller than Elgato Marketplace</li>
                     <li>Ecosystem lock-in benefits only apply to Mountain keyboard owners</li>
@@ -348,7 +386,7 @@
         </div>
 
         <p>The LCD-key pad in this guide is the Elgato Stream Deck MK.2.</p>
-        <p><a href="https://www.amazon.com/dp/B09738CV2G?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check Elgato Stream Deck MK.2 on Amazon (Opens in a new tab)">CHECK STREAM DECK MK.2 ON AMAZON</a></p>
+        <p><a href="https://www.amazon.com/dp/B09738CV2G?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — Elgato Stream Deck MK.2" data-product="Elgato Stream Deck MK.2">Check price on Amazon</a></p>
 
         <h2>05 // Loupedeck Live: The Creative Pro Option</h2>
         <p>The Loupedeck Live targets Adobe power users with six analog dials, eight tactile buttons, and a touchscreen. Its native integrations with Lightroom, Premiere Pro, Final Cut, and Photoshop make it a legitimate multiplier for editors and colorists. At $180-200 it's the priciest option here and only worth it if you live in Adobe's ecosystem for hours per day. For everyone else, a Stream Deck Plus does 80% of the work at 60% of the cost.</p>
@@ -377,39 +415,15 @@
         <section class="related-reading" style="margin-top: 50px; padding-top: 30px; border-top: 2px solid rgba(255,255,255,0.1);">
             <h2 style="font-size: 1.3em; border-bottom: none; margin-bottom: 20px;">RELATED READING</h2>
             <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px;">
-                <a href="/articles/hall-effect-keyboards-productivity-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em; transition: all 0.2s;">Best Hall Effect Keyboards 2026</a>
-                <a href="/articles/ai-mice-vs-traditional-productivity-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em; transition: all 0.2s;">AI Mice vs Traditional Mice (2026)</a>
+                <a href="/articles/hall-effect-keyboards-productivity-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em; transition: all 0.2s;">Best Hall Effect Keyboards 2026</a>
+                <a href="/articles/ai-mice-vs-traditional-productivity-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em; transition: all 0.2s;">AI Mice vs Traditional Mice (2026)</a>
             </div>
         </section>
 
-    </main>
-<footer style="background: var(--surface); padding: 40px 20px; text-align: center; border-top: 1px solid rgba(255,255,255,0.05); margin-top: 60px;">
-    <p style="color: var(--subtext); font-size: 0.9em; max-width: 800px; margin: 0 auto 20px; line-height: 1.6;">
-        <strong>Affiliate Disclosure:</strong> SmartDeskDojo.com is a participant in the Amazon Services LLC Associates Program. As an Amazon Associate I earn from qualifying purchases. We also participate in other affiliate programs and are compensated for referring traffic and business to these companies.
-    </p>
-    <p style="color: var(--subtext); font-size: 0.85em; margin: 0;">&copy; 2026 SmartDeskDojo. Built for the Grind. | <a href='/privacy.html' style='color: var(--accent1); text-decoration: none;'>Privacy Policy</a></p>
-<div style="max-width: 500px; margin: 0 auto 20px; background: rgba(0,242,254,0.03); border: 1px solid rgba(0,242,254,0.15); border-radius: 8px; padding: 20px; text-align: center;">
-    <p style="color: var(--accent1); font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 0.9em; margin: 0 0 8px; text-transform: uppercase; letter-spacing: 1px;">Join the Dojo</p>
-    <p style="color: var(--subtext); font-size: 0.85em; margin: 0 0 15px;">Weekly battlestation gear picks. No spam, ever.</p>
-    <script src="https://f.convertkit.com/ckjs/ck.5.js"></script>
-    <form action="https://app.kit.com/forms/9480715/subscriptions" class="seva-form formkit-form" method="post" data-sv-form="9480715" data-uid="d163dc87e2" data-format="inline" data-version="5" data-options="{&quot;settings&quot;:{&quot;after_subscribe&quot;:{&quot;action&quot;:&quot;message&quot;,&quot;success_message&quot;:&quot;Success! Now check your email to confirm your subscription.&quot;},&quot;recaptcha&quot;:{&quot;enabled&quot;:false}}}" style="max-width: 500px; margin: 0 auto; width: 100%;">
-        <div data-style="full" style="display: block; width: 100%;">
-            <div data-element="column" class="formkit-column" style="padding: 0;">
-                <ul class="formkit-alert formkit-alert-error" data-element="errors" data-group="alert"></ul>
-                <div data-element="fields" class="seva-fields formkit-fields" style="display: flex; gap: 8px; justify-content: center; flex-wrap: wrap;">
-                    <div class="formkit-field" style="flex: 1; min-width: 160px;">
-                        <input class="formkit-input" name="email_address" aria-label="Email Address" placeholder="Your email" required type="email" style="width: 100%; padding: 10px 14px; background: var(--bg); border: 1px solid rgba(255,255,255,0.15); border-radius: 4px; color: var(--text); font-size: 0.9em; font-family: 'Inter', sans-serif;">
-                    </div>
-                    <button data-element="submit" class="formkit-submit" style="padding: 10px 20px; background: linear-gradient(90deg, var(--accent1), var(--accent2)); color: #000; border: none; border-radius: 4px; font-weight: 800; font-size: 0.85em; font-family: 'Montserrat', sans-serif; text-transform: uppercase; cursor: pointer; white-space: nowrap;">
-                        <div class="formkit-spinner" style="display: none;"><div></div><div></div><div></div></div>
-                        <span>Subscribe</span>
-                    </button>
-                </div>
-            </div>
-        </div>
-    </form>
-</div>
-</footer>
+    </div>
+</main>
+{% include site-footer.html %}
+
 
     <script src="/js/affiliate-tracking.js"></script>
     <script src="/js/search.js"></script>

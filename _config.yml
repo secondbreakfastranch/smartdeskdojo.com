@@ -1,6 +1,11 @@
-# Static HTML site. Jekyll is enabled so GitHub Pages can exclude
-# unpublished notes. HTML files have no front matter and are copied as-is.
+# GitHub Pages runs Jekyll. Pages keep their source paths. Front matter
+# only turns on shared includes; it does not change permalinks.
 # feeds/ is published Pinterest RSS 2.0. Do not add it to exclude.
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: null
 exclude:
   - README.md
   - research
@@ -9,3 +14,4 @@ exclude:
   - node_modules
   - Gemfile
   - Gemfile.lock
+  - _site

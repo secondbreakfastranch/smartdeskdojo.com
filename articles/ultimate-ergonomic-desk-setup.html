@@ -1,3 +1,6 @@
+---
+layout: null
+---
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -113,29 +116,40 @@
       ]
     }
     </script>
+    <link rel="stylesheet" href="/assets/css/site.css">
 </head>
 <body>
-    <nav style="display: flex; justify-content: space-between; align-items: center; padding: 20px 40px; background: var(--surface); border-bottom: 1px solid rgba(255,255,255,0.05); flex-wrap: wrap; gap: 20px;">
-    <a href="/index.html" style="display: flex; align-items: center; gap: 15px; font-family: 'Montserrat', sans-serif; font-size: 1.5em; font-weight: 900; color: var(--text); text-decoration: none; letter-spacing: 1px;">
-        <img src="/logo-nav.webp" alt="SmartDeskDojo Logo" style="height: 40px; border-radius: 8px;" onerror="this.style.display='none'">
-        <span>SMARTDESK<span style="color: var(--accent1);">DOJO</span></span>
-    </a>
-    <div style="display: flex; gap: 20px; flex-wrap: wrap;">
-        <a href="/index.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Home</a>
-        <a href="/reviews.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Reviews</a>
-        <a href="/guides.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Guides</a>
-        <a href="/calculator.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Calculator</a>
-        <a href="/about.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">About</a>
-    </div>
-</nav>
-    <div class="hero"><img src="https://images.unsplash.com/photo-1598550476439-6847785fcea6?q=80&amp;w=1920&amp;auto=format&amp;fit=crop" alt="Secretlab Magnus Pro vs Autonomous 2026 Review" width="1920" height="1281" fetchpriority="high"></div>
-    <main>
+    {% include site-header.html %}
+
+    
+    <main id="main-content" class="site-main">
+<div class="hero"><img src="https://images.unsplash.com/photo-1598550476439-6847785fcea6?q=80&amp;w=1920&amp;auto=format&amp;fit=crop" alt="Secretlab Magnus Pro vs Autonomous 2026 Review" width="1920" height="1281" fetchpriority="high"></div>
+<div class="article-body">
         <h1>SECRETLAB MAGNUS PRO VS AUTONOMOUS SMARTDESK (2026 ANALYSIS)</h1>
-        <p style="color: var(--subtext); font-weight: 600; text-transform: uppercase; font-size: 0.85em; letter-spacing: 1px;">
-            DEPLOYED: JULY 2026 • SECTOR: HEAD-TO-HEAD HARDWARE<br>
-            <span style="color: var(--accent1); margin-top: 5px; display: block;">BY: <a href="../about.html" style="color: var(--accent1); text-decoration: underline;">SMARTDESKDOJO</a></span>
-        </p>
+        <p class="byline">By <a href="/about.html">SmartDeskDojo</a> · Updated November 2026</p>
         <p class="affiliate-note">As an Amazon Associate I earn from qualifying purchases.</p>
+<aside class="quick-picks" aria-label="Quick Picks">
+<h2 class="qp-kicker">Quick Picks</h2>
+<article class="qp-card qp-card-best">
+<div class="qp-copy">
+<span class="qp-badge">Best Overall</span>
+<h3 class="qp-name">The Secretlab Magnus Pro</h3>
+<p class="qp-why">The Magnus Pro is an engineering marvel designed specifically for users who hate visible cables.</p>
+<ul class="qp-specs"><li>Published specs in the comparison</li><li>Check the live listing before you buy</li></ul>
+</div>
+<a class="qp-jump" href="#deep-dive-the-secretlab-magnus-pro">Read this section</a>
+</article>
+<article class="qp-card">
+<div class="qp-copy">
+<span class="qp-badge">Strong alternative</span>
+<h3 class="qp-name">Autonomous Desk Core</h3>
+<p class="qp-why">The Desk Core is the lower-priced Autonomous electric desk.</p>
+<ul class="qp-specs"><li>Desk Core is the lower-priced Autonomous electric desk</li><li>The Desk Core is the lower-priced Autonomous electric desk</li></ul>
+</div>
+<a class="qp-jump" href="#deep-dive-autonomous-desk-core">Read this section</a>
+</article>
+</aside>
+
         
         <p>If you are building a premium battlestation or upgrading a permanent WFH office, the motorized sit-stand market usually comes down to two different desks: the cable-hiding <strong>Secretlab Magnus Pro</strong>, or the lower-priced <strong>Autonomous Desk Core</strong> (sold earlier as the SmartDesk Core).</p>
         
@@ -144,40 +158,40 @@
         <h2>01 // Hardware & Specification Data</h2>
         <p>The spec sheet tells you where the money goes. Secretlab publishes an all-metal chassis and an integrated power column. Autonomous publishes a single-motor frame, an MDF and particle-board top, and a cable tray in the box.</p>
 
-        <div class="table-scroll" tabindex="0"><table>
+        <div class="table-scroll" tabindex="0"><table><caption>Hardware &amp; Specification Data</caption>
             <tr>
-                <th>Specification</th>
-                <th><a href="https://secretlab.co/pages/magnus-pro" target="_blank" rel="noopener sponsored" style="color: var(--accent1); text-decoration: none;">Secretlab Magnus Pro</a></th>
-                <th><a href="https://www.autonomous.ai/standing-desks/autonomous-desk-core" target="_blank" rel="noopener sponsored" style="color: var(--accent1); text-decoration: none;">Autonomous Desk Core</a></th>
+                <th scope="col">Specification</th>
+                <th scope="col"><a href="https://secretlab.co/pages/magnus-pro" target="_blank" rel="noopener sponsored" style="color: var(--accent1); ">Secretlab Magnus Pro</a></th>
+                <th scope="col"><a href="https://www.autonomous.ai/standing-desks/autonomous-desk-core" target="_blank" rel="noopener sponsored" style="color: var(--accent1); ">Autonomous Desk Core</a></th>
             </tr>
             <tr>
-                <td>Max Load Capacity</td>
+                <th scope="row">Max Load Capacity</th>
                 <td>264 lbs (120kg)</td>
                 <td>176 lbs (manufacturer)</td>
             </tr>
             <tr>
-                <td>Chassis Material</td>
+                <th scope="row">Chassis Material</th>
                 <td>High-tensile Steel</td>
                 <td>Steel frame, single motor, MDF and particle-board top</td>
             </tr>
             <tr>
-                <td>Height Range</td>
+                <th scope="row">Height Range</th>
                 <td>25.6" - 49.2"</td>
                 <td>29.4" - 47.5" (with top)</td>
             </tr>
             <tr>
-                <td>Cable Management</td>
+                <th scope="row">Cable Management</th>
                 <td>Magnetic full-length tray + Power Column</td>
                 <td>Cable tray included</td>
             </tr>
             <tr>
-                <td>Base MSRP</td>
-                <td>$799.00</td>
-                <td>$349 list (sale pricing changes)</td>
+                <th scope="row">Base MSRP</th>
+                <td>Check live price</td>
+                <td>Check live price</td>
             </tr>
         </table></div>
 
-        <h2>02 // Deep Dive: The Secretlab Magnus Pro</h2>
+        <h2 id="deep-dive-the-secretlab-magnus-pro">02 // Deep Dive: The Secretlab Magnus Pro</h2>
         <p>The Magnus Pro is an engineering marvel designed specifically for users who hate visible cables. The key differentiator is the integrated power column, the desk plugs into the wall at the foot of the desk leg, and power travels internally up the leg to a hidden power strip inside a massive hinged tray at the rear of the desk.</p>
         
         <div class="feature-block">
@@ -186,7 +200,7 @@
 
         <div class="pros-cons">
             <div class="pros">
-                <h4>THE UPGRADES (PROS)</h4>
+                <h3>THE UPGRADES (PROS)</h3>
                 <ul>
                     <li>Zero-cable visibility from the floor</li>
                     <li>All-metal chassis, listed up to 49.2 inches</li>
@@ -194,7 +208,7 @@
                 </ul>
             </div>
             <div class="cons">
-                <h4>THE TRADEOFFS (CONS)</h4>
+                <h3>THE TRADEOFFS (CONS)</h3>
                 <ul>
                     <li>Metal desktop requires the mat (which costs extra)</li>
                     <li>Heavy C-clamps for monitor arms must fit inside the 4-inch deep rear tray</li>
@@ -203,7 +217,7 @@
             </div>
         </div>
         
-        <p><a href="https://secretlab.co/pages/magnus-pro" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check Secretlab Magnus Pro stock (Opens in a new tab)">CHECK MAGNUS PRO STOCK</a></p>
+        <p><a href="https://secretlab.co/pages/magnus-pro" class="btn-table" target="_blank" rel="noopener sponsored">CHECK MAGNUS PRO STOCK</a></p>
 
         <p>For a complete clean-setup strategy, <a href="/articles/standing-desk-cable-management-guide-2026.html" style="color: var(--accent1);">our standing desk cable management guide</a> covers routing techniques that work with any desk ,  including 3M adhesive strategies for desks without integrated trays.</p>
 
@@ -211,16 +225,16 @@
         <p>This assembly video shows how the magnetic tray is put together. It is someone else's footage, not a test run for this guide.</p>
 
         <div class="video-container">
-            <iframe width="560" height="315" src="https://www.youtube.com/embed/sb6jtdaVxtY" title="Secretlab Magnus Pro Review" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen title="YouTube Video Review embedded"></iframe>
+            <p><a href="https://www.youtube.com/watch?v=sb6jtdaVxtY">Watch the published Secretlab Magnus Pro video on YouTube</a>. The player is not embedded here, so the page stays readable without a third-party frame.</p>
         </div>
 
-        <h2>04 // Deep Dive: Autonomous Desk Core</h2>
+        <h2 id="deep-dive-autonomous-desk-core">04 // Deep Dive: Autonomous Desk Core</h2>
         <p>The Desk Core is the lower-priced Autonomous electric desk. The current product page lists a single motor, a 176 lb lift capacity, a 29.4 to 47.5 inch height range with the top on, and motor noise at or below 50 dB. The top is MDF and particle board, and a cable tray ships in the box. It does not include anti-collision.</p>
         <p><a href="/articles/depth-dilemma-ultrawide-desks.html" style="color: var(--accent1);">Desk depth</a> still matters on a 24-inch top. A dual-monitor setup fits the published 48 by 24 inch surface. A heavy battlestation can exceed the 176 lb rating, which is the main reason to step up to a higher-capacity frame.</p>
 
         <div class="pros-cons">
             <div class="pros">
-                <h4>THE UPGRADES (PROS)</h4>
+                <h3>THE UPGRADES (PROS)</h3>
                 <ul>
                     <li>Lowest list price of the two desks</li>
                     <li>Cable tray included</li>
@@ -228,7 +242,7 @@
                 </ul>
             </div>
             <div class="cons">
-                <h4>THE TRADEOFFS (CONS)</h4>
+                <h3>THE TRADEOFFS (CONS)</h3>
                 <ul>
                     <li>176 lb capacity and a single motor</li>
                     <li>No anti-collision on the current model</li>
@@ -237,7 +251,7 @@
             </div>
         </div>
 
-        <p><a href="https://www.autonomous.ai/standing-desks/autonomous-desk-core" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check the Autonomous Desk Core at Autonomous (Opens in a new tab)">CHECK PRICE AT AUTONOMOUS</a></p>
+        <p><a href="https://www.autonomous.ai/standing-desks/autonomous-desk-core" class="btn-table" target="_blank" rel="noopener sponsored">CHECK PRICE AT AUTONOMOUS</a></p>
 
         <h2>05 // The Final Verdict</h2>
         <p>If you are a cable-management purist and want the absolute sleekest, most rigid foundation for a $3,000 PC setup, pay the premium for the **Secretlab Magnus Pro**. The integrated power column alone is worth the price of admission for clean-desk enthusiasts.</p>
@@ -249,41 +263,17 @@
         <section class="related-reading" style="margin-top: 50px; padding-top: 30px; border-top: 2px solid rgba(255,255,255,0.1);">
             <h2 style="font-size: 1.3em; border-bottom: none; margin-bottom: 20px;">RELATED READING</h2>
             <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px;">
-                <a href="/articles/complete-amazon-desk-setup-under-500-cyber-monday-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em; transition: all 0.2s;">Complete Amazon Desk Setup Under $500 (Cyber Monday 2026)</a>
-                <a href="/articles/standing-desk-revolution-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em; transition: all 0.2s;">Best Standing Desks 2026: Top 3 Picks Compared</a>
-                <a href="/articles/best-standing-desk-converters-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em; transition: all 0.2s;">Best Standing Desk Converters 2026</a>
-                <a href="/articles/standing-desk-wobble-stability-fixes.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em; transition: all 0.2s;">Standing Desk Wobble: 7 Stability Fixes That Work</a>
+                <a href="/articles/complete-amazon-desk-setup-under-500-cyber-monday-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em; transition: all 0.2s;">Complete Amazon Desk Setup Under $500 (Cyber Monday 2026)</a>
+                <a href="/articles/standing-desk-revolution-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em; transition: all 0.2s;">Best Standing Desks 2026: Top 3 Picks Compared</a>
+                <a href="/articles/best-standing-desk-converters-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em; transition: all 0.2s;">Best Standing Desk Converters 2026</a>
+                <a href="/articles/standing-desk-wobble-stability-fixes.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em; transition: all 0.2s;">Standing Desk Wobble: 7 Stability Fixes That Work</a>
             </div>
         </section>
 
-    </main>
-<footer style="background: var(--surface); padding: 40px 20px; text-align: center; border-top: 1px solid rgba(255,255,255,0.05); margin-top: 60px;">
-    <p style="color: var(--subtext); font-size: 0.9em; max-width: 800px; margin: 0 auto 20px; line-height: 1.6;">
-        <strong>Affiliate Disclosure:</strong> SmartDeskDojo.com is a participant in the Amazon Services LLC Associates Program. As an Amazon Associate I earn from qualifying purchases. We also participate in other affiliate programs and are compensated for referring traffic and business to these companies.
-    </p>
-    <p style="color: var(--subtext); font-size: 0.85em; margin: 0;">&copy; 2026 SmartDeskDojo. Built for the Grind. | <a href='/privacy.html' style='color: var(--accent1); text-decoration: none;'>Privacy Policy</a></p>
-<div style="max-width: 500px; margin: 0 auto 20px; background: rgba(0,242,254,0.03); border: 1px solid rgba(0,242,254,0.15); border-radius: 8px; padding: 20px; text-align: center;">
-    <p style="color: var(--accent1); font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 0.9em; margin: 0 0 8px; text-transform: uppercase; letter-spacing: 1px;">Join the Dojo</p>
-    <p style="color: var(--subtext); font-size: 0.85em; margin: 0 0 15px;">Weekly battlestation gear picks. No spam, ever.</p>
-    <script src="https://f.convertkit.com/ckjs/ck.5.js"></script>
-    <form action="https://app.kit.com/forms/9480715/subscriptions" class="seva-form formkit-form" method="post" data-sv-form="9480715" data-uid="d163dc87e2" data-format="inline" data-version="5" data-options="{&quot;settings&quot;:{&quot;after_subscribe&quot;:{&quot;action&quot;:&quot;message&quot;,&quot;success_message&quot;:&quot;Success! Now check your email to confirm your subscription.&quot;},&quot;recaptcha&quot;:{&quot;enabled&quot;:false}}}" style="max-width: 500px; margin: 0 auto; width: 100%;">
-        <div data-style="full" style="display: block; width: 100%;">
-            <div data-element="column" class="formkit-column" style="padding: 0;">
-                <ul class="formkit-alert formkit-alert-error" data-element="errors" data-group="alert"></ul>
-                <div data-element="fields" class="seva-fields formkit-fields" style="display: flex; gap: 8px; justify-content: center; flex-wrap: wrap;">
-                    <div class="formkit-field" style="flex: 1; min-width: 160px;">
-                        <input class="formkit-input" name="email_address" aria-label="Email Address" placeholder="Your email" required type="email" style="width: 100%; padding: 10px 14px; background: var(--bg); border: 1px solid rgba(255,255,255,0.15); border-radius: 4px; color: var(--text); font-size: 0.9em; font-family: 'Inter', sans-serif;">
-                    </div>
-                    <button data-element="submit" class="formkit-submit" style="padding: 10px 20px; background: linear-gradient(90deg, var(--accent1), var(--accent2)); color: #000; border: none; border-radius: 4px; font-weight: 800; font-size: 0.85em; font-family: 'Montserrat', sans-serif; text-transform: uppercase; cursor: pointer; white-space: nowrap;">
-                        <div class="formkit-spinner" style="display: none;"><div></div><div></div><div></div></div>
-                        <span>Subscribe</span>
-                    </button>
-                </div>
-            </div>
-        </div>
-    </form>
-</div>
-</footer>
+    </div>
+</main>
+{% include site-footer.html %}
+
 
     <script src="/js/search.js"></script>
 </body>

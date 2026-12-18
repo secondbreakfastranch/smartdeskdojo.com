@@ -1,3 +1,6 @@
+---
+layout: null
+---
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -108,57 +111,54 @@
       ]
     }
     </script>
+    <link rel="stylesheet" href="/assets/css/site.css">
 </head>
 <body>
-    <nav style="display: flex; justify-content: space-between; align-items: center; padding: 20px 40px; background: var(--surface); border-bottom: 1px solid rgba(255,255,255,0.05); flex-wrap: wrap; gap: 20px;">
-    <a href="/index.html" style="display: flex; align-items: center; gap: 15px; font-family: 'Montserrat', sans-serif; font-size: 1.5em; font-weight: 900; color: var(--text); text-decoration: none; letter-spacing: 1px;">
-        <img src="/logo-nav.webp" alt="SmartDeskDojo Logo" style="height: 40px; border-radius: 8px;" onerror="this.style.display='none'">
-        <span>SMARTDESK<span style="color: var(--accent1);">DOJO</span></span>
-    </a>
-    <div style="display: flex; gap: 20px; flex-wrap: wrap;">
-        <a href="/index.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Home</a>
-        <a href="/reviews.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Reviews</a>
-        <a href="/guides.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Guides</a>
-        <a href="/calculator.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Calculator</a>
-        <a href="/about.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">About</a>
-    </div>
-</nav>
-    <div class="hero"><img src="/speaker-hero.jpg" alt="Desktop Speakers or Headphones: WFH Audio Decision" width="1600" height="2400" fetchpriority="high"></div>
-    <main>
-        <h1>DESKTOP SPEAKERS OR HEADPHONES: THE WFH AUDIO DECISION NOBODY TALKS ABOUT</h1>
-        <p style="color: var(--subtext); font-weight: 600; text-transform: uppercase; font-size: 0.85em; letter-spacing: 1px;">
-            DEPLOYED: JULY 2026 &bull; SECTOR: WFH AUDIO<br>
-            <span style="color: var(--accent1); margin-top: 5px; display: block;">BY: <a href="../about.html" style="color: var(--accent1); text-decoration: underline;">SMARTDESKDOJO</a></span>
-        </p>
-        <p class="affiliate-note">As an Amazon Associate I earn from qualifying purchases.</p>
+    {% include site-header.html %}
 
-        <aside class="quick-picks" aria-label="Quick picks">
-            <span class="qp-kicker">Quick Picks</span>
-            <div class="qp-row">
-                <div class="qp-copy">
-                    <span class="qp-badge">Best ANC</span>
-                    <p class="qp-name">Sony WH-1000XM6</p>
-                    <p class="qp-why">Noise cancelling for calls and shared rooms, when privacy matters more than open sound.</p>
-                </div>
-                <a href="https://www.amazon.com/dp/B0F3PQHWTZ?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Sony WH-1000XM6" data-placement="quick_picks" aria-label="Check Sony WH-1000XM6 on Amazon (Opens in a new tab)">View on Amazon</a>
-            </div>
-            <div class="qp-row">
-                <div class="qp-copy">
-                    <span class="qp-badge">Best silence</span>
-                    <p class="qp-name">Bose QuietComfort Ultra 2</p>
-                    <p class="qp-why">Stronger low-frequency quiet when HVAC rumble is the noise you need gone.</p>
-                </div>
-                <a href="https://www.amazon.com/dp/B0FMZYMXNR?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Bose QuietComfort Ultra 2" data-placement="quick_picks" aria-label="Check Bose QuietComfort Ultra 2 on Amazon (Opens in a new tab)">View on Amazon</a>
-            </div>
-            <div class="qp-row">
-                <div class="qp-copy">
-                    <span class="qp-badge">Compact speakers</span>
-                    <p class="qp-name">Creative Pebble V3</p>
-                    <p class="qp-why">USB-C desktop speakers for solo focus, once all-day headphones start to fatigue your ears.</p>
-                </div>
-                <a href="https://www.amazon.com/dp/B08F57GSJ7?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Creative Pebble V3" data-placement="quick_picks" aria-label="Check Creative Pebble V3 on Amazon (Opens in a new tab)">View on Amazon</a>
-            </div>
-        </aside>
+    
+    <main id="main-content" class="site-main">
+<div class="hero"><img src="/speaker-hero.jpg" alt="Desktop Speakers or Headphones: WFH Audio Decision" width="1600" height="2400" fetchpriority="high"></div>
+<div class="article-body">
+        <h1>DESKTOP SPEAKERS OR HEADPHONES: THE WFH AUDIO DECISION NOBODY TALKS ABOUT</h1>
+        <p class="byline">By <a href="/about.html">SmartDeskDojo</a> · Updated December 2026</p>
+        <p class="affiliate-note">As an Amazon Associate I earn from qualifying purchases.</p>
+<aside class="quick-picks" aria-label="Quick Picks">
+<h2 class="qp-kicker">Quick Picks</h2>
+<article class="qp-card qp-card-best">
+<img class="qp-thumb" src="/speaker-hero.jpg" alt="" width="640" height="400">
+<div class="qp-copy">
+<span class="qp-badge">Best ANC</span>
+<h3 class="qp-name">Sony WH-1000XM6</h3>
+<p class="qp-why">Noise cancelling for calls and shared rooms, when privacy matters more than open sound.</p>
+<ul class="qp-specs"><li>Noise cancelling for calls</li><li>Shared rooms</li><li>When privacy matters more than open sound</li></ul>
+</div>
+<a href="https://www.amazon.com/dp/B0F3PQHWTZ?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Sony WH-1000XM6" data-placement="quick_picks" aria-label="Check price on Amazon — Sony WH-1000XM6">Check price on Amazon</a>
+</article>
+<article class="qp-card">
+<img class="qp-thumb" src="/speaker-hero.jpg" alt="" width="640" height="400">
+<div class="qp-copy">
+<span class="qp-badge">Best silence</span>
+<h3 class="qp-name">Bose QuietComfort Ultra 2</h3>
+<p class="qp-why">Stronger low-frequency quiet when HVAC rumble is the noise you need gone.</p>
+<ul class="qp-specs"><li>Published specs in the comparison</li><li>Check the live listing before you buy</li></ul>
+</div>
+<a href="https://www.amazon.com/dp/B0FMZYMXNR?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Bose QuietComfort Ultra 2" data-placement="quick_picks" aria-label="Check price on Amazon — Bose QuietComfort Ultra 2">Check price on Amazon</a>
+</article>
+<article class="qp-card">
+<img class="qp-thumb" src="/speaker-hero.jpg" alt="" width="640" height="400">
+<div class="qp-copy">
+<span class="qp-badge">Compact speakers</span>
+<h3 class="qp-name">Creative Pebble V3</h3>
+<p class="qp-why">USB-C desktop speakers for solo focus, once all-day headphones start to fatigue your ears.</p>
+<ul class="qp-specs"><li>USB-C desktop speakers for solo focus</li><li>Once all-day headphones start to fatigue your ears</li></ul>
+</div>
+<a href="https://www.amazon.com/dp/B08F57GSJ7?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Creative Pebble V3" data-placement="quick_picks" aria-label="Check price on Amazon — Creative Pebble V3">Check price on Amazon</a>
+</article>
+</aside>
+
+
+        
 
         <p>Eight hours in a headset. Hot ears. Jaw tension from the clamp force. The relief of taking it off at 5 PM feels like surfacing from underwater. Desktop speakers are the obvious fix ,  except everyone shares a home office wall with someone. This guide is about which speakers work at low-to-moderate volumes, which ones sound like a Bluetooth shower speaker, and whether the headphone-to-speaker switch actually improves your workday or just creates new problems.</p>
 
@@ -169,7 +169,7 @@
 
         <div class="pros-cons">
             <div class="pros">
-                <h4>SPEAKERS OVER HEADPHONES</h4>
+                <h3>SPEAKERS OVER HEADPHONES</h3>
                 <ul>
                     <li>Zero ear fatigue after 8+ hours</li>
                     <li>Hear the doorbell, phone, or kid calling you</li>
@@ -178,7 +178,7 @@
                 </ul>
             </div>
             <div class="cons">
-                <h4>HEADPHONES OVER SPEAKERS</h4>
+                <h3>HEADPHONES OVER SPEAKERS</h3>
                 <ul>
                     <li>Private ,  nobody hears your Zoom call</li>
                     <li>Active noise canceling blocks leaf blowers and construction</li>
@@ -192,88 +192,88 @@
 
         <h2>02 // Speaker Comparison: Budget to Premium</h2>
 
-        <div class="table-scroll" tabindex="0"><table>
+        <div class="table-scroll" tabindex="0"><table><caption>Speaker Comparison: Budget to Premium</caption>
             <tr>
-                <th>Specification</th>
-                <th><a class="buy-btn text-link" href="https://www.amazon.com/dp/B08F57GSJ7?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored">Creative Pebble V3</a></th>
-                <th><a class="buy-btn text-link" href="https://www.amazon.com/dp/B016P9HJIA?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored">Edifier R1280T</a></th>
-                <th><a class="buy-btn text-link" href="https://www.amazon.com/dp/B07MYV2527?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored">Audioengine A2</a></th>
+                <th scope="col">Specification</th>
+                <th scope="col"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B08F57GSJ7?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored">Creative Pebble V3</a></th>
+                <th scope="col"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B016P9HJIA?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored">Edifier R1280T</a></th>
+                <th scope="col"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B07MYV2527?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored">Audioengine A2</a></th>
             </tr>
             <tr>
-                <td>Type</td>
+                <th scope="row">Type</th>
                 <td>2.0 USB-C powered</td>
                 <td>2.0 powered bookshelf</td>
                 <td>2.0 powered + wireless</td>
             </tr>
             <tr>
-                <td>Driver Size</td>
+                <th scope="row">Driver Size</th>
                 <td>2-inch full-range</td>
                 <td>4-inch woofer + 13mm tweeter</td>
                 <td>2.75-inch aramid fiber</td>
             </tr>
             <tr>
-                <td>Connectivity</td>
+                <th scope="row">Connectivity</th>
                 <td>USB-C, 3.5mm aux</td>
                 <td>Dual RCA, 3.5mm</td>
                 <td>USB, RCA, 3.5mm, Bluetooth</td>
             </tr>
             <tr>
-                <td>Subwoofer</td>
+                <th scope="row">Subwoofer</th>
                 <td>None (bass gain switch)</td>
                 <td>None (bass reflex port)</td>
                 <td>None (sub out available)</td>
             </tr>
             <tr>
-                <td>Desk Footprint</td>
+                <th scope="row">Desk Footprint</th>
                 <td>Minimal (4.4-inch spheres)</td>
                 <td>Large (5.8 x 9.2-inch each)</td>
                 <td>Compact (4 x 6-inch each)</td>
             </tr>
             <tr>
-                <td>Price</td>
-                <td>$35-50</td>
-                <td>$100-130</td>
-                <td>$270-300</td>
+                <th scope="row">Price</th>
+                <td>Check live price</td>
+                <td>Check live price</td>
+                <td>Check live price</td>
             </tr>
         </table></div>
 
         <h2>03 // The 2.1 Question: Do You Need a Subwoofer?</h2>
 
-        <div class="table-scroll" tabindex="0"><table>
+        <div class="table-scroll" tabindex="0"><table><caption>The 2.1 Question: Do You Need a Subwoofer?</caption>
             <tr>
-                <th>Specification</th>
-                <th><a class="buy-btn text-link" href="https://www.amazon.com/dp/B000062VUO?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored">Klipsch ProMedia 2.1</a></th>
-                <th><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0877BPCJM?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored">Logitech Z407</a></th>
+                <th scope="col">Specification</th>
+                <th scope="col"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B000062VUO?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored">Klipsch ProMedia 2.1</a></th>
+                <th scope="col"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0877BPCJM?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored">Logitech Z407</a></th>
             </tr>
             <tr>
-                <td>Configuration</td>
+                <th scope="row">Configuration</th>
                 <td>2.1 (two satellites + sub)</td>
                 <td>2.1 with wireless control puck</td>
             </tr>
             <tr>
-                <td>Subwoofer Size</td>
+                <th scope="row">Subwoofer Size</th>
                 <td>6.5-inch side-firing</td>
                 <td>5-inch down-firing</td>
             </tr>
             <tr>
-                <td>THX Certified</td>
+                <th scope="row">THX Certified</th>
                 <td>Yes</td>
                 <td>No</td>
             </tr>
             <tr>
-                <td>Bluetooth</td>
+                <th scope="row">Bluetooth</th>
                 <td>No (wired only)</td>
                 <td>Yes (5.0)</td>
             </tr>
             <tr>
-                <td>Best For</td>
+                <th scope="row">Best For</th>
                 <td>Music + gaming</td>
                 <td>Mixed use + desk flexibility</td>
             </tr>
             <tr>
-                <td>Price</td>
-                <td>$100-130</td>
-                <td>$70-90</td>
+                <th scope="row">Price</th>
+                <td>Check live price</td>
+                <td>Check live price</td>
             </tr>
         </table></div>
 
@@ -303,7 +303,7 @@
         <div class="calc-promo">
             <h3 style="margin-top: 0;">MEASURE BEFORE YOU BUY SPEAKERS</h3>
             <p style="font-size: 1.1em; color: var(--subtext); max-width: 500px; margin: 0 auto 25px;">Speaker footprint matters on crowded desks. Our free <strong>Battlestation Ergonomic Calculator</strong> maps your desk dimensions, monitor position, and available surface area ,  so you know exactly how much room you have before ordering bookshelf speakers that arrive the size of shoeboxes.</p>
-            <a href="/calculator.html" class="buy-btn" style="margin-top: 0;">LAUNCH CALCULATOR</a>
+            <a href="/calculator.html" class="btn-table" style="margin-top: 0;">LAUNCH CALCULATOR</a>
         </div>
 
         <p style="color: var(--subtext); font-size: 0.85em; margin-top: 30px; text-align: center;">
@@ -314,41 +314,17 @@
         <section class="related-reading" style="margin-top: 50px; padding-top: 30px; border-top: 2px solid rgba(255,255,255,0.1);">
             <h2 style="font-size: 1.3em; border-bottom: none; margin-bottom: 20px;">RELATED READING</h2>
             <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px;">
-                <a href="/articles/best-usb-mics-boom-arms-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em; transition: all 0.2s;">Best USB Mics &amp; Boom Arms for WFH 2026: Your Webcam Is Fine. Your Laptop Mic Isn't.</a>
-                <a href="/articles/best-webcams-video-lighting-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em; transition: all 0.2s;">Best Webcams & Video Lighting 2026: Look Sharp on Every Zoom</a>
-                <a href="/articles/best-noise-canceling-headphones-wfh-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em; transition: all 0.2s;">Best ANC Headphones 2026: Sony XM6 vs Bose vs AirPods Max</a>
+                <a href="/articles/best-usb-mics-boom-arms-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em; transition: all 0.2s;">Best USB Mics &amp; Boom Arms for WFH 2026: Your Webcam Is Fine. Your Laptop Mic Isn't.</a>
+                <a href="/articles/best-webcams-video-lighting-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em; transition: all 0.2s;">Best Webcams & Video Lighting 2026: Look Sharp on Every Zoom</a>
+                <a href="/articles/best-noise-canceling-headphones-wfh-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em; transition: all 0.2s;">Best ANC Headphones 2026: Sony XM6 vs Bose vs AirPods Max</a>
             </div>
         </section>
 
-    </main>
+    </div>
+</main>
 
-    <footer style="padding: 40px 20px; background: var(--surface); border-top: 1px solid rgba(255,255,255,0.05); text-align: center;">
-        <p style="color: var(--subtext); font-size: 0.85em; margin-bottom: 10px;">&copy; 2026 SmartDeskDojo. All rights reserved.</p>
-        <p style="color: var(--subtext); font-size: 0.8em;">
-            <a href="/privacy.html" style="color: var(--accent1); text-decoration: none;">Privacy Policy</a>
-        </p>
-    <div style="max-width: 500px; margin: 0 auto 20px; background: rgba(0,242,254,0.03); border: 1px solid rgba(0,242,254,0.15); border-radius: 8px; padding: 20px; text-align: center;">
-    <p style="color: var(--accent1); font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 0.9em; margin: 0 0 8px; text-transform: uppercase; letter-spacing: 1px;">Join the Dojo</p>
-    <p style="color: var(--subtext); font-size: 0.85em; margin: 0 0 15px;">Weekly battlestation gear picks. No spam, ever.</p>
-    <script src="https://f.convertkit.com/ckjs/ck.5.js"></script>
-    <form action="https://app.kit.com/forms/9480715/subscriptions" class="seva-form formkit-form" method="post" data-sv-form="9480715" data-uid="d163dc87e2" data-format="inline" data-version="5" data-options="{&quot;settings&quot;:{&quot;after_subscribe&quot;:{&quot;action&quot;:&quot;message&quot;,&quot;success_message&quot;:&quot;Success! Now check your email to confirm your subscription.&quot;},&quot;recaptcha&quot;:{&quot;enabled&quot;:false}}}" style="max-width: 500px; margin: 0 auto; width: 100%;">
-        <div data-style="full" style="display: block; width: 100%;">
-            <div data-element="column" class="formkit-column" style="padding: 0;">
-                <ul class="formkit-alert formkit-alert-error" data-element="errors" data-group="alert"></ul>
-                <div data-element="fields" class="seva-fields formkit-fields" style="display: flex; gap: 8px; justify-content: center; flex-wrap: wrap;">
-                    <div class="formkit-field" style="flex: 1; min-width: 160px;">
-                        <input class="formkit-input" name="email_address" aria-label="Email Address" placeholder="Your email" required type="email" style="width: 100%; padding: 10px 14px; background: var(--bg); border: 1px solid rgba(255,255,255,0.15); border-radius: 4px; color: var(--text); font-size: 0.9em; font-family: 'Inter', sans-serif;">
-                    </div>
-                    <button data-element="submit" class="formkit-submit" style="padding: 10px 20px; background: linear-gradient(90deg, var(--accent1), var(--accent2)); color: #000; border: none; border-radius: 4px; font-weight: 800; font-size: 0.85em; font-family: 'Montserrat', sans-serif; text-transform: uppercase; cursor: pointer; white-space: nowrap;">
-                        <div class="formkit-spinner" style="display: none;"><div></div><div></div><div></div></div>
-                        <span>Subscribe</span>
-                    </button>
-                </div>
-            </div>
-        </div>
-    </form>
-</div>
-</footer>
+    {% include site-footer.html %}
+
 <script src="/js/affiliate-tracking.js"></script>
 </body>
 </html>

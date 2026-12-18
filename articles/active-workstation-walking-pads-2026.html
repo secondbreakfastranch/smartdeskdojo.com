@@ -1,3 +1,6 @@
+---
+layout: null
+---
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -120,57 +123,66 @@
       ]
     }
     </script>
+    <link rel="stylesheet" href="/assets/css/site.css">
 </head>
 <body>
-    <nav style="display: flex; justify-content: space-between; align-items: center; padding: 20px 40px; background: var(--surface); border-bottom: 1px solid rgba(255,255,255,0.05); flex-wrap: wrap; gap: 20px;">
-    <a href="/index.html" style="display: flex; align-items: center; gap: 15px; font-family: 'Montserrat', sans-serif; font-size: 1.5em; font-weight: 900; color: var(--text); text-decoration: none; letter-spacing: 1px;">
-        <img src="/logo-nav.webp" alt="SmartDeskDojo Logo" style="height: 40px; border-radius: 8px;" onerror="this.style.display='none'">
-        <span>SMARTDESK<span style="color: var(--accent1);">DOJO</span></span>
-    </a>
-    <div style="display: flex; gap: 20px; flex-wrap: wrap;">
-        <a href="/index.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Home</a>
-        <a href="/reviews.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Reviews</a>
-        <a href="/guides.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Guides</a>
-        <a href="/calculator.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Calculator</a>
-        <a href="/about.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">About</a>
-    </div>
-</nav>
-    <div class="hero"><img src="/walking-pad-hero.jpg" alt="Best Walking Pads 2026: Goplus, WalkingPad, Yagud" width="1168" height="784" fetchpriority="high"></div>
-    <main>
-        <h1>THE COMPLETE ACTIVE WORKSTATION: BEST UNDER-DESK TREADMILLS &amp; WALKING PADS (2026)</h1>
-        <p style="color: var(--subtext); font-weight: 600; text-transform: uppercase; font-size: 0.85em; letter-spacing: 1px;">
-            DEPLOYED: MAY 2026 &bull; SECTOR: ACTIVE WORKSTATION HARDWARE<br>
-            <span style="color: var(--accent1); margin-top: 5px; display: block;">BY: <a href="../about.html" style="color: var(--accent1); text-decoration: underline;">SMARTDESKDOJO</a></span>
-        </p>
-        <p class="affiliate-note">As an Amazon Associate I earn from qualifying purchases.</p>
+    {% include site-header.html %}
 
-                <aside class="quick-picks" aria-label="Quick picks">
-            <span class="qp-kicker">Quick Picks</span>
-            <div class="qp-row">
-                <div class="qp-copy">
-                    <span class="qp-badge">Best Overall</span>
-                    <p class="qp-name">Goplus 2-in-1</p>
-                    <p class="qp-why">Wirecutter's pick: 265-pound capacity and a motor built for all-day duty.</p>
-                </div>
-                <a href="https://www.amazon.com/dp/B0C6KT2B35?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Goplus 2-in-1" data-placement="quick_picks" aria-label="Check Goplus 2-in-1 on Amazon (Opens in a new tab)">View on Amazon</a>
-            </div>
-            <div class="qp-row">
-                <div class="qp-copy">
-                    <span class="qp-badge">Best for Small Spaces</span>
-                    <p class="qp-name">WalkingPad C2</p>
-                    <p class="qp-why">Foldable under-desk pad for a small room.</p>
-                </div>
-                <a href="https://www.amazon.com/dp/B0F36M3L6B?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="WalkingPad C2" data-placement="quick_picks" aria-label="Check WalkingPad C2 on Amazon (Opens in a new tab)">View on Amazon</a>
-            </div>
-            <div class="qp-row">
-                <div class="qp-copy">
-                    <span class="qp-badge">Incline</span>
-                    <p class="qp-name">Yagud Incline Pad</p>
-                    <p class="qp-why">Incline walking pad with a handle bar for a home office.</p>
-                </div>
-                <a href="https://www.amazon.com/dp/B0C3QY37Y8?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Yagud Incline Pad" data-placement="quick_picks" aria-label="Check Yagud Incline Pad on Amazon (Opens in a new tab)">View on Amazon</a>
-            </div>
-        </aside>
+    
+    <main id="main-content" class="site-main">
+<div class="hero"><img src="/walking-pad-hero.jpg" alt="Best Walking Pads 2026: Goplus, WalkingPad, Yagud" width="1168" height="784" fetchpriority="high"></div>
+<div class="article-body">
+        <h1>THE COMPLETE ACTIVE WORKSTATION: BEST UNDER-DESK TREADMILLS &amp; WALKING PADS (2026)</h1>
+        <p class="byline">By <a href="/about.html">SmartDeskDojo</a> · Updated November 2026</p>
+        <p class="affiliate-note">As an Amazon Associate I earn from qualifying purchases.</p>
+<aside class="quick-picks" aria-label="Quick Picks">
+<h2 class="qp-kicker">Quick Picks</h2>
+<article class="qp-card qp-card-best">
+<img class="qp-thumb" src="/walking-pad-hero.jpg" alt="" width="640" height="400">
+<div class="qp-copy">
+<span class="qp-badge">Best Overall</span>
+<h3 class="qp-name">Goplus 2-in-1</h3>
+<p class="qp-why">Wirecutter's pick: 265-pound capacity and a motor built for all-day duty.</p>
+<ul class="qp-specs">
+<li>7.5 mph</li>
+<li>265 lbs</li>
+<li>&lt;55 dB</li>
+</ul>
+</div>
+<a href="https://www.amazon.com/dp/B0C6KT2B35?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Goplus 2-in-1" data-placement="quick_picks" aria-label="Check price on Amazon — Goplus 2-in-1">Check price on Amazon</a>
+</article>
+<article class="qp-card">
+<img class="qp-thumb" src="/walking-pad-hero.jpg" alt="" width="640" height="400">
+<div class="qp-copy">
+<span class="qp-badge">Best for Small Spaces</span>
+<h3 class="qp-name">WalkingPad C2</h3>
+<p class="qp-why">Foldable under-desk pad for a small room.</p>
+<ul class="qp-specs">
+<li>3.7 mph</li>
+<li>220 lbs</li>
+<li>&lt;50 dB</li>
+</ul>
+</div>
+<a href="https://www.amazon.com/dp/B0F36M3L6B?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="WalkingPad C2" data-placement="quick_picks" aria-label="Check price on Amazon — WalkingPad C2">Check price on Amazon</a>
+</article>
+<article class="qp-card">
+<img class="qp-thumb" src="/walking-pad-hero.jpg" alt="" width="640" height="400">
+<div class="qp-copy">
+<span class="qp-badge">Incline</span>
+<h3 class="qp-name">Yagud Incline Pad</h3>
+<p class="qp-why">Incline walking pad with a handle bar for a home office.</p>
+<ul class="qp-specs">
+<li>Yagud Incline Treadmill</li>
+<li>4.0 mph</li>
+<li>265 lbs</li>
+</ul>
+</div>
+<a href="https://www.amazon.com/dp/B0C3QY37Y8?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Yagud Incline Pad" data-placement="quick_picks" aria-label="Check price on Amazon — Yagud Incline Pad">Check price on Amazon</a>
+</article>
+</aside>
+
+
+                
 
         
         <p>If you haven't chosen your standing desk yet, <a href="/articles/standing-desk-revolution-2026.html" style="color: var(--accent1);">start with our standing desk buyer's guide</a>. Already have one? You bought the standing desk. You know sitting 6+ hours correlates with a <strong>19% higher all-cause mortality risk</strong>. But standing alone isn't enough ,  the human body was engineered for locomotion, not static vertical posture. The under-desk treadmill is the missing link between a standing desk and an actual active workstation.</p>
@@ -186,41 +198,41 @@
         <h2>01 // WALKING PAD VS. TREADMILL: THE SPEC GAP</h2>
         <p>Under-desk walking pads are purpose-built for low-speed ambulation ,  typically 0.5 to 4.0 mph ,  while typing, coding, or on calls. No incline console, no handrails blocking your desk, and a motor quiet enough that Zoom colleagues won't hear you. Here is the breakdown against real workstation demands.</p>
 
-        <div class="table-scroll" tabindex="0"><table>
+        <div class="table-scroll" tabindex="0"><table><caption>WALKING PAD VS. TREADMILL: THE SPEC GAP</caption>
             <tr>
-                <th>Feature</th>
-                <th>Walking Pad</th>
-                <th>Full-Size Treadmill</th>
+                <th scope="col">Feature</th>
+                <th scope="col">Walking Pad</th>
+                <th scope="col">Full-Size Treadmill</th>
             </tr>
             <tr>
-                <td>Max Speed</td>
+                <th scope="row">Max Speed</th>
                 <td>3.7 - 7.5 mph</td>
                 <td>10 - 12 mph</td>
             </tr>
             <tr>
-                <td>Noise Level</td>
+                <th scope="row">Noise Level</th>
                 <td>45 - 60 dB (conversation-safe)</td>
                 <td>65 - 80 dB (disruptive)</td>
             </tr>
             <tr>
-                <td>Desk Clearance</td>
+                <th scope="row">Desk Clearance</th>
                 <td>5 - 7 inches (slides under desk)</td>
                 <td>8 - 12 inches (won't fit)</td>
             </tr>
             <tr>
-                <td>Weight</td>
+                <th scope="row">Weight</th>
                 <td>40 - 70 lbs (movable)</td>
                 <td>150 - 300 lbs (stationary)</td>
             </tr>
             <tr>
-                <td>Foldability</td>
+                <th scope="row">Foldability</th>
                 <td>Often foldable / stowable</td>
                 <td>Rarely, and heavy</td>
             </tr>
             <tr>
-                <td>Price Range</td>
-                <td>$180 - $500</td>
-                <td>$800 - $3,000+</td>
+                <th scope="row">Price Range</th>
+                <td>Check live price</td>
+                <td>Check live price</td>
             </tr>
         </table></div>
 
@@ -231,44 +243,44 @@
         <div class="calc-promo">
             <h3>CALIBRATE YOUR ACTIVE WORKSTATION</h3>
             <p style="color: var(--subtext); margin-bottom: 20px;">Your standing desk height changes when you add a walking pad. Input your biometrics into the <strong>SmartDeskDojo Ergonomic Calculator</strong> ,  it computes your exact standing desk height with and without a treadmill deck, keeping wrists and monitor in the neutral zone while you walk.</p>
-            <a href="/calculator.html" class="buy-btn" style="margin-top: 0;">LAUNCH CALCULATOR</a>
+            <a href="/calculator.html" class="btn-table" style="margin-top: 0;">LAUNCH CALCULATOR</a>
         </div>
 
         <h2>02 // THE 2026 LINEUP: WALKING PAD SPECIFICATION COMPARISON</h2>
         <p>Not all walking pads are built for daily 8-hour workstation duty. Many are rebranded consumer units with motors rated for 30-minute bursts, not sustained 3-hour work sessions. Below is the spec comparison for the three models in this lineup ,  ranked by durability, noise profile, and real-world longevity data.</p>
 
-        <div class="table-scroll" tabindex="0"><table>
+        <div class="table-scroll" tabindex="0"><table><caption>THE 2026 LINEUP: WALKING PAD SPECIFICATION COMPARISON</caption>
             <tr>
-                <th>Model</th>
-                <th>Max Speed</th>
-                <th>Weight Capacity</th>
-                <th>Motor Noise</th>
-                <th>Foldable</th>
-                <th>MSRP</th>
+                <th scope="col">Model</th>
+                <th scope="col">Max Speed</th>
+                <th scope="col">Weight Capacity</th>
+                <th scope="col">Motor Noise</th>
+                <th scope="col">Foldable</th>
+                <th scope="col">MSRP</th>
             </tr>
             <tr>
-                <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0C6KT2B35?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1); text-decoration: none;">Goplus 2-in-1</a></td>
+                <th scope="row"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0C6KT2B35?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1); ">Goplus 2-in-1</a></th>
                 <td>7.5 mph</td>
                 <td>265 lbs</td>
                 <td style="color: #34d399;">&lt;55 dB</td>
                 <td>Yes (compact fold)</td>
-                <td>$299.00</td>
+                <td>Check live price</td>
             </tr>
             <tr>
-                <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0F36M3L6B?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1); text-decoration: none;">WalkingPad C2</a></td>
+                <th scope="row"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0F36M3L6B?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1); ">WalkingPad C2</a></th>
                 <td>3.7 mph</td>
                 <td>220 lbs</td>
                 <td style="color: #34d399;">&lt;50 dB</td>
                 <td>Yes (180° fold)</td>
-                <td>$249.00</td>
+                <td>Check live price</td>
             </tr>
             <tr>
-                <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0C3QY37Y8?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1); text-decoration: none;">Yagud Incline Treadmill</a></td>
+                <th scope="row"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0C3QY37Y8?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1); ">Yagud Incline Treadmill</a></th>
                 <td>4.0 mph</td>
                 <td>265 lbs</td>
                 <td style="color: #fbbf24;">~58 dB</td>
                 <td>No</td>
-                <td>$279.00</td>
+                <td>Check live price</td>
             </tr>
         </table></div>
 
@@ -285,7 +297,7 @@
 
         <div class="pros-cons">
             <div class="pros">
-                <h4>THE UPGRADES (PROS)</h4>
+                <h3>THE UPGRADES (PROS)</h3>
                 <ul>
                     <li>Wirecutter #1 pick with sustained positive reviews across 2024-2026</li>
                     <li>2.25 HP motor ,  overbuilt for walking duty (longevity win)</li>
@@ -293,7 +305,7 @@
                 </ul>
             </div>
             <div class="cons">
-                <h4>THE TRADEOFFS (CONS)</h4>
+                <h3>THE TRADEOFFS (CONS)</h3>
                 <ul>
                     <li>Belt requires silicone lubrication every 40 hours of use</li>
                     <li>At 69 lbs, not easily moved between rooms daily</li>
@@ -302,7 +314,7 @@
             </div>
         </div>
         
-        <p><a href="https://www.amazon.com/dp/B0C6KT2B35?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check Goplus 2-in-1 on Amazon (Opens in a new tab)">View on Amazon</a></p>
+        <p><a href="https://www.amazon.com/dp/B0C6KT2B35?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — Goplus 2-in-1" data-product="Goplus 2-in-1">Check price on Amazon</a></p>
 
         <h2>04 // DEEP DIVE: THE WALKINGPAD C2</h2>
         <p>If your office doubles as a guest bedroom, the WalkingPad C2 folds 180 degrees ,  collapsing to the footprint of a yoga mat ,  and slides under a bed. The brushless motor operates at under 50 decibels, quieter than most mechanical keyboards. WIRED's 2026 guide named it the best foldable walking pad: it disappears when you're done.</p>
@@ -310,7 +322,7 @@
 
         <div class="pros-cons">
             <div class="pros">
-                <h4>THE UPGRADES (PROS)</h4>
+                <h3>THE UPGRADES (PROS)</h3>
                 <ul>
                     <li>180° fold makes it the most stowable pad in its class</li>
                     <li>Brushless motor: quieter and more durable than brushed alternatives</li>
@@ -318,7 +330,7 @@
                 </ul>
             </div>
             <div class="cons">
-                <h4>THE TRADEOFFS (CONS)</h4>
+                <h3>THE TRADEOFFS (CONS)</h3>
                 <ul>
                     <li>220 lb weight limit excludes heavier users</li>
                     <li>3.7 mph ceiling ,  don't expect a run</li>
@@ -327,38 +339,38 @@
             </div>
         </div>
 
-        <p><a href="https://www.amazon.com/dp/B0F36M3L6B?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check WalkingPad C2 stock on Amazon (Opens in a new tab)">CHECK WALKINGPAD C2 STOCK ON AMAZON</a></p>
+        <p><a href="https://www.amazon.com/dp/B0F36M3L6B?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — WalkingPad C2" data-product="WalkingPad C2">Check price on Amazon</a></p>
 
         <h2>05 // PAIRING WITH YOUR STANDING DESK</h2>
         <p>A walking pad adds 5-7 inches between the floor and your feet. Your standing desk height must be recalibrated 3-5 inches higher. Without adjustment, you'll hunch forward, defeating the ergonomic purpose. Your desk depth also matters ,  <a href="/articles/depth-dilemma-ultrawide-desks.html" style="color: var(--accent1);">a shallow desk leaves you crowding the panel</a>, and adding a walking pad only makes depth deficits more obvious. If you haven't picked a desk yet, <a href="/articles/ultimate-ergonomic-desk-setup.html" style="color: var(--accent1);">our Secretlab Magnus Pro vs Autonomous comparison</a> covers the best sit-stand frames for active workstations.</p>
 
-        <div class="table-scroll" tabindex="0"><table>
+        <div class="table-scroll" tabindex="0"><table><caption>Comparison</caption>
             <tr>
-                <th>User Height</th>
-                <th>Standard Standing Desk Height</th>
-                <th>With Walking Pad (+5")</th>
-                <th>Desk Range Requirement</th>
+                <th scope="col">User Height</th>
+                <th scope="col">Standard Standing Desk Height</th>
+                <th scope="col">With Walking Pad (+5")</th>
+                <th scope="col">Desk Range Requirement</th>
             </tr>
             <tr>
-                <td>5'4" (64")</td>
+                <th scope="row">5'4" (64")</th>
                 <td>39.7"</td>
                 <td>44.7"</td>
                 <td style="color: #f87171;">⚠ Check max height</td>
             </tr>
             <tr>
-                <td>5'8" (68")</td>
+                <th scope="row">5'8" (68")</th>
                 <td>42.2"</td>
                 <td>47.2"</td>
                 <td style="color: #34d399;">✓ Most desks support</td>
             </tr>
             <tr>
-                <td>6'0" (72")</td>
+                <th scope="row">6'0" (72")</th>
                 <td>44.6"</td>
                 <td>49.6"</td>
                 <td style="color: #fbbf24;">⚠ 3-stage frame recommended</td>
             </tr>
             <tr>
-                <td>6'4" (76")</td>
+                <th scope="row">6'4" (76")</th>
                 <td>47.1"</td>
                 <td>52.1"</td>
                 <td style="color: #f87171;">⚠ 3-stage required</td>
@@ -374,7 +386,7 @@
 
         <div class="pros-cons">
             <div class="pros">
-                <h4>THE VICTORY CONDITIONS (PROS)</h4>
+                <h3>THE VICTORY CONDITIONS (PROS)</h3>
                 <ul>
                     <li>10,000+ steps during work hours ,  no gym time required</li>
                     <li>Walking meetings improve creative output by 60% (Stanford study)</li>
@@ -382,7 +394,7 @@
                 </ul>
             </div>
             <div class="cons">
-                <h4>THE FAILURE MODES (CONS)</h4>
+                <h3>THE FAILURE MODES (CONS)</h3>
                 <ul>
                     <li>Budget pads with brushed motors burn out within 6 months of daily use</li>
                     <li>Walking above 2.5 mph tanks typing accuracy below 85%</li>
@@ -407,47 +419,23 @@
         <p>If space is your constraint ,  a studio apartment or a desk that moonlights as a dining table ,  the <strong>WalkingPad C2</strong> is the engineering answer. The 180° fold is the difference between a device you use daily and one that lives permanently in your path.</p>
         <p>Whatever you choose, <strong>avoid no-name $120 Amazon walking pads.</strong> The 1-star reviews tell a consistent story: motor failure at month 4, belt slippage at month 2, evaporated customer support. Spend the extra $60-120 for a motor that survives the workday. For the complete active workstation, <a href="/articles/standing-desk-cable-management-guide-2026.html" style="color: var(--accent1);">route your cables cleanly</a> and <a href="/articles/best-monitor-arms-2026.html" style="color: var(--accent1);">mount your monitor on a heavy-duty arm</a> to keep screens stable while you walk.</p>
 
-        <p><a href="https://www.walkingpad.com/collections/all" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Browse walking pads at WalkingPad (Opens in a new tab)">BROWSE WALKING PADS AT WALKINGPAD</a></p>
+        <p><a href="https://www.walkingpad.com/collections/all" class="btn-table" target="_blank" rel="noopener sponsored">BROWSE WALKING PADS AT WALKINGPAD</a></p>
 
     
         <!-- Related Reading -->
         <section class="related-reading" style="margin-top: 50px; padding-top: 30px; border-top: 2px solid rgba(255,255,255,0.1);">
             <h2 style="font-size: 1.3em; border-bottom: none; margin-bottom: 20px;">RELATED READING</h2>
             <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px;">
-                <a href="/articles/walking-pad-30-day-data-results.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em; transition: all 0.2s;">Walking Pad After a Month: Noise, Novelty, and Belt Tracking</a>
-                <a href="/articles/best-anti-fatigue-mats-footrests-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em; transition: all 0.2s;">Best Anti-Fatigue Mats & Footrests 2026</a>
-                <a href="/articles/best-under-desk-exercise-equipment-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em; transition: all 0.2s;">Best Under-Desk Bikes & Ellipticals 2026 Review</a>
+                <a href="/articles/walking-pad-30-day-data-results.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em; transition: all 0.2s;">Walking Pad After a Month: Noise, Novelty, and Belt Tracking</a>
+                <a href="/articles/best-anti-fatigue-mats-footrests-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em; transition: all 0.2s;">Best Anti-Fatigue Mats & Footrests 2026</a>
+                <a href="/articles/best-under-desk-exercise-equipment-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em; transition: all 0.2s;">Best Under-Desk Bikes & Ellipticals 2026 Review</a>
             </div>
         </section>
 
-    </main>
-<footer style="background: var(--surface); padding: 40px 20px; text-align: center; border-top: 1px solid rgba(255,255,255,0.05); margin-top: 60px;">
-    <p style="color: var(--subtext); font-size: 0.9em; max-width: 800px; margin: 0 auto 20px; line-height: 1.6;">
-        <strong>Affiliate Disclosure:</strong> SmartDeskDojo.com is a participant in the Amazon Services LLC Associates Program. As an Amazon Associate I earn from qualifying purchases. We also participate in other affiliate programs and are compensated for referring traffic and business to these companies.
-    </p>
-    <p style="color: var(--subtext); font-size: 0.85em; margin: 0;">&copy; 2026 SmartDeskDojo. Built for the Grind. | <a href='/privacy.html' style='color: var(--accent1); text-decoration: none;'>Privacy Policy</a></p>
-<div style="max-width: 500px; margin: 0 auto 20px; background: rgba(0,242,254,0.03); border: 1px solid rgba(0,242,254,0.15); border-radius: 8px; padding: 20px; text-align: center;">
-    <p style="color: var(--accent1); font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 0.9em; margin: 0 0 8px; text-transform: uppercase; letter-spacing: 1px;">Join the Dojo</p>
-    <p style="color: var(--subtext); font-size: 0.85em; margin: 0 0 15px;">Weekly battlestation gear picks. No spam, ever.</p>
-    <script src="https://f.convertkit.com/ckjs/ck.5.js"></script>
-    <form action="https://app.kit.com/forms/9480715/subscriptions" class="seva-form formkit-form" method="post" data-sv-form="9480715" data-uid="d163dc87e2" data-format="inline" data-version="5" data-options="{&quot;settings&quot;:{&quot;after_subscribe&quot;:{&quot;action&quot;:&quot;message&quot;,&quot;success_message&quot;:&quot;Success! Now check your email to confirm your subscription.&quot;},&quot;recaptcha&quot;:{&quot;enabled&quot;:false}}}" style="max-width: 500px; margin: 0 auto; width: 100%;">
-        <div data-style="full" style="display: block; width: 100%;">
-            <div data-element="column" class="formkit-column" style="padding: 0;">
-                <ul class="formkit-alert formkit-alert-error" data-element="errors" data-group="alert"></ul>
-                <div data-element="fields" class="seva-fields formkit-fields" style="display: flex; gap: 8px; justify-content: center; flex-wrap: wrap;">
-                    <div class="formkit-field" style="flex: 1; min-width: 160px;">
-                        <input class="formkit-input" name="email_address" aria-label="Email Address" placeholder="Your email" required type="email" style="width: 100%; padding: 10px 14px; background: var(--bg); border: 1px solid rgba(255,255,255,0.15); border-radius: 4px; color: var(--text); font-size: 0.9em; font-family: 'Inter', sans-serif;">
-                    </div>
-                    <button data-element="submit" class="formkit-submit" style="padding: 10px 20px; background: linear-gradient(90deg, var(--accent1), var(--accent2)); color: #000; border: none; border-radius: 4px; font-weight: 800; font-size: 0.85em; font-family: 'Montserrat', sans-serif; text-transform: uppercase; cursor: pointer; white-space: nowrap;">
-                        <div class="formkit-spinner" style="display: none;"><div></div><div></div><div></div></div>
-                        <span>Subscribe</span>
-                    </button>
-                </div>
-            </div>
-        </div>
-    </form>
-</div>
-</footer>
+    </div>
+</main>
+{% include site-footer.html %}
+
 
     <script src="/js/affiliate-tracking.js"></script>
     <script src="/js/search.js"></script>

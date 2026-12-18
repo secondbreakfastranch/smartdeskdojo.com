@@ -1,3 +1,6 @@
+---
+layout: null
+---
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -120,29 +123,42 @@
       ]
     }
     </script>
+    <link rel="stylesheet" href="/assets/css/site.css">
 </head>
 <body>
-    <nav style="display: flex; justify-content: space-between; align-items: center; padding: 20px 40px; background: var(--surface); border-bottom: 1px solid rgba(255,255,255,0.05); flex-wrap: wrap; gap: 20px;">
-    <a href="/index.html" style="display: flex; align-items: center; gap: 15px; font-family: 'Montserrat', sans-serif; font-size: 1.5em; font-weight: 900; color: var(--text); text-decoration: none; letter-spacing: 1px;">
-        <img src="/logo-nav.webp" alt="SmartDeskDojo Logo" style="height: 40px; border-radius: 8px;" onerror="this.style.display='none'">
-        <span>SMARTDESK<span style="color: var(--accent1);">DOJO</span></span>
-    </a>
-    <div style="display: flex; gap: 20px; flex-wrap: wrap;">
-        <a href="/index.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Home</a>
-        <a href="/reviews.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Reviews</a>
-        <a href="/guides.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Guides</a>
-        <a href="/calculator.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Calculator</a>
-        <a href="/about.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">About</a>
-    </div>
-</nav>
-    <div class="hero"><img src="/ai-mouse-hero.jpg" alt="AI Mice vs Traditional Mice (2026)" width="1200" height="600" fetchpriority="high"></div>
-    <main>
+    {% include site-header.html %}
+
+    
+    <main id="main-content" class="site-main">
+<div class="hero"><img src="/ai-mouse-hero.jpg" alt="AI Mice vs Traditional Mice (2026)" width="1200" height="600" fetchpriority="high"></div>
+<div class="article-body">
         <h1>AI MICE VS TRADITIONAL: WHAT ACTUALLY EARNS A SPOT ON YOUR DESK IN 2026</h1>
-        <p style="color: var(--subtext); font-weight: 600; text-transform: uppercase; font-size: 0.85em; letter-spacing: 1px;">
-            DEPLOYED: MAY 2026 • SECTOR: PRODUCTIVITY PERIPHERALS<br>
-            <span style="color: var(--accent1); margin-top: 5px; display: block;">BY: <a href="../about.html" style="color: var(--accent1); text-decoration: underline;">SMARTDESKDOJO</a></span>
-        </p>
+        <p class="byline">By <a href="/about.html">SmartDeskDojo</a> · Updated November 2026</p>
         <p class="affiliate-note">As an Amazon Associate I earn from qualifying purchases.</p>
+<aside class="quick-picks" aria-label="Quick Picks">
+<h2 class="qp-kicker">Quick Picks</h2>
+<article class="qp-card qp-card-best">
+<img class="qp-thumb" src="/ai-mouse-hero.jpg" alt="" width="640" height="400">
+<div class="qp-copy">
+<span class="qp-badge">Best Overall</span>
+<h3 class="qp-name">AI Voice Mouse</h3>
+<p class="qp-why">The AI Voice Mouse is the category volume leader, and at it's an impulse buy that surprises first-time users.</p>
+<ul class="qp-specs"><li>At it's an impulse buy that surprises first-time users</li><li>GQLQR AI Mouse</li><li>Logitech MX Master 3S</li></ul>
+</div>
+<a href="https://www.amazon.com/dp/B0H6JLR2XQ?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="AI Voice Mouse" data-placement="quick_picks" aria-label="Check price on Amazon — AI Voice Mouse">Check price on Amazon</a>
+</article>
+<article class="qp-card">
+<img class="qp-thumb" src="/ai-mouse-hero.jpg" alt="" width="640" height="400">
+<div class="qp-copy">
+<span class="qp-badge">Best Value</span>
+<h3 class="qp-name">Logitech MX Master 3S</h3>
+<p class="qp-why">The MX Master 3S remains the productivity benchmark: 8K DPI, MagSpeed scroll, and a sculpted shape that disappears in your hand after hour one.</p>
+<ul class="qp-specs"><li>MX Master 3S remains the productivity benchmark: 8K DPI</li><li>MagSpeed scroll</li><li>Sculpted shape that disappears in your hand after hour one</li></ul>
+</div>
+<a href="https://www.amazon.com/dp/B0FB21526X?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Logitech MX Master 3S" data-placement="quick_picks" aria-label="Check price on Amazon — Logitech MX Master 3S">Check price on Amazon</a>
+</article>
+</aside>
+
         
         <p>Your mouse is now a voice-activated AI command center ,  and your <a href="/articles/hall-effect-keyboards-productivity-2026.html" style="color: var(--accent1);">keyboard might be next</a>. The 2026 reality: a growing wave of peripherals promise real-time translation, meeting summarization, and voice-to-text without opening an app. But does a $35 AI mouse actually replace a Logitech MX Master 3S? Or are you buying a USB-C dongle with a glowing button?</p>
 
@@ -159,58 +175,58 @@
         <h2>02 // The Contenders: Spec Comparison</h2>
         <p>Four mice are compared here: two AI-first devices, the usual productivity mouse, and an ergonomic vertical mouse.</p>
 
-        <div class="table-scroll" tabindex="0"><table>
+        <div class="table-scroll" tabindex="0"><table><caption>The Contenders: Spec Comparison</caption>
             <tr>
-                <th>Specification</th>
-                <th><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0H6JLR2XQ?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">AI Voice Mouse</a></th>
-                <th>GQLQR AI Mouse</th>
-                <th><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0FB21526X?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Logitech MX Master 3S</a></th>
-                <th><a href="https://www.logitech.com/en-us/products/mice/lift-vertical-ergonomic-mouse.html" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Logitech Lift</a></th>
+                <th scope="col">Specification</th>
+                <th scope="col"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0H6JLR2XQ?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">AI Voice Mouse</a></th>
+                <th scope="col">GQLQR AI Mouse</th>
+                <th scope="col"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0FB21526X?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Logitech MX Master 3S</a></th>
+                <th scope="col"><a href="https://www.logitech.com/en-us/products/mice/lift-vertical-ergonomic-mouse.html" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Logitech Lift</a></th>
             </tr>
             <tr>
-                <td>Price</td>
-                <td>$30–$50</td>
-                <td>$40–$60</td>
-                <td>$85–$99</td>
-                <td>$69</td>
+                <th scope="row">Price</th>
+                <td>Check live price</td>
+                <td>Check live price</td>
+                <td>Check live price</td>
+                <td>Check live price</td>
             </tr>
             <tr>
-                <td>Connectivity</td>
+                <th scope="row">Connectivity</th>
                 <td>USB-C + 2.4GHz + BT 5.0</td>
                 <td>USB-C + 2.4GHz + BT 5.2</td>
                 <td>USB-C + BT Low Energy</td>
                 <td>USB-C + BT Low Energy</td>
             </tr>
             <tr>
-                <td>Max DPI</td>
+                <th scope="row">Max DPI</th>
                 <td>1,600</td>
                 <td>4,000</td>
                 <td>8,000</td>
                 <td>4,000</td>
             </tr>
             <tr>
-                <td>AI Features</td>
+                <th scope="row">AI Features</th>
                 <td>Voice typing, 12-language translation, meeting summary</td>
                 <td>Voice dictation, AI assistant button, OCR scan</td>
                 <td>None (Logi Options+ customization)</td>
                 <td>None (Logi Options+ customization)</td>
             </tr>
             <tr>
-                <td>Battery Life</td>
+                <th scope="row">Battery Life</th>
                 <td>30 days (rechargeable)</td>
                 <td>25 days (rechargeable)</td>
                 <td>70 days (USB-C recharge)</td>
                 <td>24 months (AA battery)</td>
             </tr>
             <tr>
-                <td>Weight</td>
+                <th scope="row">Weight</th>
                 <td>95g</td>
                 <td>110g</td>
                 <td>141g</td>
                 <td>125g</td>
             </tr>
             <tr>
-                <td>Ergonomic Style</td>
+                <th scope="row">Ergonomic Style</th>
                 <td>Standard ambidextrous</td>
                 <td>Contoured right-hand</td>
                 <td>Sculpted right-hand + thumb rest</td>
@@ -221,39 +237,39 @@
         <h2>03 // Voice Accuracy: Measured Performance</h2>
         <p>The headline feature is voice typing ,  but how well does it work? Testing reveals a consistent pattern: accuracy is strong in ideal conditions (85-92% in quiet rooms) but drops sharply with background noise, accents, or specialized vocabulary.</p>
 
-        <div class="table-scroll" tabindex="0"><table>
+        <div class="table-scroll" tabindex="0"><table><caption>Voice Accuracy: Measured Performance</caption>
             <tr>
-                <th>Test Condition</th>
-                <th>AI Voice Mouse</th>
-                <th>GQLQR AI Mouse</th>
-                <th>WisprFlow (Software)</th>
+                <th scope="col">Test Condition</th>
+                <th scope="col">AI Voice Mouse</th>
+                <th scope="col">GQLQR AI Mouse</th>
+                <th scope="col">WisprFlow (Software)</th>
             </tr>
             <tr>
-                <td>Quiet Room, US English</td>
+                <th scope="row">Quiet Room, US English</th>
                 <td>92% accuracy</td>
                 <td>88% accuracy</td>
                 <td>96% accuracy</td>
             </tr>
             <tr>
-                <td>Open Office / Background Chatter</td>
+                <th scope="row">Open Office / Background Chatter</th>
                 <td>71%</td>
                 <td>65%</td>
                 <td>89%</td>
             </tr>
             <tr>
-                <td>British / Australian Accent</td>
+                <th scope="row">British / Australian Accent</th>
                 <td>78%</td>
                 <td>72%</td>
                 <td>91%</td>
             </tr>
             <tr>
-                <td>Technical Vocabulary (code, API names)</td>
+                <th scope="row">Technical Vocabulary (code, API names)</th>
                 <td>60%</td>
                 <td>55%</td>
                 <td>75%</td>
             </tr>
             <tr>
-                <td>Latency (word-to-text)</td>
+                <th scope="row">Latency (word-to-text)</th>
                 <td>~800ms</td>
                 <td>~1,200ms</td>
                 <td>~300ms</td>
@@ -269,7 +285,7 @@
 
         <div class="pros-cons">
             <div class="pros">
-                <h4>THE UPGRADES (PROS)</h4>
+                <h3>THE UPGRADES (PROS)</h3>
                 <ul>
                     <li>Voice typing in 12 languages actually works in quiet settings</li>
                     <li>Meeting summarization is surprisingly competent for action items</li>
@@ -278,7 +294,7 @@
                 </ul>
             </div>
             <div class="cons">
-                <h4>THE TRADEOFFS (CONS)</h4>
+                <h3>THE TRADEOFFS (CONS)</h3>
                 <ul>
                     <li>1,600 DPI feels sluggish on high-resolution displays</li>
                     <li>Internet dependency ,  loses all AI features offline</li>
@@ -288,7 +304,7 @@
             </div>
         </div>
 
-        <p><a href="https://www.amazon.com/dp/B0H6JLR2XQ?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check AI Voice Mouse on Amazon (Opens in a new tab)">AI Voice Mouse</a></p>
+        <p><a href="https://www.amazon.com/dp/B0H6JLR2XQ?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — AI Voice Mouse" data-product="AI Voice Mouse">Check price on Amazon</a></p>
 
         <h2>05 // Deep Dive: Logitech MX Master 3S ($85–$99)</h2>
         <p>If the AI mice are an experiment, the MX Master 3S is a thesis. Zero AI features ,  and that's the point. MagSpeed electromagnetic scroll, 8,000 DPI Darkfield sensor tracks on glass, sculpted body with thumb rest for 10-hour coding sessions.</p>
@@ -300,7 +316,7 @@
 
         <div class="pros-cons">
             <div class="pros">
-                <h4>THE UPGRADES (PROS)</h4>
+                <h3>THE UPGRADES (PROS)</h3>
                 <ul>
                     <li>8,000 DPI tracks on any surface including glass</li>
                     <li>MagSpeed scroll wheel is the best in the industry</li>
@@ -309,7 +325,7 @@
                 </ul>
             </div>
             <div class="cons">
-                <h4>THE TRADEOFFS (CONS)</h4>
+                <h3>THE TRADEOFFS (CONS)</h3>
                 <ul>
                     <li>No voice or AI features ,  purely a hardware tool</li>
                     <li>$99 price point is 2-3x the AI alternatives</li>
@@ -319,7 +335,7 @@
             </div>
         </div>
 
-        <p><a href="https://www.amazon.com/dp/B0FB21526X?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check Logitech MX Master 3S stock on Amazon (Opens in a new tab)">CHECK MX MASTER 3S ON AMAZON</a></p>
+        <p><a href="https://www.amazon.com/dp/B0FB21526X?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — Logitech MX Master 3S" data-product="Logitech MX Master 3S">Check price on Amazon</a></p>
 
         <h2>06 // The Software-Only Alternative</h2>
         <p>You don't need dedicated hardware for AI voice typing. <strong>WisprFlow</strong> (free tier / $12/mo) and <strong>Granola</strong> (free / $10/mo) run on your existing computer with higher accuracy than dedicated AI mice ,  they leverage cloud models vastly larger than what fits on a mouse processor.</p>
@@ -332,34 +348,34 @@
 
         <h2>07 // Who Should Buy What: Decision Matrix</h2>
 
-        <div class="table-scroll" tabindex="0"><table>
+        <div class="table-scroll" tabindex="0"><table><caption>Who Should Buy What: Decision Matrix</caption>
             <tr>
-                <th>Your Workflow</th>
-                <th>Best Pick</th>
-                <th>Why</th>
+                <th scope="col">Your Workflow</th>
+                <th scope="col">Best Pick</th>
+                <th scope="col">Why</th>
             </tr>
             <tr>
-                <td>Multilingual meetings daily</td>
+                <th scope="row">Multilingual meetings daily</th>
                 <td>AI Voice Mouse</td>
                 <td>12-language translation is the killer app</td>
             </tr>
             <tr>
-                <td>Coding, design, precision work</td>
+                <th scope="row">Coding, design, precision work</th>
                 <td>MX Master 3S</td>
                 <td>8K DPI, glass tracking, MagSpeed scroll</td>
             </tr>
             <tr>
-                <td>Wrist pain, ergo-first mindset</td>
+                <th scope="row">Wrist pain, ergo-first mindset</th>
                 <td>Logitech Lift</td>
                 <td>57° vertical angle reduces forearm pronation</td>
             </tr>
             <tr>
-                <td>Budget + curiosity about AI features</td>
+                <th scope="row">Budget + curiosity about AI features</th>
                 <td>GQLQR AI Mouse</td>
-                <td>Best balance of AI features and DPI at $50</td>
+                <td>Best balance of AI features and DPI atCheck live price</td>
             </tr>
             <tr>
-                <td>Already happy with your mouse</td>
+                <th scope="row">Already happy with your mouse</th>
                 <td>WisprFlow (Software)</td>
                 <td>Free, more accurate, no hardware to buy</td>
             </tr>
@@ -371,52 +387,28 @@
         <div class="calc-promo">
             <h3>YOUR MOUSE IS ONLY AS GOOD AS YOUR DESK HEIGHT</h3>
             <p style="color: var(--subtext); font-size: 1em; max-width: 600px; margin: 15px auto;">A $99 MX Master 3S with a desk 3 inches too high is a wrist injury waiting to happen. Nail your sitting and standing elevations first, then shop peripherals.</p>
-            <a href="/calculator.html" class="buy-btn" style="margin-top: 10px;">LAUNCH ERGONOMIC CALCULATOR</a>
+            <a href="/calculator.html" class="btn-table" style="margin-top: 10px;">LAUNCH ERGONOMIC CALCULATOR</a>
         </div>
 
         <h2>09 // Final Verdict</h2>
         <p>Meeting-heavy and multilingual? The <strong>AI Voice Mouse at $35</strong> is a low-risk entry with genuine utility ,  voice translation alone justifies the price. Coder or designer? The <strong>Logitech MX Master 3S</strong> remains the undisputed king: heavier, pricier, completely analog, and it disappears into your workflow in a way no AI mouse has yet achieved. The sleeper pick: <strong>WisprFlow</strong> is free, more accurate, and hardware-independent.</p>
 
-        <p style="margin-top: 30px;"><a href="https://www.amazon.com/dp/B0FB21526X?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check Logitech MX Master 3S stock on Amazon (Opens in a new tab)">CHECK MX MASTER 3S ON AMAZON</a></p>
+        <p style="margin-top: 30px;"><a href="https://www.amazon.com/dp/B0FB21526X?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — Logitech MX Master 3S" data-product="Logitech MX Master 3S">Check price on Amazon</a></p>
 
     
         <!-- Related Reading -->
         <section class="related-reading" style="margin-top: 50px; padding-top: 30px; border-top: 2px solid rgba(255,255,255,0.1);">
             <h2 style="font-size: 1.3em; border-bottom: none; margin-bottom: 20px;">RELATED READING</h2>
             <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px;">
-                <a href="/articles/best-macropads-stream-decks-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em; transition: all 0.2s;">Best Macropads & Stream Decks 2026: Elgato vs Mountain vs QMK</a>
-                <a href="/articles/hall-effect-keyboards-productivity-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em; transition: all 0.2s;">Best Hall Effect Keyboards 2026</a>
+                <a href="/articles/best-macropads-stream-decks-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em; transition: all 0.2s;">Best Macropads & Stream Decks 2026: Elgato vs Mountain vs QMK</a>
+                <a href="/articles/hall-effect-keyboards-productivity-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em; transition: all 0.2s;">Best Hall Effect Keyboards 2026</a>
             </div>
         </section>
 
-    </main>
-<footer style="background: var(--surface); padding: 40px 20px; text-align: center; border-top: 1px solid rgba(255,255,255,0.05); margin-top: 60px;">
-    <p style="color: var(--subtext); font-size: 0.9em; max-width: 800px; margin: 0 auto 20px; line-height: 1.6;">
-        <strong>Affiliate Disclosure:</strong> SmartDeskDojo.com is a participant in the Amazon Services LLC Associates Program. As an Amazon Associate I earn from qualifying purchases. We also participate in other affiliate programs and are compensated for referring traffic and business to these companies.
-    </p>
-    <p style="color: var(--subtext); font-size: 0.85em; margin: 0;">&copy; 2026 SmartDeskDojo. Built for the Grind. | <a href='/privacy.html' style='color: var(--accent1); text-decoration: none;'>Privacy Policy</a></p>
-<div style="max-width: 500px; margin: 0 auto 20px; background: rgba(0,242,254,0.03); border: 1px solid rgba(0,242,254,0.15); border-radius: 8px; padding: 20px; text-align: center;">
-    <p style="color: var(--accent1); font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 0.9em; margin: 0 0 8px; text-transform: uppercase; letter-spacing: 1px;">Join the Dojo</p>
-    <p style="color: var(--subtext); font-size: 0.85em; margin: 0 0 15px;">Weekly battlestation gear picks. No spam, ever.</p>
-    <script src="https://f.convertkit.com/ckjs/ck.5.js"></script>
-    <form action="https://app.kit.com/forms/9480715/subscriptions" class="seva-form formkit-form" method="post" data-sv-form="9480715" data-uid="d163dc87e2" data-format="inline" data-version="5" data-options="{&quot;settings&quot;:{&quot;after_subscribe&quot;:{&quot;action&quot;:&quot;message&quot;,&quot;success_message&quot;:&quot;Success! Now check your email to confirm your subscription.&quot;},&quot;recaptcha&quot;:{&quot;enabled&quot;:false}}}" style="max-width: 500px; margin: 0 auto; width: 100%;">
-        <div data-style="full" style="display: block; width: 100%;">
-            <div data-element="column" class="formkit-column" style="padding: 0;">
-                <ul class="formkit-alert formkit-alert-error" data-element="errors" data-group="alert"></ul>
-                <div data-element="fields" class="seva-fields formkit-fields" style="display: flex; gap: 8px; justify-content: center; flex-wrap: wrap;">
-                    <div class="formkit-field" style="flex: 1; min-width: 160px;">
-                        <input class="formkit-input" name="email_address" aria-label="Email Address" placeholder="Your email" required type="email" style="width: 100%; padding: 10px 14px; background: var(--bg); border: 1px solid rgba(255,255,255,0.15); border-radius: 4px; color: var(--text); font-size: 0.9em; font-family: 'Inter', sans-serif;">
-                    </div>
-                    <button data-element="submit" class="formkit-submit" style="padding: 10px 20px; background: linear-gradient(90deg, var(--accent1), var(--accent2)); color: #000; border: none; border-radius: 4px; font-weight: 800; font-size: 0.85em; font-family: 'Montserrat', sans-serif; text-transform: uppercase; cursor: pointer; white-space: nowrap;">
-                        <div class="formkit-spinner" style="display: none;"><div></div><div></div><div></div></div>
-                        <span>Subscribe</span>
-                    </button>
-                </div>
-            </div>
-        </div>
-    </form>
-</div>
-</footer>
+    </div>
+</main>
+{% include site-footer.html %}
+
 
     <script src="/js/affiliate-tracking.js"></script>
     <script src="/js/search.js"></script>

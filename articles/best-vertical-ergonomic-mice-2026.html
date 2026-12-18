@@ -1,3 +1,6 @@
+---
+layout: null
+---
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -115,57 +118,54 @@
       ]
     }
     </script>
+    <link rel="stylesheet" href="/assets/css/site.css">
 </head>
 <body>
-    <nav style="display: flex; justify-content: space-between; align-items: center; padding: 20px 40px; background: var(--surface); border-bottom: 1px solid rgba(255,255,255,0.05); flex-wrap: wrap; gap: 20px;">
-    <a href="/index.html" style="display: flex; align-items: center; gap: 15px; font-family: 'Montserrat', sans-serif; font-size: 1.5em; font-weight: 900; color: var(--text); text-decoration: none; letter-spacing: 1px;">
-        <img src="/logo-nav.webp" alt="SmartDeskDojo Logo" style="height: 40px; border-radius: 8px;" onerror="this.style.display='none'">
-        <span>SMARTDESK<span style="color: var(--accent1);">DOJO</span></span>
-    </a>
-    <div style="display: flex; gap: 20px; flex-wrap: wrap;">
-        <a href="/index.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Home</a>
-        <a href="/reviews.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Reviews</a>
-        <a href="/guides.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Guides</a>
-        <a href="/calculator.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Calculator</a>
-        <a href="/about.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">About</a>
-    </div>
-</nav>
-    <div class="hero"><img src="/ergonomic-mouse-hero.jpg" alt="Best Ergonomic Mice 2026: Vertical Mouse Comparison" width="1600" height="2495" fetchpriority="high"></div>
-    <main>
-        <h1>BEST VERTICAL & ERGONOMIC MICE 2026: FIX WRIST PAIN</h1>
-        <p style="color: var(--subtext); font-weight: 600; text-transform: uppercase; font-size: 0.85em; letter-spacing: 1px;">
-            DEPLOYED: AUGUST 2026 • SECTOR: KEYBOARDS & INPUT DEVICES<br>
-            <span style="color: var(--accent1); margin-top: 5px; display: block;">BY: <a href="../about.html" style="color: var(--accent1); text-decoration: underline;">SMARTDESKDOJO</a></span>
-        </p>
-        <p class="affiliate-note">As an Amazon Associate I earn from qualifying purchases.</p>
+    {% include site-header.html %}
 
-                <aside class="quick-picks" aria-label="Quick picks">
-            <span class="qp-kicker">Quick Picks</span>
-            <div class="qp-row">
-                <div class="qp-copy">
-                    <span class="qp-badge">Best Overall</span>
-                    <p class="qp-name">Logitech MX Vertical</p>
-                    <p class="qp-why">57-degree angle that is comfortable on day one for medium-to-large hands.</p>
-                </div>
-                <a href="https://www.amazon.com/dp/B07FNJB8TT?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Logitech MX Vertical" data-placement="quick_picks" aria-label="Check Logitech MX Vertical on Amazon (Opens in a new tab)">View on Amazon</a>
-            </div>
-            <div class="qp-row">
-                <div class="qp-copy">
-                    <span class="qp-badge">Best Budget</span>
-                    <p class="qp-name">Keychron M5</p>
-                    <p class="qp-why">Best value in the category at about $50.</p>
-                </div>
-                <a href="https://www.amazon.com/dp/B0FRMS2F1P?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Keychron M5" data-placement="quick_picks" aria-label="Check Keychron M5 on Amazon (Opens in a new tab)">View on Amazon</a>
-            </div>
-            <div class="qp-row">
-                <div class="qp-copy">
-                    <span class="qp-badge">Best Upgrade</span>
-                    <p class="qp-name">Razer Pro Click V2</p>
-                    <p class="qp-why">71.7-degree angle for faster relief when wrist pain is already daily.</p>
-                </div>
-                <a href="https://www.amazon.com/dp/B0DVD5RTZ5?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Razer Pro Click V2" data-placement="quick_picks" aria-label="Check Razer Pro Click V2 on Amazon (Opens in a new tab)">View on Amazon</a>
-            </div>
-        </aside>
+    
+    <main id="main-content" class="site-main">
+<div class="hero"><img src="/ergonomic-mouse-hero.jpg" alt="A vertical mouse keeps your forearm in a neutral handshake position — the 57-to-71-degree angle eliminates pronation strain." width="1600" height="2495" fetchpriority="high"></div>
+<div class="article-body">
+        <h1>BEST VERTICAL & ERGONOMIC MICE 2026: FIX WRIST PAIN</h1>
+        <p class="byline">By <a href="/about.html">SmartDeskDojo</a> · Updated November 2026</p>
+        <p class="affiliate-note">As an Amazon Associate I earn from qualifying purchases.</p>
+<aside class="quick-picks" aria-label="Quick Picks">
+<h2 class="qp-kicker">Quick Picks</h2>
+<article class="qp-card qp-card-best">
+<img class="qp-thumb" src="/ergonomic-mouse-hero.jpg" alt="" width="640" height="400">
+<div class="qp-copy">
+<span class="qp-badge">Best Overall</span>
+<h3 class="qp-name">Logitech MX Vertical</h3>
+<p class="qp-why">57-degree angle that is comfortable on day one for medium-to-large hands.</p>
+<ul class="qp-specs"><li>Logitech Lift</li><li>Razer Pro Click V2</li></ul>
+</div>
+<a href="https://www.amazon.com/dp/B07FNJB8TT?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Logitech MX Vertical" data-placement="quick_picks" aria-label="Check price on Amazon — Logitech MX Vertical">Check price on Amazon</a>
+</article>
+<article class="qp-card">
+<img class="qp-thumb" src="/ergonomic-mouse-hero.jpg" alt="" width="640" height="400">
+<div class="qp-copy">
+<span class="qp-badge">Best Budget</span>
+<h3 class="qp-name">Keychron M5</h3>
+<p class="qp-why">Best value in the category at about.</p>
+<ul class="qp-specs"><li>Best value in the category at about</li><li>Anker 2.4G Vertical (Renewed)</li><li>ProtoArc EM11</li></ul>
+</div>
+<a href="https://www.amazon.com/dp/B0FRMS2F1P?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Keychron M5" data-placement="quick_picks" aria-label="Check price on Amazon — Keychron M5">Check price on Amazon</a>
+</article>
+<article class="qp-card">
+<img class="qp-thumb" src="/ergonomic-mouse-hero.jpg" alt="" width="640" height="400">
+<div class="qp-copy">
+<span class="qp-badge">Best Upgrade</span>
+<h3 class="qp-name">Razer Pro Click V2</h3>
+<p class="qp-why">71.7-degree angle for faster relief when wrist pain is already daily.</p>
+<ul class="qp-specs"><li>Logitech MX Vertical</li><li>Logitech Lift</li></ul>
+</div>
+<a href="https://www.amazon.com/dp/B0DVD5RTZ5?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Razer Pro Click V2" data-placement="quick_picks" aria-label="Check price on Amazon — Razer Pro Click V2">Check price on Amazon</a>
+</article>
+</aside>
+
+
+                
 
         
         <p>Your wrist hurts. You've tried stretching and wrist rests. But the root cause is the same: eight hours of forearm pronation on a flat mouse. Your palm faces down, your wrist twists, and your carpal tunnel gets squeezed.</p>
@@ -185,105 +185,105 @@
         <h2>02 // Specification Comparison</h2>
         <p>Here's how the six leading vertical mice stack up. The angle determines wrist relief aggressiveness. DPI above 3000 is overkill for office work unless you're on a 4K display.</p>
 
-        <div class="table-scroll" tabindex="0"><table>
+        <div class="table-scroll" tabindex="0"><table><caption>Specification Comparison</caption>
             <tr>
-                <th>Specification</th>
-                <th><a class="buy-btn text-link" href="https://www.amazon.com/dp/B07FNJB8TT?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Logitech MX Vertical</a></th>
-                <th><a class="buy-btn text-link" href="https://www.amazon.com/dp/B09J1TB35S?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Logitech Lift</a></th>
-                <th><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0DVD5RTZ5?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Razer Pro Click V2</a></th>
+                <th scope="col">Specification</th>
+                <th scope="col"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B07FNJB8TT?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Logitech MX Vertical</a></th>
+                <th scope="col"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B09J1TB35S?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Logitech Lift</a></th>
+                <th scope="col"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0DVD5RTZ5?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Razer Pro Click V2</a></th>
             </tr>
             <tr>
-                <td>Angle</td>
+                <th scope="row">Angle</th>
                 <td>57&deg;</td>
                 <td>57&deg;</td>
                 <td>71.7&deg;</td>
             </tr>
             <tr>
-                <td>Max DPI</td>
+                <th scope="row">Max DPI</th>
                 <td>4000</td>
                 <td>4000</td>
                 <td>16,000</td>
             </tr>
             <tr>
-                <td>Connectivity</td>
+                <th scope="row">Connectivity</th>
                 <td>USB-C + Bluetooth + Dongle</td>
                 <td>AA Battery + Bluetooth + Dongle</td>
                 <td>USB-C + Bluetooth + HyperSpeed</td>
             </tr>
             <tr>
-                <td>Hand Size</td>
+                <th scope="row">Hand Size</th>
                 <td>Medium / Large</td>
                 <td>Small / Medium</td>
                 <td>Medium / Large</td>
             </tr>
             <tr>
-                <td>Multi-Device</td>
+                <th scope="row">Multi-Device</th>
                 <td>3 devices (Flow)</td>
                 <td>3 devices</td>
                 <td>3 devices</td>
             </tr>
             <tr>
-                <td>Weight</td>
+                <th scope="row">Weight</th>
                 <td>135g</td>
                 <td>125g</td>
                 <td>102g</td>
             </tr>
             <tr>
-                <td>Price</td>
-                <td>~$75</td>
-                <td>~$70</td>
-                <td>$80-100</td>
+                <th scope="row">Price</th>
+                <td>Check live price</td>
+                <td>Check live price</td>
+                <td>Check live price</td>
             </tr>
         </table></div>
 
-        <div class="table-scroll" tabindex="0"><table>
+        <div class="table-scroll" tabindex="0"><table><caption>Comparison</caption>
             <tr>
-                <th>Specification</th>
-                <th><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0FRMS2F1P?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Keychron M5</a></th>
-                <th><a class="buy-btn text-link" href="https://www.amazon.com/dp/B07ML5ZBBG?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Anker 2.4G Vertical (Renewed)</a></th>
-                <th><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0B12F8N3S?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">ProtoArc EM11</a></th>
+                <th scope="col">Specification</th>
+                <th scope="col"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0FRMS2F1P?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Keychron M5</a></th>
+                <th scope="col"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B07ML5ZBBG?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Anker 2.4G Vertical (Renewed)</a></th>
+                <th scope="col"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0B12F8N3S?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">ProtoArc EM11</a></th>
             </tr>
             <tr>
-                <td>Angle</td>
+                <th scope="row">Angle</th>
                 <td>~65&deg;</td>
                 <td>~57&deg;</td>
                 <td>~60&deg;</td>
             </tr>
             <tr>
-                <td>Max DPI</td>
+                <th scope="row">Max DPI</th>
                 <td>12,000</td>
                 <td>1600 (3 levels)</td>
                 <td>4000</td>
             </tr>
             <tr>
-                <td>Connectivity</td>
+                <th scope="row">Connectivity</th>
                 <td>USB-C + Bluetooth + 2.4G</td>
                 <td>AA Battery + 2.4G Dongle</td>
                 <td>USB-C + Bluetooth + 2.4G</td>
             </tr>
             <tr>
-                <td>Hand Size</td>
+                <th scope="row">Hand Size</th>
                 <td>Medium / Large</td>
                 <td>Medium / Large</td>
                 <td>Medium</td>
             </tr>
             <tr>
-                <td>Multi-Device</td>
+                <th scope="row">Multi-Device</th>
                 <td>2 devices</td>
                 <td>Single device</td>
                 <td>3 devices</td>
             </tr>
             <tr>
-                <td>Weight</td>
+                <th scope="row">Weight</th>
                 <td>~115g</td>
                 <td>~95g</td>
                 <td>~108g</td>
             </tr>
             <tr>
-                <td>Price</td>
-                <td>~$50</td>
-                <td>~$25</td>
-                <td>~$40</td>
+                <th scope="row">Price</th>
+                <td>Check live price</td>
+                <td>Check live price</td>
+                <td>Check live price</td>
             </tr>
         </table></div>
 
@@ -292,7 +292,7 @@
 
         <div class="pros-cons">
             <div class="pros">
-                <h4>THE UPGRADES (PROS)</h4>
+                <h3>THE UPGRADES (PROS)</h3>
                 <ul>
                     <li>Logitech Flow is genuinely useful for multi-PC desks</li>
                     <li>USB-C rechargeable with 4-month battery per charge</li>
@@ -300,7 +300,7 @@
                 </ul>
             </div>
             <div class="cons">
-                <h4>THE TRADEOFFS (CONS)</h4>
+                <h3>THE TRADEOFFS (CONS)</h3>
                 <ul>
                     <li>Too large for small hands &mdash; palm grip barely reaches buttons</li>
                     <li>135g weight feels sluggish for fast UI work</li>
@@ -308,7 +308,7 @@
             </div>
         </div>
         
-        <p><a href="https://www.amazon.com/dp/B07FNJB8TT?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check Logitech MX Vertical price on Amazon (Opens in a new tab)">CHECK MX VERTICAL PRICE</a></p>
+        <p><a href="https://www.amazon.com/dp/B07FNJB8TT?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — Logitech MX Vertical price" data-product="Logitech MX Vertical price">Check price on Amazon</a></p>
 
         <h2>04 // Deep Dive: Logitech Lift (Small-Hand Special)</h2>
         <p>The Lift is a scaled-down MX Vertical with quieter clicks and a shorter body. Four color options (Graphite, Rose, Off-White, Sand) make it the only vertical mouse that doesn't look clinical. The AA battery is mildly annoying if you're USB-C everywhere, but Logitech claims 2-year life from a single cell. If your hand is under 7.5 inches from wrist to middle fingertip, this is the one.</p>
@@ -317,7 +317,7 @@
 
         <div class="pros-cons">
             <div class="pros">
-                <h4>THE UPGRADES (PROS)</h4>
+                <h3>THE UPGRADES (PROS)</h3>
                 <ul>
                     <li>Perfect for small-to-medium hands under 7.5 inches</li>
                     <li>Quiet clicks that won't annoy coworkers on calls</li>
@@ -325,7 +325,7 @@
                 </ul>
             </div>
             <div class="cons">
-                <h4>THE TRADEOFFS (CONS)</h4>
+                <h3>THE TRADEOFFS (CONS)</h3>
                 <ul>
                     <li>AA battery instead of USB-C rechargeable</li>
                     <li>No Flow multi-computer support</li>
@@ -333,7 +333,7 @@
             </div>
         </div>
 
-        <p><a href="https://www.amazon.com/dp/B09J1TB35S?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check Logitech Lift price on Amazon (Opens in a new tab)">CHECK LOGITECH LIFT PRICE</a></p>
+        <p><a href="https://www.amazon.com/dp/B09J1TB35S?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — Logitech Lift price" data-product="Logitech Lift price">Check price on Amazon</a></p>
 
         <img class="article-img" src="/ergonomic-mouse-body-02.jpg" alt="Close-up of a vertical ergonomic mouse in hand showing the natural handshake grip angle" style="max-width:100%; height:auto; border-radius:8px; border:1px solid rgba(255,255,255,0.08);" width="1200" height="800">
         <p class="article-img-caption">A vertical mouse grip eliminates wrist twist &mdash; the handshake angle keeps tendons relaxed through an 8-hour workday.</p>
@@ -345,7 +345,7 @@
 
         <div class="pros-cons">
             <div class="pros">
-                <h4>THE UPGRADES (PROS)</h4>
+                <h3>THE UPGRADES (PROS)</h3>
                 <ul>
                     <li>Steepest angle for maximum wrist relief</li>
                     <li>Lightest weight (102g) reduces forearm fatigue</li>
@@ -353,7 +353,7 @@
                 </ul>
             </div>
             <div class="cons">
-                <h4>THE TRADEOFFS (CONS)</h4>
+                <h3>THE TRADEOFFS (CONS)</h3>
                 <ul>
                     <li>Steepest price in the category</li>
                     <li>5-7 day adjustment period is real</li>
@@ -361,7 +361,7 @@
             </div>
         </div>
 
-        <p><a href="https://www.amazon.com/dp/B0DVD5RTZ5?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check Razer Pro Click V2 price on Amazon (Opens in a new tab)">CHECK RAZER PRO CLICK V2 PRICE</a></p>
+        <p><a href="https://www.amazon.com/dp/B0DVD5RTZ5?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — Razer Pro Click V2 price" data-product="Razer Pro Click V2 price">Check price on Amazon</a></p>
 
         <h2>06 // Budget Picks: Keychron M5, Anker, and ProtoArc EM11</h2>
         <p>The sub-$50 tier has never been better. The <strong>Keychron M5</strong> at $50 has dual-mode wireless, a comfortable thumb rest, and feels like 80% of an MX Vertical for two-thirds the price. The <strong>ProtoArc EM11</strong> at $40 has a distinctive wide-bodied shape with soft-touch coating, silent clicks, and an LED accent ring.</p>
@@ -382,51 +382,51 @@
         <div class="calc-promo">
             <h3>Dial In Your Full Ergonomic Setup</h3>
             <p>Your vertical mouse is one piece of the puzzle. Check your monitor height, desk depth, and chair arm alignment with our free Ergonomic Biometric Calculator.</p>
-            <a href="/calculator.html" class="buy-btn">RUN THE CALCULATOR</a>
+            <a href="/calculator.html" class="btn-table">RUN THE CALCULATOR</a>
         </div>
 
-        <div class="table-scroll" tabindex="0"><table>
+        <div class="table-scroll" tabindex="0"><table><caption>Comparison</caption>
             <tr>
-                <th>Rank</th>
-                <th>Model</th>
-                <th>Best For</th>
-                <th>Price</th>
+                <th scope="col">Rank</th>
+                <th scope="col">Model</th>
+                <th scope="col">Best For</th>
+                <th scope="col">Price</th>
             </tr>
             <tr>
-                <td>1</td>
+                <th scope="row">1</th>
                 <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B07FNJB8TT?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Logitech MX Vertical</a></td>
                 <td>Best overall, medium/large hands</td>
-                <td>~$75</td>
+                <td>Check live price</td>
             </tr>
             <tr>
-                <td>2</td>
+                <th scope="row">2</th>
                 <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0DVD5RTZ5?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Razer Pro Click V2</a></td>
                 <td>Serious RSI relief</td>
-                <td>$80-100</td>
+                <td>Check live price</td>
             </tr>
             <tr>
-                <td>3</td>
+                <th scope="row">3</th>
                 <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B09J1TB35S?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Logitech Lift</a></td>
                 <td>Small hands</td>
-                <td>~$70</td>
+                <td>Check live price</td>
             </tr>
             <tr>
-                <td>4</td>
+                <th scope="row">4</th>
                 <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0FRMS2F1P?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Keychron M5</a></td>
                 <td>Best value</td>
-                <td>~$50</td>
+                <td>Check live price</td>
             </tr>
             <tr>
-                <td>5</td>
+                <th scope="row">5</th>
                 <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0B12F8N3S?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">ProtoArc EM11</a></td>
                 <td>Unique design, silent clicks</td>
-                <td>~$40</td>
+                <td>Check live price</td>
             </tr>
             <tr>
-                <td>6</td>
+                <th scope="row">6</th>
                 <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B07ML5ZBBG?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Anker 2.4G Vertical (Renewed)</a></td>
                 <td>Budget, no-risk trial</td>
-                <td>~$25</td>
+                <td>Check live price</td>
             </tr>
         </table></div>
     
@@ -434,42 +434,18 @@
         <section class="related-reading" style="margin-top: 50px; padding-top: 30px; border-top: 2px solid rgba(255,255,255,0.1);">
             <h2 style="font-size: 1.3em; border-bottom: none; margin-bottom: 20px;">RELATED READING</h2>
             <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px;">
-                <a href="/articles/logitech-mx-vertical-vs-protoarc-em11-nl-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em; transition: all 0.2s;">Logitech MX Vertical vs ProtoArc EM11 NL (2026)</a>
-                <a href="/articles/hall-effect-keyboards-productivity-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em; transition: all 0.2s;">Hall Effect Keyboards 2026: Magnetic Switches for Productivity</a>
-                <a href="/articles/ai-mice-vs-traditional-productivity-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em; transition: all 0.2s;">AI Mice vs Traditional Mice for Productivity</a>
-                <a href="/articles/best-ergonomic-chairs-under-500-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em; transition: all 0.2s;">Best Ergonomic Chairs Under $500 2026</a>
-                <a href="/articles/best-desk-mats-mousepads-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em; transition: all 0.2s;">Best Desk Mats & Mousepads 2026</a>
+                <a href="/articles/logitech-mx-vertical-vs-protoarc-em11-nl-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em; transition: all 0.2s;">Logitech MX Vertical vs ProtoArc EM11 NL (2026)</a>
+                <a href="/articles/hall-effect-keyboards-productivity-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em; transition: all 0.2s;">Hall Effect Keyboards 2026: Magnetic Switches for Productivity</a>
+                <a href="/articles/ai-mice-vs-traditional-productivity-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em; transition: all 0.2s;">AI Mice vs Traditional Mice for Productivity</a>
+                <a href="/articles/best-ergonomic-chairs-under-500-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em; transition: all 0.2s;">Best Ergonomic Chairs Under $500 2026</a>
+                <a href="/articles/best-desk-mats-mousepads-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em; transition: all 0.2s;">Best Desk Mats & Mousepads 2026</a>
             </div>
         </section>
 
-    </main>
-<footer style="background: var(--surface); padding: 40px 20px; text-align: center; border-top: 1px solid rgba(255,255,255,0.05); margin-top: 60px;">
-    <p style="color: var(--subtext); font-size: 0.9em; max-width: 800px; margin: 0 auto 20px; line-height: 1.6;">
-        <strong>Affiliate Disclosure:</strong> SmartDeskDojo.com is a participant in the Amazon Services LLC Associates Program. As an Amazon Associate I earn from qualifying purchases. We also participate in other affiliate programs and are compensated for referring traffic and business to these companies.
-    </p>
-    <p style="color: var(--subtext); font-size: 0.85em; margin: 0;">&copy; 2026 SmartDeskDojo. Built for the Grind. | <a href='/privacy.html' style='color: var(--accent1); text-decoration: none;'>Privacy Policy</a></p>
-<div style="max-width: 500px; margin: 0 auto 20px; background: rgba(0,242,254,0.03); border: 1px solid rgba(0,242,254,0.15); border-radius: 8px; padding: 20px; text-align: center;">
-    <p style="color: var(--accent1); font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 0.9em; margin: 0 0 8px; text-transform: uppercase; letter-spacing: 1px;">Join the Dojo</p>
-    <p style="color: var(--subtext); font-size: 0.85em; margin: 0 0 15px;">Weekly battlestation gear picks. No spam, ever.</p>
-    <script src="https://f.convertkit.com/ckjs/ck.5.js"></script>
-    <form action="https://app.kit.com/forms/9480715/subscriptions" class="seva-form formkit-form" method="post" data-sv-form="9480715" data-uid="d163dc87e2" data-format="inline" data-version="5" data-options="{&quot;settings&quot;:{&quot;after_subscribe&quot;:{&quot;action&quot;:&quot;message&quot;,&quot;success_message&quot;:&quot;Success! Now check your email to confirm your subscription.&quot;},&quot;recaptcha&quot;:{&quot;enabled&quot;:false}}}" style="max-width: 500px; margin: 0 auto; width: 100%;">
-        <div data-style="full" style="display: block; width: 100%;">
-            <div data-element="column" class="formkit-column" style="padding: 0;">
-                <ul class="formkit-alert formkit-alert-error" data-element="errors" data-group="alert"></ul>
-                <div data-element="fields" class="seva-fields formkit-fields" style="display: flex; gap: 8px; justify-content: center; flex-wrap: wrap;">
-                    <div class="formkit-field" style="flex: 1; min-width: 160px;">
-                        <input class="formkit-input" name="email_address" aria-label="Email Address" placeholder="Your email" required type="email" style="width: 100%; padding: 10px 14px; background: var(--bg); border: 1px solid rgba(255,255,255,0.15); border-radius: 4px; color: var(--text); font-size: 0.9em; font-family: 'Inter', sans-serif;">
-                    </div>
-                    <button data-element="submit" class="formkit-submit" style="padding: 10px 20px; background: linear-gradient(90deg, var(--accent1), var(--accent2)); color: #000; border: none; border-radius: 4px; font-weight: 800; font-size: 0.85em; font-family: 'Montserrat', sans-serif; text-transform: uppercase; cursor: pointer; white-space: nowrap;">
-                        <div class="formkit-spinner" style="display: none;"><div></div><div></div><div></div></div>
-                        <span>Subscribe</span>
-                    </button>
-                </div>
-            </div>
-        </div>
-    </form>
-</div>
-</footer>
+    </div>
+</main>
+{% include site-footer.html %}
+
 
     <script src="/js/affiliate-tracking.js"></script>
     <script src="/js/search.js"></script>
