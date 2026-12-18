@@ -1,3 +1,6 @@
+---
+layout: null
+---
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -121,29 +124,64 @@
       ]
     }
     </script>
+    <link rel="stylesheet" href="/assets/css/site.css">
 </head>
 <body>
-    <nav style="display: flex; justify-content: space-between; align-items: center; padding: 20px 40px; background: var(--surface); border-bottom: 1px solid rgba(255,255,255,0.05); flex-wrap: wrap; gap: 20px;">
-    <a href="/index.html" style="display: flex; align-items: center; gap: 15px; font-family: 'Montserrat', sans-serif; font-size: 1.5em; font-weight: 900; color: var(--text); text-decoration: none; letter-spacing: 1px;">
-        <img src="/logo-nav.webp" alt="SmartDeskDojo Logo" style="height: 40px; border-radius: 8px;" onerror="this.style.display='none'">
-        <span>SMARTDESK<span style="color: var(--accent1);">DOJO</span></span>
-    </a>
-    <div style="display: flex; gap: 20px; flex-wrap: wrap;">
-        <a href="/index.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Home</a>
-        <a href="/reviews.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Reviews</a>
-        <a href="/guides.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Guides</a>
-        <a href="/calculator.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Calculator</a>
-        <a href="/about.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">About</a>
-    </div>
-</nav>
-    <div class="hero"><img src="/desk-power-hero.jpg" alt="Desk Power Management: Mount Power, Kill Cable Clutter" width="1200" height="600" fetchpriority="high"></div>
-    <main>
+    {% include site-header.html %}
+
+    
+    <main id="main-content" class="site-main">
+<div class="hero"><img src="/desk-power-hero.jpg" alt="An integrated power outlet puts AC and USB-C ports right at the desk surface, the same reach-your-power idea as a clamp strip." width="1200" height="600" fetchpriority="high"></div>
+<div class="article-body">
         <h1>DESK POWER MANAGEMENT: MOUNT YOUR POWER AND KILL THE CABLE CLUTTER</h1>
-        <p style="color: var(--subtext); font-weight: 600; text-transform: uppercase; font-size: 0.85em; letter-spacing: 1px;">
-            DEPLOYED: AUGUST 2026 - SECTOR: DESK ACCESSORIES<br>
-            <span style="color: var(--accent1); margin-top: 5px; display: block;">BY: <a href="/about.html" style="color: var(--accent1); text-decoration: underline;">SMARTDESKDOJO</a></span>
-        </p>
+        <p class="byline">By <a href="/about.html">SmartDeskDojo</a> · Updated November 2026</p>
         <p class="affiliate-note">As an Amazon Associate I earn from qualifying purchases.</p>
+<aside class="quick-picks" aria-label="Quick Picks">
+<h2 class="qp-kicker">Quick Picks</h2>
+<article class="qp-card qp-card-best">
+<img class="qp-thumb" src="/desk-power-hero.jpg" alt="" width="640" height="400">
+<div class="qp-copy">
+<span class="qp-badge">Best Overall</span>
+<h3 class="qp-name">Anker Nano Desk Clamp</h3>
+<p class="qp-why">The Nano made desk-clamp power a category.</p>
+<ul class="qp-specs">
+<li>Desk clamp</li>
+<li>2 USB-C (65W) + 2 USB-A</li>
+<li>Not marketed</li>
+</ul>
+</div>
+<a href="https://www.amazon.com/dp/B0H69JKYQ7?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Anker Nano Desk Clamp" data-placement="quick_picks" aria-label="Check price on Amazon — Anker Nano Desk Clamp">Check price on Amazon</a>
+</article>
+<article class="qp-card">
+<img class="qp-thumb" src="/desk-power-hero.jpg" alt="" width="640" height="400">
+<div class="qp-copy">
+<span class="qp-badge">Best Value</span>
+<h3 class="qp-name">Tessan Desk Clamp Power Strip price</h3>
+<p class="qp-why">If you want the clamp form factor without the flagship tax, the Tessan Desk Clamp at is the move: eight AC outlets, USB-C PD, 2,100 joules, and a 10-foot cord, the.</p>
+<ul class="qp-specs">
+<li>Tessan Desk Clamp</li>
+<li>Desk clamp</li>
+<li>USB-C PD + USB-A</li>
+</ul>
+</div>
+<a href="https://www.amazon.com/dp/B0FB331YBC?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Tessan Desk Clamp Power Strip price" data-placement="quick_picks" aria-label="Check price on Amazon — Tessan Desk Clamp Power Strip price">Check price on Amazon</a>
+</article>
+<article class="qp-card">
+<img class="qp-thumb" src="/desk-power-hero.jpg" alt="" width="640" height="400">
+<div class="qp-copy">
+<span class="qp-badge">Also consider</span>
+<h3 class="qp-name">Tripp Lite TLP606DMUSB</h3>
+<p class="qp-why">Here is the field, from clamp-style flagship to budget flat-plug.</p>
+<ul class="qp-specs">
+<li>Desk clamp</li>
+<li>2 USB-A</li>
+<li>1,080J</li>
+</ul>
+</div>
+<a href="https://www.amazon.com/dp/B00SYNEYI4?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Tripp Lite TLP606DMUSB" data-placement="quick_picks" aria-label="Check price on Amazon — Tripp Lite TLP606DMUSB">Check price on Amazon</a>
+</article>
+</aside>
+
         
         <p>The standard advice is to buy a bigger surge protector. More outlets, more joules, done. It is wrong. The real problem is where your power lives. A floor strip is a trip hazard, a dust magnet, and a cable dangle you never look at.</p>
 
@@ -172,62 +210,62 @@
         <h2>03 // The Six Strips Worth Your Money</h2>
         <p>Here is the field, from clamp-style flagship to budget flat-plug. Joule ratings matter less than you think, but I included them because everyone asks.</p>
 
-        <div class="table-scroll" tabindex="0"><table>
+        <div class="table-scroll" tabindex="0"><table><caption>The Six Strips Worth Your Money</caption>
             <tr>
-                <th>Model</th>
-                <th>Mount Style</th>
-                <th>AC Outlets</th>
-                <th>USB / PD</th>
-                <th>Joule Rating</th>
-                <th>Price</th>
+                <th scope="col">Model</th>
+                <th scope="col">Mount Style</th>
+                <th scope="col">AC Outlets</th>
+                <th scope="col">USB / PD</th>
+                <th scope="col">Joule Rating</th>
+                <th scope="col">Price</th>
             </tr>
             <tr>
-                <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0H69JKYQ7?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Anker Nano Desk Clamp</a></td>
+                <th scope="row"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0H69JKYQ7?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Anker Nano Desk Clamp</a></th>
                 <td>Desk clamp</td>
                 <td>6</td>
                 <td>2 USB-C (65W) + 2 USB-A</td>
                 <td>Not marketed</td>
-                <td>$56-70</td>
+                <td>Check live price</td>
             </tr>
             <tr>
-                <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0FB331YBC?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Tessan Desk Clamp</a></td>
+                <th scope="row"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0FB331YBC?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Tessan Desk Clamp</a></th>
                 <td>Desk clamp</td>
                 <td>8</td>
                 <td>USB-C PD + USB-A</td>
                 <td>2,100J</td>
-                <td>~$25</td>
+                <td>Check live price</td>
             </tr>
             <tr>
-                <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B00SYNEYI4?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Tripp Lite TLP606DMUSB</a></td>
+                <th scope="row"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B00SYNEYI4?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Tripp Lite TLP606DMUSB</a></th>
                 <td>Desk clamp</td>
                 <td>6</td>
                 <td>2 USB-A</td>
                 <td>1,080J</td>
-                <td>~$35</td>
+                <td>Check live price</td>
             </tr>
             <tr>
-                <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0C6S6TPRH?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Belkin 12-Outlet Strip</a></td>
+                <th scope="row"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0C6S6TPRH?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Belkin 12-Outlet Strip</a></th>
                 <td>Floor / wall</td>
                 <td>12</td>
                 <td>None</td>
                 <td>3,940J</td>
-                <td>~$35</td>
+                <td>Check live price</td>
             </tr>
             <tr>
-                <td>APC SurgeArrest Performance</td>
+                <th scope="row">APC SurgeArrest Performance</th>
                 <td>Floor / wall</td>
                 <td>11</td>
                 <td>2 USB-A</td>
                 <td>2,880J</td>
-                <td>~$30</td>
+                <td>Check live price</td>
             </tr>
             <tr>
-                <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0BVZCLW3R?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">HANYCONY Power Strip</a></td>
+                <th scope="row"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0BVZCLW3R?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">HANYCONY Power Strip</a></th>
                 <td>Wall / tight gaps</td>
                 <td>8</td>
                 <td>USB-C PD + USB-A</td>
                 <td>~1,700J</td>
-                <td>~$20</td>
+                <td>Check live price</td>
             </tr>
         </table></div>
 
@@ -236,7 +274,7 @@
 
         <div class="pros-cons">
             <div class="pros">
-                <h4>THE UPGRADES (PROS)</h4>
+                <h3>THE UPGRADES (PROS)</h3>
                 <ul>
                     <li>65W USB-C PD charges a laptop without a wall wart</li>
                     <li>Tool-free clamp, moves desks in seconds</li>
@@ -244,7 +282,7 @@
                 </ul>
             </div>
             <div class="cons">
-                <h4>THE TRADEOFFS (CONS)</h4>
+                <h3>THE TRADEOFFS (CONS)</h3>
                 <ul>
                     <li>Most expensive strip in the category</li>
                     <li>No published joule rating</li>
@@ -252,21 +290,21 @@
             </div>
         </div>
 
-        <p><a href="https://www.amazon.com/dp/B0H69JKYQ7?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check Anker Nano Desk Clamp on Amazon (Opens in a new tab)">Anker Nano Desk Clamp</a></p>
+        <p><a href="https://www.amazon.com/dp/B0H69JKYQ7?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — Anker Nano Desk Clamp" data-product="Anker Nano Desk Clamp">Check price on Amazon</a></p>
 
         <h2>05 // The Value Picks: Tessan and Tripp Lite</h2>
         <p>If you want the clamp form factor without the flagship tax, the <strong>Tessan Desk Clamp</strong> at $25 is the move: eight AC outlets, USB-C PD, 2,100 joules, and a 10-foot cord, the part nobody thinks about until their outlet is 9 feet away. The <strong>Tripp Lite TLP606DMUSB</strong> is Wirecutter's long-running pick, the one to buy for a lifetime warranty over port count.</p>
 
         <div class="pros-cons">
             <div class="pros">
-                <h4>THE UPGRADES (PROS)</h4>
+                <h3>THE UPGRADES (PROS)</h3>
                 <ul>
                     <li>Tessan: $25 with USB-C PD and a 10-foot cord</li>
                     <li>Tripp Lite: lifetime warranty and proven reliability</li>
                 </ul>
             </div>
             <div class="cons">
-                <h4>THE TRADEOFFS (CONS)</h4>
+                <h3>THE TRADEOFFS (CONS)</h3>
                 <ul>
                     <li>Tessan: plastic clamp feels less premium</li>
                     <li>Tripp Lite: USB-A only, no fast charging</li>
@@ -274,7 +312,7 @@
             </div>
         </div>
 
-        <p><a href="https://www.amazon.com/dp/B0FB331YBC?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check Tessan Desk Clamp Power Strip price on Amazon (Opens in a new tab)">CHECK TESSAN PRICE</a></p>
+        <p><a href="https://www.amazon.com/dp/B0FB331YBC?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — Tessan Desk Clamp Power Strip price" data-product="Tessan Desk Clamp Power Strip price">Check price on Amazon</a></p>
 
         <h2>06 // What Actually Matters: Joule Ratings and the One-Cable Rule</h2>
         <p>Here is the honest take on joules: the number tells you how much surge energy the strip absorbs before its protection dies, not whether it saves your gear from a lightning strike. Nothing stops a direct hit. For a home office, 1,000 to 2,000 joules is plenty. The Belkin PivotPlug at 3,940 is overkill for most desks, but at $35 and built like a brick, it earns its place if you run a tower plus a monitor stack.</p>
@@ -292,51 +330,51 @@
         <div class="calc-promo">
             <h3>Dial In Your Setup Before You Mount Power</h3>
             <p>Your desk height and monitor distance decide where cables and power should live. Find your exact ergonomic numbers first, then route power around them.</p>
-            <a href="/calculator.html" class="buy-btn">RUN THE CALCULATOR</a>
+            <a href="/calculator.html" class="btn-table">RUN THE CALCULATOR</a>
         </div>
 
-        <div class="table-scroll" tabindex="0"><table>
+        <div class="table-scroll" tabindex="0"><table><caption>Comparison</caption>
             <tr>
-                <th>Rank</th>
-                <th>Model</th>
-                <th>Best For</th>
-                <th>Price</th>
+                <th scope="col">Rank</th>
+                <th scope="col">Model</th>
+                <th scope="col">Best For</th>
+                <th scope="col">Price</th>
             </tr>
             <tr>
-                <td>1</td>
+                <th scope="row">1</th>
                 <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0H69JKYQ7?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Anker Nano Desk Clamp</a></td>
                 <td>Best overall, clamp + 65W PD</td>
-                <td>$56-70</td>
+                <td>Check live price</td>
             </tr>
             <tr>
-                <td>2</td>
+                <th scope="row">2</th>
                 <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0FB331YBC?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Tessan Desk Clamp</a></td>
                 <td>Best value clamp</td>
-                <td>~$25</td>
+                <td>Check live price</td>
             </tr>
             <tr>
-                <td>3</td>
+                <th scope="row">3</th>
                 <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B00SYNEYI4?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Tripp Lite TLP606DMUSB</a></td>
                 <td>Lifetime warranty</td>
-                <td>~$35</td>
+                <td>Check live price</td>
             </tr>
             <tr>
-                <td>4</td>
+                <th scope="row">4</th>
                 <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0C6S6TPRH?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Belkin 12-Outlet Strip</a></td>
                 <td>Maximum outlets, tower + monitors</td>
-                <td>~$35</td>
+                <td>Check live price</td>
             </tr>
             <tr>
-                <td>5</td>
+                <th scope="row">5</th>
                 <td>APC SurgeArrest Performance</td>
                 <td>Enterprise brand, equipment warranty</td>
-                <td>~$30</td>
+                <td>Check live price</td>
             </tr>
             <tr>
-                <td>6</td>
+                <th scope="row">6</th>
                 <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0BVZCLW3R?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">HANYCONY Power Strip</a></td>
                 <td>Budget, tight desk gaps</td>
-                <td>~$20</td>
+                <td>Check live price</td>
             </tr>
         </table></div>
 
@@ -344,42 +382,17 @@
         <section class="related-reading" style="margin-top: 50px; padding-top: 30px; border-top: 2px solid rgba(255,255,255,0.1);">
             <h2 style="font-size: 1.3em; border-bottom: none; margin-bottom: 20px;">RELATED READING</h2>
             <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px;">
-                <a href="/articles/standing-desk-cable-management-guide-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em; transition: all 0.2s;">Standing Desk Cable Management 2026 Guide</a>
-                <a href="/articles/standing-desk-revolution-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em; transition: all 0.2s;">Best Standing Desks 2026: Top 3 Picks Compared</a>
-                <a href="/articles/best-usb-c-docking-stations-thunderbolt-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em; transition: all 0.2s;">Best USB-C Docking Stations 2026</a>
-                <a href="/articles/best-desk-shelves-monitor-risers-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em; transition: all 0.2s;">Best Desk Shelves & Monitor Risers 2026</a>
+                <a href="/articles/standing-desk-cable-management-guide-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em; transition: all 0.2s;">Standing Desk Cable Management 2026 Guide</a>
+                <a href="/articles/standing-desk-revolution-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em; transition: all 0.2s;">Best Standing Desks 2026: Top 3 Picks Compared</a>
+                <a href="/articles/best-usb-c-docking-stations-thunderbolt-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em; transition: all 0.2s;">Best USB-C Docking Stations 2026</a>
+                <a href="/articles/best-desk-shelves-monitor-risers-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em; transition: all 0.2s;">Best Desk Shelves & Monitor Risers 2026</a>
             </div>
         </section>
 
-    </main>
-<footer style="background: var(--surface); padding: 40px 20px; text-align: center; border-top: 1px solid rgba(255,255,255,0.05); margin-top: 60px;">
-    <p style="color: var(--subtext); font-size: 0.9em; max-width: 800px; margin: 0 auto 20px; line-height: 1.6;">
-        <strong>Affiliate Disclosure:</strong> SmartDeskDojo.com is a participant in the Amazon Services LLC Associates Program. As an Amazon Associate I earn from qualifying purchases. We also participate in other affiliate programs and are compensated for referring traffic and business to these companies.
-    </p>
-    <p style="color: var(--subtext); font-size: 0.85em; margin: 0 0 8px;"><a href='https://nicheforgedigital.gumroad.com/subscribe' style='color: var(--accent1); text-decoration: none;'>AI Prompt Packs</a></p>
-    <p style="color: var(--subtext); font-size: 0.85em; margin: 0;">&copy; 2026 SmartDeskDojo. Built for the Grind. | <a href='/privacy.html' style='color: var(--accent1); text-decoration: none;'>Privacy Policy</a></p>
-<div style="max-width: 500px; margin: 0 auto 20px; background: rgba(0,242,254,0.03); border: 1px solid rgba(0,242,254,0.15); border-radius: 8px; padding: 20px; text-align: center;">
-    <p style="color: var(--accent1); font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 0.9em; margin: 0 0 8px; text-transform: uppercase; letter-spacing: 1px;">Join the Dojo</p>
-    <p style="color: var(--subtext); font-size: 0.85em; margin: 0 0 15px;">Weekly battlestation gear picks. No spam, ever.</p>
-    <script src="https://f.convertkit.com/ckjs/ck.5.js"></script>
-    <form action="https://app.kit.com/forms/9480715/subscriptions" class="seva-form formkit-form" method="post" data-sv-form="9480715" data-uid="d163dc87e2" data-format="inline" data-version="5" data-options="{&quot;settings&quot;:{&quot;after_subscribe&quot;:{&quot;action&quot;:&quot;message&quot;,&quot;success_message&quot;:&quot;Success! Now check your email to confirm your subscription.&quot;},&quot;recaptcha&quot;:{&quot;enabled&quot;:false}}}" style="max-width: 500px; margin: 0 auto; width: 100%;">
-        <div data-style="full" style="display: block; width: 100%;">
-            <div data-element="column" class="formkit-column" style="padding: 0;">
-                <ul class="formkit-alert formkit-alert-error" data-element="errors" data-group="alert"></ul>
-                <div data-element="fields" class="seva-fields formkit-fields" style="display: flex; gap: 8px; justify-content: center; flex-wrap: wrap;">
-                    <div class="formkit-field" style="flex: 1; min-width: 160px;">
-                        <input class="formkit-input" name="email_address" aria-label="Email Address" placeholder="Your email" required type="email" style="width: 100%; padding: 10px 14px; background: var(--bg); border: 1px solid rgba(255,255,255,0.15); border-radius: 4px; color: var(--text); font-size: 0.9em; font-family: 'Inter', sans-serif;">
-                    </div>
-                    <button data-element="submit" class="formkit-submit" style="padding: 10px 20px; background: linear-gradient(90deg, var(--accent1), var(--accent2)); color: #000; border: none; border-radius: 4px; font-weight: 800; font-size: 0.85em; font-family: 'Montserrat', sans-serif; text-transform: uppercase; cursor: pointer; white-space: nowrap;">
-                        <div class="formkit-spinner" style="display: none;"><div></div><div></div><div></div></div>
-                        <span>Subscribe</span>
-                    </button>
-                </div>
-            </div>
-        </div>
-    </form>
-</div>
-</footer>
+    </div>
+</main>
+{% include site-footer.html %}
+
 
     <script src="/js/affiliate-tracking.js"></script>
     <script src="/js/search.js"></script>

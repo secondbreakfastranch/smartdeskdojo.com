@@ -22,22 +22,6 @@ h1, h2, h3, h4, th {
     text-transform: uppercase;
 }
 
-header {
-    background: var(--surface);
-    padding: 20px 40px;
-    border-bottom: 1px solid rgba(255,255,255,0.05);
-}
-
-header a {
-    color: var(--subtext);
-    text-decoration: none;
-    font-weight: 700;
-    letter-spacing: 1px;
-    transition: color 0.2s;
-}
-
-header a:hover { color: var(--accent1); }
-
 .hero {
     width: 100%;
     /* Cap the band. A 16:9 hero at desktop width is taller than a laptop
@@ -73,7 +57,16 @@ header a:hover { color: var(--accent1); }
     z-index: 2;
 }
 
-main {
+main.site-main {
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+}
+.article-body {
     max-width: 800px;
     margin: -100px auto 40px;
     padding: 50px;
@@ -136,8 +129,8 @@ table {
 .table-scroll table,
 .spec-scroll table {
     margin: 0;
-    width: max-content;
-    min-width: 100%;
+    width: 100%;
+    min-width: 0;
     border: none;
     border-radius: 0;
 }
@@ -192,14 +185,14 @@ td:first-child { color: var(--text); font-weight: 600; }
 .pros { background: rgba(16, 185, 129, 0.05); border: 1px solid rgba(16, 185, 129, 0.2); }
 .cons { background: rgba(239, 68, 68, 0.05); border: 1px solid rgba(239, 68, 68, 0.2); }
 
-.pros h4 {
+.pros h3 {
     color: #34d399;
     margin-top: 0;
     border-bottom: 1px solid rgba(16,185,129,0.2);
     padding-bottom: 10px;
 }
 
-.cons h4 {
+.cons h3 {
     color: #f87171;
     margin-top: 0;
     border-bottom: 1px solid rgba(239,68,68,0.2);
@@ -401,27 +394,20 @@ a.buy-btn.text-link:hover {
 
 /* === Responsive === */
 @media (max-width: 768px) {
-    nav { padding: 15px 15px !important; justify-content: center !important; }
-    nav > a:first-child { font-size: 1.1em !important; margin-bottom: 10px; width: 100%; justify-content: center; }
-    nav > a:first-child img { height: 32px !important; }
-    nav > div { width: 100%; justify-content: center; gap: 15px !important; }
-    header { padding: 60px 15px !important; }
     h1.hero-title, h1 { font-size: 2.2em !important; line-height: 1.2 !important; }
     h2.section-title { font-size: 1.6em !important; }
     p.subtitle, p.desc { font-size: 1em !important; }
     .trust-badges { gap: 10px !important; flex-wrap: wrap; }
     .badge { padding: 6px 12px !important; font-size: 0.75em !important; }
-    main { padding: 0 15px !important; margin: 30px auto !important; }
+    .article-body { padding: 0 15px !important; margin: 30px auto !important; }
     .calc-promo { padding: 25px 15px !important; }
     .author-box { flex-direction: column; text-align: center; }
     .pros-cons { flex-direction: column; }
     th, td { padding: 12px 10px !important; font-size: 0.85em; }
     .btn-table { padding: 8px 12px !important; font-size: 0.8em !important; }
-    #dojo-search { min-width: 0; max-width: none; width: 100%; order: 3; margin-top: 8px; }
 }
 
 @media (max-width: 480px) {
-    nav > a:first-child span { font-size: 0.9em !important; }
     h1.hero-title { font-size: 1.8em !important; }
     /* Short cap so a Quick Picks row fits on a 390px-wide phone screen.
        Cover-crop, same as desktop: the photo is not stretched. */
@@ -429,11 +415,11 @@ a.buy-btn.text-link:hover {
         height: 132px;
         max-height: 132px;
     }
-    main {
+    .article-body {
         margin: -24px 10px 24px !important;
         padding: 16px 14px 22px !important;
     }
-    main h1 {
+    .article-body h1 {
         font-size: 1.42em !important;
         letter-spacing: 0;
         margin-bottom: 6px;

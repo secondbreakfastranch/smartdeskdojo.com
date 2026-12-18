@@ -1,3 +1,6 @@
+---
+layout: null
+---
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -90,159 +93,188 @@
       ]
     }
     </script>
+    <link rel="stylesheet" href="/assets/css/site.css">
 </head>
 <body>
-    <nav style="display: flex; justify-content: space-between; align-items: center; padding: 20px 40px; background: var(--surface); border-bottom: 1px solid rgba(255,255,255,0.05); flex-wrap: wrap; gap: 20px;">
-    <a href="/index.html" style="display: flex; align-items: center; gap: 15px; font-family: 'Montserrat', sans-serif; font-size: 1.5em; font-weight: 900; color: var(--text); text-decoration: none; letter-spacing: 1px;">
-        <img src="/logo-nav.webp" alt="SmartDeskDojo Logo" style="height: 40px; border-radius: 8px;" onerror="this.style.display='none'">
-        <span>SMARTDESK<span style="color: var(--accent1);">DOJO</span></span>
-    </a>
-    <div style="display: flex; gap: 20px; flex-wrap: wrap;">
-        <a href="/index.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Home</a>
-        <a href="/reviews.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Reviews</a>
-        <a href="/guides.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Guides</a>
-        <a href="/calculator.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Calculator</a>
-        <a href="/about.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">About</a>
-    </div>
-</nav>
-    <div class="hero"><img src="/portable-desk-setup-hero.webp" alt="A wood table at night with a laptop raised on a fold-flat stand, a portable monitor on a kickstand, a compact keyboard, a mouse, a white charger, a USB-C hub, and an open tech pouch." width="1600" height="900" fetchpriority="high"></div>
-    <main>
-        <h1>Portable Desk Setup 2026: How to Work From Anywhere Over the Holidays</h1>
-        <p style="color: var(--subtext); font-weight: 600; text-transform: uppercase; font-size: 0.85em; letter-spacing: 1px;">
-            PUBLISHED: <time datetime="2026-12-14">December 14, 2026</time> • UPDATED: <time datetime="2026-12-14">December 14, 2026</time> • SECTOR: PORTABLE SETUP<br>
-            <span style="color: var(--accent1); margin-top: 5px; display: block;">BY: <a href="../about.html#how-we-research" style="color: var(--accent1); text-decoration: underline;">SMARTDESKDOJO</a></span>
-        </p>
-        <p class="affiliate-note">As an Amazon Associate I earn from qualifying purchases.</p>
+    {% include site-header.html %}
 
-        <aside class="quick-picks" aria-label="Quick picks">
-            <span class="qp-kicker">Quick picks</span>
-            <div class="qp-row">
-                <div class="qp-copy">
-                    <span class="qp-badge">Best overall kit · stand</span>
-                    <p class="qp-name">Nexstand K2</p>
-                    <p class="qp-why">8 heights, 5.5–11.8 in, 0.52 lb, with a nylon sleeve.</p>
-                </div>
-                <a href="https://www.amazon.com/dp/B0HPW52R27?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Nexstand K2" data-placement="quick_picks" aria-label="Buy Nexstand K2 on Amazon (Opens in a new tab)">View on Amazon</a>
-            </div>
-            <div class="qp-row">
-                <div class="qp-copy">
-                    <span class="qp-badge">Best overall kit · second screen</span>
-                    <p class="qp-name">Arzopa A1 15.6"</p>
-                    <p class="qp-why">15.6-inch 1920×1080 IPS, 60Hz, kickstand, USB-C and HDMI. 1.63 lb.</p>
-                </div>
-                <a href="https://www.amazon.com/dp/B0CRKGCSGF?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Arzopa A1 15.6" data-placement="quick_picks" aria-label="Buy Arzopa A1 15.6 on Amazon (Opens in a new tab)">View on Amazon</a>
-            </div>
-            <div class="qp-row">
-                <div class="qp-copy">
-                    <span class="qp-badge">Best overall kit · keyboard</span>
-                    <p class="qp-name">Logitech Keys-To-Go 2</p>
-                    <p class="qp-why">Cover, scissor keys, 3 devices, coin cell up to 36 months. 7.76 oz.</p>
-                </div>
-                <a href="https://www.amazon.com/dp/B0D2F57W38?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Logitech Keys-To-Go 2" data-placement="quick_picks" aria-label="Buy Logitech Keys-To-Go 2 on Amazon (Opens in a new tab)">View on Amazon</a>
-            </div>
-            <div class="qp-row">
-                <div class="qp-copy">
-                    <span class="qp-badge">Best budget · mouse</span>
-                    <p class="qp-name">Logitech Pebble Mouse 2 M350s</p>
-                    <p class="qp-why">Black. 2.68 oz, 4,000 DPI, 3 devices, one AA included. Silent clicks.</p>
-                </div>
-                <a href="https://www.amazon.com/dp/B0BT4GFFGR?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Logitech Pebble Mouse 2 M350s" data-placement="quick_picks" aria-label="Buy Logitech Pebble Mouse 2 M350s on Amazon (Opens in a new tab)">View on Amazon</a>
-            </div>
-            <div class="qp-row">
-                <div class="qp-copy">
-                    <span class="qp-badge">Best budget · hub</span>
-                    <p class="qp-name">Anker 341 USB-C hub, 7-in-1</p>
-                    <p class="qp-why">4K at 30Hz HDMI, 85W to the laptop. Charger not included.</p>
-                </div>
-                <a href="https://www.amazon.com/dp/B07ZVKTP53?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Anker 341 USB-C Hub 7-in-1" data-placement="quick_picks" aria-label="Buy Anker 341 USB-C Hub 7-in-1 on Amazon (Opens in a new tab)">View on Amazon</a>
-            </div>
-            <div class="qp-row">
-                <div class="qp-copy">
-                    <span class="qp-badge">Best upgrade · stand</span>
-                    <p class="qp-name">MOFT Z Sit-Stand</p>
-                    <p class="qp-why">Folds to 0.5 in. Standing height 10 in. 33.7 oz. $69.99 on MOFT.com.</p>
-                </div>
-                <a href="https://www.amazon.com/dp/B08D395Z6R?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="MOFT Z Sit-Stand Laptop Desk" data-placement="quick_picks" aria-label="Buy MOFT Z Sit-Stand Laptop Desk on Amazon (Opens in a new tab)">View on Amazon</a>
-            </div>
-            <div class="qp-row">
-                <div class="qp-copy">
-                    <span class="qp-badge">Best upgrade · second screen</span>
-                    <p class="qp-name">ASUS ZenScreen MB16ACV</p>
-                    <p class="qp-why">15.6-inch 1080p, anti-glare, USB-C, sleeve in the box. 1.83 lb.</p>
-                </div>
-                <a href="https://www.amazon.com/dp/B0966YYP65?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="ASUS ZenScreen MB16ACV" data-placement="quick_picks" aria-label="Buy ASUS ZenScreen MB16ACV on Amazon (Opens in a new tab)">View on Amazon</a>
-            </div>
-        </aside>
+    
+    <main id="main-content" class="site-main">
+<div class="hero"><img src="/portable-desk-setup-hero.webp" alt="A wood table at night with a laptop raised on a fold-flat stand, a portable monitor on a kickstand, a compact keyboard, a mouse, a white charger, a USB-C hub, and an open tech pouch." width="1600" height="900" fetchpriority="high"></div>
+<div class="article-body">
+        <h1>Portable Desk Setup 2026: How to Work From Anywhere Over the Holidays</h1>
+        <p class="byline">By <a href="/about.html">SmartDeskDojo</a> · Updated December 2026</p>
+        <p class="affiliate-note">As an Amazon Associate I earn from qualifying purchases.</p>
+<aside class="quick-picks" aria-label="Quick Picks">
+<h2 class="qp-kicker">Quick Picks</h2>
+<article class="qp-card qp-card-best">
+<img class="qp-thumb" src="/portable-desk-setup-hero.webp" alt="" width="640" height="400">
+<div class="qp-copy">
+<span class="qp-badge">Best overall kit · stand</span>
+<h3 class="qp-name">Nexstand K2</h3>
+<p class="qp-why">8 heights, 5.5–11.8 in, 0.52 lb, with a nylon sleeve.</p>
+<ul class="qp-specs">
+<li>Best overall, stand</li>
+<li>0.52 lb</li>
+<li>8 heights, 5.5–11.8 in</li>
+</ul>
+</div>
+<a href="https://www.amazon.com/dp/B0HPW52R27?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Nexstand K2" data-placement="quick_picks" aria-label="Check price on Amazon — Nexstand K2">Check price on Amazon</a>
+</article>
+<article class="qp-card qp-card-best">
+<img class="qp-thumb" src="/portable-desk-setup-hero.webp" alt="" width="640" height="400">
+<div class="qp-copy">
+<span class="qp-badge">Best overall kit · second screen</span>
+<h3 class="qp-name">Arzopa A1 15.6"</h3>
+<p class="qp-why">15.6-inch 1920×1080 IPS, 60Hz, kickstand, USB-C and HDMI.</p>
+<ul class="qp-specs">
+<li>Arzopa A1</li>
+<li>Best overall, screen</li>
+<li>1.63 lb</li>
+</ul>
+</div>
+<a href="https://www.amazon.com/dp/B0CRKGCSGF?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Arzopa A1 15.6""" data-placement="quick_picks" aria-label="Check price on Amazon — Arzopa A1 15.6""">Check price on Amazon</a>
+</article>
+<article class="qp-card qp-card-best">
+<img class="qp-thumb" src="/portable-desk-setup-hero.webp" alt="" width="640" height="400">
+<div class="qp-copy">
+<span class="qp-badge">Best overall kit · keyboard</span>
+<h3 class="qp-name">Logitech Keys-To-Go 2</h3>
+<p class="qp-why">Cover, scissor keys, 3 devices, coin cell up to 36 months.</p>
+<ul class="qp-specs"><li>Scissor keys</li><li>3 devices</li><li>Coin cell up to 36 months</li></ul>
+</div>
+<a href="https://www.amazon.com/dp/B0D2F57W38?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Logitech Keys-To-Go 2" data-placement="quick_picks" aria-label="Check price on Amazon — Logitech Keys-To-Go 2">Check price on Amazon</a>
+</article>
+<article class="qp-card">
+<img class="qp-thumb" src="/portable-desk-setup-hero.webp" alt="" width="640" height="400">
+<div class="qp-copy">
+<span class="qp-badge">Best budget · mouse</span>
+<h3 class="qp-name">Logitech Pebble Mouse 2 M350s</h3>
+<p class="qp-why">2.68 oz, 4,000 DPI, 3 devices, one AA included.</p>
+<ul class="qp-specs">
+<li>Pebble Mouse 2</li>
+<li>Best budget, mouse</li>
+<li>2.68 oz</li>
+</ul>
+</div>
+<a href="https://www.amazon.com/dp/B0BT4GFFGR?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Logitech Pebble Mouse 2 M350s" data-placement="quick_picks" aria-label="Check price on Amazon — Logitech Pebble Mouse 2 M350s">Check price on Amazon</a>
+</article>
+<article class="qp-card">
+<img class="qp-thumb" src="/portable-desk-setup-hero.webp" alt="" width="640" height="400">
+<div class="qp-copy">
+<span class="qp-badge">Best budget · hub</span>
+<h3 class="qp-name">Anker 341 USB-C hub, 7-in-1</h3>
+<p class="qp-why">4K at 30Hz HDMI, 85W to the laptop.</p>
+<ul class="qp-specs">
+<li>Anker Nano 100W Check price on Amazon</li>
+<li>Wall charger</li>
+<li>7.3 oz</li>
+</ul>
+</div>
+<a href="https://www.amazon.com/dp/B07ZVKTP53?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Anker 341 USB-C hub, 7-in-1" data-placement="quick_picks" aria-label="Check price on Amazon — Anker 341 USB-C hub, 7-in-1">Check price on Amazon</a>
+</article>
+<article class="qp-card">
+<img class="qp-thumb" src="/portable-desk-setup-hero.webp" alt="" width="640" height="400">
+<div class="qp-copy">
+<span class="qp-badge">Best upgrade · stand</span>
+<h3 class="qp-name">MOFT Z Sit-Stand</h3>
+<p class="qp-why">The MOFT Z, model MS015, is the stand for people who also want to stand.</p>
+<ul class="qp-specs">
+<li>MOFT Z</li>
+<li>Best upgrade, stand</li>
+<li>33.7 oz</li>
+</ul>
+</div>
+<a href="https://www.amazon.com/dp/B08D395Z6R?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="MOFT Z Sit-Stand" data-placement="quick_picks" aria-label="Check price on Amazon — MOFT Z Sit-Stand">Check price on Amazon</a>
+</article>
+<article class="qp-card">
+<img class="qp-thumb" src="/portable-desk-setup-hero.webp" alt="" width="640" height="400">
+<div class="qp-copy">
+<span class="qp-badge">Best upgrade · second screen</span>
+<h3 class="qp-name">ASUS ZenScreen MB16ACV</h3>
+<p class="qp-why">15.6-inch 1080p, anti-glare, USB-C, sleeve in the box.</p>
+<ul class="qp-specs">
+<li>ZenScreen MB16ACV</li>
+<li>Best upgrade, screen</li>
+<li>1.83 lb</li>
+</ul>
+</div>
+<a href="https://www.amazon.com/dp/B0966YYP65?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="ASUS ZenScreen MB16ACV" data-placement="quick_picks" aria-label="Check price on Amazon — ASUS ZenScreen MB16ACV">Check price on Amazon</a>
+</article>
+</aside>
+
+
+        
 
         <h2>The kit, at a glance</h2>
         <p>On a phone, swipe the table sideways.</p>
         <div class="table-scroll" tabindex="0">
-            <table>
+            <table><caption>The kit, at a glance</caption>
                 <thead>
                     <tr>
-                        <th>Gear</th>
-                        <th>Role</th>
-                        <th>Weight</th>
-                        <th>The travel job</th>
+                        <th scope="col">Gear</th>
+                        <th scope="col">Role</th>
+                        <th scope="col">Weight</th>
+                        <th scope="col">The travel job</th>
                     </tr>
                 </thead>
                 <tbody>
                     <tr>
-                        <td>Nexstand K2</td>
+                        <th scope="row">Nexstand K2</th>
                         <td>Best overall, stand</td>
                         <td>0.52 lb</td>
                         <td>8 heights, 5.5–11.8 in</td>
                     </tr>
                     <tr>
-                        <td>MOFT Z</td>
+                        <th scope="row">MOFT Z</th>
                         <td>Best upgrade, stand</td>
                         <td>33.7 oz</td>
-                        <td>Folds to 0.5 in, stands at 10 in. $69.99 on MOFT.com</td>
+                        <td>Folds to 0.5 in, stands at 10 in.Check live price on MOFT.com</td>
                     </tr>
                     <tr>
-                        <td>Arzopa A1</td>
+                        <th scope="row">Arzopa A1</th>
                         <td>Best overall, screen</td>
                         <td>1.63 lb</td>
                         <td>15.6" 1080p, USB-C and HDMI</td>
                     </tr>
                     <tr>
-                        <td>ZenScreen MB16ACV</td>
+                        <th scope="row">ZenScreen MB16ACV</th>
                         <td>Best upgrade, screen</td>
                         <td>1.83 lb</td>
                         <td>1080p USB-C, sleeve, 3-year warranty</td>
                     </tr>
                     <tr>
-                        <td>Keys-To-Go 2</td>
+                        <th scope="row">Keys-To-Go 2</th>
                         <td>Best overall, keyboard</td>
                         <td>7.76 oz</td>
                         <td>Cover, 3 devices, coin cell</td>
                     </tr>
                     <tr>
-                        <td>MX Anywhere 3S <a href="https://www.amazon.com/dp/B0BPY1JM2Q?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Logitech MX Anywhere 3S" data-placement="comparison_table" aria-label="Buy Logitech MX Anywhere 3S on Amazon (Opens in a new tab)">Buy</a></td>
+                        <th scope="row">MX Anywhere 3S <a href="https://www.amazon.com/dp/B0BPY1JM2Q?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Logitech MX Anywhere 3S" data-placement="comparison_table" aria-label="Check price on Amazon — Logitech MX Anywhere 3S">Check price on Amazon</a></th>
                         <td>Rechargeable mouse</td>
                         <td>99 g</td>
                         <td>8,000 DPI, tracks on glass</td>
                     </tr>
                     <tr>
-                        <td>Pebble Mouse 2</td>
+                        <th scope="row">Pebble Mouse 2</th>
                         <td>Best budget, mouse</td>
                         <td>2.68 oz</td>
                         <td>Quiet clicks, one AA</td>
                     </tr>
                     <tr>
-                        <td>Anker Nano 100W <a href="https://www.amazon.com/dp/B0CM8WM4Y3?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Anker Nano 100W 3-port" data-placement="comparison_table" aria-label="Buy Anker Nano 100W 3-port on Amazon (Opens in a new tab)">Buy</a></td>
+                        <th scope="row">Anker Nano 100W <a href="https://www.amazon.com/dp/B0CM8WM4Y3?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Anker Nano 100W 3-port" data-placement="comparison_table" aria-label="Check price on Amazon — Anker Nano 100W 3-port">Check price on Amazon</a></th>
                         <td>Wall charger</td>
                         <td>7.3 oz</td>
                         <td>100W from one USB-C port, used alone</td>
                     </tr>
                     <tr>
-                        <td>Anker 341</td>
+                        <th scope="row">Anker 341</th>
                         <td>Best budget, hub</td>
                         <td>—</td>
                         <td>4K30 HDMI, 85W pass-through</td>
                     </tr>
                     <tr>
-                        <td>BAGSMART <a href="https://www.amazon.com/dp/B017SKRZIO?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="BAGSMART Electronics Organizer" data-placement="comparison_table" aria-label="Buy BAGSMART Electronics Organizer on Amazon (Opens in a new tab)">Buy</a></td>
+                        <th scope="row">BAGSMART <a href="https://www.amazon.com/dp/B017SKRZIO?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="BAGSMART Electronics Organizer" data-placement="comparison_table" aria-label="Check price on Amazon — BAGSMART Electronics Organizer">Check price on Amazon</a></th>
                         <td>Cable case</td>
                         <td>3.2 oz</td>
                         <td>10.6 × 7.5 × 1.2 in, cables only</td>
@@ -263,7 +295,7 @@
             <li>Folds to 14 × 1.5 × 1.5 in. Open, it needs about 9.84 × 8.66 in of table.</li>
             <li>Fits 10- to 17-inch laptops with a front edge under 2 cm. One-year warranty.</li>
         </ul>
-        <p><a href="https://www.amazon.com/dp/B0HPW52R27?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Nexstand K2" data-placement="article_body" aria-label="Buy Nexstand K2 on Amazon (Opens in a new tab)">View on Amazon</a></p>
+        <p><a href="https://www.amazon.com/dp/B0HPW52R27?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Nexstand K2" data-placement="article_body" aria-label="Check price on Amazon — Nexstand K2">Check price on Amazon</a></p>
 
         <h3>MOFT Z: best upgrade stand</h3>
         <p>The MOFT Z, model MS015, is the stand for people who also want to stand. It folds to 0.5 inches and rises to 10 inches. MOFT.com lists it at $69.99, in Gray and Black.</p>
@@ -272,7 +304,7 @@
             <li>Capacity 22 lb. Laptops up to 16 inches. The larger flap fits a deck up to 20 mm thick.</li>
             <li>Folded size is 11 × 9.4 × 0.5 in. Five configurations, in vegan leather, fiberglass, and magnets.</li>
         </ul>
-        <p><a href="https://www.amazon.com/dp/B08D395Z6R?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="MOFT Z Sit-Stand Laptop Desk" data-placement="article_body" aria-label="Buy MOFT Z Sit-Stand Laptop Desk on Amazon (Opens in a new tab)">View on Amazon</a></p>
+        <p><a href="https://www.amazon.com/dp/B08D395Z6R?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="MOFT Z Sit-Stand Laptop Desk" data-placement="article_body" aria-label="Check price on Amazon — MOFT Z Sit-Stand Laptop Desk">Check price on Amazon</a></p>
 
         <h2>02 // Portable monitors</h2>
         <p>Two screens on a borrowed table means the laptop plus one panel you can pack. A 15.6-inch 1080p panel is the week-away screen. The sharper desk panels are in the <a href="/articles/best-monitors-work-from-home-coding-2026.html" style="color: var(--accent1);">one-cable monitor guide</a>.</p>
@@ -285,7 +317,7 @@
             <li>1.63 lb and 0.35 in thick. Ports: 1 HDMI and 2 USB. Speakers are on the panel.</li>
             <li>Duplicate, extend, or second-screen mode. Two-year warranty.</li>
         </ul>
-        <p><a href="https://www.amazon.com/dp/B0CRKGCSGF?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Arzopa A1 15.6" data-placement="article_body" aria-label="Buy Arzopa A1 15.6 on Amazon (Opens in a new tab)">View on Amazon</a></p>
+        <p><a href="https://www.amazon.com/dp/B0CRKGCSGF?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Arzopa A1 15.6" data-placement="article_body" aria-label="Check price on Amazon — Arzopa A1 15.6">Check price on Amazon</a></p>
 
         <h3>ASUS ZenScreen MB16ACV: best upgrade screen</h3>
         <p>The MB16ACV is the step up for a sleeve, a portrait kickstand, and a 3-year warranty. It leads with USB-C and also has HDMI.</p>
@@ -294,7 +326,7 @@
             <li>1.83 lb, 10.5 mm thick. Kickstand works in portrait or landscape. A 1/4-inch thread takes a tripod.</li>
             <li>The box includes USB-C and USB-C-to-USB-A cables, a sleeve, and a warranty card.</li>
         </ul>
-        <p><a href="https://www.amazon.com/dp/B0966YYP65?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="ASUS ZenScreen MB16ACV" data-placement="article_body" aria-label="Buy ASUS ZenScreen MB16ACV on Amazon (Opens in a new tab)">View on Amazon</a></p>
+        <p><a href="https://www.amazon.com/dp/B0966YYP65?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="ASUS ZenScreen MB16ACV" data-placement="article_body" aria-label="Check price on Amazon — ASUS ZenScreen MB16ACV">Check price on Amazon</a></p>
 
         <h2>03 // Travel keyboard and mouse</h2>
         <p><a href="https://www.osha.gov/etools/computer-workstations/components/keyboards" style="color: var(--accent1);">OSHA's keyboard guidance</a> puts the keyboard in front of you, elbows close to the body, wrists straight. On a kitchen table the keyboard and mouse share the near edge. The laptop, up on the stand, is only the screen.</p>
@@ -306,7 +338,7 @@
             <li>9.84 × 4.13 × 0.17 in, 7.76 oz. A replaceable coin cell is installed, rated up to 36 months.</li>
             <li>Windows, Android, ChromeOS, iPadOS, iOS, and macOS. Logi Options+ sets the F-row.</li>
         </ul>
-        <p><a href="https://www.amazon.com/dp/B0D2F57W38?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Logitech Keys-To-Go 2" data-placement="article_body" aria-label="Buy Logitech Keys-To-Go 2 on Amazon (Opens in a new tab)">View on Amazon</a></p>
+        <p><a href="https://www.amazon.com/dp/B0D2F57W38?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Logitech Keys-To-Go 2" data-placement="article_body" aria-label="Check price on Amazon — Logitech Keys-To-Go 2">Check price on Amazon</a></p>
 
         <h3>Logitech MX Anywhere 3S</h3>
         <p>The MX Anywhere 3S is the rechargeable mouse. Pack the charge cable. A full charge is rated up to 70 days.</p>
@@ -315,7 +347,7 @@
             <li>Quiet clicks. MagSpeed wheel switches between ratchet and free-spin.</li>
             <li>Bluetooth, up to 3 devices. Logi Bolt receiver is separate. One-year warranty.</li>
         </ul>
-        <p><a href="https://www.amazon.com/dp/B0BPY1JM2Q?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Logitech MX Anywhere 3S" data-placement="article_body" aria-label="Buy Logitech MX Anywhere 3S on Amazon (Opens in a new tab)">View on Amazon</a></p>
+        <p><a href="https://www.amazon.com/dp/B0BPY1JM2Q?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Logitech MX Anywhere 3S" data-placement="article_body" aria-label="Check price on Amazon — Logitech MX Anywhere 3S">Check price on Amazon</a></p>
 
         <h3>Logitech Pebble Mouse 2 M350s: best budget</h3>
         <p>The Pebble is the 2.68-ounce mouse for the pouch, in Black. Choose it when the MX Anywhere 3S is more than the trip needs.</p>
@@ -324,7 +356,7 @@
             <li>Bluetooth, up to 3 devices. Silent Touch is listed as removing 90% of click noise. One AA is included.</li>
             <li>Windows, macOS, iPadOS, ChromeOS, and Android. One-year warranty.</li>
         </ul>
-        <p><a href="https://www.amazon.com/dp/B0BT4GFFGR?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Logitech Pebble Mouse 2 M350s" data-placement="article_body" aria-label="Buy Logitech Pebble Mouse 2 M350s on Amazon (Opens in a new tab)">View on Amazon</a></p>
+        <p><a href="https://www.amazon.com/dp/B0BT4GFFGR?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Logitech Pebble Mouse 2 M350s" data-placement="article_body" aria-label="Check price on Amazon — Logitech Pebble Mouse 2 M350s">Check price on Amazon</a></p>
 
         <h2>04 // One charger, one hub</h2>
         <p>The monitor cable takes picture and power from the laptop. A hub matters only when that same USB-C port also has to carry HDMI. A full dock for home is the <a href="/articles/best-usb-c-docking-stations-thunderbolt-2026.html" style="color: var(--accent1);">USB-C and Thunderbolt dock guide</a>.</p>
@@ -336,7 +368,7 @@
             <li>Three ports together split 45W, 30W, and 18W. Two USB-C ports split 60W and 40W.</li>
             <li>7.3 oz, about 2.6 × 1.2 × 2.2 in. 100–240V, North American plug. A 5-foot USB-C cable is in the box. 18-month warranty.</li>
         </ul>
-        <p><a href="https://www.amazon.com/dp/B0CM8WM4Y3?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Anker Nano 100W 3-port" data-placement="article_body" aria-label="Buy Anker Nano 100W 3-port on Amazon (Opens in a new tab)">View on Amazon</a></p>
+        <p><a href="https://www.amazon.com/dp/B0CM8WM4Y3?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Anker Nano 100W 3-port" data-placement="article_body" aria-label="Check price on Amazon — Anker Nano 100W 3-port">Check price on Amazon</a></p>
 
         <h3>Anker 341 USB-C hub: best budget</h3>
         <p>The 341, model A8346, is for a laptop with one USB-C port that still needs HDMI. Between the Nano and the laptop, the laptop sees 85W, not 100W. A laptop that needs the full 100W should skip the hub, or use it on a second port.</p>
@@ -345,7 +377,7 @@
             <li>Pass-through is listed at up to 85W to the laptop. The charger is not in the box.</li>
             <li>Gray aluminum, 4.61 × 2.1 × 0.57 in. Data up to 5 Gb/s. 18-month warranty.</li>
         </ul>
-        <p><a href="https://www.amazon.com/dp/B07ZVKTP53?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Anker 341 USB-C Hub 7-in-1" data-placement="article_body" aria-label="Buy Anker 341 USB-C Hub 7-in-1 on Amazon (Opens in a new tab)">View on Amazon</a></p>
+        <p><a href="https://www.amazon.com/dp/B07ZVKTP53?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Anker 341 USB-C Hub 7-in-1" data-placement="article_body" aria-label="Check price on Amazon — Anker 341 USB-C Hub 7-in-1">Check price on Amazon</a></p>
 
         <h2>05 // Tech pouch</h2>
         <h3>BAGSMART electronics organizer</h3>
@@ -355,7 +387,7 @@
             <li>Mesh pockets, elastic cable loops, and SD card slots. Cables are not included.</li>
             <li>Pack the Nano cable, the monitor cable, the MX Anywhere charge cable, and a spare AA.</li>
         </ul>
-        <p><a href="https://www.amazon.com/dp/B017SKRZIO?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="BAGSMART Electronics Organizer" data-placement="article_body" aria-label="Buy BAGSMART Electronics Organizer on Amazon (Opens in a new tab)">View on Amazon</a></p>
+        <p><a href="https://www.amazon.com/dp/B017SKRZIO?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="BAGSMART Electronics Organizer" data-placement="article_body" aria-label="Check price on Amazon — BAGSMART Electronics Organizer">Check price on Amazon</a></p>
 
         <h2>06 // Five minutes on the table</h2>
         <p>The K2, the A1, and the Keys-To-Go 2 add up to about 2.6 lb. The Nano and the pouch bring that to about 3.3 lb. The laptop is not in that sum.</p>
@@ -383,41 +415,17 @@
         <section class="related-reading" style="margin-top: 50px; padding-top: 30px; border-top: 2px solid rgba(255,255,255,0.1);">
             <h2 style="font-size: 1.3em; border-bottom: none; margin-bottom: 20px;">RELATED READING</h2>
             <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px;">
-                <a href="/articles/laptop-screen-extenders-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em;">Laptop Screen Extenders</a>
-                <a href="/articles/best-usb-c-docking-stations-thunderbolt-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em;">USB-C &amp; Thunderbolt Docks</a>
-                <a href="/articles/best-monitors-work-from-home-coding-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em;">One-Cable Monitors for Work and Code</a>
-                <a href="/articles/dual-monitor-setup-measurements-ergonomics.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em;">Dual Monitor Measurements</a>
-                <a href="/calculator.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em;">Ergonomic Calculator</a>
+                <a href="/articles/laptop-screen-extenders-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em;">Laptop Screen Extenders</a>
+                <a href="/articles/best-usb-c-docking-stations-thunderbolt-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em;">USB-C &amp; Thunderbolt Docks</a>
+                <a href="/articles/best-monitors-work-from-home-coding-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em;">One-Cable Monitors for Work and Code</a>
+                <a href="/articles/dual-monitor-setup-measurements-ergonomics.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em;">Dual Monitor Measurements</a>
+                <a href="/calculator.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em;">Ergonomic Calculator</a>
             </div>
         </section>
-    </main>
-<footer style="background: var(--surface); padding: 40px 20px; text-align: center; border-top: 1px solid rgba(255,255,255,0.05); margin-top: 60px;">
-    <p style="color: var(--subtext); font-size: 0.9em; max-width: 800px; margin: 0 auto 20px; line-height: 1.6;">
-        <strong>Affiliate Disclosure:</strong> SmartDeskDojo.com is a participant in the Amazon Services LLC Associates Program. As an Amazon Associate I earn from qualifying purchases.
-    </p>
-    <p style="color: var(--subtext); font-size: 0.85em; margin: 0;">&copy; 2026 SmartDeskDojo. Built for the Grind. | <a href='/privacy.html' style='color: var(--accent1); text-decoration: none;'>Privacy Policy</a></p>
-<div style="max-width: 500px; margin: 0 auto 20px; background: rgba(0,242,254,0.03); border: 1px solid rgba(0,242,254,0.15); border-radius: 8px; padding: 20px; text-align: center;">
-    <p style="color: var(--accent1); font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 0.9em; margin: 0 0 8px; text-transform: uppercase; letter-spacing: 1px;">Join the Dojo</p>
-    <p style="color: var(--subtext); font-size: 0.85em; margin: 0 0 15px;">Weekly battlestation gear picks. No spam, ever.</p>
-    <script src="https://f.convertkit.com/ckjs/ck.5.js"></script>
-    <form action="https://app.kit.com/forms/9480715/subscriptions" class="seva-form formkit-form" method="post" data-sv-form="9480715" data-uid="d163dc87e2" data-format="inline" data-version="5" data-options="{&quot;settings&quot;:{&quot;after_subscribe&quot;:{&quot;action&quot;:&quot;message&quot;,&quot;success_message&quot;:&quot;Success! Now check your email to confirm your subscription.&quot;},&quot;recaptcha&quot;:{&quot;enabled&quot;:false}}}" style="max-width: 500px; margin: 0 auto; width: 100%;">
-        <div data-style="full" style="display: block; width: 100%;">
-            <div data-element="column" class="formkit-column" style="padding: 0;">
-                <ul class="formkit-alert formkit-alert-error" data-element="errors" data-group="alert"></ul>
-                <div data-element="fields" class="seva-fields formkit-fields" style="display: flex; gap: 8px; justify-content: center; flex-wrap: wrap;">
-                    <div class="formkit-field" style="flex: 1; min-width: 160px;">
-                        <input class="formkit-input" name="email_address" aria-label="Email Address" placeholder="Your email" required type="email" style="width: 100%; padding: 10px 14px; background: var(--bg); border: 1px solid rgba(255,255,255,0.15); border-radius: 4px; color: var(--text); font-size: 0.9em; font-family: 'Inter', sans-serif;">
-                    </div>
-                    <button data-element="submit" class="formkit-submit" style="padding: 10px 20px; background: linear-gradient(90deg, var(--accent1), var(--accent2)); color: #000; border: none; border-radius: 4px; font-weight: 800; font-size: 0.85em; font-family: 'Montserrat', sans-serif; text-transform: uppercase; cursor: pointer; white-space: nowrap;">
-                        <div class="formkit-spinner" style="display: none;"><div></div><div></div><div></div></div>
-                        <span>Subscribe</span>
-                    </button>
-                </div>
-            </div>
-        </div>
-    </form>
-</div>
-</footer>
+    </div>
+</main>
+{% include site-footer.html %}
+
     <script src="/js/affiliate-tracking.js"></script>
     <script src="/js/search.js"></script>
 </body>

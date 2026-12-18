@@ -1,3 +1,6 @@
+---
+layout: null
+---
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -119,29 +122,52 @@
       ]
     }
     </script>
+    <link rel="stylesheet" href="/assets/css/site.css">
 </head>
 <body>
-    <nav style="display: flex; justify-content: space-between; align-items: center; padding: 20px 40px; background: var(--surface); border-bottom: 1px solid rgba(255,255,255,0.05); flex-wrap: wrap; gap: 20px;">
-    <a href="/index.html" style="display: flex; align-items: center; gap: 15px; font-family: 'Montserrat', sans-serif; font-size: 1.5em; font-weight: 900; color: var(--text); text-decoration: none; letter-spacing: 1px;">
-        <img src="/logo-nav.webp" alt="SmartDeskDojo Logo" style="height: 40px; border-radius: 8px;" onerror="this.style.display='none'">
-        <span>SMARTDESK<span style="color: var(--accent1);">DOJO</span></span>
-    </a>
-    <div style="display: flex; gap: 20px; flex-wrap: wrap;">
-        <a href="/index.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Home</a>
-        <a href="/reviews.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Reviews</a>
-        <a href="/guides.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Guides</a>
-        <a href="/calculator.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Calculator</a>
-        <a href="/about.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">About</a>
-    </div>
-</nav>
-    <div class="hero"><img src="/under-desk-exercise-hero.jpg" alt="Best Under-Desk Bikes &amp; Ellipticals 2026 Review" width="1200" height="600" fetchpriority="high"></div>
-    <main>
+    {% include site-header.html %}
+
+    
+    <main id="main-content" class="site-main">
+<div class="hero"><img src="/under-desk-exercise-hero.jpg" alt="Best Under-Desk Bikes &amp; Ellipticals 2026 Review" width="1200" height="600" fetchpriority="high"></div>
+<div class="article-body">
         <h1>BEST UNDER-DESK BIKES & ELLIPTICALS FOR ACTIVE WORKSTATIONS (2026)</h1>
-        <p style="color: var(--subtext); font-weight: 600; text-transform: uppercase; font-size: 0.85em; letter-spacing: 1px;">
-            DEPLOYED: JULY 2026 • SECTOR: ACTIVE WORKSTATION GEAR<br>
-            <span style="color: var(--accent1); margin-top: 5px; display: block;">BY: <a href="../about.html" style="color: var(--accent1); text-decoration: underline;">SMARTDESKDOJO</a></span>
-        </p>
+        <p class="byline">By <a href="/about.html">SmartDeskDojo</a> · Updated November 2026</p>
         <p class="affiliate-note">As an Amazon Associate I earn from qualifying purchases.</p>
+<aside class="quick-picks" aria-label="Quick Picks">
+<h2 class="qp-kicker">Quick Picks</h2>
+<article class="qp-card qp-card-best">
+<img class="qp-thumb" src="/under-desk-exercise-hero.jpg" alt="" width="640" height="400">
+<div class="qp-copy">
+<span class="qp-badge">Best Overall</span>
+<h3 class="qp-name">DeskCycle 2</h3>
+<p class="qp-why">The DeskCycle 2 earned its reputation as the gold standard for a reason.</p>
+<ul class="qp-specs"><li>Cubii Move</li><li>Lifepro FlexCycle</li></ul>
+</div>
+<a href="https://www.amazon.com/dp/B07BDRFMZK?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="DeskCycle 2" data-placement="quick_picks" aria-label="Check price on Amazon — DeskCycle 2">Check price on Amazon</a>
+</article>
+<article class="qp-card">
+<img class="qp-thumb" src="/under-desk-exercise-hero.jpg" alt="" width="640" height="400">
+<div class="qp-copy">
+<span class="qp-badge">Best Value</span>
+<h3 class="qp-name">Cubii Move pricing</h3>
+<p class="qp-why">At 8.5 inches tall, the Cubii Move is the lowest-profile of the six, and it fits under desks that sit around 26 inches.</p>
+<ul class="qp-specs"><li>At 8.5 inches tall</li><li>Cubii Move is the lowest-profile of the six</li><li>It fits under desks that sit around 26 inches</li></ul>
+</div>
+<a href="https://www.amazon.com/dp/B0BLFNN6JR?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Cubii Move pricing" data-placement="quick_picks" aria-label="Check price on Amazon — Cubii Move pricing">Check price on Amazon</a>
+</article>
+<article class="qp-card">
+<img class="qp-thumb" src="/under-desk-exercise-hero.jpg" alt="" width="640" height="400">
+<div class="qp-copy">
+<span class="qp-badge">Also consider</span>
+<h3 class="qp-name">Lifepro FlexCycle</h3>
+<p class="qp-why">Lifepro FlexCycle is one of the researched options in this guide.</p>
+<ul class="qp-specs"><li>DeskCycle 2</li><li>Cubii Move</li></ul>
+</div>
+<a href="https://www.amazon.com/dp/B088W7WTZN?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Lifepro FlexCycle" data-placement="quick_picks" aria-label="Check price on Amazon — Lifepro FlexCycle">Check price on Amazon</a>
+</article>
+</aside>
+
         
         <p>Walking pads get all the attention, but not everyone has the floor space or budget for a $400 treadmill under their desk. Under-desk bikes and ellipticals solve a different problem: staying active during Zoom calls and deep work without standing up, sweating through your shirt, or drowning out your microphone with motor noise.</p>
         
@@ -153,81 +179,81 @@
         <h2>01 // Magnetic vs Friction: The Only Spec That Matters</h2>
         <p>The single biggest variable across the under-desk exercise category isn't resistance levels or Bluetooth features. It's the resistance mechanism. Magnetic resistance uses opposing magnets to create drag with zero physical contact. Friction resistance literally rubs a pad against the flywheel. One is silent. The other is not.</p>
 
-        <div class="table-scroll" tabindex="0"><table>
+        <div class="table-scroll" tabindex="0"><table><caption>Magnetic vs Friction: The Only Spec That Matters</caption>
             <tr>
-                <th>Feature</th>
-                <th>Under-Desk Bike</th>
-                <th>Under-Desk Elliptical</th>
+                <th scope="col">Feature</th>
+                <th scope="col">Under-Desk Bike</th>
+                <th scope="col">Under-Desk Elliptical</th>
             </tr>
             <tr>
-                <td>Motion Type</td>
+                <th scope="row">Motion Type</th>
                 <td>Circular pedaling (vertical rotation)</td>
                 <td>Back-and-forth glide (horizontal push)</td>
             </tr>
             <tr>
-                <td>Muscle Focus</td>
+                <th scope="row">Muscle Focus</th>
                 <td>Quadriceps, calves</td>
                 <td>Hamstrings, glutes, quads</td>
             </tr>
             <tr>
-                <td>Typical Noise</td>
+                <th scope="row">Typical Noise</th>
                 <td>15-25 dB (near silent)</td>
                 <td>20-30 dB (still quiet)</td>
             </tr>
             <tr>
-                <td>Best For</td>
+                <th scope="row">Best For</th>
                 <td>Meetings, deep work, typing</td>
                 <td>All-day gentle movement</td>
             </tr>
             <tr>
-                <td>Price Range</td>
-                <td>$50-200</td>
-                <td>$110-180</td>
+                <th scope="row">Price Range</th>
+                <td>Check live price</td>
+                <td>Check live price</td>
             </tr>
         </table></div>
 
-        <div class="table-scroll" tabindex="0"><table>
+        <div class="table-scroll" tabindex="0"><table><caption>Comparison</caption>
             <tr>
-                <th>Specification</th>
-                <th><a class="buy-btn text-link" href="https://www.amazon.com/dp/B07BDRFMZK?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">DeskCycle 2</a></th>
-                <th><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0BLFNN6JR?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Cubii Move</a></th>
-                <th><a class="buy-btn text-link" href="https://www.amazon.com/dp/B088W7WTZN?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Lifepro FlexCycle</a></th>
+                <th scope="col">Specification</th>
+                <th scope="col"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B07BDRFMZK?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">DeskCycle 2</a></th>
+                <th scope="col"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0BLFNN6JR?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Cubii Move</a></th>
+                <th scope="col"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B088W7WTZN?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Lifepro FlexCycle</a></th>
             </tr>
             <tr>
-                <td>Resistance Type</td>
+                <th scope="row">Resistance Type</th>
                 <td>Magnetic (8 levels)</td>
                 <td>Magnetic (6 levels)</td>
                 <td>Magnetic (8 levels)</td>
             </tr>
             <tr>
-                <td>Motion Type</td>
+                <th scope="row">Motion Type</th>
                 <td>Cycling (vertical pedal)</td>
                 <td>Elliptical (glide)</td>
                 <td>Cycling (vertical pedal)</td>
             </tr>
             <tr>
-                <td>Noise Level</td>
+                <th scope="row">Noise Level</th>
                 <td>&lt;20 dB (near silent)</td>
                 <td>~25 dB (very quiet)</td>
                 <td>~22 dB (very quiet)</td>
             </tr>
             <tr>
-                <td>Unit Height</td>
+                <th scope="row">Unit Height</th>
                 <td>10 inches</td>
                 <td>8.5 inches</td>
                 <td>10.2 inches</td>
             </tr>
             <tr>
-                <td>Display</td>
+                <th scope="row">Display</th>
                 <td>LCD (time, distance, cal)</td>
                 <td>LCD + Bluetooth</td>
                 <td>LCD (time, distance, cal, RPM)</td>
             </tr>
             <tr>
-                <td>Price Range</td>
-                <td>$180-200</td>
-                <td>$150-180</td>
-                <td>$160-200</td>
+                <th scope="row">Price Range</th>
+                <td>Check live price</td>
+                <td>Check live price</td>
+                <td>Check live price</td>
             </tr>
         </table></div>
 
@@ -240,7 +266,7 @@
 
         <div class="pros-cons">
             <div class="pros">
-                <h4>THE UPGRADES (PROS)</h4>
+                <h3>THE UPGRADES (PROS)</h3>
                 <ul>
                     <li>Genuinely silent ,  usable on every call</li>
                     <li>Smooth magnetic resistance at all speeds</li>
@@ -248,7 +274,7 @@
                 </ul>
             </div>
             <div class="cons">
-                <h4>THE TRADEOFFS (CONS)</h4>
+                <h3>THE TRADEOFFS (CONS)</h3>
                 <ul>
                     <li>Most expensive option at ~$190</li>
                     <li>No Bluetooth or app tracking</li>
@@ -257,7 +283,7 @@
             </div>
         </div>
         
-        <p><a href="https://www.amazon.com/dp/B07BDRFMZK?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check DeskCycle 2 on Amazon (Opens in a new tab)">DeskCycle 2</a></p>
+        <p><a href="https://www.amazon.com/dp/B07BDRFMZK?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — DeskCycle 2" data-product="DeskCycle 2">Check price on Amazon</a></p>
 
         <img class="article-img" src="/under-desk-exercise-body-02.jpg" alt="Minimalist dark-themed home office desk setup with monitor, keyboard, and clean workspace layout" width="1200" height="700">
         <p class="article-img-caption">A well-organized dark-themed workspace ,  keeping your desk clear of clutter makes room for under-desk exercisers and improves focus during active work sessions.</p>
@@ -269,7 +295,7 @@
 
         <div class="pros-cons">
             <div class="pros">
-                <h4>THE UPGRADES (PROS)</h4>
+                <h3>THE UPGRADES (PROS)</h3>
                 <ul>
                     <li>Natural gliding motion ,  less repetitive than cycling</li>
                     <li>Lowest profile at 8.5 inches tall</li>
@@ -277,7 +303,7 @@
                 </ul>
             </div>
             <div class="cons">
-                <h4>THE TRADEOFFS (CONS)</h4>
+                <h3>THE TRADEOFFS (CONS)</h3>
                 <ul>
                     <li>Slightly louder than magnetic bike alternatives</li>
                     <li>App is basic ,  calorie estimates are rough</li>
@@ -286,47 +312,47 @@
             </div>
         </div>
 
-        <p><a href="https://www.amazon.com/dp/B0BLFNN6JR?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check Cubii Move pricing on Amazon (Opens in a new tab)">CHECK CUBII MOVE PRICE</a></p>
+        <p><a href="https://www.amazon.com/dp/B0BLFNN6JR?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — Cubii Move pricing" data-product="Cubii Move pricing">Check price on Amazon</a></p>
 
         <h2>04 // Budget & Value Tier: Vaunn vs Yosuda vs FlexCycle</h2>
         <p>The $50-140 range is where most people start shopping ,  and where the biggest mistakes happen. The Vaunn Medical Folding Pedal Exerciser at $50-80 uses friction resistance and makes an audible whirring noise that will absolutely get picked up by your microphone. It's fine for physical therapy or watching TV. It is not fine for WFH. Skip it unless you work in total isolation.</p>
 
-        <div class="table-scroll" tabindex="0"><table>
+        <div class="table-scroll" tabindex="0"><table><caption>Budget &amp; Value Tier: Vaunn vs Yosuda vs FlexCycle</caption>
             <tr>
-                <th>Specification</th>
-                <th>Vaunn Medical</th>
-                <th><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0CMXYLXQQ?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Yosuda</a></th>
-                <th><a class="buy-btn text-link" href="https://www.amazon.com/dp/B088W7WTZN?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Lifepro FlexCycle</a></th>
+                <th scope="col">Specification</th>
+                <th scope="col">Vaunn Medical</th>
+                <th scope="col"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0CMXYLXQQ?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Yosuda</a></th>
+                <th scope="col"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B088W7WTZN?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Lifepro FlexCycle</a></th>
             </tr>
             <tr>
-                <td>Resistance</td>
+                <th scope="row">Resistance</th>
                 <td>Friction (adjustable)</td>
                 <td>Magnetic (variable)</td>
                 <td>Magnetic (8 levels)</td>
             </tr>
             <tr>
-                <td>Noise</td>
+                <th scope="row">Noise</th>
                 <td>~40 dB (audible whir)</td>
                 <td>~28 dB (quiet)</td>
                 <td>~25 dB (quiet)</td>
             </tr>
             <tr>
-                <td>Motion</td>
+                <th scope="row">Motion</th>
                 <td>Cycling</td>
                 <td>Elliptical</td>
                 <td>Cycling</td>
             </tr>
             <tr>
-                <td>WFH-Ready</td>
+                <th scope="row">WFH-Ready</th>
                 <td>No (too loud)</td>
                 <td>Yes</td>
                 <td>Yes</td>
             </tr>
             <tr>
-                <td>Price</td>
-                <td>$50-80</td>
-                <td>$110-140</td>
-                <td>$130-160</td>
+                <th scope="row">Price</th>
+                <td>Check live price</td>
+                <td>Check live price</td>
+                <td>Check live price</td>
             </tr>
         </table></div>
 
@@ -340,7 +366,7 @@
         <div class="calc-promo">
             <h3>DESK CLEARANCE CALCULATOR</h3>
             <p style="margin-bottom: 20px;">Enter your desk height and chair measurements to confirm under-desk exerciser clearance before buying. Get it wrong and you'll be returning a $180 paperweight.</p>
-            <a href="/calculator.html" class="buy-btn" style="display: inline-block;">RUN ERGONOMIC CALCULATOR</a>
+            <a href="/calculator.html" class="btn-table" style="display: inline-block;">RUN ERGONOMIC CALCULATOR</a>
         </div>
 
         <img class="article-img" src="/under-desk-exercise-body-01.jpg" alt="Dark-themed home office desk setup with clean workspace and generous leg clearance for under-desk fitness equipment" width="1200" height="750">
@@ -356,40 +382,16 @@
         <section class="related-reading" style="margin-top: 50px; padding-top: 30px; border-top: 2px solid rgba(255,255,255,0.1);">
             <h2 style="font-size: 1.3em; border-bottom: none; margin-bottom: 20px;">RELATED READING</h2>
             <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px;">
-                <a href="/articles/active-workstation-walking-pads-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em; transition: all 0.2s;">Best Walking Pads 2026: Goplus, WalkingPad, Yagud</a>
-                <a href="/articles/walking-pad-30-day-data-results.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em; transition: all 0.2s;">Walking Pad After a Month: Noise, Novelty, and Belt Tracking</a>
-                <a href="/articles/best-anti-fatigue-mats-footrests-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em; transition: all 0.2s;">Best Anti-Fatigue Mats & Footrests 2026</a>
+                <a href="/articles/active-workstation-walking-pads-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em; transition: all 0.2s;">Best Walking Pads 2026: Goplus, WalkingPad, Yagud</a>
+                <a href="/articles/walking-pad-30-day-data-results.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em; transition: all 0.2s;">Walking Pad After a Month: Noise, Novelty, and Belt Tracking</a>
+                <a href="/articles/best-anti-fatigue-mats-footrests-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em; transition: all 0.2s;">Best Anti-Fatigue Mats & Footrests 2026</a>
             </div>
         </section>
 
-    </main>
-<footer style="background: var(--surface); padding: 40px 20px; text-align: center; border-top: 1px solid rgba(255,255,255,0.05); margin-top: 60px;">
-    <p style="color: var(--subtext); font-size: 0.9em; max-width: 800px; margin: 0 auto 20px; line-height: 1.6;">
-        <strong>Affiliate Disclosure:</strong> SmartDeskDojo.com is a participant in the Amazon Services LLC Associates Program. As an Amazon Associate I earn from qualifying purchases. We also participate in other affiliate programs and are compensated for referring traffic and business to these companies.
-    </p>
-    <p style="color: var(--subtext); font-size: 0.85em; margin: 0;">&copy; 2026 SmartDeskDojo. Built for the Grind. | <a href='/privacy.html' style='color: var(--accent1); text-decoration: none;'>Privacy Policy</a></p>
-<div style="max-width: 500px; margin: 0 auto 20px; background: rgba(0,242,254,0.03); border: 1px solid rgba(0,242,254,0.15); border-radius: 8px; padding: 20px; text-align: center;">
-    <p style="color: var(--accent1); font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 0.9em; margin: 0 0 8px; text-transform: uppercase; letter-spacing: 1px;">Join the Dojo</p>
-    <p style="color: var(--subtext); font-size: 0.85em; margin: 0 0 15px;">Weekly battlestation gear picks. No spam, ever.</p>
-    <script src="https://f.convertkit.com/ckjs/ck.5.js"></script>
-    <form action="https://app.kit.com/forms/9480715/subscriptions" class="seva-form formkit-form" method="post" data-sv-form="9480715" data-uid="d163dc87e2" data-format="inline" data-version="5" data-options="{&quot;settings&quot;:{&quot;after_subscribe&quot;:{&quot;action&quot;:&quot;message&quot;,&quot;success_message&quot;:&quot;Success! Now check your email to confirm your subscription.&quot;},&quot;recaptcha&quot;:{&quot;enabled&quot;:false}}}" style="max-width: 500px; margin: 0 auto; width: 100%;">
-        <div data-style="full" style="display: block; width: 100%;">
-            <div data-element="column" class="formkit-column" style="padding: 0;">
-                <ul class="formkit-alert formkit-alert-error" data-element="errors" data-group="alert"></ul>
-                <div data-element="fields" class="seva-fields formkit-fields" style="display: flex; gap: 8px; justify-content: center; flex-wrap: wrap;">
-                    <div class="formkit-field" style="flex: 1; min-width: 160px;">
-                        <input class="formkit-input" name="email_address" aria-label="Email Address" placeholder="Your email" required type="email" style="width: 100%; padding: 10px 14px; background: var(--bg); border: 1px solid rgba(255,255,255,0.15); border-radius: 4px; color: var(--text); font-size: 0.9em; font-family: 'Inter', sans-serif;">
-                    </div>
-                    <button data-element="submit" class="formkit-submit" style="padding: 10px 20px; background: linear-gradient(90deg, var(--accent1), var(--accent2)); color: #000; border: none; border-radius: 4px; font-weight: 800; font-size: 0.85em; font-family: 'Montserrat', sans-serif; text-transform: uppercase; cursor: pointer; white-space: nowrap;">
-                        <div class="formkit-spinner" style="display: none;"><div></div><div></div><div></div></div>
-                        <span>Subscribe</span>
-                    </button>
-                </div>
-            </div>
-        </div>
-    </form>
-</div>
-</footer>
+    </div>
+</main>
+{% include site-footer.html %}
+
 
     <script src="/js/affiliate-tracking.js"></script>
     <script src="/js/search.js"></script>

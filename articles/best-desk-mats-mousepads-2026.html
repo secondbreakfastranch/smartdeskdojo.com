@@ -1,3 +1,6 @@
+---
+layout: null
+---
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -120,57 +123,64 @@
       ]
     }
     </script>
+    <link rel="stylesheet" href="/assets/css/site.css">
 </head>
 <body>
-    <nav style="display: flex; justify-content: space-between; align-items: center; padding: 20px 40px; background: var(--surface); border-bottom: 1px solid rgba(255,255,255,0.05); flex-wrap: wrap; gap: 20px;">
-    <a href="/index.html" style="display: flex; align-items: center; gap: 15px; font-family: 'Montserrat', sans-serif; font-size: 1.5em; font-weight: 900; color: var(--text); text-decoration: none; letter-spacing: 1px;">
-        <img src="/logo-nav.webp" alt="SmartDeskDojo Logo" style="height: 40px; border-radius: 8px;" onerror="this.style.display='none'">
-        <span>SMARTDESK<span style="color: var(--accent1);">DOJO</span></span>
-    </a>
-    <div style="display: flex; gap: 20px; flex-wrap: wrap;">
-        <a href="/index.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Home</a>
-        <a href="/reviews.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Reviews</a>
-        <a href="/guides.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Guides</a>
-        <a href="/calculator.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Calculator</a>
-        <a href="/about.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">About</a>
-    </div>
-</nav>
-    <div class="hero"><img src="/desk-mat-hero.webp" alt="Best Desk Mats &amp; Mousepads 2026: Compared" width="1200" height="1800" fetchpriority="high"></div>
-    <main>
-        <h1>Best Desk Mats &amp; Mousepads 2026: Wool, XL Cloth</h1>
-        <p style="color: var(--subtext); font-weight: 600; text-transform: uppercase; font-size: 0.85em; letter-spacing: 1px;">
-            DEPLOYED: JUNE 2026 • SECTOR: DESK ACCESSORIES<br>
-            <span style="color: var(--accent1); margin-top: 5px; display: block;">BY: <a href="../about.html" style="color: var(--accent1); text-decoration: underline;">SMARTDESKDOJO</a></span>
-        </p>
-        <p class="affiliate-note">As an Amazon Associate I earn from qualifying purchases.</p>
+    {% include site-header.html %}
 
-        <aside class="quick-picks" aria-label="Quick picks">
-            <span class="qp-kicker">Quick Picks</span>
-            <div class="qp-row">
-                <div class="qp-copy">
-                    <span class="qp-badge">Best premium on Amazon</span>
-                    <p class="qp-name">Orbitkey Desk Mat</p>
-                    <p class="qp-why">Vegan leather desk mat with a felt base and a magnetic cable organizer.</p>
-                </div>
-                <a href="https://www.amazon.com/dp/B08T6SZ37R?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Orbitkey Desk Mat" data-placement="quick_picks" aria-label="Check Orbitkey Desk Mat on Amazon (Opens in a new tab)">View on Amazon</a>
-            </div>
-            <div class="qp-row">
-                <div class="qp-copy">
-                    <span class="qp-badge">Daily driver</span>
-                    <p class="qp-name">Logitech Desk Mat Studio</p>
-                    <p class="qp-why">Studio Series cloth mat in mid grey, 27.6 by 11.8 inches.</p>
-                </div>
-                <a href="https://www.amazon.com/dp/B09DV8WKK8?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Logitech Desk Mat Studio" data-placement="quick_picks" aria-label="Check Logitech Desk Mat Studio on Amazon (Opens in a new tab)">View on Amazon</a>
-            </div>
-            <div class="qp-row">
-                <div class="qp-copy">
-                    <span class="qp-badge">Budget</span>
-                    <p class="qp-name">FireBee extended pad</p>
-                    <p class="qp-why">Extended cloth pad, about 31.5 by 11.8 inches, with stitched edges.</p>
-                </div>
-                <a href="https://www.amazon.com/dp/B074653GNK?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="FireBee extended pad" data-placement="quick_picks" aria-label="Check FireBee extended pad on Amazon (Opens in a new tab)">View on Amazon</a>
-            </div>
-        </aside>
+    
+    <main id="main-content" class="site-main">
+<div class="hero"><img src="/desk-mat-hero.webp" alt="Best Desk Mats &amp; Mousepads 2026: Compared" width="1200" height="1800" fetchpriority="high"></div>
+<div class="article-body">
+        <h1>Best Desk Mats &amp; Mousepads 2026: Wool, XL Cloth</h1>
+        <p class="byline">By <a href="/about.html">SmartDeskDojo</a> · Updated November 2026</p>
+        <p class="affiliate-note">As an Amazon Associate I earn from qualifying purchases.</p>
+<aside class="quick-picks" aria-label="Quick Picks">
+<h2 class="qp-kicker">Quick Picks</h2>
+<article class="qp-card qp-card-best">
+<img class="qp-thumb" src="/desk-mat-hero.webp" alt="" width="640" height="400">
+<div class="qp-copy">
+<span class="qp-badge">Best premium on Amazon</span>
+<h3 class="qp-name">Orbitkey Desk Mat</h3>
+<p class="qp-why">Vegan leather desk mat with a felt base and a magnetic cable organizer.</p>
+<ul class="qp-specs">
+<li>Vegan Leather + Felt</li>
+<li>35.4×16.5</li>
+</ul>
+</div>
+<a href="https://www.amazon.com/dp/B08T6SZ37R?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Orbitkey Desk Mat" data-placement="quick_picks" aria-label="Check price on Amazon — Orbitkey Desk Mat">Check price on Amazon</a>
+</article>
+<article class="qp-card">
+<img class="qp-thumb" src="/desk-mat-hero.webp" alt="" width="640" height="400">
+<div class="qp-copy">
+<span class="qp-badge">Daily driver</span>
+<h3 class="qp-name">Logitech Desk Mat Studio</h3>
+<p class="qp-why">Studio Series cloth mat in mid grey, 27.6 by 11.8 inches.</p>
+<ul class="qp-specs">
+<li>Cloth (Polyester)</li>
+<li>27.6×11.8</li>
+</ul>
+</div>
+<a href="https://www.amazon.com/dp/B09DV8WKK8?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Logitech Desk Mat Studio" data-placement="quick_picks" aria-label="Check price on Amazon — Logitech Desk Mat Studio">Check price on Amazon</a>
+</article>
+<article class="qp-card">
+<img class="qp-thumb" src="/desk-mat-hero.webp" alt="" width="640" height="400">
+<div class="qp-copy">
+<span class="qp-badge">Budget</span>
+<h3 class="qp-name">FireBee extended pad</h3>
+<p class="qp-why">Extended cloth pad, about 31.5 by 11.8 inches, with stitched edges.</p>
+<ul class="qp-specs">
+<li>FireBee Extended</li>
+<li>Cloth (Micro-Fiber)</li>
+<li>31.5×11.8</li>
+</ul>
+</div>
+<a href="https://www.amazon.com/dp/B074653GNK?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="FireBee extended pad" data-placement="quick_picks" aria-label="Check price on Amazon — FireBee extended pad">Check price on Amazon</a>
+</article>
+</aside>
+
+
+        
         
         <p>Your desk mat is the single most overlooked piece of a productive battlestation. A good one anchors your entire workspace ,  including that <a href="/articles/hall-effect-keyboards-productivity-2026.html" style="color: var(--accent1);">Hall Effect keyboard you agonized over</a> ,  to a surface that actually feels intentional. A bad one crumbles at the edges after three months and forces your mouse into an uneven glide.</p>
         
@@ -182,87 +192,87 @@
         <h2>01 // The Seven Contenders: Spec Comparison</h2>
         <p>The desk mat market has split into four materials and seven price points:</p>
 
-        <div class="table-scroll" tabindex="0"><table>
+        <div class="table-scroll" tabindex="0"><table><caption>The Seven Contenders: Spec Comparison</caption>
             <tr>
-                <th>Product</th>
-                <th>Material</th>
-                <th>Size (inches)</th>
-                <th>Price</th>
+                <th scope="col">Product</th>
+                <th scope="col">Material</th>
+                <th scope="col">Size (inches)</th>
+                <th scope="col">Price</th>
             </tr>
             <tr>
-                <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0B13ZBX29?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Graf Lantz Mosen Large</a></td>
+                <th scope="row"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0B13ZBX29?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Graf Lantz Mosen Large</a></th>
                 <td>100% merino wool felt</td>
                 <td>31×19.5</td>
                 <td>Not published</td>
             </tr>
             <tr>
-                <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B08T6SZ37R?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Orbitkey Desk Mat</a></td>
+                <th scope="row"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B08T6SZ37R?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Orbitkey Desk Mat</a></th>
                 <td>Vegan Leather + Felt</td>
                 <td>35.4×16.5</td>
-                <td>$60–$90</td>
+                <td>Check live price</td>
             </tr>
             <tr>
-                <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B09DV8WKK8?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Logitech Desk Mat Studio</a></td>
+                <th scope="row"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B09DV8WKK8?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Logitech Desk Mat Studio</a></th>
                 <td>Cloth (Polyester)</td>
                 <td>27.6×11.8</td>
-                <td>$30–$50</td>
+                <td>Check live price</td>
             </tr>
             <tr>
-                <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0885632M9?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Razer Gigantus V2 3XL</a></td>
+                <th scope="row"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0885632M9?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Razer Gigantus V2 3XL</a></th>
                 <td>Textured Cloth</td>
                 <td>47.24×21.65</td>
-                <td>$25–$40</td>
+                <td>Check live price</td>
             </tr>
             <tr>
-                <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B08QSNNV5H?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Corsair MM700 RGB</a></td>
+                <th scope="row"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B08QSNNV5H?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Corsair MM700 RGB</a></th>
                 <td>Cloth (Micro-Weave)</td>
                 <td>36.6×15.8</td>
-                <td>$40–$60</td>
+                <td>Check live price</td>
             </tr>
             <tr>
-                <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B098PB2Q3V?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Deltahub Felt Desk Pad</a></td>
+                <th scope="row"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B098PB2Q3V?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Deltahub Felt Desk Pad</a></th>
                 <td>Synthetic felt</td>
                 <td>35.4×11.8</td>
                 <td>Not published</td>
             </tr>
             <tr>
-                <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B074653GNK?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">FireBee Extended</a></td>
+                <th scope="row"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B074653GNK?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">FireBee Extended</a></th>
                 <td>Cloth (Micro-Fiber)</td>
                 <td>31.5×11.8</td>
-                <td>$12–$18</td>
+                <td>Check live price</td>
             </tr>
         </table></div>
 
         <h2>02 // Material Breakdown: What You're Actually Paying For</h2>
         <p>Every desk mat is one of four materials. The price tag tells you which one ,  but not how well it was executed. Here is how those materials tend to hold up, based on manufacturer durability notes and long-term owner reports:</p>
 
-        <div class="table-scroll" tabindex="0"><table>
+        <div class="table-scroll" tabindex="0"><table><caption>Material Breakdown: What You're Actually Paying For</caption>
             <tr>
-                <th>Material</th>
-                <th>Mouse Glide</th>
-                <th>Durability</th>
-                <th>Best For</th>
+                <th scope="col">Material</th>
+                <th scope="col">Mouse Glide</th>
+                <th scope="col">Durability</th>
+                <th scope="col">Best For</th>
             </tr>
             <tr>
-                <td>Wool or synthetic felt (Graf Lantz, Deltahub)</td>
+                <th scope="row">Wool or synthetic felt (Graf Lantz, Deltahub)</th>
                 <td>Moderate friction, very controlled</td>
                 <td>3–5 years, edges may pill</td>
                 <td>Writers, designers, tactile preference</td>
             </tr>
             <tr>
-                <td>Vegan Leather (Orbitkey)</td>
+                <th scope="row">Vegan Leather (Orbitkey)</th>
                 <td>Smooth, low friction</td>
                 <td>2–4 years, wipe-clean surface</td>
                 <td>Spill-prone desks, executive setups</td>
             </tr>
             <tr>
-                <td>Micro-Weave Cloth (Logitech, Corsair)</td>
+                <th scope="row">Micro-Weave Cloth (Logitech, Corsair)</th>
                 <td>Speed-oriented, low friction</td>
                 <td>2–3 years, edge fraying common</td>
                 <td>Mouse-heavy workflows, gaming hybrid</td>
             </tr>
             <tr>
-                <td>Budget Cloth (Razer, FireBee)</td>
+                <th scope="row">Budget Cloth (Razer, FireBee)</th>
                 <td>Smooth to moderate</td>
                 <td>1–2 years, stitched edges critical</td>
                 <td>Value buyers, large-format needs</td>
@@ -279,14 +289,14 @@
 
         <div class="pros-cons">
             <div class="pros">
-                <h4>THE UPGRADES (PROS)</h4>
+                <h3>THE UPGRADES (PROS)</h3>
                 <ul>
                     <li>Natural wool felt improves keyboard acoustics</li>
                     <li>Leather surfaces are spill-proof and wipe-clean</li>
                 </ul>
             </div>
             <div class="cons">
-                <h4>THE TRADEOFFS (CONS)</h4>
+                <h3>THE TRADEOFFS (CONS)</h3>
                 <ul>
                     <li>$80–$120 for a desk mat is objectively steep</li>
                     <li>Felt mats pill at the wrist contact point over time</li>
@@ -294,7 +304,7 @@
             </div>
         </div>
 
-        <p><a href="https://www.amazon.com/dp/B0B13ZBX29?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Graf Lantz Mosen Large" data-placement="article_body" aria-label="Buy Graf Lantz Mosen Large on Amazon (Opens in a new tab)">Buy the Graf Lantz Mosen</a></p>
+        <p><a href="https://www.amazon.com/dp/B0B13ZBX29?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Graf Lantz Mosen Large" data-placement="article_body" aria-label="Check price on Amazon — Graf Lantz Mosen Large">Check price on Amazon</a></p>
 
         <h2>04 // Mid-Tier: Logitech Studio vs Razer Gigantus V2</h2>
         <p>At $30–$50, you leave premium materials behind but gain surface area. The Logitech Desk Mat Studio is thin, tightly woven cloth that stays flat with zero edge curl out of the box. At 27.6×11.8 inches, it is too small for keyboard-plus-mouse coverage, but as a pure mouse surface it is flawless.</p>
@@ -303,14 +313,14 @@
 
         <div class="pros-cons">
             <div class="pros">
-                <h4>THE UPGRADES (PROS)</h4>
+                <h3>THE UPGRADES (PROS)</h3>
                 <ul>
                     <li>Gigantus V2 3XL covers a full desk at 47.24×21.65 inches</li>
                     <li>Logitech Studio has perfect out-of-box flatness</li>
                 </ul>
             </div>
             <div class="cons">
-                <h4>THE TRADEOFFS (CONS)</h4>
+                <h3>THE TRADEOFFS (CONS)</h3>
                 <ul>
                     <li>Logitech Studio is too small for keyboard + mouse</li>
                     <li>Razer's branded aesthetic doesn't blend into professional setups</li>
@@ -318,7 +328,7 @@
             </div>
         </div>
 
-        <p><a href="https://www.amazon.com/dp/B0885632M9?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Razer Gigantus V2 3XL" data-placement="article_body" aria-label="Buy Razer Gigantus V2 3XL on Amazon (Opens in a new tab)">Buy the Gigantus V2 3XL</a></p>
+        <p><a href="https://www.amazon.com/dp/B0885632M9?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Razer Gigantus V2 3XL" data-placement="article_body" aria-label="Check price on Amazon — Razer Gigantus V2 3XL">Check price on Amazon</a></p>
 
         <h2>05 // RGB Meets Productivity: Corsair MM700</h2>
         <p>RGB desk mats have been gaming territory ,  but the MM700 changes that. Its edge lighting, set to static warm white at 30%, doubles as bias lighting that reduces eye strain in dark rooms. The micro-weave surface pairs well with <a href="/articles/ai-mice-vs-traditional-productivity-2026.html" style="color: var(--accent1);">productivity mice like the MX Master 3S</a>.</p>
@@ -328,7 +338,7 @@
         <div class="feature-block">
             <strong>RGB as bias lighting:</strong> The Corsair MM700 is a 36.6 by 15.8 inch cloth pad, 4 mm thick, with three-zone RGB and a two-port USB hub. A static warm-white setting is the bias-light use.
         </div>
-        <p><a href="https://www.amazon.com/dp/B08QSNNV5H?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Corsair MM700 RGB" data-placement="article_body" aria-label="Buy Corsair MM700 RGB on Amazon (Opens in a new tab)">Buy the MM700</a></p>
+        <p><a href="https://www.amazon.com/dp/B08QSNNV5H?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Corsair MM700 RGB" data-placement="article_body" aria-label="Check price on Amazon — Corsair MM700 RGB">Check price on Amazon</a></p>
 
         <h2>06 // Budget Tier: Deltahub vs FireBee</h2>
         <p>The FireBee Extended is the low-price cloth pad: stitched edges, a micro-fiber surface, and an all-black option with no visible branding. The Deltahub medium pad is synthetic felt with sewn edges, a non-slip bottom, 35.4 by 11.8 inches, and 3.5 mm thick.</p>
@@ -336,34 +346,34 @@
         <img src="/desk-mat-body-03.jpg" alt="Extended budget desk mat with keyboard, mouse, and clean cable management on an organized dark battle station desk" class="article-img" loading="lazy" width="1200" height="800">
         <p class="article-img-caption">Budget extended mats like the FireBee cover your keyboard and mouse zone for under $15 ,  stitched edges are the non-negotiable feature that separates a one-year pad from a one-month disappointment.</p>
 
-        <div class="table-scroll" tabindex="0"><table>
+        <div class="table-scroll" tabindex="0"><table><caption>Comparison</caption>
             <tr>
-                <th>Feature</th>
-                <th><a class="buy-btn text-link" href="https://www.amazon.com/dp/B098PB2Q3V?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Deltahub Felt</a></th>
-                <th><a class="buy-btn text-link" href="https://www.amazon.com/dp/B074653GNK?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">FireBee Extended</a></th>
+                <th scope="col">Feature</th>
+                <th scope="col"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B098PB2Q3V?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Deltahub Felt</a></th>
+                <th scope="col"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B074653GNK?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">FireBee Extended</a></th>
             </tr>
             <tr>
-                <td>Price</td>
+                <th scope="row">Price</th>
                 <td>Not published</td>
-                <td>$12–$18</td>
+                <td>Check live price</td>
             </tr>
             <tr>
-                <td>Material</td>
+                <th scope="row">Material</th>
                 <td>Synthetic felt, non-slip bottom</td>
                 <td>Micro-fiber cloth + rubber</td>
             </tr>
             <tr>
-                <td>Thickness</td>
+                <th scope="row">Thickness</th>
                 <td>3.5 mm</td>
                 <td>3mm</td>
             </tr>
             <tr>
-                <td>Edge Stitching</td>
+                <th scope="row">Edge Stitching</th>
                 <td>Sewn edges</td>
                 <td>Yes (thread-stitched)</td>
             </tr>
             <tr>
-                <td>Best For</td>
+                <th scope="row">Best For</th>
                 <td>Felt feel on a budget</td>
                 <td>Maximum value, large coverage</td>
             </tr>
@@ -375,7 +385,7 @@
         <div class="calc-promo">
             <h3>MEASURE BEFORE YOU BUY</h3>
             <p style="color: var(--subtext); font-size: 1em; max-width: 600px; margin: 15px auto;">Desk mats are the most size-mismatched desk accessory. Confirm your desk depth, keyboard footprint, and preferred mouse zone with the Battlestation Ergonomic Calculator before picking a size.</p>
-            <a href="/calculator.html" class="buy-btn" style="margin-top: 10px;">LAUNCH ERGONOMIC CALCULATOR</a>
+            <a href="/calculator.html" class="btn-table" style="margin-top: 10px;">LAUNCH ERGONOMIC CALCULATOR</a>
         </div>
 
         <h2>08 // BEST DESK MAT FOR MECHANICAL KEYBOARD USERS</h2>
@@ -396,48 +406,24 @@
 
         <p><strong>Best RGB:</strong> <strong>Corsair MM700</strong> ($40–$60) earns its premium on features, not flash. The bias-lighting use case is real, and the micro-weave surface handles work and gaming mice without compromise.</p>
 
-        <p style="margin-top: 30px;"><a href="https://www.amazon.com/dp/B08T6SZ37R?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Shop Orbitkey Desk Mat on Amazon (Opens in a new tab)">CHECK ORBITKEY DESK MAT ON AMAZON</a></p>
+        <p style="margin-top: 30px;"><a href="https://www.amazon.com/dp/B08T6SZ37R?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — Shop Orbitkey Desk Mat" data-product="Shop Orbitkey Desk Mat">Check price on Amazon</a></p>
 
     
         <!-- Related Reading -->
         <section class="related-reading" style="margin-top: 50px; padding-top: 30px; border-top: 2px solid rgba(255,255,255,0.1);">
             <h2 style="font-size: 1.3em; border-bottom: none; margin-bottom: 20px;">RELATED READING</h2>
             <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px;">
-                <a href="/articles/complete-amazon-desk-setup-under-500-cyber-monday-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em; transition: all 0.2s;">Complete Amazon Desk Setup Under $500 (Cyber Monday 2026)</a>
-                <a href="/articles/best-desk-shelves-monitor-risers-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em; transition: all 0.2s;">Best Desk Shelves & Monitor Risers 2026</a>
-                <a href="/articles/best-desk-lamps-task-lighting-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em; transition: all 0.2s;">Best Desk Lamps & Task Lighting 2026</a>
-                <a href="/articles/best-under-desk-pc-mounts-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em; transition: all 0.2s;">Best Under-Desk PC Mounts 2026: VIVO vs Dezctop</a>
+                <a href="/articles/complete-amazon-desk-setup-under-500-cyber-monday-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em; transition: all 0.2s;">Complete Amazon Desk Setup Under $500 (Cyber Monday 2026)</a>
+                <a href="/articles/best-desk-shelves-monitor-risers-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em; transition: all 0.2s;">Best Desk Shelves & Monitor Risers 2026</a>
+                <a href="/articles/best-desk-lamps-task-lighting-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em; transition: all 0.2s;">Best Desk Lamps & Task Lighting 2026</a>
+                <a href="/articles/best-under-desk-pc-mounts-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em; transition: all 0.2s;">Best Under-Desk PC Mounts 2026: VIVO vs Dezctop</a>
             </div>
         </section>
 
-    </main>
-<footer style="background: var(--surface); padding: 40px 20px; text-align: center; border-top: 1px solid rgba(255,255,255,0.05); margin-top: 60px;">
-    <p style="color: var(--subtext); font-size: 0.9em; max-width: 800px; margin: 0 auto 20px; line-height: 1.6;">
-        <strong>Affiliate Disclosure:</strong> SmartDeskDojo.com is a participant in the Amazon Services LLC Associates Program. As an Amazon Associate I earn from qualifying purchases. We also participate in other affiliate programs and are compensated for referring traffic and business to these companies.
-    </p>
-    <p style="color: var(--subtext); font-size: 0.85em; margin: 0;">&copy; 2026 SmartDeskDojo. Built for the Grind. | <a href='/privacy.html' style='color: var(--accent1); text-decoration: none;'>Privacy Policy</a></p>
-<div style="max-width: 500px; margin: 0 auto 20px; background: rgba(0,242,254,0.03); border: 1px solid rgba(0,242,254,0.15); border-radius: 8px; padding: 20px; text-align: center;">
-    <p style="color: var(--accent1); font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 0.9em; margin: 0 0 8px; text-transform: uppercase; letter-spacing: 1px;">Join the Dojo</p>
-    <p style="color: var(--subtext); font-size: 0.85em; margin: 0 0 15px;">Weekly battlestation gear picks. No spam, ever.</p>
-    <script src="https://f.convertkit.com/ckjs/ck.5.js"></script>
-    <form action="https://app.kit.com/forms/9480715/subscriptions" class="seva-form formkit-form" method="post" data-sv-form="9480715" data-uid="d163dc87e2" data-format="inline" data-version="5" data-options="{&quot;settings&quot;:{&quot;after_subscribe&quot;:{&quot;action&quot;:&quot;message&quot;,&quot;success_message&quot;:&quot;Success! Now check your email to confirm your subscription.&quot;},&quot;recaptcha&quot;:{&quot;enabled&quot;:false}}}" style="max-width: 500px; margin: 0 auto; width: 100%;">
-        <div data-style="full" style="display: block; width: 100%;">
-            <div data-element="column" class="formkit-column" style="padding: 0;">
-                <ul class="formkit-alert formkit-alert-error" data-element="errors" data-group="alert"></ul>
-                <div data-element="fields" class="seva-fields formkit-fields" style="display: flex; gap: 8px; justify-content: center; flex-wrap: wrap;">
-                    <div class="formkit-field" style="flex: 1; min-width: 160px;">
-                        <input class="formkit-input" name="email_address" aria-label="Email Address" placeholder="Your email" required type="email" style="width: 100%; padding: 10px 14px; background: var(--bg); border: 1px solid rgba(255,255,255,0.15); border-radius: 4px; color: var(--text); font-size: 0.9em; font-family: 'Inter', sans-serif;">
-                    </div>
-                    <button data-element="submit" class="formkit-submit" style="padding: 10px 20px; background: linear-gradient(90deg, var(--accent1), var(--accent2)); color: #000; border: none; border-radius: 4px; font-weight: 800; font-size: 0.85em; font-family: 'Montserrat', sans-serif; text-transform: uppercase; cursor: pointer; white-space: nowrap;">
-                        <div class="formkit-spinner" style="display: none;"><div></div><div></div><div></div></div>
-                        <span>Subscribe</span>
-                    </button>
-                </div>
-            </div>
-        </div>
-    </form>
-</div>
-</footer>
+    </div>
+</main>
+{% include site-footer.html %}
+
 
     <script src="/js/affiliate-tracking.js"></script>
     <script src="/js/search.js"></script>

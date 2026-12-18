@@ -1,3 +1,6 @@
+---
+layout: null
+---
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -12,7 +15,7 @@
         body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--text); margin: 0; padding: 0; line-height: 1.8; }
         h1, h2, h3, th { font-family: 'Montserrat', sans-serif; text-transform: uppercase; }
         nav { display: flex; justify-content: space-between; align-items: center; padding: 20px 40px; background: var(--surface); border-bottom: 1px solid rgba(255,255,255,0.05); flex-wrap: wrap; gap: 20px; }
-        nav a { color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s; }
+        nav a { color: var(--subtext);  font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s; }
         nav a:hover { color: var(--accent1); }
         main { max-width: 800px; margin: 50px auto; padding: 50px; background: var(--surface); border-radius: 12px; box-shadow: 0 20px 40px rgba(0,0,0,0.5); border: 1px solid rgba(255,255,255,0.05); }
         h1 { font-size: 2.2em; font-weight: 900; margin-top: 0; line-height: 1.2; letter-spacing: -1px; }
@@ -29,9 +32,9 @@
         .result-card { background: rgba(0,242,254,0.04); border: 1px solid rgba(0,242,254,0.15); border-radius: 10px; padding: 25px; text-align: center; }
         .no-data { text-align: center; padding: 80px 20px; color: var(--subtext); }
         .no-data p { font-size: 1.1em; }
-        .btn { display: inline-block; background: linear-gradient(90deg, var(--accent1), var(--accent2)); color: #000; padding: 14px 28px; text-decoration: none; border-radius: 6px; font-weight: 800; font-family: 'Montserrat', sans-serif; text-transform: uppercase; letter-spacing: 1px; font-size: 0.95em; transition: transform 0.2s; }
+        .btn { display: inline-block; background: linear-gradient(90deg, var(--accent1), var(--accent2)); color: #000; padding: 14px 28px;  border-radius: 6px; font-weight: 800; font-family: 'Montserrat', sans-serif; text-transform: uppercase; letter-spacing: 1px; font-size: 0.95em; transition: transform 0.2s; }
         .btn:hover { transform: scale(1.03); }
-        .btn-outline { display: inline-block; background: transparent; border: 2px solid var(--accent1); color: var(--text); padding: 12px 24px; text-decoration: none; border-radius: 4px; font-weight: 700; font-family: 'Montserrat', sans-serif; text-transform: uppercase; font-size: 0.9em; letter-spacing: 1px; transition: all 0.2s; }
+        .btn-outline { display: inline-block; background: transparent; border: 2px solid var(--accent1); color: var(--text); padding: 12px 24px;  border-radius: 4px; font-weight: 700; font-family: 'Montserrat', sans-serif; text-transform: uppercase; font-size: 0.9em; letter-spacing: 1px; transition: all 0.2s; }
         .btn-outline:hover { background: rgba(0,242,254,0.1); }
         .copy-link-row { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 16px; margin: 4px 0 22px; }
         .copy-link-row .btn-outline { margin: 0; cursor: pointer; background: transparent; }
@@ -60,7 +63,7 @@
         .ds-clear { display: none; align-items: center; justify-content: center; background: none; border: none; color: var(--subtext); font-size: 1.2em; cursor: pointer; padding: 0 4px; line-height: 1; opacity: 0.5; transition: opacity 0.15s; flex-shrink: 0; }
         .ds-clear:hover { opacity: 1; color: var(--accent1); }
         .ds-drop { display: none; position: absolute; top: calc(100% + 6px); left: 0; right: 0; background: var(--surface); border: 1px solid rgba(0,242,254,0.2); border-radius: 10px; max-height: 340px; overflow-y: auto; z-index: 1000; box-shadow: 0 12px 40px rgba(0,0,0,0.5); }
-        .ds-item { display: block; padding: 14px 16px; text-decoration: none; border-bottom: 1px solid rgba(255,255,255,0.04); transition: background 0.12s; cursor: pointer; }
+        .ds-item { display: block; padding: 14px 16px;  border-bottom: 1px solid rgba(255,255,255,0.04); transition: background 0.12s; cursor: pointer; }
         .ds-item:last-child { border-bottom: none; }
         .ds-item:hover, .ds-sel { background: rgba(0,242,254,0.06); }
         .ds-sel { border-left: 3px solid var(--accent1); padding-left: 13px; }
@@ -99,60 +102,26 @@
       gtag('js', new Date());
       gtag('config', 'G-CRVBLPKT84');
     </script>
+    <link rel="stylesheet" href="/assets/css/site.css">
 </head>
 <body>
-    <nav>
-        <a href="/index.html" style="display: flex; align-items: center; gap: 15px; font-family: 'Montserrat', sans-serif; font-size: 1.3em; font-weight: 900; color: var(--text); text-decoration: none; letter-spacing: 1px;">
-            <img src="/logo-nav.webp" alt="SmartDeskDojo Logo" style="height: 35px; border-radius: 8px;" onerror="this.style.display='none'">
-            <span>SMARTDESK<span style="color: var(--accent1);">DOJO</span></span>
-        </a>
-        <div style="display: flex; gap: 20px; flex-wrap: wrap;">
-            <a href="/index.html">Home</a>
-            <a href="/reviews.html">Reviews</a>
-            <a href="/guides.html">Guides</a>
-            <a href="/calculator.html">Calculator</a>
-            <a href="/about.html">About</a>
-        </div>
-    </nav>
-    <main>
+    {% include site-header.html %}
+
+    <main id="main-content" class="site-main">
+        <h1>Your Ergonomic Setup Report</h1>
         <img src="/setup-report-hero.jpg" alt="Walnut standing desk at standing height with a monitor on an arm, a black mesh ergonomic chair, and a footrest in a dusk home office" width="1200" height="675" fetchpriority="high" style="width: 100%; height: auto; display: block; border-radius: 8px; margin-bottom: 24px;">
         <div id="report"></div>
         <aside class="upgrade-pick" aria-label="Upgrade pick">
             <h2>Upgrade pick</h2>
             <p><strong>FlexiSpot E7 Pro, 48×30.</strong> A 3-stage dual-motor desk with a solid slab, height 22.8–48.4 in, up to 355 lb, and under 45 dB. Three memory heights. Frame and motors carry a 5-year warranty.</p>
-            <p><a href="https://www.amazon.com/dp/B08B3SNBF8?tag=smartdeskdojo-20" class="buy-btn btn" target="_blank" rel="noopener sponsored">View the E7 Pro on Amazon</a></p>
+            <p><a href="https://www.amazon.com/dp/B08B3SNBF8?tag=smartdeskdojo-20" class="buy-btn btn" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — FlexiSpot E7 Pro" data-product="FlexiSpot E7 Pro">Check price on Amazon</a></p>
             <p><strong>Steelcase Series 1.</strong> A black mesh chair with carpet casters, adjustable seat depth, and a seat height of 16.5–21.5 in. The arms adjust for height.</p>
-            <p><a href="https://www.amazon.com/dp/B095MR9M99?tag=smartdeskdojo-20" class="buy-btn btn" target="_blank" rel="noopener sponsored">View the Series 1 on Amazon</a></p>
+            <p><a href="https://www.amazon.com/dp/B095MR9M99?tag=smartdeskdojo-20" class="buy-btn btn" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — Steelcase Series 1" data-product="Steelcase Series 1">Check price on Amazon</a></p>
         </aside>
 
     </main>
-    <footer style="background: var(--surface); padding: 40px 20px; text-align: center; border-top: 1px solid rgba(255,255,255,0.05);">
-        <p style="color: var(--subtext); font-size: 0.85em; max-width: 800px; margin: 0 auto 20px;">
-            <strong>Affiliate Disclosure:</strong> SmartDeskDojo.com is a participant in the Amazon Services LLC Associates Program. As an Amazon Associate I earn from qualifying purchases.
-        </p>
-        <div style="max-width: 500px; margin: 0 auto 20px; background: rgba(0,242,254,0.03); border: 1px solid rgba(0,242,254,0.15); border-radius: 8px; padding: 20px; text-align: center;">
-            <p style="color: var(--accent1); font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 0.9em; margin: 0 0 8px; text-transform: uppercase; letter-spacing: 1px;">Join the Dojo</p>
-            <p style="color: var(--subtext); font-size: 0.85em; margin: 0 0 15px;">Weekly battlestation gear picks. No spam, ever.</p>
-            <script src="https://f.convertkit.com/ckjs/ck.5.js"></script>
-            <form action="https://app.kit.com/forms/9480715/subscriptions" class="seva-form formkit-form" method="post" data-sv-form="9480715" data-uid="d163dc87e2" data-format="inline" data-version="5" data-options="{&quot;settings&quot;:{&quot;after_subscribe&quot;:{&quot;action&quot;:&quot;message&quot;,&quot;success_message&quot;:&quot;Success! Now check your email to confirm your subscription.&quot;},&quot;recaptcha&quot;:{&quot;enabled&quot;:false}}}" style="max-width: 500px; margin: 0 auto; width: 100%;">
-                <div data-style="full" style="display: block; width: 100%;">
-                    <div data-element="column" class="formkit-column" style="padding: 0;">
-                        <ul class="formkit-alert formkit-alert-error" data-element="errors" data-group="alert"></ul>
-                        <div data-element="fields" class="seva-fields formkit-fields" style="display: flex; gap: 8px; justify-content: center; flex-wrap: wrap;">
-                            <div class="formkit-field" style="flex: 1; min-width: 160px;">
-                                <input class="formkit-input" name="email_address" aria-label="Email Address" placeholder="Your email" required type="email" style="width: 100%; padding: 10px 14px; background: var(--bg); border: 1px solid rgba(255,255,255,0.15); border-radius: 4px; color: var(--text); font-size: 0.9em; font-family: 'Inter', sans-serif;">
-                            </div>
-                            <button data-element="submit" class="formkit-submit" style="padding: 10px 20px; background: linear-gradient(90deg, var(--accent1), var(--accent2)); color: #000; border: none; border-radius: 4px; font-weight: 800; font-size: 0.85em; font-family: 'Montserrat', sans-serif; text-transform: uppercase; cursor: pointer; white-space: nowrap;">
-                                <div class="formkit-spinner" style="display: none;"><div></div><div></div><div></div></div>
-                                <span>Subscribe</span>
-                            </button>
-                        </div>
-                    </div>
-                </div>
-            </form>
-        </div>
-        <p style="color: var(--subtext); font-size: 0.85em; margin: 0;">&copy; 2026 SmartDeskDojo. Built for the Grind. | <a href='/privacy.html' style='color: var(--accent1); text-decoration: none;'>Privacy Policy</a></p>
-    </footer>
+    {% include site-footer.html %}
+
 
     <script>
     const params = new URLSearchParams(window.location.search);
@@ -176,12 +145,12 @@
             ? {
                 text: 'Ergotron HX or monTEK Ultrawide arm',
                 url: 'https://www.amazon.com/dp/B0959D7XDM?tag=smartdeskdojo-20',
-                label: 'Check Price'
+                label: 'Check price on Amazon'
             }
             : {
                 text: 'HUANUO FlowLift monitor arm',
                 url: 'https://www.amazon.com/dp/B07T3KCQ94?tag=smartdeskdojo-20',
-                label: 'Check Price'
+                label: 'Check price on Amazon'
             };
         const tallDesk = parseFloat(deskStand) >= 45;
         const deskType = tallDesk ? 'Uplift V3 (3-stage, 535 lb capacity, crossbar)' : 'FlexiSpot E7 Pro (3-stage dual motor, 48×30, 22.8–48.4 in, up to 355 lb)';
@@ -192,7 +161,7 @@
 
         document.getElementById('report').innerHTML = `
             <p style="color: var(--subtext); font-weight: 600; text-transform: uppercase; font-size: 0.8em; letter-spacing: 1px; margin-bottom: 5px;">PERSONALIZED SETUP REPORT</p>
-            <h1>YOUR BATTLE<span class="highlight">STATION</span> BLUEPRINT</h1>
+            <h2>YOUR BATTLE<span class="highlight">STATION</span> BLUEPRINT</h2>
             <div class="copy-link-row">
                 <button type="button" class="btn-outline" id="copy-report-link">Copy link</button>
                 <p id="copy-report-status" class="copy-status" role="status" aria-live="polite"></p>
@@ -225,52 +194,52 @@
 
             <h2>CABLE SLACK MATH FOR YOUR DESK</h2>
             <p>Your desk travels from ${deskSeated}" to ${deskStand}" — a ${cableSlack}" vertical range. Every cable crossing below the desk surface needs at least ${cableSlack}" of managed slack plus 6 inches of strain relief at each end. That means:</p>
-            <div class="table-scroll" tabindex="0"><table>
-                <tr><th>Cable</th><th>Minimum Length</th><th>Why</th></tr>
-                <tr><td>Power strip cord</td><td>${parseInt(cableSlack) + 30}"</td><td>Wall outlet to under-desk tray at full standing height</td></tr>
-                <tr><td>Monitor power + display</td><td>${parseInt(cableSlack) + 18}"</td><td>Monitor arm cable channel to under-desk power strip</td></tr>
-                <tr><td>PC power cord</td><td>${parseInt(cableSlack) + 24}"</td><td>Floor PC to under-desk tray at full standing height</td></tr>
-                <tr><td>USB hub / dock</td><td>${parseInt(cableSlack) + 12}"</td><td>Desktop to under-desk mounting point</td></tr>
+            <div class="table-scroll" tabindex="0"><table><caption>CABLE SLACK MATH FOR YOUR DESK</caption>
+                <tr><th scope="col">Cable</th><th scope="col">Minimum Length</th><th scope="col">Why</th></tr>
+                <tr><th scope="row">Power strip cord</th><td>${parseInt(cableSlack) + 30}"</td><td>Wall outlet to under-desk tray at full standing height</td></tr>
+                <tr><th scope="row">Monitor power + display</th><td>${parseInt(cableSlack) + 18}"</td><td>Monitor arm cable channel to under-desk power strip</td></tr>
+                <tr><th scope="row">PC power cord</th><td>${parseInt(cableSlack) + 24}"</td><td>Floor PC to under-desk tray at full standing height</td></tr>
+                <tr><th scope="row">USB hub / dock</th><td>${parseInt(cableSlack) + 12}"</td><td>Desktop to under-desk mounting point</td></tr>
             </table></div>
             <p>Mount your power strip in a <a class="buy-btn text-link" href="https://www.amazon.com/dp/B09L62NFJ2?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored">Steel Cable Tray</a> so it rises with the desk. Only one cable crosses to the wall. For the complete cable management breakdown: <a href="/articles/standing-desk-cable-management-guide-2026.html">Standing Desk Cable Management Guide</a>.</p>
 
             <h2>YOUR RECOMMENDED HARDWARE</h2>
-            <div class="table-scroll" tabindex="0"><table>
-                <tr><th>Component</th><th>Best Match</th><th style="text-align: center;">Buy</th><th>Guide</th></tr>
+            <div class="table-scroll" tabindex="0"><table><caption>YOUR RECOMMENDED HARDWARE</caption>
+                <tr><th scope="col">Component</th><th scope="col">Best Match</th><th scope="col" style="text-align: center;">Buy</th><th scope="col">Guide</th></tr>
                 <tr>
-                    <td style="color: var(--text); font-weight: 600;">Desk</td>
+                    <th scope="row" style="color: var(--text); font-weight: 600;">Desk</th>
                     <td>${deskType}</td>
-                    <td style="text-align: center;"><a href="${deskUrl}" target="_blank" rel="noopener sponsored" class="buy-btn btn-outline" style="font-size: 0.8em; padding: 8px 16px;">Check Price</a></td>
+                    <td style="text-align: center;"><a href="${deskUrl}" target="_blank" rel="noopener sponsored" class="btn-table btn-outline" style="font-size: 0.8em; padding: 8px 16px;">Check price on Amazon</a></td>
                     <td><a href="/articles/standing-desk-revolution-2026.html">Full Guide</a></td>
                 </tr>
                 <tr>
-                    <td style="color: var(--text); font-weight: 600;">Chair</td>
+                    <th scope="row" style="color: var(--text); font-weight: 600;">Chair</th>
                     <td>${chairType}</td>
-                    <td style="text-align: center;"><a href="https://www.amazon.com/dp/B0D9HYZ2TG?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" class="buy-btn btn-outline" style="font-size: 0.8em; padding: 8px 16px;">Check Price</a></td>
+                    <td style="text-align: center;"><a href="https://www.amazon.com/dp/B0D9HYZ2TG?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" class="buy-btn btn-outline" style="font-size: 0.8em; padding: 8px 16px;" aria-label="Check price on Amazon — Haworth Breck" data-product="Haworth Breck">Check price on Amazon</a></td>
                     <td><a href="/articles/best-ergonomic-chairs-under-500-2026.html">Full Guide</a></td>
                 </tr>
                 <tr>
-                    <td style="color: var(--text); font-weight: 600;">Monitor Arm</td>
+                    <th scope="row" style="color: var(--text); font-weight: 600;">Monitor Arm</th>
                     <td>${monitorArm.text}</td>
-                    <td style="text-align: center;"><a href="${monitorArm.url}" target="_blank" rel="noopener sponsored" class="buy-btn btn-outline" style="font-size: 0.8em; padding: 8px 16px;">${monitorArm.label}</a></td>
+                    <td style="text-align: center;"><a href="${monitorArm.url}" target="_blank" rel="noopener sponsored" class="btn-table btn-outline" style="font-size: 0.8em; padding: 8px 16px;">${monitorArm.label}</a></td>
                     <td><a href="/articles/best-monitor-arms-2026.html">Full Guide</a></td>
                 </tr>
                 <tr>
-                    <td style="color: var(--text); font-weight: 600;">Cable Management</td>
+                    <th scope="row" style="color: var(--text); font-weight: 600;">Cable Management</th>
                     <td>Steel under-desk tray + velcro ties</td>
-                    <td style="text-align: center;"><a href="https://www.amazon.com/dp/B09L62NFJ2?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" class="buy-btn btn-outline" style="font-size: 0.8em; padding: 8px 16px;">Steel Cable Tray</a></td>
+                    <td style="text-align: center;"><a href="https://www.amazon.com/dp/B09L62NFJ2?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" class="buy-btn btn-outline" style="font-size: 0.8em; padding: 8px 16px;">Check price on Amazon</a></td>
                     <td><a href="/articles/standing-desk-cable-management-guide-2026.html">Full Guide</a></td>
                 </tr>
                 <tr>
-                    <td style="color: var(--text); font-weight: 600;">Keyboard</td>
+                    <th scope="row" style="color: var(--text); font-weight: 600;">Keyboard</th>
                     <td>Royal Kludge C98 Magnetic</td>
-                    <td style="text-align: center;"><a href="https://www.amazon.com/dp/B0FF8YDXVR?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" class="buy-btn btn-outline" style="font-size: 0.8em; padding: 8px 16px;">Check Price</a></td>
+                    <td style="text-align: center;"><a href="https://www.amazon.com/dp/B0FF8YDXVR?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" class="buy-btn btn-outline" style="font-size: 0.8em; padding: 8px 16px;">Check price on Amazon</a></td>
                     <td><a href="/articles/hall-effect-keyboards-productivity-2026.html">Full Guide</a></td>
                 </tr>
                 <tr>
-                    <td style="color: var(--text); font-weight: 600;">Mouse</td>
+                    <th scope="row" style="color: var(--text); font-weight: 600;">Mouse</th>
                     <td>Logitech MX Master 3S</td>
-                    <td style="text-align: center;"><a href="https://www.amazon.com/dp/B0FB21526X?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" class="buy-btn btn-outline" style="font-size: 0.8em; padding: 8px 16px;">Check Price</a></td>
+                    <td style="text-align: center;"><a href="https://www.amazon.com/dp/B0FB21526X?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" class="buy-btn btn-outline" style="font-size: 0.8em; padding: 8px 16px;">Check price on Amazon</a></td>
                     <td><a href="/articles/ai-mice-vs-traditional-productivity-2026.html">Full Guide</a></td>
                 </tr>
             </table></div>

@@ -1,3 +1,6 @@
+---
+layout: null
+---
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -119,57 +122,54 @@
       ]
     }
     </script>
+    <link rel="stylesheet" href="/assets/css/site.css">
 </head>
 <body>
-    <nav style="display: flex; justify-content: space-between; align-items: center; padding: 20px 40px; background: var(--surface); border-bottom: 1px solid rgba(255,255,255,0.05); flex-wrap: wrap; gap: 20px;">
-    <a href="/index.html" style="display: flex; align-items: center; gap: 15px; font-family: 'Montserrat', sans-serif; font-size: 1.5em; font-weight: 900; color: var(--text); text-decoration: none; letter-spacing: 1px;">
-        <img src="/logo-nav.webp" alt="SmartDeskDojo Logo" style="height: 40px; border-radius: 8px;" onerror="this.style.display='none'">
-        <span>SMARTDESK<span style="color: var(--accent1);">DOJO</span></span>
-    </a>
-    <div style="display: flex; gap: 20px; flex-wrap: wrap;">
-        <a href="/index.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Home</a>
-        <a href="/reviews.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Reviews</a>
-        <a href="/guides.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Guides</a>
-        <a href="/calculator.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Calculator</a>
-        <a href="/about.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">About</a>
-    </div>
-</nav>
-    <div class="hero"><img src="/headphones-hero.jpg" alt="Best ANC Headphones 2026: Sony XM6 vs Bose vs AirPods Max" width="1600" height="2000" fetchpriority="high"></div>
-    <main>
-        <h1>BEST NOISE-CANCELING HEADPHONES FOR DEEP FOCUS & WFH 2026</h1>
-        <p style="color: var(--subtext); font-weight: 600; text-transform: uppercase; font-size: 0.85em; letter-spacing: 1px;">
-            DEPLOYED: JUNE 2026 &bull; SECTOR: AUDIO HARDWARE<br>
-            <span style="color: var(--accent1); margin-top: 5px; display: block;">BY: <a href="/about.html" style="color: var(--accent1); text-decoration: underline;">SMARTDESKDOJO</a></span>
-        </p>
-        <p class="affiliate-note">As an Amazon Associate I earn from qualifying purchases.</p>
+    {% include site-header.html %}
 
-                <aside class="quick-picks" aria-label="Quick picks">
-            <span class="qp-kicker">Quick Picks</span>
-            <div class="qp-row">
-                <div class="qp-copy">
-                    <span class="qp-badge">Best Overall</span>
-                    <p class="qp-name">Sony WH-1000XM6</p>
-                    <p class="qp-why">Adaptive ANC for music and deep focus. The easiest recommendation here.</p>
-                </div>
-                <a href="https://www.amazon.com/dp/B0F3PQHWTZ?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Sony WH-1000XM6" data-placement="quick_picks" aria-label="Check Sony WH-1000XM6 on Amazon (Opens in a new tab)">View on Amazon</a>
-            </div>
-            <div class="qp-row">
-                <div class="qp-copy">
-                    <span class="qp-badge">Best Budget</span>
-                    <p class="qp-name">Anker Soundcore Space One</p>
-                    <p class="qp-why">About 93% of flagship ANC performance, and it folds flat.</p>
-                </div>
-                <a href="https://www.amazon.com/dp/B0DWF6QCGX?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Anker Soundcore Space One" data-placement="quick_picks" aria-label="Check Anker Soundcore Space One on Amazon (Opens in a new tab)">View on Amazon</a>
-            </div>
-            <div class="qp-row">
-                <div class="qp-copy">
-                    <span class="qp-badge">Best Silence</span>
-                    <p class="qp-name">Bose QuietComfort Ultra 2</p>
-                    <p class="qp-why">Wins the sub-200Hz band when HVAC rumble is the main enemy.</p>
-                </div>
-                <a href="https://www.amazon.com/dp/B0FMZYMXNR?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Bose QuietComfort Ultra 2" data-placement="quick_picks" aria-label="Check Bose QuietComfort Ultra 2 on Amazon (Opens in a new tab)">View on Amazon</a>
-            </div>
-        </aside>
+    
+    <main id="main-content" class="site-main">
+<div class="hero"><img src="/headphones-hero.jpg" alt="Flagship ANC headphones on a WFH battlestation , the right pair turns a noisy open-plan home into a focus zone." width="1600" height="2000" fetchpriority="high"></div>
+<div class="article-body">
+        <h1>BEST NOISE-CANCELING HEADPHONES FOR DEEP FOCUS & WFH 2026</h1>
+        <p class="byline">By <a href="/about.html">SmartDeskDojo</a> · Updated November 2026</p>
+        <p class="affiliate-note">As an Amazon Associate I earn from qualifying purchases.</p>
+<aside class="quick-picks" aria-label="Quick Picks">
+<h2 class="qp-kicker">Quick Picks</h2>
+<article class="qp-card qp-card-best">
+<img class="qp-thumb" src="/headphones-hero.jpg" alt="" width="640" height="400">
+<div class="qp-copy">
+<span class="qp-badge">Best Overall</span>
+<h3 class="qp-name">Sony WH-1000XM6</h3>
+<p class="qp-why">Adaptive ANC for music and deep focus.</p>
+<ul class="qp-specs"><li>Adaptive ANC for music</li><li>Deep focus</li><li>Bose QC Ultra 2</li></ul>
+</div>
+<a href="https://www.amazon.com/dp/B0F3PQHWTZ?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Sony WH-1000XM6" data-placement="quick_picks" aria-label="Check price on Amazon — Sony WH-1000XM6">Check price on Amazon</a>
+</article>
+<article class="qp-card">
+<img class="qp-thumb" src="/headphones-hero.jpg" alt="" width="640" height="400">
+<div class="qp-copy">
+<span class="qp-badge">Best Budget</span>
+<h3 class="qp-name">Anker Soundcore Space One</h3>
+<p class="qp-why">About 93% of flagship ANC performance, and it folds flat.</p>
+<ul class="qp-specs"><li>About 93% of flagship ANC performance</li><li>It folds flat</li><li>Anker Space One</li></ul>
+</div>
+<a href="https://www.amazon.com/dp/B0DWF6QCGX?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Anker Soundcore Space One" data-placement="quick_picks" aria-label="Check price on Amazon — Anker Soundcore Space One">Check price on Amazon</a>
+</article>
+<article class="qp-card">
+<img class="qp-thumb" src="/headphones-hero.jpg" alt="" width="640" height="400">
+<div class="qp-copy">
+<span class="qp-badge">Best Silence</span>
+<h3 class="qp-name">Bose QuietComfort Ultra 2</h3>
+<p class="qp-why">Wins the sub-200Hz band when HVAC rumble is the main enemy.</p>
+<ul class="qp-specs"><li>Wins the sub-200Hz band when HVAC rumble is the main enemy</li><li>Sony WH-1000XM6</li><li>Bose QC Ultra 2</li></ul>
+</div>
+<a href="https://www.amazon.com/dp/B0FMZYMXNR?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Bose QuietComfort Ultra 2" data-placement="quick_picks" aria-label="Check price on Amazon — Bose QuietComfort Ultra 2">Check price on Amazon</a>
+</article>
+</aside>
+
+
+                
 
         
         <p>Your neighbor's leaf blower, your kid's meltdown, your partner's 3 PM call through thin walls. WFH noise isn't airplane drone ,  it's unpredictable, personal, and deadlier to focus. With Prime Day days away and three flagship ANC headphones launching within weeks of each other, here's what actually blocks the chaos.</p>
@@ -182,72 +182,72 @@
         <h2>01 // FLAGSHIP ANC SHOWDOWN: SPECIFICATION DATA</h2>
         <p>Four headphones, nine dimensions. Every other review tests with airplane noise ,  we're using leaf blowers, construction, and family chaos.</p>
 
-        <div class="table-scroll" tabindex="0"><table>
+        <div class="table-scroll" tabindex="0"><table><caption>FLAGSHIP ANC SHOWDOWN: SPECIFICATION DATA</caption>
             <tr>
-                <th>Specification</th>
-                <th><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0F3PQHWTZ?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Sony WH-1000XM6</a></th>
-                <th><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0FMZYMXNR?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Bose QC Ultra 2</a></th>
-                <th><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0GSS4SGZR?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">AirPods Max 2</a></th>
-                <th><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0H1YDZJQP?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Sennheiser Momentum 5</a></th>
+                <th scope="col">Specification</th>
+                <th scope="col"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0F3PQHWTZ?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Sony WH-1000XM6</a></th>
+                <th scope="col"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0FMZYMXNR?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Bose QC Ultra 2</a></th>
+                <th scope="col"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0GSS4SGZR?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">AirPods Max 2</a></th>
+                <th scope="col"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0H1YDZJQP?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Sennheiser Momentum 5</a></th>
             </tr>
             <tr>
-                <td>Price</td>
-                <td>$350-400</td>
-                <td>$350-400</td>
-                <td>$500-550</td>
-                <td>$280-320</td>
+                <th scope="row">Price</th>
+                <td>Check live price</td>
+                <td>Check live price</td>
+                <td>Check live price</td>
+                <td>Check live price</td>
             </tr>
             <tr>
-                <td>ANC Performance</td>
+                <th scope="row">ANC Performance</th>
                 <td>Industry benchmark ,  adaptive, 700 samples/sec</td>
                 <td>Slightly deeper low-end cancellation</td>
                 <td>Excellent, H2-optimized</td>
                 <td>Very good ,  90% of Sony/Bose</td>
             </tr>
             <tr>
-                <td>Battery Life</td>
+                <th scope="row">Battery Life</th>
                 <td>40 hours (ANC on)</td>
                 <td>32 hours</td>
                 <td>25 hours</td>
                 <td>35 hours</td>
             </tr>
             <tr>
-                <td>Codec Support</td>
+                <th scope="row">Codec Support</th>
                 <td>LDAC, AAC, SBC</td>
                 <td>AAC, SBC, Snapdragon Sound</td>
                 <td>AAC, SBC</td>
                 <td>aptX Lossless, AAC, SBC</td>
             </tr>
             <tr>
-                <td>Multipoint</td>
+                <th scope="row">Multipoint</th>
                 <td>Yes (2 devices)</td>
                 <td>Yes (2 devices)</td>
                 <td>Yes (Apple ecosystem auto-switch)</td>
                 <td>Yes (2 devices)</td>
             </tr>
             <tr>
-                <td>Weight</td>
+                <th scope="row">Weight</th>
                 <td>250g</td>
                 <td>252g</td>
                 <td>385g</td>
                 <td>265g</td>
             </tr>
             <tr>
-                <td>Foldable</td>
+                <th scope="row">Foldable</th>
                 <td>Yes (flat-fold case)</td>
                 <td>Yes (flat-fold case)</td>
                 <td>No (bra case only)</td>
                 <td>Yes (flat-fold)</td>
             </tr>
             <tr>
-                <td>Prime Day Target</td>
-                <td>$280-300 (lowest ever)</td>
-                <td>$300-330</td>
-                <td>$480-500 (rare discount)</td>
-                <td>$220-250</td>
+                <th scope="row">Prime Day Target</th>
+                <td>Check live price (lowest ever)</td>
+                <td>Check live price</td>
+                <td>Check live price (rare discount)</td>
+                <td>Check live price</td>
             </tr>
             <tr>
-                <td>Best For</td>
+                <th scope="row">Best For</th>
                 <td>All-day WFH focus</td>
                 <td>Maximum silence</td>
                 <td>Apple ecosystem users</td>
@@ -264,7 +264,7 @@
 
         <div class="pros-cons">
             <div class="pros">
-                <h4>THE UPGRADES (PROS)</h4>
+                <h3>THE UPGRADES (PROS)</h3>
                 <ul>
                     <li>Fastest adaptive ANC adjustment in the industry</li>
                     <li>40-hour battery ,  three full workdays per charge</li>
@@ -273,7 +273,7 @@
                 </ul>
             </div>
             <div class="cons">
-                <h4>THE TRADEOFFS (CONS)</h4>
+                <h3>THE TRADEOFFS (CONS)</h3>
                 <ul>
                     <li>Mic quality adequate but not call-centric</li>
                     <li>LDAC unavailable on iOS</li>
@@ -282,14 +282,14 @@
             </div>
         </div>
 
-        <p><a href="https://www.amazon.com/dp/B0F3PQHWTZ?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored">CHECK XM6 PRICE - PRIME DAY DEALS</a></p>
+        <p><a href="https://www.amazon.com/dp/B0F3PQHWTZ?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — Sony WH-1000XM6" data-product="Sony WH-1000XM6">Check price on Amazon</a></p>
 
         <h2>03 // BOSE QUIETCOMFORT ULTRA 2: THE SILENCE SPECIALIST</h2>
         <p>Bose edges the XM6 in raw low-end cancellation ,  HVAC rumble, traffic drone, construction equipment. Immersive Audio creates a spatial soundstage that some users find transformative. For pure ANC depth in the sub-200Hz band, the QC Ultra 2 is still the reference.</p>
 
         <div class="pros-cons">
             <div class="pros">
-                <h4>THE UPGRADES (PROS)</h4>
+                <h3>THE UPGRADES (PROS)</h3>
                 <ul>
                     <li>Class-leading low-frequency ANC depth</li>
                     <li>Lighter clamp force ,  better for glasses wearers</li>
@@ -297,7 +297,7 @@
                 </ul>
             </div>
             <div class="cons">
-                <h4>THE TRADEOFFS (CONS)</h4>
+                <h3>THE TRADEOFFS (CONS)</h3>
                 <ul>
                     <li>32-hour battery trails Sony by 8 hours</li>
                     <li>No LDAC or aptX Lossless codec support</li>
@@ -306,7 +306,7 @@
             </div>
         </div>
 
-        <p><a href="https://www.amazon.com/dp/B0FMZYMXNR?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored">CHECK BOSE QC ULTRA 2 PRICE</a></p>
+        <p><a href="https://www.amazon.com/dp/B0FMZYMXNR?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — Bose QuietComfort Ultra 2" data-product="Bose QuietComfort Ultra 2">Check price on Amazon</a></p>
 
         <h2>04 // APPLE AIRPODS MAX 2: THE $550 QUESTION</h2>
         <p>No headphone in this roundup is more polarizing. SoundGuys called it "whatever happened to thinking different?" while CNET says "small changes make a substantial difference." Here's the honest breakdown.</p>
@@ -318,7 +318,7 @@
 
         <div class="pros-cons">
             <div class="pros">
-                <h4>THE UPGRADES (PROS)</h4>
+                <h3>THE UPGRADES (PROS)</h3>
                 <ul>
                     <li>Best-in-class transparency mode</li>
                     <li>Seamless Apple ecosystem auto-switching</li>
@@ -326,7 +326,7 @@
                 </ul>
             </div>
             <div class="cons">
-                <h4>THE TRADEOFFS (CONS)</h4>
+                <h3>THE TRADEOFFS (CONS)</h3>
                 <ul>
                     <li>$550 ,  $150-200 premium over Sony/Bose</li>
                     <li>385g ,  heaviest in class by 50%+</li>
@@ -335,53 +335,53 @@
             </div>
         </div>
 
-        <p><a href="https://www.amazon.com/dp/B0GSS4SGZR?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored">CHECK AIRPODS MAX 2 PRICE</a></p>
+        <p><a href="https://www.amazon.com/dp/B0GSS4SGZR?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — Apple AirPods Max 2" data-product="Apple AirPods Max 2">Check price on Amazon</a></p>
 
         <h2>05 // BUDGET ANC: THE "DON'T SPEND $400" TIER</h2>
         <p>Three headphones deliver 85-93% of flagship ANC performance. If your WFH noise is steady-state (HVAC, traffic, appliance hum), these are the smart money.</p>
 
-        <div class="table-scroll" tabindex="0"><table>
+        <div class="table-scroll" tabindex="0"><table><caption>BUDGET ANC: THE &quot;DON'T SPEND &quot; TIER</caption>
             <tr>
-                <th>Specification</th>
-                <th><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0C6KJ3R71?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Anker Space One</a></th>
-                <th><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0DY8TS92J?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Sony WH-CH720N</a></th>
-                <th><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0CRM4Q1W1?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">JLab JBuds Lux ANC</a></th>
+                <th scope="col">Specification</th>
+                <th scope="col"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0C6KJ3R71?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Anker Space One</a></th>
+                <th scope="col"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0DY8TS92J?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Sony WH-CH720N</a></th>
+                <th scope="col"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0CRM4Q1W1?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">JLab JBuds Lux ANC</a></th>
             </tr>
             <tr>
-                <td>Price</td>
-                <td>$60-80</td>
-                <td>$100-130</td>
-                <td>$45-60</td>
+                <th scope="row">Price</th>
+                <td>Check live price</td>
+                <td>Check live price</td>
+                <td>Check live price</td>
             </tr>
             <tr>
-                <td>ANC Quality</td>
+                <th scope="row">ANC Quality</th>
                 <td>~93% of flagship performance</td>
                 <td>DSEE upscaling + respectable ANC</td>
                 <td>Functional ,  steady-state noise only</td>
             </tr>
             <tr>
-                <td>Battery</td>
+                <th scope="row">Battery</th>
                 <td>40 hours</td>
                 <td>35 hours</td>
                 <td>40 hours</td>
             </tr>
             <tr>
-                <td>Weight</td>
+                <th scope="row">Weight</th>
                 <td>260g</td>
                 <td>192g (lightest in class)</td>
                 <td>235g</td>
             </tr>
             <tr>
-                <td>Foldable</td>
+                <th scope="row">Foldable</th>
                 <td>Yes</td>
                 <td>Yes</td>
                 <td>Yes</td>
             </tr>
             <tr>
-                <td>Prime Day Target</td>
-                <td>$40-50</td>
-                <td>$65-80</td>
-                <td>$30-40</td>
+                <th scope="row">Prime Day Target</th>
+                <td>Check live price</td>
+                <td>Check live price</td>
+                <td>Check live price</td>
             </tr>
         </table></div>
 
@@ -390,45 +390,45 @@
         <div class="calc-promo">
             <h3>PAIR HEADPHONES WITH THE RIGHT DESK</h3>
             <p>Wireless headphones free you to move ,  <a href="/articles/standing-desk-revolution-2026.html" style="color: var(--accent1);">a sit-stand desk</a> lets you pace during calls without cable drag. Find your mathematically correct desk, chair, and monitor position.</p>
-            <a href="/calculator.html" class="buy-btn" style="display: inline-block; margin-top: 10px;">LAUNCH CALCULATOR</a>
+            <a href="/calculator.html" class="btn-table" style="display: inline-block; margin-top: 10px;">LAUNCH CALCULATOR</a>
         </div>
 
         <h2>06 // THE WORK HEADSET: WHAT ABOUT CALLS?</h2>
         <p>ANC headphones have adequate mics for occasional calls, but beamforming arrays sit in the ear cup ,  inches from your mouth. A dedicated boom mic rejects 40-60% more room noise.</p>
 
-        <div class="table-scroll" tabindex="0"><table>
+        <div class="table-scroll" tabindex="0"><table><caption>THE WORK HEADSET: WHAT ABOUT CALLS?</caption>
             <tr>
-                <th>Specification</th>
-                <th><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0C1DBQQS5?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Jabra Evolve2 65 Flex</a></th>
-                <th><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0D5BFCL2B?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Poly Voyager Focus 2</a></th>
+                <th scope="col">Specification</th>
+                <th scope="col"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0C1DBQQS5?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Jabra Evolve2 65 Flex</a></th>
+                <th scope="col"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0D5BFCL2B?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Poly Voyager Focus 2</a></th>
             </tr>
             <tr>
-                <td>Price</td>
-                <td>$180-220</td>
-                <td>$200-250</td>
+                <th scope="row">Price</th>
+                <td>Check live price</td>
+                <td>Check live price</td>
             </tr>
             <tr>
-                <td>Mic Type</td>
+                <th scope="row">Mic Type</th>
                 <td>Boom arm (fold-away)</td>
                 <td>Boom arm (fold-away)</td>
             </tr>
             <tr>
-                <td>Platform Certification</td>
+                <th scope="row">Platform Certification</th>
                 <td>Teams + Zoom certified</td>
                 <td>Teams + Zoom certified</td>
             </tr>
             <tr>
-                <td>ANC</td>
+                <th scope="row">ANC</th>
                 <td>Yes (adaptive)</td>
                 <td>Yes (3-level adjustable)</td>
             </tr>
             <tr>
-                <td>Battery (Talk Time)</td>
+                <th scope="row">Battery (Talk Time)</th>
                 <td>20 hours</td>
                 <td>19 hours</td>
             </tr>
             <tr>
-                <td>Weight</td>
+                <th scope="row">Weight</th>
                 <td>136g</td>
                 <td>175g</td>
             </tr>
@@ -456,40 +456,16 @@
         <section class="related-reading" style="margin-top: 50px; padding-top: 30px; border-top: 2px solid rgba(255,255,255,0.1);">
             <h2 style="font-size: 1.3em; border-bottom: none; margin-bottom: 20px;">RELATED READING</h2>
             <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px;">
-                <a href="/articles/best-usb-mics-boom-arms-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em; transition: all 0.2s;">Best USB Mics &amp; Boom Arms for WFH 2026: Your Webcam Is Fine. Your Laptop Mic Isn't.</a>
-                <a href="/articles/best-webcams-video-lighting-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em; transition: all 0.2s;">Best Webcams & Video Lighting 2026: Look Sharp on Every Zoom</a>
-                <a href="/articles/desktop-speakers-vs-headphones-wfh-audio.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em; transition: all 0.2s;">Desktop Speakers or Headphones: WFH Audio Decision</a>
+                <a href="/articles/best-usb-mics-boom-arms-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em; transition: all 0.2s;">Best USB Mics &amp; Boom Arms for WFH 2026: Your Webcam Is Fine. Your Laptop Mic Isn't.</a>
+                <a href="/articles/best-webcams-video-lighting-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em; transition: all 0.2s;">Best Webcams & Video Lighting 2026: Look Sharp on Every Zoom</a>
+                <a href="/articles/desktop-speakers-vs-headphones-wfh-audio.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em; transition: all 0.2s;">Desktop Speakers or Headphones: WFH Audio Decision</a>
             </div>
         </section>
 
-    </main>
-<footer style="background: var(--surface); padding: 40px 20px; text-align: center; border-top: 1px solid rgba(255,255,255,0.05); margin-top: 60px;">
-    <p style="color: var(--subtext); font-size: 0.9em; max-width: 800px; margin: 0 auto 20px; line-height: 1.6;">
-        <strong>Affiliate Disclosure:</strong> SmartDeskDojo.com is a participant in the Amazon Services LLC Associates Program. As an Amazon Associate I earn from qualifying purchases. We also participate in other affiliate programs and are compensated for referring traffic and business to these companies.
-    </p>
-    <p style="color: var(--subtext); font-size: 0.85em; margin: 0;">&copy; 2026 SmartDeskDojo. Built for the Grind. | <a href='/privacy.html' style='color: var(--accent1); text-decoration: none;'>Privacy Policy</a></p>
-<div style="max-width: 500px; margin: 0 auto 20px; background: rgba(0,242,254,0.03); border: 1px solid rgba(0,242,254,0.15); border-radius: 8px; padding: 20px; text-align: center;">
-    <p style="color: var(--accent1); font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 0.9em; margin: 0 0 8px; text-transform: uppercase; letter-spacing: 1px;">Join the Dojo</p>
-    <p style="color: var(--subtext); font-size: 0.85em; margin: 0 0 15px;">Weekly battlestation gear picks. No spam, ever.</p>
-    <script src="https://f.convertkit.com/ckjs/ck.5.js"></script>
-    <form action="https://app.kit.com/forms/9480715/subscriptions" class="seva-form formkit-form" method="post" data-sv-form="9480715" data-uid="d163dc87e2" data-format="inline" data-version="5" data-options="{&quot;settings&quot;:{&quot;after_subscribe&quot;:{&quot;action&quot;:&quot;message&quot;,&quot;success_message&quot;:&quot;Success! Now check your email to confirm your subscription.&quot;},&quot;recaptcha&quot;:{&quot;enabled&quot;:false}}}" style="max-width: 500px; margin: 0 auto; width: 100%;">
-        <div data-style="full" style="display: block; width: 100%;">
-            <div data-element="column" class="formkit-column" style="padding: 0;">
-                <ul class="formkit-alert formkit-alert-error" data-element="errors" data-group="alert"></ul>
-                <div data-element="fields" class="seva-fields formkit-fields" style="display: flex; gap: 8px; justify-content: center; flex-wrap: wrap;">
-                    <div class="formkit-field" style="flex: 1; min-width: 160px;">
-                        <input class="formkit-input" name="email_address" aria-label="Email Address" placeholder="Your email" required type="email" style="width: 100%; padding: 10px 14px; background: var(--bg); border: 1px solid rgba(255,255,255,0.15); border-radius: 4px; color: var(--text); font-size: 0.9em; font-family: 'Inter', sans-serif;">
-                    </div>
-                    <button data-element="submit" class="formkit-submit" style="padding: 10px 20px; background: linear-gradient(90deg, var(--accent1), var(--accent2)); color: #000; border: none; border-radius: 4px; font-weight: 800; font-size: 0.85em; font-family: 'Montserrat', sans-serif; text-transform: uppercase; cursor: pointer; white-space: nowrap;">
-                        <div class="formkit-spinner" style="display: none;"><div></div><div></div><div></div></div>
-                        <span>Subscribe</span>
-                    </button>
-                </div>
-            </div>
-        </div>
-    </form>
-</div>
-</footer>
+    </div>
+</main>
+{% include site-footer.html %}
+
 
     <script src="/js/affiliate-tracking.js"></script>
     <script src="/js/search.js"></script>

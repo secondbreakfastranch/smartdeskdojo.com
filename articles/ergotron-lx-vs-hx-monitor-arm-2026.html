@@ -1,3 +1,6 @@
+---
+layout: null
+---
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -114,57 +117,54 @@
       ]
     }
     </script>
+    <link rel="stylesheet" href="/assets/css/site.css">
 </head>
 <body>
-    <nav style="display: flex; justify-content: space-between; align-items: center; padding: 20px 40px; background: var(--surface); border-bottom: 1px solid rgba(255,255,255,0.05); flex-wrap: wrap; gap: 20px;">
-    <a href="/index.html" style="display: flex; align-items: center; gap: 15px; font-family: 'Montserrat', sans-serif; font-size: 1.5em; font-weight: 900; color: var(--text); text-decoration: none; letter-spacing: 1px;">
-        <img src="/logo-nav.webp" alt="SmartDeskDojo Logo" style="height: 40px; border-radius: 8px;" onerror="this.style.display='none'">
-        <span>SMARTDESK<span style="color: var(--accent1);">DOJO</span></span>
-    </a>
-    <div style="display: flex; gap: 20px; flex-wrap: wrap;">
-        <a href="/index.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Home</a>
-        <a href="/reviews.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Reviews</a>
-        <a href="/guides.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Guides</a>
-        <a href="/calculator.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Calculator</a>
-        <a href="/about.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">About</a>
-    </div>
-</nav>
-    <div class="hero"><img src="/ergotron-lx-vs-hx-hero.jpg" alt="Ultrawide coding monitor on an articulated desk arm beside a second display, keyboard, and mouse on a wood desk" width="1280" height="720" fetchpriority="high"></div>
-    <main>
-        <h1>Ergotron LX vs HX (2026): Which Arm Holds Your Ultrawide?</h1>
-        <p style="color: var(--subtext); font-weight: 600; text-transform: uppercase; font-size: 0.85em; letter-spacing: 1px;">
-            DEPLOYED: DECEMBER 2026 • SECTOR: MONITOR ARMS<br>
-            <span style="color: var(--accent1); margin-top: 5px; display: block;">BY: SMARTDESKDOJO</span>
-        </p>
-        <p class="affiliate-note">As an Amazon Associate I earn from qualifying purchases.</p>
+    {% include site-header.html %}
 
-        <aside class="quick-picks" aria-label="Quick picks">
-            <span class="qp-kicker">Quick Picks</span>
-            <div class="qp-row">
-                <div class="qp-copy">
-                    <span class="qp-badge">7–25 lb, up to 34"</span>
-                    <p class="qp-name">Ergotron LX</p>
-                    <p class="qp-why">Panels under 20 lb, including many lighter 34" ultrawides. Polished aluminum.</p>
-                </div>
-                <a href="https://www.amazon.com/dp/B004VYMYI2?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Ergotron LX polished aluminum" data-placement="quick_picks" aria-label="Check Ergotron LX polished aluminum on Amazon (Opens in a new tab)">View on Amazon</a>
-            </div>
-            <div class="qp-row">
-                <div class="qp-copy">
-                    <span class="qp-badge">20–42 lb, up to 49"</span>
-                    <p class="qp-name">Ergotron HX, standard pivot</p>
-                    <p class="qp-why">Near 25 lb, a deep chassis, or a panel over 25 lb. Matte black.</p>
-                </div>
-                <a href="https://www.amazon.com/dp/B08RD4FJ3Q?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Ergotron HX standard pivot matte black" data-placement="quick_picks" aria-label="Check Ergotron HX standard pivot matte black on Amazon (Opens in a new tab)">View on Amazon</a>
-            </div>
-            <div class="qp-row">
-                <div class="qp-copy">
-                    <span class="qp-badge">28–42 lb, 1000R</span>
-                    <p class="qp-name">Ergotron HX, HD pivot</p>
-                    <p class="qp-why">Deep 1000R curves such as the Odyssey G9, from 28 lb up. White.</p>
-                </div>
-                <a href="https://www.amazon.com/dp/B0959D7XDM?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Ergotron HX HD pivot white" data-placement="quick_picks" aria-label="Check Ergotron HX HD pivot white on Amazon (Opens in a new tab)">View on Amazon</a>
-            </div>
-        </aside>
+    
+    <main id="main-content" class="site-main">
+<div class="hero"><img src="/ergotron-lx-vs-hx-hero.jpg" alt="Ultrawide coding monitor on an articulated desk arm beside a second display, keyboard, and mouse on a wood desk" width="1280" height="720" fetchpriority="high"></div>
+<div class="article-body">
+        <h1>Ergotron LX vs HX (2026): Which Arm Holds Your Ultrawide?</h1>
+        <p class="byline">By <a href="/about.html">SmartDeskDojo</a> · Updated December 2026</p>
+        <p class="affiliate-note">As an Amazon Associate I earn from qualifying purchases.</p>
+<aside class="quick-picks" aria-label="Quick Picks">
+<h2 class="qp-kicker">Quick Picks</h2>
+<article class="qp-card qp-card-best">
+<img class="qp-thumb" src="/ergotron-lx-vs-hx-hero.jpg" alt="" width="640" height="400">
+<div class="qp-copy">
+<span class="qp-badge">7–25 lb, up to 34&quot;</span>
+<h3 class="qp-name">Ergotron LX</h3>
+<p class="qp-why">Panels under 20 lb, including many lighter 34" ultrawides.</p>
+<ul class="qp-specs"><li>Panels under 20 lb</li><li>Including many lighter 34" ultrawides</li></ul>
+</div>
+<a href="https://www.amazon.com/dp/B004VYMYI2?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Ergotron LX" data-placement="quick_picks" aria-label="Check price on Amazon — Ergotron LX">Check price on Amazon</a>
+</article>
+<article class="qp-card">
+<img class="qp-thumb" src="/ergotron-lx-vs-hx-hero.jpg" alt="" width="640" height="400">
+<div class="qp-copy">
+<span class="qp-badge">20–42 lb, up to 49&quot;</span>
+<h3 class="qp-name">Ergotron HX, standard pivot</h3>
+<p class="qp-why">Near 25 lb, a deep chassis, or a panel over 25 lb.</p>
+<ul class="qp-specs"><li>Near 25 lb</li><li>Deep chassis</li><li>Or a panel over 25 lb</li></ul>
+</div>
+<a href="https://www.amazon.com/dp/B08RD4FJ3Q?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Ergotron HX, standard pivot" data-placement="quick_picks" aria-label="Check price on Amazon — Ergotron HX, standard pivot">Check price on Amazon</a>
+</article>
+<article class="qp-card">
+<img class="qp-thumb" src="/ergotron-lx-vs-hx-hero.jpg" alt="" width="640" height="400">
+<div class="qp-copy">
+<span class="qp-badge">28–42 lb, 1000R</span>
+<h3 class="qp-name">Ergotron HX, HD pivot</h3>
+<p class="qp-why">Deep 1000R curves such as the Odyssey G9, from 28 lb up.</p>
+<ul class="qp-specs"><li>Deep 1000R curves such as the Odyssey G9</li><li>From 28 lb up</li></ul>
+</div>
+<a href="https://www.amazon.com/dp/B0959D7XDM?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Ergotron HX, HD pivot" data-placement="quick_picks" aria-label="Check price on Amazon — Ergotron HX, HD pivot">Check price on Amazon</a>
+</article>
+</aside>
+
+
+        
 
         <p>Pick the arm by what the monitor weighs with the stand removed. The inch size is the second check. Ergotron lists the LX at 7–25 lb for screens up to 34 inches, and the HX standard pivot at 20–42 lb for screens up to 49 inches. Those windows overlap from 20 to 25 lb, and that is where a lot of 34-inch ultrawides land. The HX HD pivot is a stiffer head on the heavy arm, for deep 1000R curves such as the Samsung Odyssey G9.</p>
 
@@ -173,51 +173,51 @@
         <h2 id="spec-comparison">01 // SPEC COMPARISON</h2>
         <p>Swipe the table on a phone. Inch size is the typical screen Ergotron prints. Weight is the limit that actually decides the arm. A bigger screen can still fit when the weight is inside the cap.</p>
         <div class="spec-scroll" tabindex="0">
-        <table>
+        <table><caption>SPEC COMPARISON</caption>
             <tr>
-                <th>Specification</th>
-                <th>Ergotron LX</th>
-                <th>HX, standard pivot</th>
-                <th>HX, HD pivot</th>
+                <th scope="col">Specification</th>
+                <th scope="col">Ergotron LX</th>
+                <th scope="col">HX, standard pivot</th>
+                <th scope="col">HX, HD pivot</th>
             </tr>
             <tr>
-                <td>Weight</td>
+                <th scope="row">Weight</th>
                 <td>7–25 lb</td>
                 <td>20–42 lb</td>
                 <td>28–42 lb</td>
             </tr>
             <tr>
-                <td>Screen size</td>
+                <th scope="row">Screen size</th>
                 <td>Up to 34"</td>
                 <td>Up to 49"</td>
                 <td>Up to 49", 1000R</td>
             </tr>
             <tr>
-                <td>Lift</td>
+                <th scope="row">Lift</th>
                 <td>13"</td>
                 <td>11.5"</td>
                 <td>11.5"</td>
             </tr>
             <tr>
-                <td>Reach</td>
+                <th scope="row">Reach</th>
                 <td>25.6"</td>
                 <td>23.6"</td>
                 <td>23.6"</td>
             </tr>
             <tr>
-                <td>Tilt</td>
+                <th scope="row">Tilt</th>
                 <td>75&deg;</td>
                 <td>&minus;5&deg; to 70&deg;</td>
                 <td>20&deg; (15&deg; back, 5&deg; forward)</td>
             </tr>
             <tr>
-                <td>Desk clamp</td>
+                <th scope="row">Desk clamp</th>
                 <td>About 0.4–2.4"</td>
                 <td>About 0.4–2.6"</td>
                 <td>About 0.4–2.6"</td>
             </tr>
             <tr>
-                <td>Warranty</td>
+                <th scope="row">Warranty</th>
                 <td>10 years</td>
                 <td>10 years</td>
                 <td>10 years</td>
@@ -225,8 +225,8 @@
         </table>
         </div>
         <p>
-            <a href="https://www.amazon.com/dp/B004VYMYI2?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Ergotron LX polished aluminum" data-placement="article_body" aria-label="Check Ergotron LX polished aluminum on Amazon (Opens in a new tab)">LX, polished aluminum</a>
-            <a href="https://www.amazon.com/dp/B07Q8TJ2KL?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Ergotron LX matte black" data-placement="article_body" aria-label="Check Ergotron LX matte black on Amazon (Opens in a new tab)">LX, matte black</a>
+            <a href="https://www.amazon.com/dp/B004VYMYI2?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Ergotron LX polished aluminum" data-placement="article_body" aria-label="Check price on Amazon — Ergotron LX polished aluminum">Check price on Amazon</a>
+            <a href="https://www.amazon.com/dp/B07Q8TJ2KL?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Ergotron LX matte black" data-placement="article_body" aria-label="Check price on Amazon — Ergotron LX matte black">Check price on Amazon</a>
         </p>
 
         <h2>02 // THE 20–25 LB OVERLAP</h2>
@@ -242,9 +242,9 @@
         <p>Tilt is the trade. The standard HX pivot runs from 5 degrees forward to 70 degrees back, enough to tip the screen off a bright window. The HD pivot is 20 degrees total, 15 back and 5 forward, so the head can hold glass whose weight sits forward of the VESA plate. Ergotron points screens shallower than about 6 inches to the standard pivot.</p>
         <p>Weigh a 49-inch curve first. Under 28 lb, the HD floor is too high, and depth is what makes a standard HX work harder. The <a href="/articles/depth-dilemma-ultrawide-desks.html" style="color: var(--accent1);">ultrawide desk depth guide</a> covers whether the desk can place a screen that large.</p>
         <p>
-            <a href="https://www.amazon.com/dp/B08RD4FJ3Q?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Ergotron HX standard pivot matte black" data-placement="article_body" aria-label="Check Ergotron HX standard pivot matte black on Amazon (Opens in a new tab)">HX standard, matte black</a>
-            <a href="https://www.amazon.com/dp/B01N5FTCJE?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Ergotron HX standard pivot white" data-placement="article_body" aria-label="Check Ergotron HX standard pivot white on Amazon (Opens in a new tab)">HX standard, white</a>
-            <a href="https://www.amazon.com/dp/B0959D7XDM?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Ergotron HX HD pivot white" data-placement="article_body" aria-label="Check Ergotron HX HD pivot white on Amazon (Opens in a new tab)">HX HD pivot, white</a>
+            <a href="https://www.amazon.com/dp/B08RD4FJ3Q?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Ergotron HX standard pivot matte black" data-placement="article_body" aria-label="Check price on Amazon — Ergotron HX standard pivot matte black">Check price on Amazon</a>
+            <a href="https://www.amazon.com/dp/B01N5FTCJE?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Ergotron HX standard pivot white" data-placement="article_body" aria-label="Check price on Amazon — Ergotron HX standard pivot white">Check price on Amazon</a>
+            <a href="https://www.amazon.com/dp/B0959D7XDM?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Ergotron HX HD pivot white" data-placement="article_body" aria-label="Check price on Amazon — Ergotron HX HD pivot white">Check price on Amazon</a>
         </p>
 
         <h2>04 // TILT, REACH, AND DESK CLAMP</h2>
@@ -256,39 +256,39 @@
         <p>The tall pole is about 12 inches, against a pole near 5 inches on the standard LX Pro. Lift stays 13 inches. The pole moves where that travel starts, which matters when standing eye line sits above a short post or a rear shelf blocks one. A display deeper than about 3.6 inches can reduce the 4–22 lb rating. The clamp is in the box. The grommet base is separate.</p>
         <p>The LX Dual Stacking arm, tall pole, puts two arms on one post at 7–22 lb per monitor. Choose it over two single LX arms when both screens are in that band and you want one clamp. Two single arms fit better when the screens sit at opposite ends of a long desk, or when either screen is outside 7–22 lb. A third arm drops the cap to 7–14.6 lb per screen on Ergotron's sheet. A heavy center panel still belongs on an HX.</p>
         <p>
-            <a href="https://www.amazon.com/dp/B0DSJNXZ2H?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Ergotron LX Pro tall pole" data-placement="article_body" aria-label="Check Ergotron LX Pro tall pole on Amazon (Opens in a new tab)">LX Pro, tall pole</a>
-            <a href="https://www.amazon.com/dp/B09T78LQYQ?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Ergotron LX dual stacking tall pole matte black" data-placement="article_body" aria-label="Check Ergotron LX dual stacking tall pole matte black on Amazon (Opens in a new tab)">LX dual stacking, tall pole</a>
+            <a href="https://www.amazon.com/dp/B0DSJNXZ2H?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Ergotron LX Pro tall pole" data-placement="article_body" aria-label="Check price on Amazon — Ergotron LX Pro tall pole">Check price on Amazon</a>
+            <a href="https://www.amazon.com/dp/B09T78LQYQ?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Ergotron LX dual stacking tall pole matte black" data-placement="article_body" aria-label="Check price on Amazon — Ergotron LX dual stacking tall pole matte black">Check price on Amazon</a>
         </p>
 
         <h2>06 // WHO SHOULD BUY WHICH</h2>
         <div class="spec-scroll" tabindex="0">
-        <table>
+        <table><caption>WHO SHOULD BUY WHICH</caption>
             <tr>
-                <th>If this is the panel</th>
-                <th>Buy</th>
+                <th scope="col">If this is the panel</th>
+                <th scope="col">Buy</th>
             </tr>
             <tr>
-                <td>7–20 lb, up to 34", including a lighter 34" ultrawide</td>
+                <th scope="row">7–20 lb, up to 34", including a lighter 34" ultrawide</th>
                 <td>Ergotron LX</td>
             </tr>
             <tr>
-                <td>20–23 lb, shallow chassis, and you want the longer reach and wider tilt</td>
+                <th scope="row">20–23 lb, shallow chassis, and you want the longer reach and wider tilt</th>
                 <td>Ergotron LX</td>
             </tr>
             <tr>
-                <td>Near 25 lb, a deep chassis, or anything from 25 to 42 lb up to 49"</td>
+                <th scope="row">Near 25 lb, a deep chassis, or anything from 25 to 42 lb up to 49"</th>
                 <td>Ergotron HX, standard pivot</td>
             </tr>
             <tr>
-                <td>1000R, 6–12" deep, 28–42 lb, such as an Odyssey G9</td>
+                <th scope="row">1000R, 6–12" deep, 28–42 lb, such as an Odyssey G9</th>
                 <td>Ergotron HX, HD pivot</td>
             </tr>
             <tr>
-                <td>Under 7 lb, or the screen has to start higher on the pole</td>
+                <th scope="row">Under 7 lb, or the screen has to start higher on the pole</th>
                 <td>Ergotron LX Pro, tall pole</td>
             </tr>
             <tr>
-                <td>Two screens, each 7–22 lb, on one clamp</td>
+                <th scope="row">Two screens, each 7–22 lb, on one clamp</th>
                 <td>Ergotron LX Dual Stacking, tall pole</td>
             </tr>
         </table>
@@ -310,40 +310,16 @@
         <section class="related-reading" style="margin-top: 50px; padding-top: 30px; border-top: 2px solid rgba(255,255,255,0.1);">
             <h2 style="font-size: 1.3em; border-bottom: none; margin-bottom: 20px;">RELATED READING</h2>
             <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px;">
-                <a href="/articles/monitor-arm-weight-capacity-guide.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em;">Monitor Arm Weight Capacity Guide</a>
-                <a href="/articles/best-monitor-arms-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em;">Best Monitor Arms 2026</a>
-                <a href="/articles/depth-dilemma-ultrawide-desks.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em;">Ultrawide Desk Depth Guide</a>
-                <a href="/articles/best-monitors-work-from-home-coding-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em;">Best Monitors for Work From Home and Coding</a>
+                <a href="/articles/monitor-arm-weight-capacity-guide.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em;">Monitor Arm Weight Capacity Guide</a>
+                <a href="/articles/best-monitor-arms-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em;">Best Monitor Arms 2026</a>
+                <a href="/articles/depth-dilemma-ultrawide-desks.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em;">Ultrawide Desk Depth Guide</a>
+                <a href="/articles/best-monitors-work-from-home-coding-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em;">Best Monitors for Work From Home and Coding</a>
             </div>
         </section>
-    </main>
-<footer style="background: var(--surface); padding: 40px 20px; text-align: center; border-top: 1px solid rgba(255,255,255,0.05); margin-top: 60px;">
-    <p style="color: var(--subtext); font-size: 0.9em; max-width: 800px; margin: 0 auto 20px; line-height: 1.6;">
-        <strong>Affiliate Disclosure:</strong> SmartDeskDojo.com is a participant in the Amazon Services LLC Associates Program. As an Amazon Associate I earn from qualifying purchases. We also participate in other affiliate programs and are compensated for referring traffic and business to these companies.
-    </p>
-    <p style="color: var(--subtext); font-size: 0.85em; margin: 0;">&copy; 2026 SmartDeskDojo. Built for the Grind. | <a href='/privacy.html' style='color: var(--accent1); text-decoration: none;'>Privacy Policy</a></p>
-<div style="max-width: 500px; margin: 0 auto 20px; background: rgba(0,242,254,0.03); border: 1px solid rgba(0,242,254,0.15); border-radius: 8px; padding: 20px; text-align: center;">
-    <p style="color: var(--accent1); font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 0.9em; margin: 0 0 8px; text-transform: uppercase; letter-spacing: 1px;">Join the Dojo</p>
-    <p style="color: var(--subtext); font-size: 0.85em; margin: 0 0 15px;">Weekly battlestation gear picks. No spam, ever.</p>
-    <script src="https://f.convertkit.com/ckjs/ck.5.js"></script>
-    <form action="https://app.kit.com/forms/9480715/subscriptions" class="seva-form formkit-form" method="post" data-sv-form="9480715" data-uid="d163dc87e2" data-format="inline" data-version="5" data-options="{&quot;settings&quot;:{&quot;after_subscribe&quot;:{&quot;action&quot;:&quot;message&quot;,&quot;success_message&quot;:&quot;Success! Now check your email to confirm your subscription.&quot;},&quot;recaptcha&quot;:{&quot;enabled&quot;:false}}}" style="max-width: 500px; margin: 0 auto; width: 100%;">
-        <div data-style="full" style="display: block; width: 100%;">
-            <div data-element="column" class="formkit-column" style="padding: 0;">
-                <ul class="formkit-alert formkit-alert-error" data-element="errors" data-group="alert"></ul>
-                <div data-element="fields" class="seva-fields formkit-fields" style="display: flex; gap: 8px; justify-content: center; flex-wrap: wrap;">
-                    <div class="formkit-field" style="flex: 1; min-width: 160px;">
-                        <input class="formkit-input" name="email_address" aria-label="Email Address" placeholder="Your email" required type="email" style="width: 100%; padding: 10px 14px; background: var(--bg); border: 1px solid rgba(255,255,255,0.15); border-radius: 4px; color: var(--text); font-size: 0.9em; font-family: 'Inter', sans-serif;">
-                    </div>
-                    <button data-element="submit" class="formkit-submit" style="padding: 10px 20px; background: linear-gradient(90deg, var(--accent1), var(--accent2)); color: #000; border: none; border-radius: 4px; font-weight: 800; font-size: 0.85em; font-family: 'Montserrat', sans-serif; text-transform: uppercase; cursor: pointer; white-space: nowrap;">
-                        <div class="formkit-spinner" style="display: none;"><div></div><div></div><div></div></div>
-                        <span>Subscribe</span>
-                    </button>
-                </div>
-            </div>
-        </div>
-    </form>
-</div>
-</footer>
+    </div>
+</main>
+{% include site-footer.html %}
+
     <script src="/js/affiliate-tracking.js"></script>
     <script src="/js/search.js"></script>
 </body>

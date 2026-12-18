@@ -1,3 +1,6 @@
+---
+layout: null
+---
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -14,7 +17,7 @@
         body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--text); margin: 0; padding: 0; }
         h1, h2, h3, th { font-family: 'Montserrat', sans-serif; text-transform: uppercase; }
         nav a:hover { color: var(--accent1) !important; }
-        header { 
+        .home-hero { 
             position: relative;
             background: linear-gradient(rgba(9, 9, 11, 0.85), rgba(9, 9, 11, 0.95)), url('https://images.unsplash.com/photo-1593640408182-31c70c8268f5?q=80&w=1920&auto=format&fit=crop') center/cover;
             padding: 100px 20px; 
@@ -36,7 +39,7 @@
         .calc-promo p { font-size: 1.1em; color: var(--subtext); max-width: 700px; margin: 0 auto 25px; line-height: 1.6; }
         
         .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; margin-bottom: 60px; }
-        .card { background: var(--surface); border-radius: 12px; overflow: hidden; border: 1px solid rgba(255,255,255,0.05); transition: all 0.3s ease; display: block; text-decoration: none; }
+        .card { background: var(--surface); border-radius: 12px; overflow: hidden; border: 1px solid rgba(255,255,255,0.05); transition: all 0.3s ease; display: block;  }
         .card:hover { transform: translateY(-5px); border-color: var(--accent1); box-shadow: 0 10px 30px rgba(0, 242, 254, 0.15); }
         .card-img { height: 220px; background-position: center; background-size: cover; border-bottom: 1px solid rgba(255,255,255,0.1); }
         .card-content { padding: 25px; }
@@ -51,14 +54,14 @@
         .featured-img { height: 200px; background-position: center; background-size: cover; }
         .featured-content { padding: 28px; flex: 1; display: flex; flex-direction: column; }
         .featured-content h3 { margin: 0 0 10px 0; font-weight: 800; font-size: 1.3em; line-height: 1.3; }
-        .featured-content h3 a { color: var(--text); text-decoration: none; transition: color 0.2s; }
+        .featured-content h3 a { color: var(--text);  transition: color 0.2s; }
         .featured-content h3 a:hover { color: var(--accent1); }
         .featured-content p { color: var(--subtext); font-size: 0.95em; line-height: 1.6; margin: 0 0 18px 0; flex: 1; }
         .featured-badge { display: inline-block; background: rgba(0, 242, 254, 0.12); color: var(--accent1); font-family: 'Montserrat', sans-serif; font-size: 0.7em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; padding: 4px 12px; border-radius: 4px; margin-bottom: 12px; width: fit-content; }
 
         /* Browse All CTA */
         .browse-all { text-align: center; margin: 10px 0 60px; }
-        .btn-outline { display: inline-block; border: 2px solid rgba(0, 242, 254, 0.3); color: var(--accent1); padding: 14px 32px; text-decoration: none; border-radius: 6px; font-weight: 800; font-size: 0.95em; font-family: 'Montserrat', sans-serif; text-transform: uppercase; transition: all 0.2s; letter-spacing: 1px; }
+        .btn-outline { display: inline-block; border: 2px solid rgba(0, 242, 254, 0.3); color: var(--accent1); padding: 14px 32px;  border-radius: 6px; font-weight: 800; font-size: 0.95em; font-family: 'Montserrat', sans-serif; text-transform: uppercase; transition: all 0.2s; letter-spacing: 1px; }
         .btn-outline:hover { border-color: var(--accent1); background: rgba(0, 242, 254, 0.08); box-shadow: 0 0 20px rgba(0, 242, 254, 0.15); }
 
         .table-wrapper { overflow-x: auto; margin-bottom: 60px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.05); background: var(--surface); }
@@ -68,7 +71,7 @@
         td { color: var(--subtext); }
         td.highlight { color: var(--text); font-weight: 700; font-family: 'Montserrat', sans-serif; }
         
-        .btn-table { display: inline-block; background: linear-gradient(90deg, var(--accent1), var(--accent2)); color: #000; padding: 12px 24px; text-decoration: none; border-radius: 4px; font-weight: 800; font-size: 0.95em; font-family: 'Montserrat', sans-serif; text-transform: uppercase; transition: transform 0.2s; white-space: nowrap; }
+        .btn-table { display: inline-block; background: linear-gradient(90deg, var(--accent1), var(--accent2)); color: #000; padding: 12px 24px;  border-radius: 4px; font-weight: 800; font-size: 0.95em; font-family: 'Montserrat', sans-serif; text-transform: uppercase; transition: transform 0.2s; white-space: nowrap; }
         .btn-table:hover { transform: scale(1.05); box-shadow: 0 0 15px rgba(0, 242, 254, 0.4); }
     
         /* Mobile & Tablet Responsiveness */
@@ -77,7 +80,7 @@
             nav > a:first-child { font-size: 1.1em !important; margin-bottom: 10px; width: 100%; justify-content: center; }
             nav > a:first-child img { height: 32px !important; }
             nav > div { width: 100%; justify-content: center; gap: 15px !important; }
-            header { padding: 60px 15px !important; }
+            .home-hero { padding: 60px 15px !important; }
             h1.hero-title, h1 { font-size: 2.2em !important; line-height: 1.2 !important; }
             h2.section-title { font-size: 1.6em !important; }
             p.subtitle, p.desc { font-size: 1em !important; }
@@ -107,7 +110,7 @@
         .ds-clear { display: none; align-items: center; justify-content: center; background: none; border: none; color: var(--subtext); font-size: 1.2em; cursor: pointer; padding: 0 4px; line-height: 1; opacity: 0.5; transition: opacity 0.15s; flex-shrink: 0; }
         .ds-clear:hover { opacity: 1; color: var(--accent1); }
         .ds-drop { display: none; position: absolute; top: calc(100% + 6px); left: 0; right: 0; background: var(--surface); border: 1px solid rgba(0,242,254,0.2); border-radius: 10px; max-height: 340px; overflow-y: auto; z-index: 1000; box-shadow: 0 12px 40px rgba(0,0,0,0.5); }
-        .ds-item { display: block; padding: 14px 16px; text-decoration: none; border-bottom: 1px solid rgba(255,255,255,0.04); transition: background 0.12s; cursor: pointer; }
+        .ds-item { display: block; padding: 14px 16px;  border-bottom: 1px solid rgba(255,255,255,0.04); transition: background 0.12s; cursor: pointer; }
         .ds-item:last-child { border-bottom: none; }
         .ds-item:hover, .ds-sel { background: rgba(0,242,254,0.06); }
         .ds-sel { border-left: 3px solid var(--accent1); padding-left: 13px; }
@@ -151,7 +154,7 @@
         .sale-weekend-media img { width: 100%; height: 100%; object-fit: cover; display: block; }
         .sale-weekend-copy { min-width: 0; }
         .sale-weekend-copy h2 { margin: 0 0 8px; font-size: 1.25em; line-height: 1.3; letter-spacing: 0.4px; }
-        .sale-weekend-copy h2 a { color: var(--text); text-decoration: none; }
+        .sale-weekend-copy h2 a { color: var(--text);  }
         .sale-weekend-copy h2 a:hover { color: var(--accent1); }
         .sale-weekend-copy p { margin: 0 0 14px; color: var(--subtext); font-size: 0.95em; line-height: 1.55; font-family: 'Inter', sans-serif; text-transform: none; }
         @media (max-width: 768px) {
@@ -234,35 +237,26 @@
       }
     }
     </script>
+    <link rel="stylesheet" href="/assets/css/site.css">
 </head>
 <body>
-    <nav style="display: flex; justify-content: space-between; align-items: center; padding: 20px 40px; background: var(--surface); border-bottom: 1px solid rgba(255,255,255,0.05); flex-wrap: wrap; gap: 20px;">
-    <a href="/index.html" style="display: flex; align-items: center; gap: 15px; font-family: 'Montserrat', sans-serif; font-size: 1.5em; font-weight: 900; color: var(--text); text-decoration: none; letter-spacing: 1px;">
-        <img src="/logo-nav.webp" alt="SmartDeskDojo Logo" style="height: 40px; border-radius: 8px;" onerror="this.style.display='none'">
-        <span>SMARTDESK<span style="color: var(--accent1);">DOJO</span></span>
-    </a>
-    <div style="display: flex; gap: 20px; flex-wrap: wrap;">
-        <a href="/index.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Home</a>
-        <a href="/reviews.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Reviews</a>
-        <a href="/guides.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Guides</a>
-        <a href="/calculator.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Calculator</a>
-        <a href="/about.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">About</a>
-    </div>
-</nav>
-    <header>
+    {% include site-header.html %}
+
+    
+    <main id="main-content" class="site-main">
+<div class="home-hero">
         <h1 class="hero-title">SMARTDESK<span style="color: var(--text);">DOJO</span></h1>
         <p class="subtitle">BATTLESTATION HQ: RESEARCHED PICKS FOR WFH PROS, DEVS, & GAMERS.</p>
         <div class="trust-badges">
-            <div class="badge" tabindex="0" aria-label="Researched picks"><svg width="18" height="18" aria-hidden="true" fill="currentColor" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg> RESEARCHED PICKS</div>
-            <div class="badge" tabindex="0" aria-label="Specs compared"><svg width="18" height="18" aria-hidden="true" fill="currentColor" viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> SPECS COMPARED</div>
+            <div class="badge"><svg width="18" height="18" aria-hidden="true" fill="currentColor" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg> RESEARCHED PICKS</div>
+            <div class="badge"><svg width="18" height="18" aria-hidden="true" fill="currentColor" viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> SPECS COMPARED</div>
         </div>
         <div class="hero-ctas">
             <a href="#dojo-essentials" class="btn-table">Top Gear Picks</a>
             <a href="/calculator.html" class="btn-outline">Ergonomics Calculator</a>
             <a href="/setup-report.html" class="btn-outline">Setup Report</a>
         </div>
-    </header>
-    <main>
+    </div>
         <aside class="sale-weekend" id="december-gift-pick" aria-label="December gift pick: monitor light bars">
             <a class="sale-weekend-media" href="/articles/best-monitor-light-bars-2026.html">
                 <img src="/monitor-light-bar-hero.webp" alt="Dual-monitor desk with a laptop, keyboard, and boom microphone" width="1600" height="900">
@@ -334,84 +328,84 @@
             <button type="button" class="filter-chip" data-filter="lighting" aria-pressed="false">Lighting &amp; Cables</button>
         </div>
         <div class="grid" id="intel-grid">
-            <a href="/articles/ergotron-lx-vs-hx-monitor-arm-2026.html" class="card" data-category="monitors" aria-label="Read Ergotron LX vs HX (2026): Which Arm Holds Your Ultrawide?">
+            <a href="/articles/ergotron-lx-vs-hx-monitor-arm-2026.html" class="card" data-category="monitors">
                 <div class="card-img" style="background-image: url('/ergotron-lx-vs-hx-hero.jpg');"></div>
                 <div class="card-content">
                     <h3>ERGOTRON LX VS HX (2026): WHICH ARM HOLDS YOUR ULTRAWIDE?</h3>
                     <p class="card-desc">Pick by panel weight. The LX holds 7–25 lb up to 34 inches. The HX holds 20–42 lb up to 49 inches. The HD pivot is for a deep 1000R screen such as the Odyssey G9.</p>
                 </div>
             </a>
-            <a href="/articles/portable-desk-setup-work-from-anywhere-2026.html" class="card" data-category="desks" aria-label="Read Portable Desk Setup 2026: How to Work From Anywhere Over the Holidays">
+            <a href="/articles/portable-desk-setup-work-from-anywhere-2026.html" class="card" data-category="desks">
                 <div class="card-img" style="background-image: url('/portable-desk-setup-hero.webp');"></div>
                 <div class="card-content">
                     <h3>PORTABLE DESK SETUP 2026: HOW TO WORK FROM ANYWHERE OVER THE HOLIDAYS</h3>
                     <p class="card-desc">A light kit for a kitchen table or hotel desk: an eye-level stand, a second screen, and one charger for the week you are away.</p>
                 </div>
             </a>
-            <a href="/articles/best-monitors-work-from-home-coding-2026.html" class="card" data-category="monitors" aria-label="Read Best Monitors for Working From Home and Coding (2026): One-Cable USB-C Picks">
+            <a href="/articles/best-monitors-work-from-home-coding-2026.html" class="card" data-category="monitors">
                 <div class="card-img" style="background-image: url('/best-monitors-wfh-coding-hero.webp');"></div>
                 <div class="card-content">
                     <h3>BEST MONITORS FOR WORKING FROM HOME &amp; CODING (2026): ONE-CABLE USB-C PICKS</h3>
                     <p class="card-desc">Prices checked December 10, 2026. Seven USB-C and Thunderbolt monitors, sorted by charging watts, text sharpness, and the job: dock, code, budget, ultrawide, or QD-OLED.</p>
                 </div>
             </a>
-            <a href="/articles/best-under-desk-heaters-cold-home-office-2026.html" class="card" data-category="desks" aria-label="Read Cold Home Office? Best Under-Desk Heaters and Heated Desk Gear (2026)">
+            <a href="/articles/best-under-desk-heaters-cold-home-office-2026.html" class="card" data-category="desks">
                 <div class="card-img" style="background-image: url('/best-under-desk-heaters-hero.webp');"></div>
                 <div class="card-content">
                     <h3>COLD HOME OFFICE? BEST UNDER-DESK HEATERS &amp; HEATED DESK GEAR (2026)</h3>
                     <p class="card-desc">Warm the person, not the room: panels, footrests, and a heated desk pad, plus why a 1500W heater stays off the PC power strip.</p>
                 </div>
             </a>
-            <a href="/articles/best-budget-hall-effect-keyboards-under-100-2026.html" class="card" data-category="keyboards" aria-label="Read Best Budget Hall Effect Keyboards Under $100 (2026)">
+            <a href="/articles/best-budget-hall-effect-keyboards-under-100-2026.html" class="card" data-category="keyboards">
                 <div class="card-img" style="background-image: url('/budget-hall-effect-keyboards-hero.jpg');"></div>
                 <div class="card-content">
                     <h3>BEST BUDGET HALL EFFECT KEYBOARDS UNDER $100 (2026)</h3>
                     <p class="card-desc">Prices checked December 3, 2026. Seven Amazon magnetic keyboards under $100, from a $34.99 wired 60% to a tri-mode 75%. Check the live price.</p>
                 </div>
             </a>
-            <a href="/articles/best-budget-standing-desks-under-300-2026.html" class="card" data-category="desks" aria-label="Read Best Budget Standing Desks on Amazon (Under $300) for 2026">
+            <a href="/articles/best-budget-standing-desks-under-300-2026.html" class="card" data-category="desks">
                 <div class="card-img" style="background-image: url('/budget-standing-desks-hero.jpg');"></div>
                 <div class="card-content">
                     <h3>BEST BUDGET STANDING DESKS ON AMAZON (UNDER $300) FOR 2026</h3>
                     <p class="card-desc">Six standing desks under $300: FlexiSpot EN1, ErGear, E6 Essential, SHW L-desk, and VIVO.</p>
                 </div>
             </a>
-            <a href="/articles/cyber-monday-monitor-light-bar-deals-2026.html" class="card" data-category="lighting" aria-label="Read December Desk Gift: Monitor Light Bar Deals 2026">
+            <a href="/articles/cyber-monday-monitor-light-bar-deals-2026.html" class="card" data-category="lighting">
                 <div class="card-img" style="background-image: url('/cyber-monday-monitor-light-bar-hero.webp');"></div>
                 <div class="card-content">
                     <h3>DECEMBER DESK GIFT: MONITOR LIGHT BAR DEALS 2026</h3>
                     <p class="card-desc">Prices observed November 28, 2026. A December desk-gift check of which BenQ, Quntis, Yeelight, and Xiaomi prices sit under a recent selling range.</p>
                 </div>
             </a>
-            <a href="/articles/logitech-mx-vertical-vs-protoarc-em11-nl-2026.html" class="card" data-category="keyboards" aria-label="Read Logitech MX Vertical vs ProtoArc EM11 NL (2026)">
+            <a href="/articles/logitech-mx-vertical-vs-protoarc-em11-nl-2026.html" class="card" data-category="keyboards">
                 <div class="card-img" style="background-image: url('/mx-vertical-vs-protoarc-em11-hero.jpg'); background-position: center 60%;"></div>
                 <div class="card-content">
                     <h3>LOGITECH MX VERTICAL VS PROTOARC EM11 NL</h3>
                     <p class="card-desc">57&deg; full-size Logitech versus the smaller 58&deg; EM11 NL. Hand size decides it, and large hands should look at the EM11 Pro.</p>
                 </div>
             </a>
-            <a href="/articles/complete-amazon-desk-setup-under-500-cyber-monday-2026.html" class="card" data-category="desks" aria-label="Read Complete Amazon Desk Setup Under $500 (Cyber Monday 2026)">
+            <a href="/articles/complete-amazon-desk-setup-under-500-cyber-monday-2026.html" class="card" data-category="desks">
                 <div class="card-img" style="background-image: url('/desk-setup-under-500-hero.jpg');"></div>
                 <div class="card-content">
                     <h3>COMPLETE AMAZON DESK SETUP UNDER $500</h3>
                     <p class="card-desc">Prices observed November 28, 2026. FlexiSpot EN1, Ticova chair, and accessories for $391.06. Converter path $406.57. Check the live price.</p>
                 </div>
             </a>
-            <a href="/articles/cushion-lab-vs-everlasting-comfort-seat-cushion-2026.html" class="card" data-category="chairs" aria-label="Read Cushion Lab vs Everlasting Comfort Seat Cushion (2026)">
+            <a href="/articles/cushion-lab-vs-everlasting-comfort-seat-cushion-2026.html" class="card" data-category="chairs">
                 <div class="card-img" style="background-image: url('/cushion-lab-vs-everlasting-comfort-hero.jpg');"></div>
                 <div class="card-content">
                     <h3>CUSHION LAB VS EVERLASTING COMFORT SEAT CUSHION</h3>
                     <p class="card-desc">Contoured 18-inch cradle versus a 14-inch U-cutout pad. Listed size, foam, and covers, matched to the chair you already own.</p>
                 </div>
             </a>
-            <a href="/articles/keychron-k2-he-vs-q1-he-2026.html" class="card" data-category="keyboards" aria-label="Read Keychron K2 HE vs Q1 HE (2026)">
+            <a href="/articles/keychron-k2-he-vs-q1-he-2026.html" class="card" data-category="keyboards">
                 <div class="card-img" style="background-image: url('/keychron-k2-he-vs-q1-he-hero.jpg');"></div>
                 <div class="card-content">
                     <h3>KEYCHRON K2 HE VS Q1 HE</h3>
                     <p class="card-desc">Same 75% magnetic-switch idea, different case. A 1 kg tray-mount board versus a 1.7 kg aluminum gasket keyboard with a knob.</p>
                 </div>
             </a>
-            <a href="/articles/best-usb-mics-boom-arms-2026.html" class="card" data-category="audio" aria-label="Read Best USB Mics & Boom Arms for WFH 2026: Your Webcam Is Fine. Your Laptop Mic Isn't.">
+            <a href="/articles/best-usb-mics-boom-arms-2026.html" class="card" data-category="audio">
                 <div class="card-img" style="background-image: url('/usb-mic-boom-arm-hero.jpg');"></div>
                 <div class="card-content">
                     <h3>BEST USB MICS &amp; BOOM ARMS FOR WFH 2026: YOUR WEBCAM IS FINE. YOUR LAPTOP MIC ISN'T.</h3>
@@ -419,7 +413,7 @@
                 </div>
             </a>
 
-            <a href="/articles/under-desk-keyboard-trays-guide.html" class="card" data-category="keyboards" aria-label="Read Under-Desk Keyboard Trays: Fix Your Standing Desk Height, Kill the Arm Pain">
+            <a href="/articles/under-desk-keyboard-trays-guide.html" class="card" data-category="keyboards">
                 <div class="card-img" style="background-image: url('/keyboard-tray-hero.jpg');"></div>
                 <div class="card-content">
                     <h3>UNDER-DESK KEYBOARD TRAYS: FIX YOUR STANDING DESK HEIGHT, KILL THE ARM PAIN</h3>
@@ -427,7 +421,7 @@
                 </div>
             </a>
 
-            <a href="/articles/best-ergonomic-keyboards-2026.html" class="card" data-category="keyboards" aria-label="Read Best Ergonomic Keyboards 2026: Split, Wave and Wireless">
+            <a href="/articles/best-ergonomic-keyboards-2026.html" class="card" data-category="keyboards">
                 <div class="card-img" style="background-image: url('/ergonomic-keyboard-hero.jpg');"></div>
                 <div class="card-content">
                     <h3>BEST ERGONOMIC KEYBOARDS 2026: SPLIT, WAVE AND WIRELESS</h3>
@@ -435,196 +429,196 @@
                 </div>
             </a>
 
-            <a href="/articles/desk-power-management-guide.html" class="card" data-category="lighting" aria-label="Read Desk Power Management: Mount Your Power and Kill the Cable Clutter">
+            <a href="/articles/desk-power-management-guide.html" class="card" data-category="lighting">
                 <div class="card-img" style="background-image: url('/desk-power-hero.jpg');"></div>
                 <div class="card-content">
                     <h3>DESK POWER MANAGEMENT: MOUNT YOUR POWER AND KILL THE CABLE CLUTTER</h3>
                     <p class="card-desc">Mount your power strip at the desk edge instead of the floor. Anker Nano clamp vs Tessan vs Tripp Lite: desk-clamp power, joule ratings, cable routing.</p>
                 </div>
             </a>
-            <a href="/articles/best-vertical-ergonomic-mice-2026.html" class="card" data-category="keyboards" aria-label="Read Best Ergonomic Mice 2026: Vertical Mouse Comparison">
+            <a href="/articles/best-vertical-ergonomic-mice-2026.html" class="card" data-category="keyboards">
                 <div class="card-img" style="background-image: url('/ergonomic-mouse-hero.jpg');"></div>
                 <div class="card-content">
                     <h3>BEST ERGONOMIC MICE 2026: VERTICAL MOUSE COMPARISON</h3>
                     <p class="card-desc">Logitech MX Vertical vs Lift vs Razer Pro Click V2 vs Keychron M5 vs Anker: 6 ergonomic mice compared for wrist pain relief. From $25 to $100.</p>
                 </div>
             </a>
-            <a href="/articles/office-chair-mats-hardwood-vs-carpet-guide.html" class="card" data-category="chairs" aria-label="Read Best Office Chair Mats for Hardwood &amp; Carpet (2026)">
+            <a href="/articles/office-chair-mats-hardwood-vs-carpet-guide.html" class="card" data-category="chairs">
                 <div class="card-img" style="background-image: url('/chair-mat-hero.jpg');"></div>
                 <div class="card-content">
                     <h3>BEST OFFICE CHAIR MATS FOR HARDWOOD &amp; CARPET (2026)</h3>
                     <p class="card-desc">Hardwood floors need polycarbonate. Carpet needs studded vinyl. Polycarbonate vs PVC, sizing, thickness, and what actually protects your floor.</p>
                 </div>
             </a>
-            <a href="/articles/monitor-arm-weight-capacity-guide.html" class="card" data-category="monitors" aria-label="Read Monitor Arm Weight Capacity: Will It Hold Your Ultrawide? (2026)">
+            <a href="/articles/monitor-arm-weight-capacity-guide.html" class="card" data-category="monitors">
                 <div class="card-img" style="background-image: url('/monitor-arm-weight-hero.jpg');"></div>
                 <div class="card-content">
                     <h3>MONITOR ARM WEIGHT CAPACITY: WILL IT HOLD YOUR ULTRAWIDE? (2026)</h3>
                     <p class="card-desc">Rated for 17 lbs but sagging at 15? Real-world weight capacity guide covering VESA standards, actual monitor weights by size, and why rated limits don't tell the full story.</p>
                 </div>
             </a>
-            <a href="/articles/desktop-speakers-vs-headphones-wfh-audio.html" class="card" data-category="audio" aria-label="Read Desktop Speakers or Headphones: The WFH Audio Decision Nobody Talks About">
+            <a href="/articles/desktop-speakers-vs-headphones-wfh-audio.html" class="card" data-category="audio">
                 <div class="card-img" style="background-image: url('/speaker-hero.jpg');"></div>
                 <div class="card-content">
                     <h3>DESKTOP SPEAKERS OR HEADPHONES: THE WFH AUDIO DECISION</h3>
                     <p class="card-desc">Headset fatigue is real. Creative Pebble vs Edifier R1280T vs Klipsch ProMedia: which desktop speakers replace your headphones at moderate volume.</p>
                 </div>
             </a>
-            <a href="/articles/best-desk-lamps-task-lighting-2026.html" class="card" data-category="lighting" aria-label="Read Best Desk Lamps and Task Lighting 2026">
+            <a href="/articles/best-desk-lamps-task-lighting-2026.html" class="card" data-category="lighting">
                 <div class="card-img" style="background-image: url('/desk-lamp-hero.jpg');"></div>
                 <div class="card-content">
                     <h3>BEST DESK LAMPS &amp; TASK LIGHTING 2026: TAOTRONICS VS BENQ VS LEPOWER</h3>
                     <p class="card-desc">TaoTronics vs BenQ vs LEPOWER vs OttLite: 6 LED desk lamps compared on published CRI, color temperature, and coverage. From $25 to $230.</p>
                 </div>
             </a>
-            <a href="/articles/standing-desk-wobble-stability-fixes.html" class="card" data-category="desks" aria-label="Read Standing Desk Wobble: 7 Stability Fixes That Actually Work (Carpet, Hardwood, and Tile)">
+            <a href="/articles/standing-desk-wobble-stability-fixes.html" class="card" data-category="desks">
                 <div class="card-img" style="background-image: url('/wobble-fix-hero.jpg');"></div>
                 <div class="card-content">
                     <h3>STANDING DESK WOBBLE: 7 STABILITY FIXES THAT ACTUALLY WORK</h3>
                     <p class="card-desc">Your desk shakes at max height? 7 fixes ranked by cost and floor type. Leveling feet, crossbars, wall anchors, and when to replace the whole desk.</p>
                 </div>
             </a>
-            <a href="/articles/best-seat-cushions-lumbar-support-2026.html" class="card" data-category="chairs" aria-label="Read Best Seat Cushions and Lumbar Supports 2026">
+            <a href="/articles/best-seat-cushions-lumbar-support-2026.html" class="card" data-category="chairs">
                 <div class="card-img" style="background-image: url('/seat-cushion-hero.jpg');"></div>
                 <div class="card-content">
                     <h3>BEST SEAT CUSHIONS & LUMBAR SUPPORTS 2026: CUSHION LAB VS EVERLASTING COMFORT VS COMFILIFE</h3>
                     <p class="card-desc">Cushion Lab vs Everlasting Comfort vs ComfiLife vs Purple Double: 6 seat cushions compared on cutout shape, foam density, and strap fit. From $25 to $80.</p>
                 </div>
             </a>
-            <a href="/articles/best-desk-shelves-monitor-risers-2026.html" class="card" data-category="monitors" aria-label="Read Best Desk Shelves and Monitor Risers 2026">
+            <a href="/articles/best-desk-shelves-monitor-risers-2026.html" class="card" data-category="monitors">
                 <div class="card-img" style="background-image: url('/desk-shelf-hero.jpg');"></div>
                 <div class="card-content">
                     <h3>BEST DESK SHELVES & MONITOR RISERS 2026: COREMINDED VS AOTHIA</h3>
                     <p class="card-desc">COREMINDED 42-inch walnut shelf, Aothia 43-inch stand, and a 3-height monitor riser.</p>
                 </div>
             </a>
-            <a href="/articles/best-under-desk-exercise-equipment-2026.html" class="card" data-category="desks" aria-label="Read Best Under-Desk Bikes and Ellipticals 2026">
+            <a href="/articles/best-under-desk-exercise-equipment-2026.html" class="card" data-category="desks">
                 <div class="card-img" style="background-image: url('/under-desk-exercise-hero.jpg');"></div>
                 <div class="card-content">
                     <h3>BEST UNDER-DESK BIKES & ELLIPTICALS 2026: STAY ACTIVE DURING MEETINGS</h3>
                     <p class="card-desc">DeskCycle 2 vs Cubii Move vs FlexCycle Plus vs Yosuda: magnetic vs friction resistance, real noise levels during Zoom calls, and which under-desk exerciser you'll actually use daily.</p>
                 </div>
             </a>
-                        <a href="/articles/best-standing-desk-converters-2026.html" class="card" data-category="desks" aria-label="Read Best Standing Desk Converters 2026: Varidesk Alternatives Compared">
+                        <a href="/articles/best-standing-desk-converters-2026.html" class="card" data-category="desks">
                 <div class="card-img" style="background-image: url('/standing-desk-converter-hero.jpg');"></div>
                 <div class="card-content">
                     <h3>BEST STANDING DESK CONVERTERS 2026: VARIDESK ALTERNATIVES COMPARED</h3>
                     <p class="card-desc">Varidesk Pro Plus 36 versus FlexiSpot, VIVO, and Ergotron WorkFit-T. Compared on width, lift, and capacity.</p>
                 </div>
             </a>
-            <a href="/articles/walking-pad-30-day-data-results.html" class="card" data-category="desks" aria-label="Read Walking Pad After a Month: Noise, Novelty, and Belt Tracking">
+            <a href="/articles/walking-pad-30-day-data-results.html" class="card" data-category="desks">
                 <div class="card-img" style="background-image: url('/walking-pad-30day-hero.jpg');"></div>
                 <div class="card-content">
                     <h3>WALKING PAD AFTER A MONTH: NOISE, NOVELTY, AND BELT TRACKING</h3>
                     <p class="card-desc">What a month with a walking pad tends to look like: the novelty drop, call noise, belt tracking, and which models fit a standing desk.</p>
                 </div>
             </a>
-            <a href="/articles/best-noise-canceling-headphones-wfh-2026.html" class="card" data-category="audio" aria-label="Read Best Noise-Canceling Headphones for WFH 2026: Sony XM6 vs Bose vs AirPods Max 2">
+            <a href="/articles/best-noise-canceling-headphones-wfh-2026.html" class="card" data-category="audio">
                 <div class="card-img" style="background-image: url('/headphones-hero.jpg');"></div>
                 <div class="card-content">
                     <h3>BEST NOISE-CANCELING HEADPHONES FOR WFH 2026: SONY XM6 VS BOSE VS AIRPODS MAX 2</h3>
                     <p class="card-desc">Sony WH-1000XM6 vs Bose QC Ultra 2 vs AirPods Max 2 vs Momentum 5: which ANC headphones crush leaf blowers, kids, and construction noise? Prime Day deal targets inside.</p>
                 </div>
             </a>
-            <a href="/articles/best-usb-c-docking-stations-thunderbolt-2026.html" class="card" data-category="lighting" aria-label="Read Best USB-C Dock 2026: Skip Thunderbolt 5?">
+            <a href="/articles/best-usb-c-docking-stations-thunderbolt-2026.html" class="card" data-category="lighting">
                 <div class="card-img" style="background-image: url('/docking-station-hero.webp');"></div>
                 <div class="card-content">
                     <h3>Best USB-C Dock 2026: Skip Thunderbolt 5?</h3>
                     <p class="card-desc">One laptop port has to wake the monitors. Compare USB-C, Thunderbolt 4 at 40 Gbps, and Thunderbolt 5 at 80 Gbps, and how many 4K screens each can drive.</p>
                 </div>
             </a>
-            <a href="/articles/dual-monitor-setup-measurements-ergonomics.html" class="card" data-category="monitors" aria-label="Read Dual Monitor Setup: Exact Measurements for 24, 27, and 32-inch Screens">
+            <a href="/articles/dual-monitor-setup-measurements-ergonomics.html" class="card" data-category="monitors">
                 <div class="card-img" style="background-image: url('/dual-monitor-hero.jpg');"></div>
                 <div class="card-content">
                     <h3>DUAL MONITOR SETUP: EXACT MEASUREMENTS FOR ERGONOMICS</h3>
                     <p class="card-desc">Stop guessing at arm's length. Exact dual monitor specs for 24, 27, and 32-inch screens: viewing distance, screen angle, desk depth minimums, and the monitor arms that make it all work.</p>
                 </div>
             </a>
-            <a href="/articles/best-webcams-video-lighting-2026.html" class="card" data-category="lighting" aria-label="Read Best Webcams With Light 2026">
+            <a href="/articles/best-webcams-video-lighting-2026.html" class="card" data-category="lighting">
                 <div class="card-img" style="background-image: url('/webcam-lighting-hero.jpg');"></div>
                 <div class="card-content">
                     <h3>BEST WEBCAMS WITH LIGHT 2026: RING LIGHT &amp; VIDEO LIGHTING</h3>
                     <p class="card-desc">Best webcam with light: NexiGo N930AF built-in ring light, plus Logitech MX Brio, Insta360 Link 2 Pro, and desk video lighting.</p>
                 </div>
             </a>
-            <a href="/articles/best-anti-fatigue-mats-footrests-2026.html" class="card" data-category="desks" aria-label="Read Best Anti-Fatigue Mats and Footrests 2026">
+            <a href="/articles/best-anti-fatigue-mats-footrests-2026.html" class="card" data-category="desks">
                 <div class="card-img" style="background-image: url('/anti-fatigue-mat-hero.jpg');"></div>
                 <div class="card-content">
                     <h3>BEST ANTI-FATIGUE MATS & FOOTRESTS 2026: TOPO VS COMFILIFE VS CUSHION LAB</h3>
                     <p class="card-desc">Seven mats and footrests compared. The Topo's contoured surface is the premium standing-desk pick, and the ComfiLife is the budget mat owners keep.</p>
                 </div>
             </a>
-            <a href="/articles/best-macropads-stream-decks-2026.html" class="card" data-category="keyboards" aria-label="Read Best Macropads and Stream Decks 2026">
+            <a href="/articles/best-macropads-stream-decks-2026.html" class="card" data-category="keyboards">
                 <div class="card-img" style="background-image: url('/macropad-stream-deck-hero.jpg');"></div>
                 <div class="card-content">
                     <h3>BEST MACROPADS & STREAM DECKS 2026: ELGATO VS MOUNTAIN VS QMK</h3>
                     <p class="card-desc">Elgato Stream Deck MK.2, Megalodon triple knob, and the Double Knob KB16. LCD keys or mechanical switches.</p>
                 </div>
             </a>
-            <a href="/articles/best-desk-mats-mousepads-2026.html" class="card" data-category="keyboards" aria-label="Read Best Desk Mats and Mousepads 2026: Wool, XL Cloth">
+            <a href="/articles/best-desk-mats-mousepads-2026.html" class="card" data-category="keyboards">
                 <div class="card-img" style="background-image: url('/desk-mat-hero.webp');"></div>
                 <div class="card-content">
                     <h3>BEST DESK MATS &amp; MOUSEPADS 2026: WOOL, XL CLOTH</h3>
                     <p class="card-desc">Graf Lantz merino wool (31 by 19.5 in), Orbitkey vegan leather, and the Razer Gigantus V2 3XL cloth pad. Size and material notes.</p>
                 </div>
             </a>
-            <a href="/articles/best-monitor-light-bars-2026.html" class="card" data-category="lighting" aria-label="Read Best Monitor Light Bar 2026: No Screen Glare">
+            <a href="/articles/best-monitor-light-bars-2026.html" class="card" data-category="lighting">
                 <div class="card-img" style="background-image: url('/monitor-light-bar-hero.webp');"></div>
                 <div class="card-content">
                     <h3>Best Monitor Light Bar 2026: No Screen Glare</h3>
                     <p class="card-desc">Halo 2 adds a backlight and a motion sensor. Quntis is the touch bar with auto-dimming. Compare CRI and whether the beam lights the desk or the screen.</p>
                 </div>
             </a>
-            <a href="/articles/best-under-desk-pc-mounts-2026.html" class="card" data-category="desks" aria-label="Read Best Under-Desk PC Mounts 2026: VIVO vs Dezctop vs Kendall Howard Compared">
+            <a href="/articles/best-under-desk-pc-mounts-2026.html" class="card" data-category="desks">
                 <div class="card-img" style="background-image: url('/pc-mount-hero.jpg');"></div>
                 <div class="card-content">
                     <h3>BEST UNDER-DESK PC MOUNTS 2026: VIVO VS DEZCTOP VS KENDALL HOWARD</h3>
                     <p class="card-desc">Five mounts compared on weight capacity, clearance, and installation. The VIVO mount is the budget holder; the Dezctop adds a sliding adjustment.</p>
                 </div>
             </a>
-            <a href="/articles/active-workstation-walking-pads-2026.html" class="card" data-category="desks" aria-label="Read ACTIVE WORKSTATIONS & WALKING PADS 2026: WALK WHILE YOU WORK">
+            <a href="/articles/active-workstation-walking-pads-2026.html" class="card" data-category="desks">
                 <div class="card-img" style="background-image: url('/walking-pad-hero.jpg');"></div>
                 <div class="card-content">
                     <h3>ACTIVE WORKSTATIONS & WALKING PADS 2026: WALK WHILE YOU WORK</h3>
                     <p class="card-desc">WalkingPad A1 Pro vs LifeSpan TR1200 vs Egofit Walker Pro compared on published noise, belt size, and standing-desk clearance.</p>
                 </div>
             </a>
-            <a href="/articles/ai-mice-vs-traditional-productivity-2026.html" class="card" data-category="keyboards" aria-label="Read AI MICE VS TRADITIONAL: DO SMART MICE ACTUALLY SAVE TIME?">
+            <a href="/articles/ai-mice-vs-traditional-productivity-2026.html" class="card" data-category="keyboards">
                 <div class="card-img" style="background-image: url('/ai-mouse-hero.jpg');"></div>
                 <div class="card-content">
                     <h3>AI MICE VS TRADITIONAL: DO SMART MICE ACTUALLY SAVE TIME?</h3>
                     <p class="card-desc">Logitech Signature AI versus ordinary productivity mice: what the voice and shortcut features actually add, from published specs and owner reports.</p>
                 </div>
             </a>
-            <a href="/articles/depth-dilemma-ultrawide-desks.html" class="card" data-category="desks" aria-label="Read Best Desk Depth for Ultrawide Monitors 2026: 24 Inches Fails">
+            <a href="/articles/depth-dilemma-ultrawide-desks.html" class="card" data-category="desks">
                 <div class="card-img" style="background-image: url('/depth-dilemma-ultrawide.jpg');"></div>
                 <div class="card-content">
                     <h3>BEST DESK DEPTH FOR ULTRAWIDE MONITORS 2026: 24 INCHES FAILS</h3>
                     <p class="card-desc">A 24-inch desk leaves a 49-inch ultrawide too close. Ergotron HX, a VIVO 49-inch arm, and a 15-inch clamp-on shelf.</p>
                 </div>
             </a>
-            <a href="/articles/hall-effect-keyboards-productivity-2026.html" class="card" data-category="keyboards" aria-label="Read Best Hall Effect Keyboard 2026: Set Actuation">
+            <a href="/articles/hall-effect-keyboards-productivity-2026.html" class="card" data-category="keyboards">
                 <div class="card-img" style="background-image: url('/hall-effect-keyboard-hero.webp');"></div>
                 <div class="card-content">
                     <h3>Best Hall Effect Keyboard 2026: Set Actuation</h3>
                     <p class="card-desc">Looking for the best hall effect keyboard? Set actuation from about 0.1 mm. It will not make you type faster. Check the layout and the driver for your OS.</p>
                 </div>
             </a>
-            <a href="/articles/laptop-screen-extenders-2026.html" class="card" data-category="monitors" aria-label="Read Best Laptop Screen Extender 2026: Dual to Quad">
+            <a href="/articles/laptop-screen-extenders-2026.html" class="card" data-category="monitors">
                 <div class="card-img" style="background-image: url('/screen-extender-hero.jpg');"></div>
                 <div class="card-content">
                     <h3>Best Laptop Screen Extender 2026: Dual to Quad</h3>
                     <p class="card-desc">A laptop screen extender hangs on the lid. Compare a one-cable dual, 14-inch triples, and a 15.6-inch quad on panel size, power draw, and hinge design.</p>
                 </div>
             </a>
-            <a href="/articles/ultimate-ergonomic-desk-setup.html" class="card" data-category="desks" aria-label="Read THE ULTIMATE ERGONOMIC DESK SETUP: EVERY COMPONENT, EVERY BUDGET">
+            <a href="/articles/ultimate-ergonomic-desk-setup.html" class="card" data-category="desks">
                 <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1598550476439-6847785fcea6?q=80&w=1200&auto=format&fit=crop');"></div>
                 <div class="card-content">
                     <h3>THE ULTIMATE ERGONOMIC DESK SETUP: EVERY COMPONENT, EVERY BUDGET</h3>
                     <p class="card-desc">Complete ergonomic desk build guide: chair, desk, monitor arm, lighting, mats, and cable management at $500, $1,000, and $2,000 budgets.</p>
                 </div>
             </a>
-            <a href="/articles/under-desk-treadmills-walking-pads-standing-desk.html" class="card" data-category="desks" aria-label="Read Under-Desk Treadmills & Walking Pads: Standing Desk Clearance Guide 2026">
+            <a href="/articles/under-desk-treadmills-walking-pads-standing-desk.html" class="card" data-category="desks">
                 <div class="card-img" style="background-image: url('/walking-pad-under-desk-hero.jpg');"></div>
                 <div class="card-content">
                     <h3>UNDER-DESK TREADMILLS &amp; WALKING PADS: STANDING DESK CLEARANCE GUIDE 2026</h3>
@@ -650,7 +644,7 @@
                         <ul class="formkit-alert formkit-alert-error" data-element="errors" data-group="alert"></ul>
                         <div data-element="fields" class="seva-fields formkit-fields" style="display: flex; gap: 10px; justify-content: center; flex-wrap: wrap;">
                             <div class="formkit-field" style="flex: 1; min-width: 200px;">
-                                <input class="formkit-input" name="email_address" aria-label="Email Address" placeholder="Your email address" required type="email" style="width: 100%; padding: 14px 18px; background: var(--bg); border: 1px solid rgba(255,255,255,0.15); border-radius: 6px; color: var(--text); font-size: 1em; font-family: 'Inter', sans-serif;">
+                                <input class="formkit-input" name="email_address" aria-label="Your email address" placeholder="Your email address" required type="email" style="width: 100%; padding: 14px 18px; background: var(--bg); border: 1px solid rgba(255,255,255,0.15); border-radius: 6px; color: var(--text); font-size: 1em; font-family: 'Inter', sans-serif;">
                             </div>
                             <button data-element="submit" class="formkit-submit" style="padding: 14px 30px; background: linear-gradient(90deg, var(--accent1), var(--accent2)); color: #000; border: none; border-radius: 6px; font-weight: 800; font-size: 1em; font-family: 'Montserrat', sans-serif; text-transform: uppercase; cursor: pointer; letter-spacing: 1px; white-space: nowrap;">
                                 <div class="formkit-spinner" style="display: none;"><div></div><div></div><div></div></div>
@@ -670,152 +664,148 @@
 
             <!-- Standing Desks -->
             <div class="hw-item"><button class="hw-header" aria-expanded="false"><span class="hw-header-left">Standing Desks <span class="hw-count">3</span></span><span class="hw-chevron">&#9660;</span></button><div class="hw-panel"><div class="hw-panel-inner">
-                <div class="hw-card"><p class="hw-card-name">Uplift V3</p><p class="hw-card-adv">15-Year Warranty, 535-lb Lift Capacity, 48" Curved Bamboo Top. Our #1 pick for heavy builds.</p><a href="https://www.amazon.com/dp/B07RVD52XW?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored">Check Price</a></div>
-                <div class="hw-card"><p class="hw-card-name">FlexiSpot E7 Pro</p><p class="hw-card-adv">Dual motor, 3-stage, up to 355 lb. 48×30 in, height 22.8–48.4 in. 5-year warranty on the frame and motors.</p><a href="https://www.amazon.com/dp/B08B3SNBF8?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored">Check Price</a></div>
-                <div class="hw-card"><p class="hw-card-name">Branch Duo</p><p class="hw-card-adv">275-lb Capacity, 4 Memory Presets, 48x30" Desktop. The best sub-$500 sit-stand desk with zero wobble at max height.</p><a href="https://www.amazon.com/dp/B0C3WSWB2K?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored">Check Price</a></div>
+                <div class="hw-card"><p class="hw-card-name">Uplift V3</p><p class="hw-card-adv">15-Year Warranty, 535-lb Lift Capacity, 48" Curved Bamboo Top. Our #1 pick for heavy builds.</p><a href="https://www.amazon.com/dp/B07RVD52XW?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — CURRENT META: TRUSTED HARDWARE" data-product="CURRENT META: TRUSTED HARDWARE">Check price on Amazon</a></div>
+                <div class="hw-card"><p class="hw-card-name">FlexiSpot E7 Pro</p><p class="hw-card-adv">Dual motor, 3-stage, up to 355 lb. 48×30 in, height 22.8–48.4 in. 5-year warranty on the frame and motors.</p><a href="https://www.amazon.com/dp/B08B3SNBF8?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — FlexiSpot E7 Pro" data-product="FlexiSpot E7 Pro">Check price on Amazon</a></div>
+                <div class="hw-card"><p class="hw-card-name">Branch Duo</p><p class="hw-card-adv">275-lb Capacity, 4 Memory Presets, 48x30" Desktop. The best sub-$500 sit-stand desk with zero wobble at max height.</p><a href="https://www.amazon.com/dp/B0C3WSWB2K?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — Branch Duo" data-product="Branch Duo">Check price on Amazon</a></div>
             </div></div></div>
 
             <!-- Ergonomic Chairs -->
             <div class="hw-item"><button class="hw-header" aria-expanded="false"><span class="hw-header-left">Ergonomic Chairs <span class="hw-count">3</span></span><span class="hw-chevron">&#9660;</span></button><div class="hw-panel"><div class="hw-panel-inner">
-                <div class="hw-card"><p class="hw-card-name">Haworth Breck</p><p class="hw-card-adv">Weight-Activated Recline, 12-Year Warranty, 4D Armrests. The chair that adapts to your body, not the other way around.</p><a href="https://www.amazon.com/dp/B0D9HYZ2TG?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored">Check Price</a></div>
-                <div class="hw-card"><p class="hw-card-name">Steelcase Series 1</p><p class="hw-card-adv">LiveBack Flexor System, 4D Adjustable Arms, 400-lb Rated. Entry-level Steelcase quality at $450 -- unmatched for the price.</p><a href="https://www.amazon.com/dp/B095MR9M99?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored">Check Price</a></div>
-                <div class="hw-card"><p class="hw-card-name">Sihoo Doro C300 Pro</p><p class="hw-card-adv">Auto-Adaptive Lumbar, Mesh/Foam Hybrid Seat, 330-lb Capacity. Chinese engineering that rivals chairs twice the price.</p><a href="https://www.amazon.com/dp/B0FQ5KDNHQ?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored">Check Price</a></div>
+                <div class="hw-card"><p class="hw-card-name">Haworth Breck</p><p class="hw-card-adv">Weight-Activated Recline, 12-Year Warranty, 4D Armrests. The chair that adapts to your body, not the other way around.</p><a href="https://www.amazon.com/dp/B0D9HYZ2TG?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — Haworth Breck" data-product="Haworth Breck">Check price on Amazon</a></div>
+                <div class="hw-card"><p class="hw-card-name">Steelcase Series 1</p><p class="hw-card-adv">LiveBack Flexor System, 4D Adjustable Arms, 400-lb Rated. Entry-level Steelcase quality at $450 -- unmatched for the price.</p><a href="https://www.amazon.com/dp/B095MR9M99?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — Steelcase Series 1" data-product="Steelcase Series 1">Check price on Amazon</a></div>
+                <div class="hw-card"><p class="hw-card-name">Sihoo Doro C300 Pro</p><p class="hw-card-adv">Auto-Adaptive Lumbar, Mesh/Foam Hybrid Seat, 330-lb Capacity. Chinese engineering that rivals chairs twice the price.</p><a href="https://www.amazon.com/dp/B0FQ5KDNHQ?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — Sihoo Doro C300 Pro" data-product="Sihoo Doro C300 Pro">Check price on Amazon</a></div>
             </div></div></div>
 
             <!-- Walking Pads -->
             <div class="hw-item"><button class="hw-header" aria-expanded="false"><span class="hw-header-left">Walking Pads <span class="hw-count">3</span></span><span class="hw-chevron">&#9660;</span></button><div class="hw-panel"><div class="hw-panel-inner">
-                <div class="hw-card"><p class="hw-card-name">Goplus 2-in-1</p><p class="hw-card-adv">2.25 HP folding treadmill for under a desk, with a remote and an app.</p><a href="https://www.amazon.com/dp/B0C6KT2B35?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored">Check Price</a></div>
-                <div class="hw-card"><p class="hw-card-name">WalkingPad A1 Pro</p><p class="hw-card-adv">Compact folding under-desk walking pad.</p><a href="https://www.amazon.com/dp/B0H6WJ2ZVN?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored">Check Price</a></div>
-                <div class="hw-card"><p class="hw-card-name">WalkingPad C2</p><p class="hw-card-adv">Folding under-desk pad in the yellow colorway.</p><a href="https://www.amazon.com/dp/B0F36M3L6B?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored">Check Price</a></div>
+                <div class="hw-card"><p class="hw-card-name">Goplus 2-in-1</p><p class="hw-card-adv">2.25 HP folding treadmill for under a desk, with a remote and an app.</p><a href="https://www.amazon.com/dp/B0C6KT2B35?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — Goplus 2-in-1" data-product="Goplus 2-in-1">Check price on Amazon</a></div>
+                <div class="hw-card"><p class="hw-card-name">WalkingPad A1 Pro</p><p class="hw-card-adv">Compact folding under-desk walking pad.</p><a href="https://www.amazon.com/dp/B0H6WJ2ZVN?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — WalkingPad A1 Pro" data-product="WalkingPad A1 Pro">Check price on Amazon</a></div>
+                <div class="hw-card"><p class="hw-card-name">WalkingPad C2</p><p class="hw-card-adv">Folding under-desk pad in the yellow colorway.</p><a href="https://www.amazon.com/dp/B0F36M3L6B?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — WalkingPad C2" data-product="WalkingPad C2">Check price on Amazon</a></div>
             </div></div></div>
 
             <!-- Laptop Screen Extenders -->
             <div class="hw-item"><button class="hw-header" aria-expanded="false"><span class="hw-header-left">Laptop Screen Extenders <span class="hw-count">3</span></span><span class="hw-chevron">&#9660;</span></button><div class="hw-panel"><div class="hw-panel-inner">
-                <div class="hw-card"><p class="hw-card-name">Hyangin Triple 14"</p><p class="hw-card-adv">Metal-Core Hinges, 13.3-17.3" Universal Fit, 1080p IPS. Best-selling extender on Amazon for a reason.</p><a href="https://www.amazon.com/dp/B0FDB1CZDT?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored">Check Price</a></div>
-                <div class="hw-card"><p class="hw-card-name">BreezyLife S8 Pro 14"</p><p class="hw-card-adv">14-inch triple extender with USB-C and HDMI options.</p><a href="https://www.amazon.com/dp/B0FCF8CZ13?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored">Check Price</a></div>
-                <div class="hw-card"><p class="hw-card-name">KYY X90G</p><p class="hw-card-adv">15.6-inch quad portable monitor, model X90G.</p><a href="https://www.amazon.com/dp/B0HBWFB1P9?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored">Check Price</a></div>
+                <div class="hw-card"><p class="hw-card-name">Hyangin Triple 14"</p><p class="hw-card-adv">Metal-Core Hinges, 13.3-17.3" Universal Fit, 1080p IPS. Best-selling extender on Amazon for a reason.</p><a href="https://www.amazon.com/dp/B0FDB1CZDT?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — Hyangin Triple 14&quot;" data-product="Hyangin Triple 14&quot;">Check price on Amazon</a></div>
+                <div class="hw-card"><p class="hw-card-name">BreezyLife S8 Pro 14"</p><p class="hw-card-adv">14-inch triple extender with USB-C and HDMI options.</p><a href="https://www.amazon.com/dp/B0FCF8CZ13?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — BreezyLife S8 Pro 14&quot;" data-product="BreezyLife S8 Pro 14&quot;">Check price on Amazon</a></div>
+                <div class="hw-card"><p class="hw-card-name">KYY X90G</p><p class="hw-card-adv">15.6-inch quad portable monitor, model X90G.</p><a href="https://www.amazon.com/dp/B0HBWFB1P9?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — KYY X90G" data-product="KYY X90G">Check price on Amazon</a></div>
             </div></div></div>
 
             <!-- Monitor Arms -->
             <div class="hw-item"><button class="hw-header" aria-expanded="false"><span class="hw-header-left">Monitor Arms <span class="hw-count">3</span></span><span class="hw-chevron">&#9660;</span></button><div class="hw-panel"><div class="hw-panel-inner">
-                <div class="hw-card"><p class="hw-card-name">Ergotron HX</p><p class="hw-card-adv">42-lb Capacity, 12" Depth Recovery, 10-Year Warranty. The only arm that handles 49" super ultrawides without sag.</p><a href="https://www.amazon.com/dp/B0959D7XDM?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored">Check Price</a></div>
-                <div class="hw-card"><p class="hw-card-name">HUANUO FlowLift</p><p class="hw-card-adv">Single monitor arm for 13 to 32 inch screens.</p><a href="https://www.amazon.com/dp/B07T3KCQ94?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored">Check Price</a></div>
-                <div class="hw-card"><p class="hw-card-name">HUANUO Single Arm</p><p class="hw-card-adv">13–32 inch monitors, 4.4–19.8 lb capacity, clamp or grommet.</p><a href="https://www.amazon.com/dp/B07T3KCQ94?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored">Check Price</a></div>
+                <div class="hw-card"><p class="hw-card-name">Ergotron HX</p><p class="hw-card-adv">42-lb Capacity, 12" Depth Recovery, 10-Year Warranty. The only arm that handles 49" super ultrawides without sag.</p><a href="https://www.amazon.com/dp/B0959D7XDM?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — Ergotron HX" data-product="Ergotron HX">Check price on Amazon</a></div>
+                <div class="hw-card"><p class="hw-card-name">HUANUO FlowLift</p><p class="hw-card-adv">Single monitor arm for 13 to 32 inch screens.</p><a href="https://www.amazon.com/dp/B07T3KCQ94?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — HUANUO FlowLift" data-product="HUANUO FlowLift">Check price on Amazon</a></div>
+                <div class="hw-card"><p class="hw-card-name">HUANUO Single Arm</p><p class="hw-card-adv">13–32 inch monitors, 4.4–19.8 lb capacity, clamp or grommet.</p><a href="https://www.amazon.com/dp/B07T3KCQ94?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — HUANUO Single Arm" data-product="HUANUO Single Arm">Check price on Amazon</a></div>
             </div></div></div>
 
             <!-- Macropads -->
             <div class="hw-item"><button class="hw-header" aria-expanded="false"><span class="hw-header-left">Macropads & Stream Decks <span class="hw-count">3</span></span><span class="hw-chevron">&#9660;</span></button><div class="hw-panel"><div class="hw-panel-inner">
-                <div class="hw-card"><p class="hw-card-name">Elgato Stream Deck MK.2</p><p class="hw-card-adv">15 LCD Keys, Thousands of Plugins, Drag-and-Drop Software. The undisputed king -- every streamer and power user owns one.</p><a href="https://www.amazon.com/dp/B09738CV2G?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored">Check Price</a></div>
-                <div class="hw-card"><p class="hw-card-name">Loupedeck Live S</p><p class="hw-card-adv">2 analog dials, touch buttons, RGB. USB, for PC and Mac.</p><a href="https://www.amazon.com/dp/B0BMLQYZNF?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored">Check Price</a></div>
-                <div class="hw-card"><p class="hw-card-name">Elgato Stream Deck +</p><p class="hw-card-adv">Audio mixer and studio controller with LCD keys and dials.</p><a href="https://www.amazon.com/dp/B0BJL8SJ59?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored">Check Price</a></div>
+                <div class="hw-card"><p class="hw-card-name">Elgato Stream Deck MK.2</p><p class="hw-card-adv">15 LCD Keys, Thousands of Plugins, Drag-and-Drop Software. The undisputed king -- every streamer and power user owns one.</p><a href="https://www.amazon.com/dp/B09738CV2G?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — Elgato Stream Deck MK.2" data-product="Elgato Stream Deck MK.2">Check price on Amazon</a></div>
+                <div class="hw-card"><p class="hw-card-name">Loupedeck Live S</p><p class="hw-card-adv">2 analog dials, touch buttons, RGB. USB, for PC and Mac.</p><a href="https://www.amazon.com/dp/B0BMLQYZNF?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — Loupedeck Live S" data-product="Loupedeck Live S">Check price on Amazon</a></div>
+                <div class="hw-card"><p class="hw-card-name">Elgato Stream Deck +</p><p class="hw-card-adv">Audio mixer and studio controller with LCD keys and dials.</p><a href="https://www.amazon.com/dp/B0BJL8SJ59?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — Elgato Stream Deck +" data-product="Elgato Stream Deck +">Check price on Amazon</a></div>
             </div></div></div>
 
             <!-- Cable-Managed Desks -->
             <div class="hw-item"><button class="hw-header" aria-expanded="false"><span class="hw-header-left">Integrated-Cable Desks <span class="hw-count">2</span></span><span class="hw-chevron">&#9660;</span></button><div class="hw-panel"><div class="hw-panel-inner">
-                <div class="hw-card"><p class="hw-card-name">Secretlab Magnus Pro</p><p class="hw-card-adv">Integrated Cable Column, Full-Length Magnetic Ecosystem. The only desk where cable management is the primary design goal.</p><a href="https://www.amazon.com/dp/B0G1S75G2K?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored">Check Price</a></div>
-                <div class="hw-card"><p class="hw-card-name">52.5&quot; Cable Spine</p><p class="hw-card-adv">Adjustable vertebrae spine, magnetic or screw mount. Routes the cable bundle as the desk moves.</p><a href="https://www.amazon.com/dp/B0H957KMGF?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored">Check Price</a></div>
+                <div class="hw-card"><p class="hw-card-name">Secretlab Magnus Pro</p><p class="hw-card-adv">Integrated Cable Column, Full-Length Magnetic Ecosystem. The only desk where cable management is the primary design goal.</p><a href="https://www.amazon.com/dp/B0G1S75G2K?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — Secretlab Magnus Pro" data-product="Secretlab Magnus Pro">Check price on Amazon</a></div>
+                <div class="hw-card"><p class="hw-card-name">52.5&quot; Cable Spine</p><p class="hw-card-adv">Adjustable vertebrae spine, magnetic or screw mount. Routes the cable bundle as the desk moves.</p><a href="https://www.amazon.com/dp/B0H957KMGF?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — 52.5&quot; Cable Spine" data-product="52.5&quot; Cable Spine">Check price on Amazon</a></div>
             </div></div></div>
 
             <!-- Productivity Mice -->
             <div class="hw-item"><button class="hw-header" aria-expanded="false"><span class="hw-header-left">Productivity Mice <span class="hw-count">3</span></span><span class="hw-chevron">&#9660;</span></button><div class="hw-panel"><div class="hw-panel-inner">
-                <div class="hw-card"><p class="hw-card-name">Logitech MX Master 3S</p><p class="hw-card-adv">Bluetooth edition, no Logi Bolt receiver in the box. 8K DPI, MagSpeed scroll, quiet clicks.</p><a href="https://www.amazon.com/dp/B0FB21526X?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored">Check Price</a></div>
-                <div class="hw-card"><p class="hw-card-name">Razer Pro Click Mini</p><p class="hw-card-adv">Silent mechanical clicks, tilt scroll, up to 4 devices over Bluetooth or the dongle.</p><a href="https://www.amazon.com/dp/B09J6RF5TV?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored">Check Price</a></div>
-                <div class="hw-card"><p class="hw-card-name">Logitech MX Vertical</p><p class="hw-card-adv">57deg Natural Handshake Angle, 4-Month Battery, 4K DPI. Eliminates wrist pronation. The 57-degree handshake angle is the shape ergonomic comparisons keep coming back to.</p><a href="https://www.amazon.com/dp/B07FNJB8TT?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored">Check Price</a></div>
+                <div class="hw-card"><p class="hw-card-name">Logitech MX Master 3S</p><p class="hw-card-adv">Bluetooth edition, no Logi Bolt receiver in the box. 8K DPI, MagSpeed scroll, quiet clicks.</p><a href="https://www.amazon.com/dp/B0FB21526X?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — Logitech MX Master 3S" data-product="Logitech MX Master 3S">Check price on Amazon</a></div>
+                <div class="hw-card"><p class="hw-card-name">Razer Pro Click Mini</p><p class="hw-card-adv">Silent mechanical clicks, tilt scroll, up to 4 devices over Bluetooth or the dongle.</p><a href="https://www.amazon.com/dp/B09J6RF5TV?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — Razer Pro Click Mini" data-product="Razer Pro Click Mini">Check price on Amazon</a></div>
+                <div class="hw-card"><p class="hw-card-name">Logitech MX Vertical</p><p class="hw-card-adv">57deg Natural Handshake Angle, 4-Month Battery, 4K DPI. Eliminates wrist pronation. The 57-degree handshake angle is the shape ergonomic comparisons keep coming back to.</p><a href="https://www.amazon.com/dp/B07FNJB8TT?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — Logitech MX Vertical" data-product="Logitech MX Vertical">Check price on Amazon</a></div>
             </div></div></div>
 
             <!-- Hall Effect Keyboards -->
             <div class="hw-item"><button class="hw-header" aria-expanded="false"><span class="hw-header-left">Hall Effect Keyboards <span class="hw-count">3</span></span><span class="hw-chevron">&#9660;</span></button><div class="hw-panel"><div class="hw-panel-inner">
-                <div class="hw-card"><p class="hw-card-name">Wooting 80HE</p><p class="hw-card-adv">Rapid trigger, Lekker L60 V2 switches, double-shot PBT.</p><a href="https://www.amazon.com/dp/B0DVLRZYWJ?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored">Check Price</a></div>
-                <div class="hw-card"><p class="hw-card-name">Keychron Q1 HE</p><p class="hw-card-adv">Gateron Double-Rail Magnetic, Full Aluminum Frame, QMK/VIA. Custom mechanical feel with Hall Effect precision.</p><a href="https://www.amazon.com/dp/B0D4Y3LY4H?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored">Check Price</a></div>
-                <div class="hw-card"><p class="hw-card-name">Royal Kludge C98 HE</p><p class="hw-card-adv">Magnetic Switches, 98-Key Layout, Wired USB-C. Hall Effect board with a full numpad, around $90.</p><a href="https://www.amazon.com/dp/B0FF8YDXVR?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored">Check Price</a></div>
+                <div class="hw-card"><p class="hw-card-name">Wooting 80HE</p><p class="hw-card-adv">Rapid trigger, Lekker L60 V2 switches, double-shot PBT.</p><a href="https://www.amazon.com/dp/B0DVLRZYWJ?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — Wooting 80HE" data-product="Wooting 80HE">Check price on Amazon</a></div>
+                <div class="hw-card"><p class="hw-card-name">Keychron Q1 HE</p><p class="hw-card-adv">Gateron Double-Rail Magnetic, Full Aluminum Frame, QMK/VIA. Custom mechanical feel with Hall Effect precision.</p><a href="https://www.amazon.com/dp/B0D4Y3LY4H?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — Keychron Q1 HE" data-product="Keychron Q1 HE">Check price on Amazon</a></div>
+                <div class="hw-card"><p class="hw-card-name">Royal Kludge C98 HE</p><p class="hw-card-adv">Magnetic Switches, 98-Key Layout, Wired USB-C. Hall Effect board with a full numpad, around $90.</p><a href="https://www.amazon.com/dp/B0FF8YDXVR?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — Royal Kludge C98 HE" data-product="Royal Kludge C98 HE">Check price on Amazon</a></div>
             </div></div></div>
 
             <!-- Ergonomic Keyboards -->
             <div class="hw-item"><button class="hw-header" aria-expanded="false"><span class="hw-header-left">Ergonomic Keyboards <span class="hw-count">3</span></span><span class="hw-chevron">&#9660;</span></button><div class="hw-panel"><div class="hw-panel-inner">
-                <div class="hw-card"><p class="hw-card-name">Logitech Ergo K860</p><p class="hw-card-adv">Split-Wave Curve, Integrated Memory Foam Rest, Negative Tilt. The industry-standard ergonomic keyboard.</p><a href="https://www.amazon.com/dp/B07ZWK2TQT?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored">Check Price</a></div>
-                <div class="hw-card"><p class="hw-card-name">Logitech Wave Keys</p><p class="hw-card-adv">Wave Curve, Compact 75% Layout, 36-Month Battery. Budget ergonomics under $50.</p><a href="https://www.amazon.com/dp/B0BTNY72VD?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored">Check Price</a></div>
-                <div class="hw-card"><p class="hw-card-name">Keychron Q11</p><p class="hw-card-adv">Fully Split Mechanical, QMK/VIA, Hot-Swap Switches. Enthusiast split with halves that snap together.</p><a href="https://www.amazon.com/dp/B0C9Q7S8CB?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored">Check Price</a></div>
+                <div class="hw-card"><p class="hw-card-name">Logitech Ergo K860</p><p class="hw-card-adv">Split-Wave Curve, Integrated Memory Foam Rest, Negative Tilt. The industry-standard ergonomic keyboard.</p><a href="https://www.amazon.com/dp/B07ZWK2TQT?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — Logitech Ergo K860" data-product="Logitech Ergo K860">Check price on Amazon</a></div>
+                <div class="hw-card"><p class="hw-card-name">Logitech Wave Keys</p><p class="hw-card-adv">Wave Curve, Compact 75% Layout, 36-Month Battery. Budget ergonomics under $50.</p><a href="https://www.amazon.com/dp/B0BTNY72VD?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — Logitech Wave Keys" data-product="Logitech Wave Keys">Check price on Amazon</a></div>
+                <div class="hw-card"><p class="hw-card-name">Keychron Q11</p><p class="hw-card-adv">Fully Split Mechanical, QMK/VIA, Hot-Swap Switches. Enthusiast split with halves that snap together.</p><a href="https://www.amazon.com/dp/B0C9Q7S8CB?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — Keychron Q11" data-product="Keychron Q11">Check price on Amazon</a></div>
             </div></div></div>
 
             <!-- Keyboard Trays -->
             <div class="hw-item"><button class="hw-header" aria-expanded="false"><span class="hw-header-left">Keyboard Trays <span class="hw-count">3</span></span><span class="hw-chevron">&#9660;</span></button><div class="hw-panel"><div class="hw-panel-inner">
-                <div class="hw-card"><p class="hw-card-name">VIVO Clamp-On</p><p class="hw-card-adv">No-Drill C-Clamp, 27x11 Platform, Adjustable Tilt. The consensus #1 and Amazon bestseller.</p><a href="https://www.amazon.com/dp/B09YKMDYZF?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored">Check Price</a></div>
-                <div class="hw-card"><p class="hw-card-name">HUANUO Under-Desk Tray</p><p class="hw-card-adv">Sliding Track, Wrist Rest Included, High Review Count. Best budget track-mount under $60.</p><a href="https://www.amazon.com/dp/B08CZGWGW9?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored">Check Price</a></div>
-                <div class="hw-card"><p class="hw-card-name">Fellowes Office Suites</p><p class="hw-card-adv">Sliding Drawer, Integrated Mouse Platform, 3-Height Adjustment. The office staple with a mouse tray built in.</p><a href="https://www.amazon.com/dp/B00L4EDLHA?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored">Check Price</a></div>
+                <div class="hw-card"><p class="hw-card-name">VIVO Clamp-On</p><p class="hw-card-adv">No-Drill C-Clamp, 27x11 Platform, Adjustable Tilt. The consensus #1 and Amazon bestseller.</p><a href="https://www.amazon.com/dp/B09YKMDYZF?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — VIVO Clamp-On" data-product="VIVO Clamp-On">Check price on Amazon</a></div>
+                <div class="hw-card"><p class="hw-card-name">HUANUO Under-Desk Tray</p><p class="hw-card-adv">Sliding Track, Wrist Rest Included, High Review Count. Best budget track-mount under $60.</p><a href="https://www.amazon.com/dp/B08CZGWGW9?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — HUANUO Under-Desk Tray" data-product="HUANUO Under-Desk Tray">Check price on Amazon</a></div>
+                <div class="hw-card"><p class="hw-card-name">Fellowes Office Suites</p><p class="hw-card-adv">Sliding Drawer, Integrated Mouse Platform, 3-Height Adjustment. The office staple with a mouse tray built in.</p><a href="https://www.amazon.com/dp/B00L4EDLHA?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — Fellowes Office Suites" data-product="Fellowes Office Suites">Check price on Amazon</a></div>
             </div></div></div>
 
             <!-- Desk Mats -->
             <div class="hw-item"><button class="hw-header" aria-expanded="false"><span class="hw-header-left">Desk Mats & Mousepads <span class="hw-count">3</span></span><span class="hw-chevron">&#9660;</span></button><div class="hw-panel"><div class="hw-panel-inner">
-                <div class="hw-card"><p class="hw-card-name">Orbitkey Desk Mat</p><p class="hw-card-adv">Vegan Leather + Felt, Magnetic Cable Organizer, 4 Sizes. Premium materials, integrated cable channel, no fraying edges.</p><a href="https://www.amazon.com/dp/B08T6SZ37R?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored">Check Price</a></div>
-                <div class="hw-card"><p class="hw-card-name">Graf Lantz Mosen</p><p class="hw-card-adv">Merino wool felt desk pad, 31 by 19.5 inches. The wool surface in the desk-mat guide.</p><a href="https://www.amazon.com/dp/B0B13ZBX29?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored">Check Price</a></div>
-                <div class="hw-card"><p class="hw-card-name">Logitech Desk Mat Studio</p><p class="hw-card-adv">Spill-Resistant, Anti-Slip Rubber Base, 3 Colorways, 27.5x11.8". The practical daily driver that handles coffee spills.</p><a href="https://www.amazon.com/dp/B09DV8WKK8?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored">Check Price</a></div>
+                <div class="hw-card"><p class="hw-card-name">Orbitkey Desk Mat</p><p class="hw-card-adv">Vegan Leather + Felt, Magnetic Cable Organizer, 4 Sizes. Premium materials, integrated cable channel, no fraying edges.</p><a href="https://www.amazon.com/dp/B08T6SZ37R?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — Orbitkey Desk Mat" data-product="Orbitkey Desk Mat">Check price on Amazon</a></div>
+                <div class="hw-card"><p class="hw-card-name">Graf Lantz Mosen</p><p class="hw-card-adv">Merino wool felt desk pad, 31 by 19.5 inches. The wool surface in the desk-mat guide.</p><a href="https://www.amazon.com/dp/B0B13ZBX29?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — Graf Lantz Mosen" data-product="Graf Lantz Mosen">Check price on Amazon</a></div>
+                <div class="hw-card"><p class="hw-card-name">Logitech Desk Mat Studio</p><p class="hw-card-adv">Spill-Resistant, Anti-Slip Rubber Base, 3 Colorways, 27.5x11.8". The practical daily driver that handles coffee spills.</p><a href="https://www.amazon.com/dp/B09DV8WKK8?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — Logitech Desk Mat Studio" data-product="Logitech Desk Mat Studio">Check price on Amazon</a></div>
             </div></div></div>
 
             <!-- Cable Management -->
             <div class="hw-item"><button class="hw-header" aria-expanded="false"><span class="hw-header-left">Cable Management <span class="hw-count">3</span></span><span class="hw-chevron">&#9660;</span></button><div class="hw-panel"><div class="hw-panel-inner">
-                <div class="hw-card"><p class="hw-card-name">Steel Under-Desk Tray (16")</p><p class="hw-card-adv">Steel, 16×6 in, clamp mount, no drill, 20 lb capacity.</p><a href="https://www.amazon.com/dp/B0CXN5WZWB?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored">Check Price</a></div>
-                <div class="hw-card"><p class="hw-card-name">EVEO J-Channel Kit</p><p class="hw-card-adv">Six adhesive J-channel pieces, 96 inches total. Peel, stick, and close the lid over the run.</p><a href="https://www.amazon.com/dp/B08DG2LY5B?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored">Check Price</a></div>
-                <div class="hw-card"><p class="hw-card-name">Steel Cable Tray</p><p class="hw-card-adv">No-drill steel tray that holds the cable bundle under the desktop.</p><a href="https://www.amazon.com/dp/B09L62NFJ2?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored">Check Price</a></div>
+                <div class="hw-card"><p class="hw-card-name">Steel Under-Desk Tray (16")</p><p class="hw-card-adv">Steel, 16×6 in, clamp mount, no drill, 20 lb capacity.</p><a href="https://www.amazon.com/dp/B0CXN5WZWB?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — Steel Under-Desk Tray (16&quot;)" data-product="Steel Under-Desk Tray (16&quot;)">Check price on Amazon</a></div>
+                <div class="hw-card"><p class="hw-card-name">EVEO J-Channel Kit</p><p class="hw-card-adv">Six adhesive J-channel pieces, 96 inches total. Peel, stick, and close the lid over the run.</p><a href="https://www.amazon.com/dp/B08DG2LY5B?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — EVEO J-Channel Kit" data-product="EVEO J-Channel Kit">Check price on Amazon</a></div>
+                <div class="hw-card"><p class="hw-card-name">Steel Cable Tray</p><p class="hw-card-adv">No-drill steel tray that holds the cable bundle under the desktop.</p><a href="https://www.amazon.com/dp/B09L62NFJ2?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — Steel Cable Tray" data-product="Steel Cable Tray">Check price on Amazon</a></div>
             </div></div></div>
 
             <!-- Under-Desk PC Mounts -->
             <div class="hw-item"><button class="hw-header" aria-expanded="false"><span class="hw-header-left">Under-Desk PC Mounts <span class="hw-count">3</span></span><span class="hw-chevron">&#9660;</span></button><div class="hw-panel"><div class="hw-panel-inner">
-                <div class="hw-card"><p class="hw-card-name">VIVO MOUNT-PC01</p><p class="hw-card-adv">22-lb Capacity, Tool-Free Width Adjustment, Clamp Install. Fits towers 8.5-21" wide, installs in 10 minutes.</p><a href="https://www.amazon.com/dp/B01MEDE9WO?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored">Check Price</a></div>
-                <div class="hw-card"><p class="hw-card-name">Dezctop Under Desk PC Mount</p><p class="hw-card-adv">Steel, up to 44 lb, slides front to back. Open frame for exhaust.</p><a href="https://www.amazon.com/dp/B0G4NQQBQG?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored">Check Price</a></div>
-                <div class="hw-card"><p class="hw-card-name">Clamp-On PC Mount</p><p class="hw-card-adv">No-drill clamp that holds the tower on a desk leg.</p><a href="https://www.amazon.com/dp/B0GLYK9NPM?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored">Check Price</a></div>
+                <div class="hw-card"><p class="hw-card-name">VIVO MOUNT-PC01</p><p class="hw-card-adv">22-lb Capacity, Tool-Free Width Adjustment, Clamp Install. Fits towers 8.5-21" wide, installs in 10 minutes.</p><a href="https://www.amazon.com/dp/B01MEDE9WO?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — VIVO MOUNT-PC01" data-product="VIVO MOUNT-PC01">Check price on Amazon</a></div>
+                <div class="hw-card"><p class="hw-card-name">Dezctop Under Desk PC Mount</p><p class="hw-card-adv">Steel, up to 44 lb, slides front to back. Open frame for exhaust.</p><a href="https://www.amazon.com/dp/B0G4NQQBQG?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — Dezctop Under Desk PC Mount" data-product="Dezctop Under Desk PC Mount">Check price on Amazon</a></div>
+                <div class="hw-card"><p class="hw-card-name">Clamp-On PC Mount</p><p class="hw-card-adv">No-drill clamp that holds the tower on a desk leg.</p><a href="https://www.amazon.com/dp/B0GLYK9NPM?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — Clamp-On PC Mount" data-product="Clamp-On PC Mount">Check price on Amazon</a></div>
             </div></div></div>
 
             <!-- Monitor Light Bars -->
             <div class="hw-item"><button class="hw-header" aria-expanded="false"><span class="hw-header-left">Monitor Light Bars <span class="hw-count">3</span></span><span class="hw-chevron">&#9660;</span></button><div class="hw-panel"><div class="hw-panel-inner">
-                <div class="hw-card"><p class="hw-card-name">BenQ ScreenBar Halo 2</p><p class="hw-card-adv">Wireless Dial, Auto-Dimming, Tri-Zone Backlight, 2700-6500K. The gold standard -- zero screen glare, even on curved displays.</p><a href="https://www.amazon.com/dp/B0DK59YKRS?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored">Check Price</a></div>
-                <div class="hw-card"><p class="hw-card-name">Xiaomi Mi Light Bar</p><p class="hw-card-adv">Wireless Knob Remote, 2700-6500K, Ra95 CRI, $68. BenQ-level features at a third of the price. The value king.</p><a href="https://www.amazon.com/dp/B0BTVY9MBM?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored">Check Price</a></div>
-                <div class="hw-card"><p class="hw-card-name">Quntis ScreenLinear Pro</p><p class="hw-card-adv">95+ CRI, Auto-Dimming, Wireless Puck, 2700-6500K, $40. Best sub-$50 light bar -- matches the Halo on color accuracy.</p><a href="https://www.amazon.com/dp/B08DKQ3JG1?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored">Check Price</a></div>
+                <div class="hw-card"><p class="hw-card-name">BenQ ScreenBar Halo 2</p><p class="hw-card-adv">Wireless Dial, Auto-Dimming, Tri-Zone Backlight, 2700-6500K. The gold standard -- zero screen glare, even on curved displays.</p><a href="https://www.amazon.com/dp/B0DK59YKRS?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — BenQ ScreenBar Halo 2" data-product="BenQ ScreenBar Halo 2">Check price on Amazon</a></div>
+                <div class="hw-card"><p class="hw-card-name">Xiaomi Mi Light Bar</p><p class="hw-card-adv">Wireless Knob Remote, 2700-6500K, Ra95 CRI, $68. BenQ-level features at a third of the price. The value king.</p><a href="https://www.amazon.com/dp/B0BTVY9MBM?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — Xiaomi Mi Light Bar" data-product="Xiaomi Mi Light Bar">Check price on Amazon</a></div>
+                <div class="hw-card"><p class="hw-card-name">Quntis ScreenLinear Pro</p><p class="hw-card-adv">95+ CRI, Auto-Dimming, Wireless Puck, 2700-6500K, $40. Best sub-$50 light bar -- matches the Halo on color accuracy.</p><a href="https://www.amazon.com/dp/B08DKQ3JG1?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — Quntis ScreenLinear Pro" data-product="Quntis ScreenLinear Pro">Check price on Amazon</a></div>
             </div></div></div>
 
             <!-- Anti-Fatigue Mats -->
             <div class="hw-item"><button class="hw-header" aria-expanded="false"><span class="hw-header-left">Anti-Fatigue Mats <span class="hw-count">3</span></span><span class="hw-chevron">&#9660;</span></button><div class="hw-panel"><div class="hw-panel-inner">
-                <div class="hw-card"><p class="hw-card-name">Topo by Ergodriven</p><p class="hw-card-adv">Contoured Terrain, Promotes Micro-Movements, 2.5" Foam. Wirecutter's #1 pick -- the only mat that fights stationary fatigue actively.</p><a href="https://www.amazon.com/dp/B00V3TO9HW?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored">Check Price</a></div>
-                <div class="hw-card"><p class="hw-card-name">ComfiLife Anti-Fatigue Mat</p><p class="hw-card-adv">Flat Design, Lifetime Warranty, Non-Slip Bottom, $35. Best budget mat. Loses points for sock slipperiness but unbeatable value.</p><a href="https://www.amazon.com/dp/B0797Q5HL7?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored">Check Price</a></div>
-                <div class="hw-card"><p class="hw-card-name">House of Noa Nama Mat</p><p class="hw-card-adv">Designer Patterns, 3/4" High-Density Core, Phthalate-Free. The mat that actually looks good in a designer home office.</p><a href="https://www.amazon.com/dp/B0DLLGDR43?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored">Check Price</a></div>
+                <div class="hw-card"><p class="hw-card-name">Topo by Ergodriven</p><p class="hw-card-adv">Contoured Terrain, Promotes Micro-Movements, 2.5" Foam. Wirecutter's #1 pick -- the only mat that fights stationary fatigue actively.</p><a href="https://www.amazon.com/dp/B00V3TO9HW?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — Topo by Ergodriven" data-product="Topo by Ergodriven">Check price on Amazon</a></div>
+                <div class="hw-card"><p class="hw-card-name">ComfiLife Anti-Fatigue Mat</p><p class="hw-card-adv">Flat Design, Lifetime Warranty, Non-Slip Bottom, $35. Best budget mat. Loses points for sock slipperiness but unbeatable value.</p><a href="https://www.amazon.com/dp/B0797Q5HL7?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — ComfiLife Anti-Fatigue Mat" data-product="ComfiLife Anti-Fatigue Mat">Check price on Amazon</a></div>
+                <div class="hw-card"><p class="hw-card-name">House of Noa Nama Mat</p><p class="hw-card-adv">Designer Patterns, 3/4" High-Density Core, Phthalate-Free. The mat that actually looks good in a designer home office.</p><a href="https://www.amazon.com/dp/B0DLLGDR43?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — House of Noa Nama Mat" data-product="House of Noa Nama Mat">Check price on Amazon</a></div>
             </div></div></div>
 
             <!-- Seat Cushions -->
             <div class="hw-item"><button class="hw-header" aria-expanded="false"><span class="hw-header-left">Seat Cushions & Lumbar <span class="hw-count">3</span></span><span class="hw-chevron">&#9660;</span></button><div class="hw-panel"><div class="hw-panel-inner">
-                <div class="hw-card"><p class="hw-card-name">Everlasting Comfort</p><p class="hw-card-adv">Coccyx Cutout, Non-Slip Base, Bundled Lumbar Strap, Memory Foam. The Amazon #1 with 80,000+ reviews for a reason.</p><a href="https://www.amazon.com/dp/B07JQ2V33Q?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored">Check Price</a></div>
-                <div class="hw-card"><p class="hw-card-name">Cushion Lab Pressure Relief</p><p class="hw-card-adv">Contoured Memory Foam, Ergonomic Strap, Breathable Cover. Designed by a physical therapist -- contours match actual spine curve.</p><a href="https://www.amazon.com/dp/B08CGZGJ58?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored">Check Price</a></div>
-                <div class="hw-card"><p class="hw-card-name">ComfiLife Gel Enhanced</p><p class="hw-card-adv">Cooling Gel Layer, Non-Slip Bottom, Machine Washable Cover. Best for hot seaters -- gel layer drops surface temp 3-5 degrees.</p><a href="https://www.amazon.com/dp/B014F18ZGU?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored">Check Price</a></div>
+                <div class="hw-card"><p class="hw-card-name">Everlasting Comfort</p><p class="hw-card-adv">Coccyx Cutout, Non-Slip Base, Bundled Lumbar Strap, Memory Foam. The Amazon #1 with 80,000+ reviews for a reason.</p><a href="https://www.amazon.com/dp/B07JQ2V33Q?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — Everlasting Comfort" data-product="Everlasting Comfort">Check price on Amazon</a></div>
+                <div class="hw-card"><p class="hw-card-name">Cushion Lab Pressure Relief</p><p class="hw-card-adv">Contoured Memory Foam, Ergonomic Strap, Breathable Cover. Designed by a physical therapist -- contours match actual spine curve.</p><a href="https://www.amazon.com/dp/B08CGZGJ58?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — Cushion Lab Pressure Relief" data-product="Cushion Lab Pressure Relief">Check price on Amazon</a></div>
+                <div class="hw-card"><p class="hw-card-name">ComfiLife Gel Enhanced</p><p class="hw-card-adv">Cooling Gel Layer, Non-Slip Bottom, Machine Washable Cover. Best for hot seaters -- gel layer drops surface temp 3-5 degrees.</p><a href="https://www.amazon.com/dp/B014F18ZGU?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — ComfiLife Gel Enhanced" data-product="ComfiLife Gel Enhanced">Check price on Amazon</a></div>
             </div></div></div>
 
             <!-- Webcams -->
             <div class="hw-item"><button class="hw-header" aria-expanded="false"><span class="hw-header-left">Webcams <span class="hw-count">3</span></span><span class="hw-chevron">&#9660;</span></button><div class="hw-panel"><div class="hw-panel-inner">
-                <div class="hw-card"><p class="hw-card-name">Logitech MX Brio</p><p class="hw-card-adv">4K/30fps, RightLight 5 Auto-Exposure, Show Mode, Magnetic Shutter. The premium king -- handles backlit windows without blowing out.</p><a href="https://www.amazon.com/dp/B0BFJ4CRKD?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored">Check Price</a></div>
-                <div class="hw-card"><p class="hw-card-name">Insta360 Link 2 Pro</p><p class="hw-card-adv">4K, AI Tracking 3-Axis Gimbal, Gesture Control, HDR. Follows you around the room -- best for presenters who move.</p><a href="https://www.amazon.com/dp/B0G3T1QKWL?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored">Check Price</a></div>
-                <div class="hw-card"><p class="hw-card-name">Obsbot Tiny 3</p><p class="hw-card-adv">4K/60fps, AI Auto-Framing, 2-Axis PTZ Gimbal, Beauty Mode. 60fps at 4K under $300 -- unmatched framerate at the price.</p><a href="https://www.amazon.com/dp/B0G636CXQM?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored">Check Price</a></div>
+                <div class="hw-card"><p class="hw-card-name">Logitech MX Brio</p><p class="hw-card-adv">4K/30fps, RightLight 5 Auto-Exposure, Show Mode, Magnetic Shutter. The premium king -- handles backlit windows without blowing out.</p><a href="https://www.amazon.com/dp/B0BFJ4CRKD?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — Logitech MX Brio" data-product="Logitech MX Brio">Check price on Amazon</a></div>
+                <div class="hw-card"><p class="hw-card-name">Insta360 Link 2 Pro</p><p class="hw-card-adv">4K, AI Tracking 3-Axis Gimbal, Gesture Control, HDR. Follows you around the room -- best for presenters who move.</p><a href="https://www.amazon.com/dp/B0G3T1QKWL?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — Insta360 Link 2 Pro" data-product="Insta360 Link 2 Pro">Check price on Amazon</a></div>
+                <div class="hw-card"><p class="hw-card-name">Obsbot Tiny 3</p><p class="hw-card-adv">4K/60fps, AI Auto-Framing, 2-Axis PTZ Gimbal, Beauty Mode. 60fps at 4K under $300 -- unmatched framerate at the price.</p><a href="https://www.amazon.com/dp/B0G636CXQM?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — Obsbot Tiny 3" data-product="Obsbot Tiny 3">Check price on Amazon</a></div>
             </div></div></div>
 
             <!-- Desk Shelves -->
             <div class="hw-item"><button class="hw-header" aria-expanded="false"><span class="hw-header-left">Desk Shelves & Risers <span class="hw-count">3</span></span><span class="hw-chevron">&#9660;</span></button><div class="hw-panel"><div class="hw-panel-inner">
-                <div class="hw-card"><p class="hw-card-name">COREMINDED Walnut Shelf</p><p class="hw-card-adv">42-inch solid-wood dual monitor riser in walnut.</p><a href="https://www.amazon.com/dp/B0GKXZS8DQ?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored">Check Price</a></div>
-                <div class="hw-card"><p class="hw-card-name">Aothia Dual Monitor Riser</p><p class="hw-card-adv">Solid Wood, Eco Cork Legs, Weighted Base, $40. Grovemade aesthetic at a tenth of the price. 4.7 stars, 15,000+ reviews.</p><a href="https://www.amazon.com/dp/B08P1V75GB?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored">Check Price</a></div>
-                <div class="hw-card"><p class="hw-card-name">BoYata Riser</p><p class="hw-card-adv">Adjustable-height metal desktop monitor riser.</p><a href="https://www.amazon.com/dp/B08L3TMM2X?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored">Check Price</a></div>
+                <div class="hw-card"><p class="hw-card-name">COREMINDED Walnut Shelf</p><p class="hw-card-adv">42-inch solid-wood dual monitor riser in walnut.</p><a href="https://www.amazon.com/dp/B0GKXZS8DQ?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — COREMINDED Walnut Shelf" data-product="COREMINDED Walnut Shelf">Check price on Amazon</a></div>
+                <div class="hw-card"><p class="hw-card-name">Aothia Dual Monitor Riser</p><p class="hw-card-adv">Solid Wood, Eco Cork Legs, Weighted Base, $40. Grovemade aesthetic at a tenth of the price. 4.7 stars, 15,000+ reviews.</p><a href="https://www.amazon.com/dp/B08P1V75GB?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — Aothia Dual Monitor Riser" data-product="Aothia Dual Monitor Riser">Check price on Amazon</a></div>
+                <div class="hw-card"><p class="hw-card-name">BoYata Riser</p><p class="hw-card-adv">Adjustable-height metal desktop monitor riser.</p><a href="https://www.amazon.com/dp/B08L3TMM2X?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — BoYata Riser" data-product="BoYata Riser">Check price on Amazon</a></div>
             </div></div></div>
 
             <!-- Standing Desk Converters -->
             <div class="hw-item"><button class="hw-header" aria-expanded="false"><span class="hw-header-left">Standing Desk Converters <span class="hw-count">3</span></span><span class="hw-chevron">&#9660;</span></button><div class="hw-panel"><div class="hw-panel-inner">
-                <div class="hw-card"><p class="hw-card-name">FlexiSpot M2</p><p class="hw-card-adv">35 in wide height-adjustable riser with a removable keyboard tray.</p><a href="https://www.amazon.com/dp/B01LN64140?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored">Check Price</a></div>
-                <div class="hw-card"><p class="hw-card-name">VariDesk Pro Plus 36</p><p class="hw-card-adv">11 Height Settings, No Assembly, 35-lb Lift, 36" Wide. Pull it out of the box and start standing. Heavy, but built like a tank.</p><a href="https://www.amazon.com/dp/B00JI6NCCK?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored">Check Price</a></div>
-                <div class="hw-card"><p class="hw-card-name">VIVO Height Adjustable 36"</p><p class="hw-card-adv">Gas Spring Assist, Removable Keyboard Tray, 33 lbs, $170. Best value converter with a full-size keyboard deck.</p><a href="https://www.amazon.com/dp/B0C6B2WBYV?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored">Check Price</a></div>
+                <div class="hw-card"><p class="hw-card-name">FlexiSpot M2</p><p class="hw-card-adv">35 in wide height-adjustable riser with a removable keyboard tray.</p><a href="https://www.amazon.com/dp/B01LN64140?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — FlexiSpot M2" data-product="FlexiSpot M2">Check price on Amazon</a></div>
+                <div class="hw-card"><p class="hw-card-name">VariDesk Pro Plus 36</p><p class="hw-card-adv">11 Height Settings, No Assembly, 35-lb Lift, 36" Wide. Pull it out of the box and start standing. Heavy, but built like a tank.</p><a href="https://www.amazon.com/dp/B00JI6NCCK?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — VariDesk Pro Plus 36" data-product="VariDesk Pro Plus 36">Check price on Amazon</a></div>
+                <div class="hw-card"><p class="hw-card-name">VIVO Height Adjustable 36"</p><p class="hw-card-adv">Gas Spring Assist, Removable Keyboard Tray, 33 lbs, $170. Best value converter with a full-size keyboard deck.</p><a href="https://www.amazon.com/dp/B0C6B2WBYV?tag=smartdeskdojo-20" class="buy-btn btn-table" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — VIVO Height Adjustable 36&quot;" data-product="VIVO Height Adjustable 36&quot;">Check price on Amazon</a></div>
             </div></div></div>
 
         </div>
 
     </main>
-    <footer style="background: var(--surface); padding: 40px 20px; text-align: center; border-top: 1px solid rgba(255,255,255,0.05); margin-top: 60px;">
-    <p style="color: var(--subtext); font-size: 0.9em; max-width: 800px; margin: 0 auto 20px; line-height: 1.6;">
-        <strong>Affiliate Disclosure:</strong> SmartDeskDojo.com is a participant in the Amazon Services LLC Associates Program. As an Amazon Associate I earn from qualifying purchases. We also participate in other affiliate programs and are compensated for referring traffic and business to these companies.
-    </p>
-    <p style="color: var(--subtext); font-size: 0.85em; margin: 0;">&copy; 2026 SmartDeskDojo. Built for the Grind. | <a href='/privacy.html' style='color: var(--accent1); text-decoration: none;'>Privacy Policy</a></p>
-</footer>
+    {% include site-footer.html %}
+
     <script src="/js/affiliate-tracking.js"></script>
     <script src="/js/search.js"></script>
     <script>

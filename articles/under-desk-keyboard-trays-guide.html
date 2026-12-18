@@ -1,3 +1,6 @@
+---
+layout: null
+---
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -121,57 +124,66 @@
       ]
     }
     </script>
+    <link rel="stylesheet" href="/assets/css/site.css">
 </head>
 <body>
-    <nav style="display: flex; justify-content: space-between; align-items: center; padding: 20px 40px; background: var(--surface); border-bottom: 1px solid rgba(255,255,255,0.05); flex-wrap: wrap; gap: 20px;">
-    <a href="/index.html" style="display: flex; align-items: center; gap: 15px; font-family: 'Montserrat', sans-serif; font-size: 1.5em; font-weight: 900; color: var(--text); text-decoration: none; letter-spacing: 1px;">
-        <img src="/logo-nav.webp" alt="SmartDeskDojo Logo" style="height: 40px; border-radius: 8px;" onerror="this.style.display='none'">
-        <span>SMARTDESK<span style="color: var(--accent1);">DOJO</span></span>
-    </a>
-    <div style="display: flex; gap: 20px; flex-wrap: wrap;">
-        <a href="/index.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Home</a>
-        <a href="/reviews.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Reviews</a>
-        <a href="/guides.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Guides</a>
-        <a href="/calculator.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Calculator</a>
-        <a href="/about.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">About</a>
-    </div>
-</nav>
-    <div class="hero"><img src="/keyboard-tray-hero.jpg" alt="Under-Desk Keyboard Trays: Fix Desk Height, Kill Arm Pain" width="1200" height="600" fetchpriority="high"></div>
-    <main>
-        <h1>UNDER-DESK KEYBOARD TRAYS: FIX YOUR STANDING DESK HEIGHT, KILL THE ARM PAIN</h1>
-        <p style="color: var(--subtext); font-weight: 600; text-transform: uppercase; font-size: 0.85em; letter-spacing: 1px;">
-            DEPLOYED: AUGUST 2026 &bull; SECTOR: DESK ACCESSORIES<br>
-            <span style="color: var(--accent1); margin-top: 5px; display: block;">BY: <a href="/about.html" style="color: var(--accent1); text-decoration: underline;">SMARTDESKDOJO</a></span>
-        </p>
-        <p class="affiliate-note">As an Amazon Associate I earn from qualifying purchases.</p>
+    {% include site-header.html %}
 
-                <aside class="quick-picks" aria-label="Quick picks">
-            <span class="qp-kicker">Quick Picks</span>
-            <div class="qp-row">
-                <div class="qp-copy">
-                    <span class="qp-badge">Best Overall</span>
-                    <p class="qp-name">VIVO Clamp-On Keyboard Tray</p>
-                    <p class="qp-why">No-drill clamp for shallow desks, with the tilt that relieves the wrist.</p>
-                </div>
-                <a href="https://www.amazon.com/dp/B09YKMDYZF?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="VIVO Clamp-On Keyboard Tray" data-placement="quick_picks" aria-label="Check VIVO Clamp-On Keyboard Tray on Amazon (Opens in a new tab)">View on Amazon</a>
-            </div>
-            <div class="qp-row">
-                <div class="qp-copy">
-                    <span class="qp-badge">Best Budget</span>
-                    <p class="qp-name">HUANUO Under-Desk Tray</p>
-                    <p class="qp-why">The budget track-mount, wrist rest included, at $40 to $60.</p>
-                </div>
-                <a href="https://www.amazon.com/dp/B08CZGWGW9?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="HUANUO Under-Desk Tray" data-placement="quick_picks" aria-label="Check HUANUO Under-Desk Tray on Amazon (Opens in a new tab)">View on Amazon</a>
-            </div>
-            <div class="qp-row">
-                <div class="qp-copy">
-                    <span class="qp-badge">Best Upgrade</span>
-                    <p class="qp-name">Humanscale Float</p>
-                    <p class="qp-why">Gas-spring counterbalance and a 15-year warranty for all-day typing.</p>
-                </div>
-                <a href="https://www.amazon.com/dp/B01EXDI2CM?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Humanscale Float" data-placement="quick_picks" aria-label="Check Humanscale Float on Amazon (Opens in a new tab)">View on Amazon</a>
-            </div>
-        </aside>
+    
+    <main id="main-content" class="site-main">
+<div class="hero"><img src="/keyboard-tray-hero.jpg" alt="A keyboard sitting on top of the desk surface lands two to three inches too high for your arms. A tray fixes exactly this." width="1200" height="600" fetchpriority="high"></div>
+<div class="article-body">
+        <h1>UNDER-DESK KEYBOARD TRAYS: FIX YOUR STANDING DESK HEIGHT, KILL THE ARM PAIN</h1>
+        <p class="byline">By <a href="/about.html">SmartDeskDojo</a> · Updated November 2026</p>
+        <p class="affiliate-note">As an Amazon Associate I earn from qualifying purchases.</p>
+<aside class="quick-picks" aria-label="Quick Picks">
+<h2 class="qp-kicker">Quick Picks</h2>
+<article class="qp-card qp-card-best">
+<img class="qp-thumb" src="/keyboard-tray-hero.jpg" alt="" width="640" height="400">
+<div class="qp-copy">
+<span class="qp-badge">Best Overall</span>
+<h3 class="qp-name">VIVO Clamp-On Keyboard Tray</h3>
+<p class="qp-why">No-drill clamp for shallow desks, with the tilt that relieves the wrist.</p>
+<ul class="qp-specs">
+<li>Clamp, no drill</li>
+<li>27 x 11 in</li>
+<li>Adjustable</li>
+</ul>
+</div>
+<a href="https://www.amazon.com/dp/B09YKMDYZF?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="VIVO Clamp-On Keyboard Tray" data-placement="quick_picks" aria-label="Check price on Amazon — VIVO Clamp-On Keyboard Tray">Check price on Amazon</a>
+</article>
+<article class="qp-card">
+<img class="qp-thumb" src="/keyboard-tray-hero.jpg" alt="" width="640" height="400">
+<div class="qp-copy">
+<span class="qp-badge">Best Budget</span>
+<h3 class="qp-name">HUANUO Under-Desk Tray</h3>
+<p class="qp-why">The budget track-mount, wrist rest included, at to.</p>
+<ul class="qp-specs">
+<li>Track-mount</li>
+<li>26 x 10 in</li>
+<li>Adjustable</li>
+</ul>
+</div>
+<a href="https://www.amazon.com/dp/B08CZGWGW9?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="HUANUO Under-Desk Tray" data-placement="quick_picks" aria-label="Check price on Amazon — HUANUO Under-Desk Tray">Check price on Amazon</a>
+</article>
+<article class="qp-card">
+<img class="qp-thumb" src="/keyboard-tray-hero.jpg" alt="" width="640" height="400">
+<div class="qp-copy">
+<span class="qp-badge">Best Upgrade</span>
+<h3 class="qp-name">Humanscale Float</h3>
+<p class="qp-why">Gas-spring counterbalance and a 15-year warranty for all-day typing.</p>
+<ul class="qp-specs">
+<li>Track-mount</li>
+<li>27 x 9 in</li>
+<li>Gas-spring counterbalance</li>
+</ul>
+</div>
+<a href="https://www.amazon.com/dp/B01EXDI2CM?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Humanscale Float" data-placement="quick_picks" aria-label="Check price on Amazon — Humanscale Float">Check price on Amazon</a>
+</article>
+</aside>
+
+
+                
 
         
         <p>You bought a standing desk, dialed the height to your elbows, and your wrists still ache by 3 PM. The monitor is right, the chair is right, but your keyboard sits flat on the desk surface, two to three inches too high for your arms. That gap is the quiet failure behind most standing desk setups, and it is exactly what an under-desk keyboard tray fixes.</p>
@@ -201,55 +213,55 @@
         <h2>03 // The Six Trays Worth Your Money</h2>
         <p>Here is the field, from the consensus clamp-on pick to the enterprise-grade negative-tilt standard.</p>
 
-        <div class="table-scroll" tabindex="0"><table>
+        <div class="table-scroll" tabindex="0"><table><caption>The Six Trays Worth Your Money</caption>
             <tr>
-                <th>Model</th>
-                <th>Mount</th>
-                <th>Platform</th>
-                <th>Tilt</th>
-                <th>Price</th>
+                <th scope="col">Model</th>
+                <th scope="col">Mount</th>
+                <th scope="col">Platform</th>
+                <th scope="col">Tilt</th>
+                <th scope="col">Price</th>
             </tr>
             <tr>
-                <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B09YKMDYZF?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">VIVO Clamp-On Keyboard Tray</a></td>
+                <th scope="row"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B09YKMDYZF?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">VIVO Clamp-On Keyboard Tray</a></th>
                 <td>Clamp, no drill</td>
                 <td>27 x 11 in</td>
                 <td>Adjustable</td>
-                <td>~$50</td>
+                <td>Check live price</td>
             </tr>
             <tr>
-                <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B08CZGWGW9?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">HUANUO Under-Desk Tray</a></td>
+                <th scope="row"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B08CZGWGW9?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">HUANUO Under-Desk Tray</a></th>
                 <td>Track-mount</td>
                 <td>26 x 10 in</td>
                 <td>Adjustable</td>
-                <td>$40-60</td>
+                <td>Check live price</td>
             </tr>
             <tr>
-                <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B00L4EDLHA?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Fellowes Office Suites</a></td>
+                <th scope="row"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B00L4EDLHA?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Fellowes Office Suites</a></th>
                 <td>Track-mount</td>
                 <td>25 x 10 in + mouse pad</td>
                 <td>3-height</td>
-                <td>~$98</td>
+                <td>Check live price</td>
             </tr>
             <tr>
-                <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0FD2F87XJ?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Mount-It! Clamp-On 30"</a></td>
+                <th scope="row"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0FD2F87XJ?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Mount-It! Clamp-On 30"</a></th>
                 <td>Clamp, no drill</td>
                 <td>30 x 11 in</td>
                 <td>Adjustable</td>
-                <td>~$60</td>
+                <td>Check live price</td>
             </tr>
             <tr>
-                <td>3M AKT150LE</td>
+                <th scope="row">3M AKT150LE</th>
                 <td>Track-mount</td>
                 <td>22 x 9 in</td>
                 <td>True negative tilt</td>
-                <td>$150-200</td>
+                <td>Check live price</td>
             </tr>
             <tr>
-                <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B01EXDI2CM?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Humanscale Float</a></td>
+                <th scope="row"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B01EXDI2CM?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Humanscale Float</a></th>
                 <td>Track-mount</td>
                 <td>27 x 9 in</td>
                 <td>Gas-spring counterbalance</td>
-                <td>~$199</td>
+                <td>Check live price</td>
             </tr>
         </table></div>
 
@@ -258,7 +270,7 @@
 
         <div class="pros-cons">
             <div class="pros">
-                <h4>THE UPGRADES (PROS)</h4>
+                <h3>THE UPGRADES (PROS)</h3>
                 <ul>
                     <li>No-drill clamp installs in minutes and moves between desks</li>
                     <li>Full-size platform fits keyboard plus mouse</li>
@@ -266,7 +278,7 @@
                 </ul>
             </div>
             <div class="cons">
-                <h4>THE TRADEOFFS (CONS)</h4>
+                <h3>THE TRADEOFFS (CONS)</h3>
                 <ul>
                     <li>Clamp grip can flex on a heavily weighted keyboard</li>
                     <li>Shallower slide than a track-mount</li>
@@ -274,21 +286,21 @@
             </div>
         </div>
 
-        <p><a href="https://www.amazon.com/dp/B09YKMDYZF?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check VIVO Clamp-On Keyboard Tray price on Amazon (Opens in a new tab)">CHECK VIVO CLAMP-ON PRICE</a></p>
+        <p><a href="https://www.amazon.com/dp/B09YKMDYZF?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — VIVO Clamp-On Keyboard Tray price" data-product="VIVO Clamp-On Keyboard Tray price">Check price on Amazon</a></p>
 
         <h2>05 // The Value Picks: HUANUO and Mount-It!</h2>
         <p>If you want a track-mount without paying Fellowes money, the <strong>HUANUO</strong> at $40 to $60 is the move: sliding rail, high review count, wrist rest included. The <strong>Mount-It! Clamp-On 30"</strong> is the wide-boy option at 30 by 11 inches, holding a keyboard and a full mouse pad side by side.</p>
 
         <div class="pros-cons">
             <div class="pros">
-                <h4>THE UPGRADES (PROS)</h4>
+                <h3>THE UPGRADES (PROS)</h3>
                 <ul>
                     <li>HUANUO: includes wrist rest, budget price</li>
                     <li>Mount-It!: 30-inch width fits keyboard plus mouse pad</li>
                 </ul>
             </div>
             <div class="cons">
-                <h4>THE TRADEOFFS (CONS)</h4>
+                <h3>THE TRADEOFFS (CONS)</h3>
                 <ul>
                     <li>HUANUO: plastic slide feels cheaper than steel</li>
                     <li>Mount-It!: clamp needs a flat, open desk edge</li>
@@ -296,29 +308,29 @@
             </div>
         </div>
 
-        <p><a href="https://www.amazon.com/dp/B08CZGWGW9?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check HUANUO Under-Desk Keyboard Tray price on Amazon (Opens in a new tab)">CHECK HUANUO PRICE</a></p>
+        <p><a href="https://www.amazon.com/dp/B08CZGWGW9?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — HUANUO Under-Desk Keyboard Tray price" data-product="HUANUO Under-Desk Keyboard Tray price">Check price on Amazon</a></p>
 
         <h2>06 // Depth, Bounce, and Negative Tilt: The Buyer Questions Nobody Answers</h2>
         <p>Three things kill a keyboard tray purchase, and none show up in the marketing copy. First, depth: a track-mount needs real clearance under the desk. Second, bounce: cheap trays flex and dip when you type hard, and steel rails flex less than plastic slides. Third, negative tilt, angling the front of the tray down, is the whole reason to bother, so skip anything that only adjusts height.</p>
 
-        <div class="table-scroll" tabindex="0"><table>
+        <div class="table-scroll" tabindex="0"><table><caption>Depth, Bounce, and Negative Tilt: The Buyer Questions Nobody Answers</caption>
             <tr>
-                <th>Tray Type</th>
-                <th>Min Desk Depth</th>
-                <th>What It Costs You</th>
+                <th scope="col">Tray Type</th>
+                <th scope="col">Min Desk Depth</th>
+                <th scope="col">What It Costs You</th>
             </tr>
             <tr>
-                <td>Clamp-on</td>
+                <th scope="row">Clamp-on</th>
                 <td>0 inches (edge mount)</td>
                 <td>Fits shallow desks, slight flex</td>
             </tr>
             <tr>
-                <td>Track-mount, compact</td>
+                <th scope="row">Track-mount, compact</th>
                 <td>14-16 in</td>
                 <td>Needs open underside</td>
             </tr>
             <tr>
-                <td>Track-mount, full-size</td>
+                <th scope="row">Track-mount, full-size</th>
                 <td>18-22 in</td>
                 <td>Conflicts with T-frame bars</td>
             </tr>
@@ -337,51 +349,51 @@
         <div class="calc-promo">
             <h3>Dial In the Tray Height Before You Buy</h3>
             <p>Your elbow height decides where the tray should sit. Get your exact ergonomic numbers first, then mount the tray to match.</p>
-            <a href="/calculator.html" class="buy-btn">RUN THE CALCULATOR</a>
+            <a href="/calculator.html" class="btn-table">RUN THE CALCULATOR</a>
         </div>
 
-        <div class="table-scroll" tabindex="0"><table>
+        <div class="table-scroll" tabindex="0"><table><caption>Comparison</caption>
             <tr>
-                <th>Rank</th>
-                <th>Model</th>
-                <th>Best For</th>
-                <th>Price</th>
+                <th scope="col">Rank</th>
+                <th scope="col">Model</th>
+                <th scope="col">Best For</th>
+                <th scope="col">Price</th>
             </tr>
             <tr>
-                <td>1</td>
+                <th scope="row">1</th>
                 <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B09YKMDYZF?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">VIVO Clamp-On</a></td>
                 <td>Best overall, no drill, shallow desks</td>
-                <td>~$50</td>
+                <td>Check live price</td>
             </tr>
             <tr>
-                <td>2</td>
+                <th scope="row">2</th>
                 <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B08CZGWGW9?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">HUANUO Tray</a></td>
                 <td>Best budget track-mount</td>
-                <td>$40-60</td>
+                <td>Check live price</td>
             </tr>
             <tr>
-                <td>3</td>
+                <th scope="row">3</th>
                 <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B00L4EDLHA?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Fellowes Office Suites</a></td>
                 <td>Office staple, mouse platform</td>
-                <td>~$98</td>
+                <td>Check live price</td>
             </tr>
             <tr>
-                <td>4</td>
+                <th scope="row">4</th>
                 <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0FD2F87XJ?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Mount-It! 30"</a></td>
                 <td>Widest platform, keyboard plus mouse pad</td>
-                <td>~$60</td>
+                <td>Check live price</td>
             </tr>
             <tr>
-                <td>5</td>
+                <th scope="row">5</th>
                 <td>3M AKT150LE</td>
                 <td>True negative tilt, enterprise grade</td>
-                <td>$150-200</td>
+                <td>Check live price</td>
             </tr>
             <tr>
-                <td>6</td>
+                <th scope="row">6</th>
                 <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B01EXDI2CM?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Humanscale Float</a></td>
                 <td>Buy-it-once, gas-spring glide</td>
-                <td>~$199</td>
+                <td>Check live price</td>
             </tr>
         </table></div>
 
@@ -389,41 +401,17 @@
         <section class="related-reading" style="margin-top: 50px; padding-top: 30px; border-top: 2px solid rgba(255,255,255,0.1);">
             <h2 style="font-size: 1.3em; border-bottom: none; margin-bottom: 20px;">RELATED READING</h2>
             <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px;">
-                <a href="/articles/standing-desk-revolution-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em; transition: all 0.2s;">Best Standing Desks 2026: Top 3 Picks Compared</a>
-                <a href="/articles/best-ergonomic-keyboards-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em; transition: all 0.2s;">Best Ergonomic Keyboards 2026: Split, Wave & Wireless</a>
-                <a href="/articles/standing-desk-wobble-stability-fixes.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em; transition: all 0.2s;">Standing Desk Wobble & Stability Fixes</a>
-                <a href="/articles/best-ergonomic-chairs-under-500-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em; transition: all 0.2s;">Best Ergonomic Chairs Under $500 2026</a>
+                <a href="/articles/standing-desk-revolution-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em; transition: all 0.2s;">Best Standing Desks 2026: Top 3 Picks Compared</a>
+                <a href="/articles/best-ergonomic-keyboards-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em; transition: all 0.2s;">Best Ergonomic Keyboards 2026: Split, Wave & Wireless</a>
+                <a href="/articles/standing-desk-wobble-stability-fixes.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em; transition: all 0.2s;">Standing Desk Wobble & Stability Fixes</a>
+                <a href="/articles/best-ergonomic-chairs-under-500-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em; transition: all 0.2s;">Best Ergonomic Chairs Under $500 2026</a>
             </div>
         </section>
 
-    </main>
-<footer style="background: var(--surface); padding: 40px 20px; text-align: center; border-top: 1px solid rgba(255,255,255,0.05); margin-top: 60px;">
-    <p style="color: var(--subtext); font-size: 0.9em; max-width: 800px; margin: 0 auto 20px; line-height: 1.6;">
-        <strong>Affiliate Disclosure:</strong> SmartDeskDojo.com is a participant in the Amazon Services LLC Associates Program. As an Amazon Associate I earn from qualifying purchases. We also participate in other affiliate programs and are compensated for referring traffic and business to these companies.
-    </p>
-    <p style="color: var(--subtext); font-size: 0.85em; margin: 0;">&copy; 2026 SmartDeskDojo. Built for the Grind. | <a href='/privacy.html' style='color: var(--accent1); text-decoration: none;'>Privacy Policy</a></p>
-<div style="max-width: 500px; margin: 0 auto 20px; background: rgba(0,242,254,0.03); border: 1px solid rgba(0,242,254,0.15); border-radius: 8px; padding: 20px; text-align: center;">
-    <p style="color: var(--accent1); font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 0.9em; margin: 0 0 8px; text-transform: uppercase; letter-spacing: 1px;">Join the Dojo</p>
-    <p style="color: var(--subtext); font-size: 0.85em; margin: 0 0 15px;">Weekly battlestation gear picks. No spam, ever.</p>
-    <script src="https://f.convertkit.com/ckjs/ck.5.js"></script>
-    <form action="https://app.kit.com/forms/9480715/subscriptions" class="seva-form formkit-form" method="post" data-sv-form="9480715" data-uid="d163dc87e2" data-format="inline" data-version="5" data-options="{&quot;settings&quot;:{&quot;after_subscribe&quot;:{&quot;action&quot;:&quot;message&quot;,&quot;success_message&quot;:&quot;Success! Now check your email to confirm your subscription.&quot;},&quot;recaptcha&quot;:{&quot;enabled&quot;:false}}}" style="max-width: 500px; margin: 0 auto; width: 100%;">
-        <div data-style="full" style="display: block; width: 100%;">
-            <div data-element="column" class="formkit-column" style="padding: 0;">
-                <ul class="formkit-alert formkit-alert-error" data-element="errors" data-group="alert"></ul>
-                <div data-element="fields" class="seva-fields formkit-fields" style="display: flex; gap: 8px; justify-content: center; flex-wrap: wrap;">
-                    <div class="formkit-field" style="flex: 1; min-width: 160px;">
-                        <input class="formkit-input" name="email_address" aria-label="Email Address" placeholder="Your email" required type="email" style="width: 100%; padding: 10px 14px; background: var(--bg); border: 1px solid rgba(255,255,255,0.15); border-radius: 4px; color: var(--text); font-size: 0.9em; font-family: 'Inter', sans-serif;">
-                    </div>
-                    <button data-element="submit" class="formkit-submit" style="padding: 10px 20px; background: linear-gradient(90deg, var(--accent1), var(--accent2)); color: #000; border: none; border-radius: 4px; font-weight: 800; font-size: 0.85em; font-family: 'Montserrat', sans-serif; text-transform: uppercase; cursor: pointer; white-space: nowrap;">
-                        <div class="formkit-spinner" style="display: none;"><div></div><div></div><div></div></div>
-                        <span>Subscribe</span>
-                    </button>
-                </div>
-            </div>
-        </div>
-    </form>
-</div>
-</footer>
+    </div>
+</main>
+{% include site-footer.html %}
+
 
     <script src="/js/affiliate-tracking.js"></script>
     <script src="/js/search.js"></script>

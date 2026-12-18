@@ -1,3 +1,6 @@
+---
+layout: null
+---
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -116,29 +119,52 @@
       ]
     }
     </script>
+    <link rel="stylesheet" href="/assets/css/site.css">
 </head>
 <body>
-    <nav style="display: flex; justify-content: space-between; align-items: center; padding: 20px 40px; background: var(--surface); border-bottom: 1px solid rgba(255,255,255,0.05); flex-wrap: wrap; gap: 20px;">
-    <a href="/index.html" style="display: flex; align-items: center; gap: 15px; font-family: 'Montserrat', sans-serif; font-size: 1.5em; font-weight: 900; color: var(--text); text-decoration: none; letter-spacing: 1px;">
-        <img src="/logo-nav.webp" alt="SmartDeskDojo Logo" style="height: 40px; border-radius: 8px;" onerror="this.style.display='none'">
-        <span>SMARTDESK<span style="color: var(--accent1);">DOJO</span></span>
-    </a>
-    <div style="display: flex; gap: 20px; flex-wrap: wrap;">
-        <a href="/index.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Home</a>
-        <a href="/reviews.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Reviews</a>
-        <a href="/guides.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Guides</a>
-        <a href="/calculator.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Calculator</a>
-        <a href="/about.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">About</a>
-    </div>
-</nav>
-    <div class="hero"><img src="/seat-cushion-hero.jpg" alt="Best Seat Cushions &amp; Lumbar Supports 2026" width="1200" height="600" fetchpriority="high"></div>
-    <main>
+    {% include site-header.html %}
+
+    
+    <main id="main-content" class="site-main">
+<div class="hero"><img src="/seat-cushion-hero.jpg" alt="Best Seat Cushions &amp; Lumbar Supports 2026" width="1200" height="600" fetchpriority="high"></div>
+<div class="article-body">
         <h1>BEST SEAT CUSHIONS & LUMBAR SUPPORTS FOR OFFICE CHAIRS (2026)</h1>
-        <p style="color: var(--subtext); font-weight: 600; text-transform: uppercase; font-size: 0.85em; letter-spacing: 1px;">
-            DEPLOYED: JULY 2026 • SECTOR: ERGONOMIC ACCESSORIES<br>
-            <span style="color: var(--accent1); margin-top: 5px; display: block;">BY: <a href="../about.html" style="color: var(--accent1); text-decoration: underline;">SMARTDESKDOJO</a></span>
-        </p>
+        <p class="byline">By <a href="/about.html">SmartDeskDojo</a> · Updated November 2026</p>
         <p class="affiliate-note">As an Amazon Associate I earn from qualifying purchases.</p>
+<aside class="quick-picks" aria-label="Quick Picks">
+<h2 class="qp-kicker">Quick Picks</h2>
+<article class="qp-card qp-card-best">
+<img class="qp-thumb" src="/seat-cushion-hero.jpg" alt="" width="640" height="400">
+<div class="qp-copy">
+<span class="qp-badge">Best Overall</span>
+<h3 class="qp-name">Cushion Lab</h3>
+<p class="qp-why">The Cushion Lab is the premium pick in the memory foam category.</p>
+<ul class="qp-specs"><li>Everlasting</li><li>Published specs in the comparison</li></ul>
+</div>
+<a href="https://www.amazon.com/dp/B08CGZGJ58?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Cushion Lab" data-placement="quick_picks" aria-label="Check price on Amazon — Cushion Lab">Check price on Amazon</a>
+</article>
+<article class="qp-card">
+<img class="qp-thumb" src="/seat-cushion-hero.jpg" alt="" width="640" height="400">
+<div class="qp-copy">
+<span class="qp-badge">Best Value</span>
+<h3 class="qp-name">Purple Double</h3>
+<p class="qp-why">A clean ergonomic office setup: the right cushion + lumbar support stack is the difference between a 3-hour chair and an all-day chair.</p>
+<ul class="qp-specs"><li>An all-day chair</li><li>Cushion Lab</li><li>Everlasting</li></ul>
+</div>
+<a href="https://www.amazon.com/dp/B01CKMP406?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Purple Double" data-placement="quick_picks" aria-label="Check price on Amazon — Purple Double">Check price on Amazon</a>
+</article>
+<article class="qp-card">
+<img class="qp-thumb" src="/seat-cushion-hero.jpg" alt="" width="640" height="400">
+<div class="qp-copy">
+<span class="qp-badge">Also consider</span>
+<h3 class="qp-name">Everlasting Comfort</h3>
+<p class="qp-why">Pair any of these with a budget ergonomic chair, the right walking pad to break up seated hours, and a monitor arm that gets your screen to eye level, that's the full.</p>
+<ul class="qp-specs"><li>Pair any of these with a budget ergonomic chair</li><li>Right walking pad to break up seated hours</li><li>Monitor arm that gets your screen to eye level</li></ul>
+</div>
+<a href="https://www.amazon.com/dp/B07JQ2V33Q?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Everlasting Comfort" data-placement="quick_picks" aria-label="Check price on Amazon — Everlasting Comfort">Check price on Amazon</a>
+</article>
+</aside>
+
 
         <p>You spent $400 on an ergonomic chair. Six months later your tailbone hurts, your lower back aches by 3 PM, and you are stacking throw pillows on the seat hoping it helps. It does not. The chair is fine ,  it just needs the right cushion. A $35 seat cushion with a proper coccyx cutout does more for all-day comfort than a $1,200 Steelcase Leap if the Leap's seat pan is wrong for your body.</p>
 
@@ -149,89 +175,89 @@
 
         <h2>01 // Spec Comparison: All 6 Cushions</h2>
 
-        <div class="table-scroll" tabindex="0"><table>
+        <div class="table-scroll" tabindex="0"><table><caption>Spec Comparison: All 6 Cushions</caption>
             <tr>
-                <th>Specification</th>
-                <th><a class="buy-btn text-link" href="https://www.amazon.com/dp/B08CGZGJ58?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Cushion Lab</a></th>
-                <th><a class="buy-btn text-link" href="https://www.amazon.com/dp/B07JQ2V33Q?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Everlasting</a></th>
-                <th><a class="buy-btn text-link" href="https://www.amazon.com/dp/B01CKMP406?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Purple Double</a></th>
+                <th scope="col">Specification</th>
+                <th scope="col"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B08CGZGJ58?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Cushion Lab</a></th>
+                <th scope="col"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B07JQ2V33Q?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Everlasting</a></th>
+                <th scope="col"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B01CKMP406?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Purple Double</a></th>
             </tr>
             <tr>
-                <td>Material</td>
+                <th scope="row">Material</th>
                 <td>Memory Foam (Gel)</td>
                 <td>Memory Foam</td>
                 <td>Hyper-Elastic Polymer</td>
             </tr>
             <tr>
-                <td>Coccyx Cutout</td>
+                <th scope="row">Coccyx Cutout</th>
                 <td>Yes (U-shaped)</td>
                 <td>Yes (U-shaped)</td>
                 <td>No (grid only)</td>
             </tr>
             <tr>
-                <td>Lumbar Support</td>
+                <th scope="row">Lumbar Support</th>
                 <td>Sold separately</td>
                 <td>Built-in strap</td>
                 <td>None</td>
             </tr>
             <tr>
-                <td>Non-Slip Bottom</td>
+                <th scope="row">Non-Slip Bottom</th>
                 <td>Rubberized dots</td>
                 <td>Rubberized dots</td>
                 <td>None (rubber grid)</td>
             </tr>
             <tr>
-                <td>Cover</td>
+                <th scope="row">Cover</th>
                 <td>Washable velour</td>
                 <td>Washable mesh</td>
                 <td>No cover</td>
             </tr>
             <tr>
-                <td>Price</td>
-                <td>$50-65</td>
-                <td>$35-45</td>
-                <td>$65-80</td>
+                <th scope="row">Price</th>
+                <td>Check live price</td>
+                <td>Check live price</td>
+                <td>Check live price</td>
             </tr>
         </table></div>
 
         <h2>02 // Budget Tier: Under $40</h2>
 
-        <div class="table-scroll" tabindex="0"><table>
+        <div class="table-scroll" tabindex="0"><table><caption>Budget seat cushion comparison</caption>
             <tr>
-                <th>Specification</th>
-                <th><a class="buy-btn text-link" href="https://www.amazon.com/dp/B014F18ZGU?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">ComfiLife Gel</a></th>
-                <th>LoveHome</th>
-                <th>Kieba</th>
+                <th scope="col">Specification</th>
+                <th scope="col"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B014F18ZGU?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">ComfiLife Gel</a></th>
+                <th scope="col">LoveHome</th>
+                <th scope="col">Kieba</th>
             </tr>
             <tr>
-                <td>Material</td>
+                <th scope="row">Material</th>
                 <td>Memory Foam + Gel</td>
                 <td>Memory Foam</td>
                 <td>Memory Foam</td>
             </tr>
             <tr>
-                <td>Coccyx Cutout</td>
+                <th scope="row">Coccyx Cutout</th>
                 <td>Yes</td>
                 <td>Yes</td>
                 <td>Yes</td>
             </tr>
             <tr>
-                <td>Washable Cover</td>
+                <th scope="row">Washable Cover</th>
                 <td>Yes</td>
                 <td>Yes</td>
                 <td>Yes</td>
             </tr>
             <tr>
-                <td>Non-Slip Bottom</td>
+                <th scope="row">Non-Slip Bottom</th>
                 <td>Rubberized</td>
                 <td>Rubberized</td>
                 <td>Rubberized</td>
             </tr>
             <tr>
-                <td>Price</td>
-                <td>$35-50</td>
-                <td>$30-40</td>
-                <td>$25-35</td>
+                <th scope="row">Price</th>
+                <td>Check live price</td>
+                <td>Check live price</td>
+                <td>Check live price</td>
             </tr>
         </table></div>
 
@@ -240,42 +266,42 @@
         <h2>03 // Memory Foam vs Gel vs Polymer: Which Material Wins?</h2>
         <p>Seat cushion marketing makes every material sound revolutionary. The real differences boil down to three things: heat, density, and lifespan.</p>
 
-        <div class="table-scroll" tabindex="0"><table>
+        <div class="table-scroll" tabindex="0"><table><caption>Memory Foam vs Gel vs Polymer: Which Material Wins?</caption>
             <tr>
-                <th>Factor</th>
-                <th>Memory Foam</th>
-                <th>Gel-Infused Foam</th>
-                <th>Hyper-Elastic Polymer</th>
+                <th scope="col">Factor</th>
+                <th scope="col">Memory Foam</th>
+                <th scope="col">Gel-Infused Foam</th>
+                <th scope="col">Hyper-Elastic Polymer</th>
             </tr>
             <tr>
-                <td>Heat Retention</td>
+                <th scope="row">Heat Retention</th>
                 <td>High ,  traps warmth after 2+ hours</td>
                 <td>Moderate ,  gel beads dissipate heat</td>
                 <td>Near-zero ,  open grid allows airflow</td>
             </tr>
             <tr>
-                <td>Density Under 200 lbs</td>
+                <th scope="row">Density Under 200 lbs</th>
                 <td>Good for 2-3 years</td>
                 <td>Good for 2-3 years</td>
                 <td>Indefinite (no compression)</td>
             </tr>
             <tr>
-                <td>Density Over 200 lbs</td>
+                <th scope="row">Density Over 200 lbs</th>
                 <td>Compresses in 6-12 months (budget foam)</td>
                 <td>1-2 years before noticeable softening</td>
                 <td>Indefinite</td>
             </tr>
             <tr>
-                <td>Best For</td>
+                <th scope="row">Best For</th>
                 <td>Budget buyers, light users</td>
                 <td>All-day sitters, warm offices</td>
                 <td>Hot sleepers, heavy users, long warranty seekers</td>
             </tr>
             <tr>
-                <td>Price Range</td>
-                <td>$25-45</td>
-                <td>$35-65</td>
-                <td>$65-80</td>
+                <th scope="row">Price Range</th>
+                <td>Check live price</td>
+                <td>Check live price</td>
+                <td>Check live price</td>
             </tr>
         </table></div>
 
@@ -290,7 +316,7 @@
 
         <div class="pros-cons">
             <div class="pros">
-                <h4>THE UPGRADES (PROS)</h4>
+                <h3>THE UPGRADES (PROS)</h3>
                 <ul>
                     <li>Highest-density foam in this comparison</li>
                     <li>Sculpted thigh bolsters improve hip alignment</li>
@@ -298,7 +324,7 @@
                 </ul>
             </div>
             <div class="cons">
-                <h4>THE TRADEOFFS (CONS)</h4>
+                <h3>THE TRADEOFFS (CONS)</h3>
                 <ul>
                     <li>Lumbar support sold separately ($40 extra)</li>
                     <li>Velour cover attracts pet hair and dust</li>
@@ -306,7 +332,7 @@
             </div>
         </div>
 
-        <p><a href="https://www.amazon.com/dp/B08CGZGJ58?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check Cushion Lab stock (Opens in a new tab)">CHECK CUSHION LAB STOCK</a></p>
+        <p><a href="https://www.amazon.com/dp/B08CGZGJ58?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — Cushion Lab" data-product="Cushion Lab">Check price on Amazon</a></p>
 
         <h2>04 // Deep Dive: Purple Double Seat Cushion</h2>
         <p>Purple's Double cushion uses the same hyper-elastic polymer grid found in their $1,000+ mattresses ,  a honeycomb structure that collapses under pressure points (tailbone, sit bones) while staying firm everywhere else. No coccyx cutout needed because the grid creates hundreds of micro-gaps that relieve pressure dynamically.</p>
@@ -316,7 +342,7 @@
 
         <div class="pros-cons">
             <div class="pros">
-                <h4>THE UPGRADES (PROS)</h4>
+                <h3>THE UPGRADES (PROS)</h3>
                 <ul>
                     <li>Zero heat retention ,  the grid is essentially air</li>
                     <li>Never flattens or compresses</li>
@@ -324,7 +350,7 @@
                 </ul>
             </div>
             <div class="cons">
-                <h4>THE TRADEOFFS (CONS)</h4>
+                <h3>THE TRADEOFFS (CONS)</h3>
                 <ul>
                     <li>No cover ,  spills go straight through the grid onto your chair</li>
                     <li>No lumbar support option</li>
@@ -332,7 +358,7 @@
             </div>
         </div>
 
-        <p><a href="https://www.amazon.com/dp/B01CKMP406?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check Purple Double stock (Opens in a new tab)">CHECK PURPLE DOUBLE STOCK</a></p>
+        <p><a href="https://www.amazon.com/dp/B01CKMP406?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — Purple Double" data-product="Purple Double">Check price on Amazon</a></p>
 
         <h2>05 // Lumbar Support: The Other Half</h2>
         <p>A seat cushion fixes the bottom. Lumbar support fixes the back. The Everlasting Comfort includes an adjustable strap that wraps around any chair backrest, positioning a contoured foam wedge at the small of your back. For serious lower-back pain, the two-piece strategy ,  seat cushion plus a dedicated lumbar pad ,  is what physical therapists recommend over a single all-in-one cushion.</p>
@@ -341,7 +367,7 @@
 
         <div class="calc-promo">
             <p style="color: var(--text); max-width: 600px; margin: 0 auto 20px;">Adding 2.5 inches of seat cushion changes your desk height math. <strong>Enter your height in the ergonomic calculator</strong> to get the correct seated elbow height with your cushion factored in.</p>
-            <a href="/calculator.html" class="buy-btn" style="font-size: 0.95em;">LAUNCH ERGONOMIC CALCULATOR</a>
+            <a href="/calculator.html" class="btn-table" style="font-size: 0.95em;">LAUNCH ERGONOMIC CALCULATOR</a>
         </div>
 
         <p>The contoured Cushion Lab pad and the U-cutout Everlasting Comfort pad are compared size-for-size in <a href="/articles/cushion-lab-vs-everlasting-comfort-seat-cushion-2026.html" style="color: var(--accent1);">Cushion Lab vs Everlasting Comfort</a>.</p>
@@ -351,46 +377,22 @@
 
         <p>Pair any of these with <a href="/articles/best-ergonomic-chairs-under-500-2026.html" style="color: var(--accent1);">a budget ergonomic chair</a>, the right <a href="/articles/active-workstation-walking-pads-2026.html" style="color: var(--accent1);">walking pad to break up seated hours</a>, and a <a href="/articles/best-monitor-arms-2026.html" style="color: var(--accent1);">monitor arm that gets your screen to eye level</a> ,  that's the full ergonomic stack without the $1,500 Herman Miller price tag.</p>
 
-        <p><a href="https://www.amazon.com/dp/B07JQ2V33Q?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check Everlasting Comfort stock (Opens in a new tab)">CHECK EVERLASTING COMFORT STOCK</a></p>
+        <p><a href="https://www.amazon.com/dp/B07JQ2V33Q?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — Everlasting Comfort" data-product="Everlasting Comfort">Check price on Amazon</a></p>
 
     
         <!-- Related Reading -->
         <section class="related-reading" style="margin-top: 50px; padding-top: 30px; border-top: 2px solid rgba(255,255,255,0.1);">
             <h2 style="font-size: 1.3em; border-bottom: none; margin-bottom: 20px;">RELATED READING</h2>
             <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px;">
-                <a href="/articles/cushion-lab-vs-everlasting-comfort-seat-cushion-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em; transition: all 0.2s;">Cushion Lab vs Everlasting Comfort Seat Cushion (2026)</a>
-                <a href="/articles/best-ergonomic-chairs-under-500-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em; transition: all 0.2s;">Best Ergonomic Chairs Under $500: 2026 Guide</a>
+                <a href="/articles/cushion-lab-vs-everlasting-comfort-seat-cushion-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em; transition: all 0.2s;">Cushion Lab vs Everlasting Comfort Seat Cushion (2026)</a>
+                <a href="/articles/best-ergonomic-chairs-under-500-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em; transition: all 0.2s;">Best Ergonomic Chairs Under $500: 2026 Guide</a>
             </div>
         </section>
 
-    </main>
-<footer style="background: var(--surface); padding: 40px 20px; text-align: center; border-top: 1px solid rgba(255,255,255,0.05); margin-top: 60px;">
-    <p style="color: var(--subtext); font-size: 0.9em; max-width: 800px; margin: 0 auto 20px; line-height: 1.6;">
-        <strong>Affiliate Disclosure:</strong> SmartDeskDojo.com is a participant in the Amazon Services LLC Associates Program. As an Amazon Associate I earn from qualifying purchases. We also participate in other affiliate programs and are compensated for referring traffic and business to these companies.
-    </p>
-    <p style="color: var(--subtext); font-size: 0.85em; margin: 0;">&copy; 2026 SmartDeskDojo. Built for the Grind. | <a href='/privacy.html' style='color: var(--accent1); text-decoration: none;'>Privacy Policy</a></p>
-<div style="max-width: 500px; margin: 0 auto 20px; background: rgba(0,242,254,0.03); border: 1px solid rgba(0,242,254,0.15); border-radius: 8px; padding: 20px; text-align: center;">
-    <p style="color: var(--accent1); font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 0.9em; margin: 0 0 8px; text-transform: uppercase; letter-spacing: 1px;">Join the Dojo</p>
-    <p style="color: var(--subtext); font-size: 0.85em; margin: 0 0 15px;">Weekly battlestation gear picks. No spam, ever.</p>
-    <script src="https://f.convertkit.com/ckjs/ck.5.js"></script>
-    <form action="https://app.kit.com/forms/9480715/subscriptions" class="seva-form formkit-form" method="post" data-sv-form="9480715" data-uid="d163dc87e2" data-format="inline" data-version="5" data-options="{&quot;settings&quot;:{&quot;after_subscribe&quot;:{&quot;action&quot;:&quot;message&quot;,&quot;success_message&quot;:&quot;Success! Now check your email to confirm your subscription.&quot;},&quot;recaptcha&quot;:{&quot;enabled&quot;:false}}}" style="max-width: 500px; margin: 0 auto; width: 100%;">
-        <div data-style="full" style="display: block; width: 100%;">
-            <div data-element="column" class="formkit-column" style="padding: 0;">
-                <ul class="formkit-alert formkit-alert-error" data-element="errors" data-group="alert"></ul>
-                <div data-element="fields" class="seva-fields formkit-fields" style="display: flex; gap: 8px; justify-content: center; flex-wrap: wrap;">
-                    <div class="formkit-field" style="flex: 1; min-width: 160px;">
-                        <input class="formkit-input" name="email_address" aria-label="Email Address" placeholder="Your email" required type="email" style="width: 100%; padding: 10px 14px; background: var(--bg); border: 1px solid rgba(255,255,255,0.15); border-radius: 4px; color: var(--text); font-size: 0.9em; font-family: 'Inter', sans-serif;">
-                    </div>
-                    <button data-element="submit" class="formkit-submit" style="padding: 10px 20px; background: linear-gradient(90deg, var(--accent1), var(--accent2)); color: #000; border: none; border-radius: 4px; font-weight: 800; font-size: 0.85em; font-family: 'Montserrat', sans-serif; text-transform: uppercase; cursor: pointer; white-space: nowrap;">
-                        <div class="formkit-spinner" style="display: none;"><div></div><div></div><div></div></div>
-                        <span>Subscribe</span>
-                    </button>
-                </div>
-            </div>
-        </div>
-    </form>
-</div>
-</footer>
+    </div>
+</main>
+{% include site-footer.html %}
+
     <script src="/js/affiliate-tracking.js"></script>
     <script src="/js/search.js"></script>
 </body>

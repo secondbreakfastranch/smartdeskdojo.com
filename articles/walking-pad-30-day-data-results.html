@@ -1,3 +1,6 @@
+---
+layout: null
+---
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -115,29 +118,52 @@
       ]
     }
     </script>
+    <link rel="stylesheet" href="/assets/css/site.css">
 </head>
 <body>
-    <nav style="display: flex; justify-content: space-between; align-items: center; padding: 20px 40px; background: var(--surface); border-bottom: 1px solid rgba(255,255,255,0.05); flex-wrap: wrap; gap: 20px;">
-    <a href="/index.html" style="display: flex; align-items: center; gap: 15px; font-family: 'Montserrat', sans-serif; font-size: 1.5em; font-weight: 900; color: var(--text); text-decoration: none; letter-spacing: 1px;">
-        <img src="/logo-nav.webp" alt="SmartDeskDojo Logo" style="height: 40px; border-radius: 8px;" onerror="this.style.display='none'">
-        <span>SMARTDESK<span style="color: var(--accent1);">DOJO</span></span>
-    </a>
-    <div style="display: flex; gap: 20px; flex-wrap: wrap;">
-        <a href="/index.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Home</a>
-        <a href="/reviews.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Reviews</a>
-        <a href="/guides.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Guides</a>
-        <a href="/calculator.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Calculator</a>
-        <a href="/about.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">About</a>
-    </div>
-</nav>
-    <div class="hero"><img src="/walking-pad-30day-hero.jpg" alt="A month with a walking pad: novelty drop, call noise, and belt tracking" width="1200" height="600" fetchpriority="high"></div>
-    <main>
+    {% include site-header.html %}
+
+    
+    <main id="main-content" class="site-main">
+<div class="hero"><img src="/walking-pad-30day-hero.jpg" alt="A month with a walking pad: novelty drop, call noise, and belt tracking" width="1200" height="600" fetchpriority="high"></div>
+<div class="article-body">
         <h1>A MONTH WITH A WALKING PAD: WHAT OWNERS ACTUALLY RUN INTO</h1>
-        <p style="color: var(--subtext); font-weight: 600; text-transform: uppercase; font-size: 0.85em; letter-spacing: 1px;">
-            DEPLOYED: JUNE 2026 • SECTOR: LONG-FORM DATA REPORT<br>
-            <span style="color: var(--accent1); margin-top: 5px; display: block;">BY: <a href="../about.html" style="color: var(--accent1); text-decoration: underline;">SMARTDESKDOJO</a></span>
-        </p>
+        <p class="byline">By <a href="/about.html">SmartDeskDojo</a> · Updated November 2026</p>
         <p class="affiliate-note">As an Amazon Associate I earn from qualifying purchases.</p>
+<aside class="quick-picks" aria-label="Quick Picks">
+<h2 class="qp-kicker">Quick Picks</h2>
+<article class="qp-card qp-card-best">
+<img class="qp-thumb" src="/walking-pad-30day-hero.jpg" alt="" width="640" height="400">
+<div class="qp-copy">
+<span class="qp-badge">Best Overall</span>
+<h3 class="qp-name">KingSmith WalkingPad C2 Prime Day deal</h3>
+<p class="qp-why">If you want to skip the week-long comparison rabbit hole, here are the three walking pads that make sense for actual desk use.</p>
+<ul class="qp-specs"><li>If you want to skip the week-long comparison rabbit hole</li><li>Published specs in the comparison</li></ul>
+</div>
+<a href="https://www.amazon.com/dp/B0F36M3L6B?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="KingSmith WalkingPad C2 Prime Day deal" data-placement="quick_picks" aria-label="Check price on Amazon — KingSmith WalkingPad C2 Prime Day deal">Check price on Amazon</a>
+</article>
+<article class="qp-card">
+<img class="qp-thumb" src="/walking-pad-30day-hero.jpg" alt="" width="640" height="400">
+<div class="qp-copy">
+<span class="qp-badge">Best Value</span>
+<h3 class="qp-name">Goplus 2-in-1 Prime Day deal</h3>
+<p class="qp-why">Goplus 2-in-1 Prime Day deal is one of the researched options in this guide.</p>
+<ul class="qp-specs"><li>Published specs in the comparison</li><li>Check the live listing before you buy</li></ul>
+</div>
+<a href="https://www.amazon.com/dp/B0C6KT2B35?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Goplus 2-in-1 Prime Day deal" data-placement="quick_picks" aria-label="Check price on Amazon — Goplus 2-in-1 Prime Day deal">Check price on Amazon</a>
+</article>
+<article class="qp-card">
+<img class="qp-thumb" src="/walking-pad-30day-hero.jpg" alt="" width="640" height="400">
+<div class="qp-copy">
+<span class="qp-badge">Also consider</span>
+<h3 class="qp-name">UREVO Incline Pad</h3>
+<p class="qp-why">UREVO Incline Pad is one of the researched options in this guide.</p>
+<ul class="qp-specs"><li>UREVO Incline Pad is one of the researched options in this guide</li><li>Published specs in the comparison</li></ul>
+</div>
+<a href="https://www.amazon.com/dp/B0HQC41S6K?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="UREVO Incline Pad" data-placement="quick_picks" aria-label="Check price on Amazon — UREVO Incline Pad">Check price on Amazon</a>
+</article>
+</aside>
+
 
         <div class="prime-callout">
             <strong>PRIME DAY 2026 IS LIVE</strong> ,  Walking pads are 25-35% off. KingSmith, Goplus, and Urevo deals are active now but may expire without notice.
@@ -152,12 +178,12 @@
 
         <p>Owners who keep a pad under a standing desk, including the <a class="buy-btn text-link" href="https://www.amazon.com/dp/B0F36M3L6B?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">WalkingPad C2</a>, almost all describe the same shape of use. Walking happens during meetings, calls, and reading. Tasks that need a precise mouse stay seated. A desk set a little above normal standing height clears the deck.</p>
 
-        <div class="table-scroll" tabindex="0"><table>
-            <tr><th>What to watch</th><th>What owner reports cluster around</th></tr>
-            <tr><td>When people walk</td><td>Calls and reading, not deep-focus typing</td></tr>
-            <tr><td>Pace</td><td>A slow walk, usually under 2 mph, so typing and speech stay steady</td></tr>
-            <tr><td>Session length</td><td>Short blocks across the day, not one long workout</td></tr>
-            <tr><td>Calorie math</td><td>Console estimates vary by stride and weight. Treat them as a rough tally, not a lab result</td></tr>
+        <div class="table-scroll" tabindex="0"><table><caption>WHAT A MONTH USUALLY LOOKS LIKE</caption>
+            <tr><th scope="col">What to watch</th><th scope="col">What owner reports cluster around</th></tr>
+            <tr><th scope="row">When people walk</th><td>Calls and reading, not deep-focus typing</td></tr>
+            <tr><th scope="row">Pace</th><td>A slow walk, usually under 2 mph, so typing and speech stay steady</td></tr>
+            <tr><th scope="row">Session length</th><td>Short blocks across the day, not one long workout</td></tr>
+            <tr><th scope="row">Calorie math</th><td>Console estimates vary by stride and weight. Treat them as a rough tally, not a lab result</td></tr>
         </table></div>
 
         <p>There is no single step total that applies to every desk. The pattern that shows up over and over is simpler: the pad earns its space when it breaks up long sitting blocks, and it gets ignored when it is too loud or too awkward for the work in front of you.</p>
@@ -202,7 +228,7 @@
 
         <div class="pros-cons">
             <div class="pros">
-                <h4><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0F36M3L6B?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: #34d399; text-decoration: none;">KingSmith WalkingPad C2 (~$267 Prime Day)</a></h4>
+                <h3><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0F36M3L6B?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: #34d399; ">KingSmith WalkingPad C2</a></h3>
                 <ul>
                     <li>Folds in half ,  stores under a sofa or bed</li>
                     <li>Folding deck and a brushless motor that owner reports call the quieter pick in this tier</li>
@@ -210,7 +236,7 @@
                 </ul>
             </div>
             <div class="cons">
-                <h4>TRADEOFFS</h4>
+                <h3>TRADEOFFS</h3>
                 <ul>
                     <li>Narrower belt (16.5") than non-folding models</li>
                     <li>No incline ,  flat walking only</li>
@@ -219,11 +245,11 @@
             </div>
         </div>
 
-        <p><a href="https://www.amazon.com/dp/B0F36M3L6B?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check KingSmith WalkingPad C2 Prime Day deal (Opens in a new tab)">CHECK C2 PRIME DAY DEAL</a></p>
+        <p><a href="https://www.amazon.com/dp/B0F36M3L6B?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — KingSmith WalkingPad C2 Prime Day deal" data-product="KingSmith WalkingPad C2 Prime Day deal">Check price on Amazon</a></p>
 
         <div class="pros-cons">
             <div class="pros">
-                <h4><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0C6KT2B35?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: #34d399; text-decoration: none;">Goplus 2-in-1 Folding (~$200 Prime Day)</a></h4>
+                <h3><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0C6KT2B35?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: #34d399; ">Goplus 2-in-1 Folding</a></h3>
                 <ul>
                     <li>Best value ,  solid build at the lowest price</li>
                     <li>Wider belt (17.5") than KingSmith</li>
@@ -231,7 +257,7 @@
                 </ul>
             </div>
             <div class="cons">
-                <h4>TRADEOFFS</h4>
+                <h3>TRADEOFFS</h3>
                 <ul>
                     <li>Louder motor above 2 mph</li>
                     <li>Heavier (62 lbs) ,  hard to move solo</li>
@@ -240,11 +266,11 @@
             </div>
         </div>
 
-        <p><a href="https://www.amazon.com/dp/B0C6KT2B35?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check Goplus 2-in-1 Prime Day deal (Opens in a new tab)">CHECK GOPLUS PRIME DAY DEAL</a></p>
+        <p><a href="https://www.amazon.com/dp/B0C6KT2B35?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — Goplus 2-in-1 Prime Day deal" data-product="Goplus 2-in-1 Prime Day deal">Check price on Amazon</a></p>
 
         <div class="pros-cons">
             <div class="pros">
-                <h4><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0HQC41S6K?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: #34d399; text-decoration: none;">UREVO Incline Pad</a></h4>
+                <h3><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0HQC41S6K?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: #34d399; ">UREVO Incline Pad</a></h3>
                 <ul>
                     <li>6% incline on a standing-desk walking pad</li>
                     <li>UREVO smart walking pad for under a desk</li>
@@ -252,7 +278,7 @@
                 </ul>
             </div>
             <div class="cons">
-                <h4>TRADEOFFS</h4>
+                <h3>TRADEOFFS</h3>
                 <ul>
                     <li>Incline changes how the belt sits under the desk</li>
                     <li>A handle-free pad needs a desk tall enough for the deck</li>
@@ -260,7 +286,7 @@
             </div>
         </div>
 
-        <p><a href="https://www.amazon.com/dp/B0HQC41S6K?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check UREVO Incline Pad on Amazon (Opens in a new tab)">UREVO Incline Pad</a></p>
+        <p><a href="https://www.amazon.com/dp/B0HQC41S6K?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — UREVO Incline Pad" data-product="UREVO Incline Pad">Check price on Amazon</a></p>
 
         <h2>06 // THE VERDICT: WORTH IT?</h2>
 
@@ -284,40 +310,16 @@
         <section class="related-reading" style="margin-top: 50px; padding-top: 30px; border-top: 2px solid rgba(255,255,255,0.1);">
             <h2 style="font-size: 1.3em; border-bottom: none; margin-bottom: 20px;">RELATED READING</h2>
             <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px;">
-                <a href="/articles/active-workstation-walking-pads-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em; transition: all 0.2s;">Best Walking Pads 2026: Goplus, WalkingPad, Yagud</a>
-                <a href="/articles/best-anti-fatigue-mats-footrests-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em; transition: all 0.2s;">Best Anti-Fatigue Mats & Footrests 2026</a>
-                <a href="/articles/best-under-desk-exercise-equipment-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em; transition: all 0.2s;">Best Under-Desk Bikes & Ellipticals 2026 Review</a>
+                <a href="/articles/active-workstation-walking-pads-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em; transition: all 0.2s;">Best Walking Pads 2026: Goplus, WalkingPad, Yagud</a>
+                <a href="/articles/best-anti-fatigue-mats-footrests-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em; transition: all 0.2s;">Best Anti-Fatigue Mats & Footrests 2026</a>
+                <a href="/articles/best-under-desk-exercise-equipment-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em; transition: all 0.2s;">Best Under-Desk Bikes & Ellipticals 2026 Review</a>
             </div>
         </section>
 
-    </main>
-<footer style="background: var(--surface); padding: 40px 20px; text-align: center; border-top: 1px solid rgba(255,255,255,0.05); margin-top: 60px;">
-    <p style="color: var(--subtext); font-size: 0.9em; max-width: 800px; margin: 0 auto 20px; line-height: 1.6;">
-        <strong>Affiliate Disclosure:</strong> SmartDeskDojo.com is a participant in the Amazon Services LLC Associates Program. As an Amazon Associate I earn from qualifying purchases. We also participate in other affiliate programs and are compensated for referring traffic and business to these companies.
-    </p>
-    <p style="color: var(--subtext); font-size: 0.85em; margin: 0;">&copy; 2026 SmartDeskDojo. Built for the Grind. | <a href='/privacy.html' style='color: var(--accent1); text-decoration: none;'>Privacy Policy</a></p>
-<div style="max-width: 500px; margin: 0 auto 20px; background: rgba(0,242,254,0.03); border: 1px solid rgba(0,242,254,0.15); border-radius: 8px; padding: 20px; text-align: center;">
-    <p style="color: var(--accent1); font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 0.9em; margin: 0 0 8px; text-transform: uppercase; letter-spacing: 1px;">Join the Dojo</p>
-    <p style="color: var(--subtext); font-size: 0.85em; margin: 0 0 15px;">Weekly battlestation gear picks. No spam, ever.</p>
-    <script src="https://f.convertkit.com/ckjs/ck.5.js"></script>
-    <form action="https://app.kit.com/forms/9480715/subscriptions" class="seva-form formkit-form" method="post" data-sv-form="9480715" data-uid="d163dc87e2" data-format="inline" data-version="5" data-options="{&quot;settings&quot;:{&quot;after_subscribe&quot;:{&quot;action&quot;:&quot;message&quot;,&quot;success_message&quot;:&quot;Success! Now check your email to confirm your subscription.&quot;},&quot;recaptcha&quot;:{&quot;enabled&quot;:false}}}" style="max-width: 500px; margin: 0 auto; width: 100%;">
-        <div data-style="full" style="display: block; width: 100%;">
-            <div data-element="column" class="formkit-column" style="padding: 0;">
-                <ul class="formkit-alert formkit-alert-error" data-element="errors" data-group="alert"></ul>
-                <div data-element="fields" class="seva-fields formkit-fields" style="display: flex; gap: 8px; justify-content: center; flex-wrap: wrap;">
-                    <div class="formkit-field" style="flex: 1; min-width: 160px;">
-                        <input class="formkit-input" name="email_address" aria-label="Email Address" placeholder="Your email" required type="email" style="width: 100%; padding: 10px 14px; background: var(--bg); border: 1px solid rgba(255,255,255,0.15); border-radius: 4px; color: var(--text); font-size: 0.9em; font-family: 'Inter', sans-serif;">
-                    </div>
-                    <button data-element="submit" class="formkit-submit" style="padding: 10px 20px; background: linear-gradient(90deg, var(--accent1), var(--accent2)); color: #000; border: none; border-radius: 4px; font-weight: 800; font-size: 0.85em; font-family: 'Montserrat', sans-serif; text-transform: uppercase; cursor: pointer; white-space: nowrap;">
-                        <div class="formkit-spinner" style="display: none;"><div></div><div></div><div></div></div>
-                        <span>Subscribe</span>
-                    </button>
-                </div>
-            </div>
-        </div>
-    </form>
-</div>
-</footer>
+    </div>
+</main>
+{% include site-footer.html %}
+
 
     <script src="/js/affiliate-tracking.js"></script>
     <script src="/js/search.js"></script>

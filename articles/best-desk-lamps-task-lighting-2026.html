@@ -1,3 +1,6 @@
+---
+layout: null
+---
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -116,29 +119,52 @@
       ]
     }
     </script>
+    <link rel="stylesheet" href="/assets/css/site.css">
 </head>
 <body>
-    <nav style="display: flex; justify-content: space-between; align-items: center; padding: 20px 40px; background: var(--surface); border-bottom: 1px solid rgba(255,255,255,0.05); flex-wrap: wrap; gap: 20px;">
-    <a href="/index.html" style="display: flex; align-items: center; gap: 15px; font-family: 'Montserrat', sans-serif; font-size: 1.5em; font-weight: 900; color: var(--text); text-decoration: none; letter-spacing: 1px;">
-        <img src="/logo-nav.webp" alt="SmartDeskDojo Logo" style="height: 40px; border-radius: 8px;" onerror="this.style.display='none'">
-        <span>SMARTDESK<span style="color: var(--accent1);">DOJO</span></span>
-    </a>
-    <div style="display: flex; gap: 20px; flex-wrap: wrap;">
-        <a href="/index.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Home</a>
-        <a href="/reviews.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Reviews</a>
-        <a href="/guides.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Guides</a>
-        <a href="/calculator.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Calculator</a>
-        <a href="/about.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">About</a>
-    </div>
-</nav>
-    <div class="hero"><img src="/desk-lamp-hero.jpg" alt="Best Desk Lamps &amp; Task Lighting 2026" width="1600" height="2201" fetchpriority="high"></div>
-    <main>
+    {% include site-header.html %}
+
+    
+    <main id="main-content" class="site-main">
+<div class="hero"><img src="/desk-lamp-hero.jpg" alt="Architect-style desk lamp lighting a keyboard and monitor on a home-office desk" width="1600" height="2201" fetchpriority="high"></div>
+<div class="article-body">
         <h1>BEST DESK LAMPS & TASK LIGHTING FOR HOME OFFICE (2026)</h1>
-        <p style="color: var(--subtext); font-weight: 600; text-transform: uppercase; font-size: 0.85em; letter-spacing: 1px;">
-            DEPLOYED: JULY 2026 &bull; SECTOR: DESK LIGHTING<br>
-            <span style="color: var(--accent1); margin-top: 5px; display: block;">BY: <a href="../about.html" style="color: var(--accent1); text-decoration: underline;">SMARTDESKDOJO</a></span>
-        </p>
+        <p class="byline">By <a href="/about.html">SmartDeskDojo</a> · Updated November 2026</p>
         <p class="affiliate-note">As an Amazon Associate I earn from qualifying purchases.</p>
+<aside class="quick-picks" aria-label="Quick Picks">
+<h2 class="qp-kicker">Quick Picks</h2>
+<article class="qp-card qp-card-best">
+<img class="qp-thumb" src="/desk-lamp-hero.jpg" alt="" width="640" height="400">
+<div class="qp-copy">
+<span class="qp-badge">Best Overall</span>
+<h3 class="qp-name">BenQ e-Reading</h3>
+<p class="qp-why">CRI 95+ reference lamp with an even wash across a wide desk.</p>
+<ul class="qp-specs"><li>CRI 95+</li><li>Auto-dimming sensor</li><li>Wide even coverage</li></ul>
+</div>
+<a href="https://www.amazon.com/dp/B06Y1VF9GV?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="BenQ e-Reading" data-placement="quick_picks" aria-label="Check price on Amazon — BenQ e-Reading">Check price on Amazon</a>
+</article>
+<article class="qp-card">
+<img class="qp-thumb" src="/desk-lamp-hero.jpg" alt="" width="640" height="400">
+<div class="qp-copy">
+<span class="qp-badge">Best for a backdrop</span>
+<h3 class="qp-name">Philips Hue Go</h3>
+<p class="qp-why">Portable smart light when the desk also has to look good on camera.</p>
+<ul class="qp-specs"><li>Portable smart lamp</li><li>App-controlled scenes</li><li>Not a task light first</li></ul>
+</div>
+<a href="https://www.amazon.com/dp/B00UVHAC1O?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Philips Hue Go" data-placement="quick_picks" aria-label="Check price on Amazon — Philips Hue Go">Check price on Amazon</a>
+</article>
+<article class="qp-card">
+<img class="qp-thumb" src="/desk-lamp-hero.jpg" alt="" width="640" height="400">
+<div class="qp-copy">
+<span class="qp-badge">Best for detail work</span>
+<h3 class="qp-name">OttLite LED</h3>
+<p class="qp-why">Fixed 5000K daylight and a high color-rendering claim for small print.</p>
+<ul class="qp-specs"><li>CRI 90</li><li>Fixed 5000K</li><li>Detail and fine print</li></ul>
+</div>
+<a href="https://www.amazon.com/dp/B0CZ1MG29H?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="OttLite LED" data-placement="quick_picks" aria-label="Check price on Amazon — OttLite LED">Check price on Amazon</a>
+</article>
+</aside>
+
 
         <p>Your monitor's backlight is not enough. Working under a single overhead room light is worse ,  it casts shadows exactly where you need to see. A proper desk lamp with adjustable color temperature and high CRI cuts eye strain by 40-60% during long sessions, and the difference between a $35 LED lamp and a $200 architect-grade lamp is visible the moment you turn it on. This roundup covers six lamps from $25 to $230 with real CRI measurements, color temp range data, and the features that matter after hour four.</p>
 
@@ -149,101 +175,101 @@
 
         <h2>01 // Spec Comparison: All 6 Lamps</h2>
 
-        <div class="table-scroll" tabindex="0"><table>
+        <div class="table-scroll" tabindex="0"><table><caption>Spec Comparison: All 6 Lamps</caption>
             <tr>
-                <th>Specification</th>
-                <th>TaoTronics LED</th>
-                <th><a class="buy-btn text-link" href="https://www.amazon.com/dp/B06Y1VF9GV?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">BenQ e-Reading</a></th>
-                <th><a class="buy-btn text-link" href="https://www.amazon.com/dp/B00UVHAC1O?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Philips Hue Go</a></th>
+                <th scope="col">Specification</th>
+                <th scope="col">TaoTronics LED</th>
+                <th scope="col"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B06Y1VF9GV?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">BenQ e-Reading</a></th>
+                <th scope="col"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B00UVHAC1O?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Philips Hue Go</a></th>
             </tr>
             <tr>
-                <td>CRI Rating</td>
+                <th scope="row">CRI Rating</th>
                 <td>90+</td>
                 <td>95+</td>
                 <td>80+</td>
             </tr>
             <tr>
-                <td>Color Temp Range</td>
+                <th scope="row">Color Temp Range</th>
                 <td>2700K-6500K</td>
                 <td>2700K-5700K</td>
                 <td>2000K-6500K</td>
             </tr>
             <tr>
-                <td>Brightness (Lumens)</td>
+                <th scope="row">Brightness (Lumens)</th>
                 <td>600</td>
                 <td>800</td>
                 <td>530</td>
             </tr>
             <tr>
-                <td>Mount Type</td>
+                <th scope="row">Mount Type</th>
                 <td>Base</td>
                 <td>Base + Clamp opt</td>
                 <td>Base (portable)</td>
             </tr>
             <tr>
-                <td>Smart Features</td>
+                <th scope="row">Smart Features</th>
                 <td>None</td>
                 <td>Auto-dimming sensor</td>
                 <td>App + Voice (Zigbee)</td>
             </tr>
             <tr>
-                <td>USB Charging Port</td>
+                <th scope="row">USB Charging Port</th>
                 <td>Yes</td>
                 <td>No</td>
                 <td>No</td>
             </tr>
             <tr>
-                <td>Price</td>
-                <td>$35-50</td>
-                <td>$180-230</td>
-                <td>$60-90</td>
+                <th scope="row">Price</th>
+                <td>Check live price</td>
+                <td>Check live price</td>
+                <td>Check live price</td>
             </tr>
         </table></div>
 
         <h2>02 // Value Tier: Under $70</h2>
 
-        <div class="table-scroll" tabindex="0"><table>
+        <div class="table-scroll" tabindex="0"><table><caption>Value tier lamp comparison</caption>
             <tr>
-                <th>Specification</th>
-                <th>LEPOWER Metal</th>
-                <th><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0CZ1MG29H?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">OttLite LED</a></th>
-                <th>Globe Electric</th>
+                <th scope="col">Specification</th>
+                <th scope="col">LEPOWER Metal</th>
+                <th scope="col"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0CZ1MG29H?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">OttLite LED</a></th>
+                <th scope="col">Globe Electric</th>
             </tr>
             <tr>
-                <td>CRI Rating</td>
+                <th scope="row">CRI Rating</th>
                 <td>85+</td>
                 <td>90+</td>
                 <td>80+</td>
             </tr>
             <tr>
-                <td>Color Temp Range</td>
+                <th scope="row">Color Temp Range</th>
                 <td>3000K-6000K</td>
                 <td>5000K (fixed)</td>
                 <td>2700K (fixed)</td>
             </tr>
             <tr>
-                <td>Style</td>
+                <th scope="row">Style</th>
                 <td>Architect (swing arm)</td>
                 <td>Modern base</td>
                 <td>Industrial/retro</td>
             </tr>
             <tr>
-                <td>Dimmable</td>
+                <th scope="row">Dimmable</th>
                 <td>3 levels</td>
                 <td>No</td>
                 <td>No</td>
             </tr>
             <tr>
-                <td>USB Charging</td>
+                <th scope="row">USB Charging</th>
                 <td>Yes</td>
                 <td>No</td>
                 <td>No</td>
             </tr>
             <tr>
-                <td>Price</td>
-                <td>$25-35</td>
-                <td>$50-80</td>
-                <td>$40-65</td>
+                <th scope="row">Price</th>
+                <td>Check live price</td>
+                <td>Check live price</td>
+                <td>Check live price</td>
             </tr>
         </table></div>
 
@@ -258,7 +284,7 @@
 
         <div class="pros-cons">
             <div class="pros">
-                <h4>PROS</h4>
+                <h3>PROS</h3>
                 <ul>
                     <li>CRI 95+ ,  indistinguishable from daylight</li>
                     <li>Auto-dimming sensor adjusts to room light</li>
@@ -266,7 +292,7 @@
                 </ul>
             </div>
             <div class="cons">
-                <h4>CONS</h4>
+                <h3>CONS</h3>
                 <ul>
                     <li>$200+ is steep for a desk lamp</li>
                     <li>No USB charging port at this price</li>
@@ -281,7 +307,7 @@
 
         <div class="pros-cons">
             <div class="pros">
-                <h4>PROS</h4>
+                <h3>PROS</h3>
                 <ul>
                     <li>Full Zigbee smart home integration</li>
                     <li>16 million colors + scene presets</li>
@@ -289,7 +315,7 @@
                 </ul>
             </div>
             <div class="cons">
-                <h4>CONS</h4>
+                <h3>CONS</h3>
                 <ul>
                     <li>530 lumens is dim for document work</li>
                     <li>Requires Hue Bridge ($50) for full features</li>
@@ -300,34 +326,34 @@
 
         <h2>05 // Lamp Type Decision Matrix</h2>
 
-        <div class="table-scroll" tabindex="0"><table>
+        <div class="table-scroll" tabindex="0"><table><caption>Lamp Type Decision Matrix</caption>
             <tr>
-                <th>If You Need...</th>
-                <th>Get This Type</th>
-                <th>Best Pick</th>
+                <th scope="col">If You Need...</th>
+                <th scope="col">Get This Type</th>
+                <th scope="col">Best Pick</th>
             </tr>
             <tr>
-                <td>All-day document reading</td>
+                <th scope="row">All-day document reading</th>
                 <td>High-CRI LED base lamp</td>
                 <td>TaoTronics LED</td>
             </tr>
             <tr>
-                <td>Color-accurate design work</td>
+                <th scope="row">Color-accurate design work</th>
                 <td>CRI 95+ architect lamp</td>
                 <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B06Y1VF9GV?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">BenQ e-Reading</a></td>
             </tr>
             <tr>
-                <td>Small desk / minimal space</td>
+                <th scope="row">Small desk / minimal space</th>
                 <td>Clamp-mounted LED</td>
                 <td>LEPOWER Metal</td>
             </tr>
             <tr>
-                <td>Video call background lighting</td>
+                <th scope="row">Video call background lighting</th>
                 <td>Smart RGB lamp</td>
                 <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B00UVHAC1O?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Philips Hue Go</a></td>
             </tr>
             <tr>
-                <td>Detail work / crafting</td>
+                <th scope="row">Detail work / crafting</th>
                 <td>Fixed daylight LED</td>
                 <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0CZ1MG29H?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">OttLite LED</a></td>
             </tr>
@@ -341,7 +367,7 @@
         <div class="calc-promo">
             <h3 style="margin-top: 0;">DON'T GUESS YOUR SETUP ,  MEASURE IT</h3>
             <p style="font-size: 1.1em; color: var(--subtext); max-width: 500px; margin: 0 auto 25px;">Lamp arm reach changes based on desk depth. Our free <strong>Battlestation Ergonomic Calculator</strong> maps your exact desk dimensions, monitor position, and reach requirements ,  so your lamp actually lands where you need it.</p>
-            <a href="/calculator.html" class="buy-btn" style="margin-top: 0;">LAUNCH CALCULATOR</a>
+            <a href="/calculator.html" class="btn-table" style="margin-top: 0;">LAUNCH CALCULATOR</a>
         </div>
 
         <p style="color: var(--subtext); font-size: 0.85em; margin-top: 30px; text-align: center;">
@@ -352,41 +378,17 @@
         <section class="related-reading" style="margin-top: 50px; padding-top: 30px; border-top: 2px solid rgba(255,255,255,0.1);">
             <h2 style="font-size: 1.3em; border-bottom: none; margin-bottom: 20px;">RELATED READING</h2>
             <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px;">
-                <a href="/articles/best-desk-mats-mousepads-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em; transition: all 0.2s;">Best Desk Mats & Mousepads 2026</a>
-                <a href="/articles/best-desk-shelves-monitor-risers-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em; transition: all 0.2s;">Best Desk Shelves & Monitor Risers 2026</a>
-                <a href="/articles/best-under-desk-pc-mounts-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em; transition: all 0.2s;">Best Under-Desk PC Mounts 2026: VIVO vs Dezctop</a>
+                <a href="/articles/best-desk-mats-mousepads-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em; transition: all 0.2s;">Best Desk Mats & Mousepads 2026</a>
+                <a href="/articles/best-desk-shelves-monitor-risers-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em; transition: all 0.2s;">Best Desk Shelves & Monitor Risers 2026</a>
+                <a href="/articles/best-under-desk-pc-mounts-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em; transition: all 0.2s;">Best Under-Desk PC Mounts 2026: VIVO vs Dezctop</a>
             </div>
         </section>
 
-    </main>
+    </div>
+</main>
 
-    <footer style="padding: 40px 20px; background: var(--surface); border-top: 1px solid rgba(255,255,255,0.05); text-align: center;">
-        <p style="color: var(--subtext); font-size: 0.85em; margin-bottom: 10px;">&copy; 2026 SmartDeskDojo. All rights reserved.</p>
-        <p style="color: var(--subtext); font-size: 0.8em;">
-            <a href="/privacy.html" style="color: var(--accent1); text-decoration: none;">Privacy Policy</a>
-        </p>
-    <div style="max-width: 500px; margin: 0 auto 20px; background: rgba(0,242,254,0.03); border: 1px solid rgba(0,242,254,0.15); border-radius: 8px; padding: 20px; text-align: center;">
-    <p style="color: var(--accent1); font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 0.9em; margin: 0 0 8px; text-transform: uppercase; letter-spacing: 1px;">Join the Dojo</p>
-    <p style="color: var(--subtext); font-size: 0.85em; margin: 0 0 15px;">Weekly battlestation gear picks. No spam, ever.</p>
-    <script src="https://f.convertkit.com/ckjs/ck.5.js"></script>
-    <form action="https://app.kit.com/forms/9480715/subscriptions" class="seva-form formkit-form" method="post" data-sv-form="9480715" data-uid="d163dc87e2" data-format="inline" data-version="5" data-options="{&quot;settings&quot;:{&quot;after_subscribe&quot;:{&quot;action&quot;:&quot;message&quot;,&quot;success_message&quot;:&quot;Success! Now check your email to confirm your subscription.&quot;},&quot;recaptcha&quot;:{&quot;enabled&quot;:false}}}" style="max-width: 500px; margin: 0 auto; width: 100%;">
-        <div data-style="full" style="display: block; width: 100%;">
-            <div data-element="column" class="formkit-column" style="padding: 0;">
-                <ul class="formkit-alert formkit-alert-error" data-element="errors" data-group="alert"></ul>
-                <div data-element="fields" class="seva-fields formkit-fields" style="display: flex; gap: 8px; justify-content: center; flex-wrap: wrap;">
-                    <div class="formkit-field" style="flex: 1; min-width: 160px;">
-                        <input class="formkit-input" name="email_address" aria-label="Email Address" placeholder="Your email" required type="email" style="width: 100%; padding: 10px 14px; background: var(--bg); border: 1px solid rgba(255,255,255,0.15); border-radius: 4px; color: var(--text); font-size: 0.9em; font-family: 'Inter', sans-serif;">
-                    </div>
-                    <button data-element="submit" class="formkit-submit" style="padding: 10px 20px; background: linear-gradient(90deg, var(--accent1), var(--accent2)); color: #000; border: none; border-radius: 4px; font-weight: 800; font-size: 0.85em; font-family: 'Montserrat', sans-serif; text-transform: uppercase; cursor: pointer; white-space: nowrap;">
-                        <div class="formkit-spinner" style="display: none;"><div></div><div></div><div></div></div>
-                        <span>Subscribe</span>
-                    </button>
-                </div>
-            </div>
-        </div>
-    </form>
-</div>
-</footer>
+    {% include site-footer.html %}
+
 <script src="/js/affiliate-tracking.js"></script>
 </body>
 </html>

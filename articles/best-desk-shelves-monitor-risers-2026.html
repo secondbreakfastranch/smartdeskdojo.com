@@ -1,3 +1,6 @@
+---
+layout: null
+---
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -119,57 +122,58 @@
       ]
     }
     </script>
+    <link rel="stylesheet" href="/assets/css/site.css">
 </head>
 <body>
-    <nav style="display: flex; justify-content: space-between; align-items: center; padding: 20px 40px; background: var(--surface); border-bottom: 1px solid rgba(255,255,255,0.05); flex-wrap: wrap; gap: 20px;">
-    <a href="/index.html" style="display: flex; align-items: center; gap: 15px; font-family: 'Montserrat', sans-serif; font-size: 1.5em; font-weight: 900; color: var(--text); text-decoration: none; letter-spacing: 1px;">
-        <img src="/logo-nav.webp" alt="SmartDeskDojo Logo" style="height: 40px; border-radius: 8px;" onerror="this.style.display='none'">
-        <span>SMARTDESK<span style="color: var(--accent1);">DOJO</span></span>
-    </a>
-    <div style="display: flex; gap: 20px; flex-wrap: wrap;">
-        <a href="/index.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Home</a>
-        <a href="/reviews.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Reviews</a>
-        <a href="/guides.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Guides</a>
-        <a href="/calculator.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Calculator</a>
-        <a href="/about.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">About</a>
-    </div>
-</nav>
-    <div class="hero"><img src="/desk-shelf-hero.jpg" alt="Best Desk Shelves &amp; Monitor Risers 2026: 6 Compared" width="1200" height="600" fetchpriority="high"></div>
-    <main>
-        <h1>BEST DESK SHELVES & MONITOR RISERS 2026</h1>
-        <p style="color: var(--subtext); font-weight: 600; text-transform: uppercase; font-size: 0.85em; letter-spacing: 1px;">
-            DEPLOYED: JULY 2026 • SECTOR: DESK ACCESSORIES<br>
-            <span style="color: var(--accent1); margin-top: 5px; display: block;">BY: <a href="../about.html" style="color: var(--accent1); text-decoration: underline;">SMARTDESKDOJO</a></span>
-        </p>
-        <p class="affiliate-note">As an Amazon Associate I earn from qualifying purchases.</p>
+    {% include site-header.html %}
 
-        <aside class="quick-picks" aria-label="Quick picks">
-            <span class="qp-kicker">Quick Picks</span>
-            <div class="qp-row">
-                <div class="qp-copy">
-                    <span class="qp-badge">Best value</span>
-                    <p class="qp-name">Aothia dual monitor stand</p>
-                    <p class="qp-why">43-inch dual monitor stand, black walnut finish, cork legs.</p>
-                </div>
-                <a href="https://www.amazon.com/dp/B08P1V75GB?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Aothia dual monitor stand" data-placement="quick_picks" aria-label="Check Aothia dual monitor stand on Amazon (Opens in a new tab)">View on Amazon</a>
-            </div>
-            <div class="qp-row">
-                <div class="qp-copy">
-                    <span class="qp-badge">Budget riser</span>
-                    <p class="qp-name">3-Height Monitor Riser</p>
-                    <p class="qp-why">Monitor stand riser with three adjustable heights.</p>
-                </div>
-                <a href="https://www.amazon.com/dp/B082MLXSJD?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="3-Height Monitor Riser" data-placement="quick_picks" aria-label="Check the 3-height monitor riser on Amazon (Opens in a new tab)">View on Amazon</a>
-            </div>
-            <div class="qp-row">
-                <div class="qp-copy">
-                    <span class="qp-badge">Walnut shelf</span>
-                    <p class="qp-name">COREMINDED Walnut Shelf</p>
-                    <p class="qp-why">42-inch solid-wood dual monitor riser in walnut.</p>
-                </div>
-                <a href="https://www.amazon.com/dp/B0GKXZS8DQ?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check COREMINDED Walnut Shelf on Amazon (Opens in a new tab)">View on Amazon</a>
-            </div>
-        </aside>
+    
+    <main id="main-content" class="site-main">
+<div class="hero"><img src="/desk-shelf-hero.jpg" alt="Best Desk Shelves &amp; Monitor Risers 2026: 6 Compared" width="1200" height="600" fetchpriority="high"></div>
+<div class="article-body">
+        <h1>BEST DESK SHELVES & MONITOR RISERS 2026</h1>
+        <p class="byline">By <a href="/about.html">SmartDeskDojo</a> · Updated November 2026</p>
+        <p class="affiliate-note">As an Amazon Associate I earn from qualifying purchases.</p>
+<aside class="quick-picks" aria-label="Quick Picks">
+<h2 class="qp-kicker">Quick Picks</h2>
+<article class="qp-card qp-card-best">
+<img class="qp-thumb" src="/desk-shelf-hero.jpg" alt="" width="640" height="400">
+<div class="qp-copy">
+<span class="qp-badge">Best value</span>
+<h3 class="qp-name">Aothia dual monitor stand</h3>
+<p class="qp-why">43-inch dual monitor stand, black walnut finish, cork legs.</p>
+<ul class="qp-specs">
+<li>Premium (-120)</li>
+<li>COREMINDED Walnut Shelf</li>
+<li>42-inch solid-wood walnut dual monitor riser</li>
+</ul>
+</div>
+<a href="https://www.amazon.com/dp/B08P1V75GB?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Aothia dual monitor stand" data-placement="quick_picks" aria-label="Check price on Amazon — Aothia dual monitor stand">Check price on Amazon</a>
+</article>
+<article class="qp-card">
+<img class="qp-thumb" src="/desk-shelf-hero.jpg" alt="" width="640" height="400">
+<div class="qp-copy">
+<span class="qp-badge">Budget riser</span>
+<h3 class="qp-name">3-Height Monitor Riser</h3>
+<p class="qp-why">Monitor stand riser with three adjustable heights.</p>
+<ul class="qp-specs"><li>Monitor stand riser with three adjustable heights</li><li>COREMINDED Walnut Shelf</li><li>Aothia</li></ul>
+</div>
+<a href="https://www.amazon.com/dp/B082MLXSJD?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="3-Height Monitor Riser" data-placement="quick_picks" aria-label="Check price on Amazon — 3-Height Monitor Riser">Check price on Amazon</a>
+</article>
+<article class="qp-card">
+<img class="qp-thumb" src="/desk-shelf-hero.jpg" alt="" width="640" height="400">
+<div class="qp-copy">
+<span class="qp-badge">Walnut shelf</span>
+<h3 class="qp-name">COREMINDED Walnut Shelf</h3>
+<p class="qp-why">42-inch solid-wood dual monitor riser in walnut.</p>
+<ul class="qp-specs"><li>42-inch solid-wood dual monitor riser in walnut</li><li>Aothia</li></ul>
+</div>
+<a href="https://www.amazon.com/dp/B0GKXZS8DQ?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="COREMINDED Walnut Shelf" data-placement="quick_picks" aria-label="Check price on Amazon — COREMINDED Walnut Shelf">Check price on Amazon</a>
+</article>
+</aside>
+
+
+        
         
         <p>Not everyone can drill into a desk or clamp on a monitor arm. Glass tabletops split. IKEA honeycomb-core tops buckle. And apartment leases forbid modifying furniture you don't own. A desk shelf or monitor riser solves the same ergonomic problem ,  getting your screen to eye level ,  with zero hardware required.</p>
         
@@ -181,27 +185,27 @@
         <h2>01 // Product Comparison Data</h2>
         <p>The spec spread across these six shelves reveals exactly where the money goes. Premium shelves invest in solid wood and integrated cable channels. Budget risers focus on raw height and weight capacity with simpler materials. On a phone, swipe the table sideways. The last column stays in the scroll area.</p>
 
-        <div class="table-scroll" id="comparison" tabindex="0"><table>
+        <div class="table-scroll" id="comparison" tabindex="0"><table><caption>Product Comparison Data</caption>
             <tr>
-                <th>Specification</th>
-                <th><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0GKXZS8DQ?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">COREMINDED Walnut Shelf</a></th>
-                <th><a class="buy-btn text-link" href="https://www.amazon.com/dp/B08P1V75GB?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Aothia</a></th>
-                <th><a class="buy-btn text-link" href="https://www.amazon.com/dp/B088W8VWZN?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Samdi</a></th>
-                <th><a class="buy-btn text-link" href="https://www.amazon.com/dp/B08L3TMM2X?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">BoYata Riser</a></th>
-                <th><a class="buy-btn text-link" href="https://www.amazon.com/dp/B08Z7LR2GK?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Vaydeer</a></th>
-                <th><a class="buy-btn text-link" href="https://www.amazon.com/dp/B082MLXSJD?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">3-Height Riser</a></th>
+                <th scope="col">Specification</th>
+                <th scope="col"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0GKXZS8DQ?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">COREMINDED Walnut Shelf</a></th>
+                <th scope="col"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B08P1V75GB?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Aothia</a></th>
+                <th scope="col"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B088W8VWZN?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Samdi</a></th>
+                <th scope="col"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B08L3TMM2X?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">BoYata Riser</a></th>
+                <th scope="col"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B08Z7LR2GK?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Vaydeer</a></th>
+                <th scope="col"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B082MLXSJD?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">3-Height Riser</a></th>
             </tr>
             <tr>
-                <td>Price</td>
+                <th scope="row">Price</th>
                 <td>Not published</td>
-                <td>$35-50</td>
+                <td>Check live price</td>
                 <td>Check price</td>
-                <td>$45-65</td>
+                <td>Check live price</td>
                 <td>Check price</td>
                 <td>Not published</td>
             </tr>
             <tr>
-                <td>Material</td>
+                <th scope="row">Material</th>
                 <td>Solid wood, walnut</td>
                 <td>Black walnut finish, cork legs</td>
                 <td>Walnut</td>
@@ -210,7 +214,7 @@
                 <td>Not published</td>
             </tr>
             <tr>
-                <td>Weight Capacity</td>
+                <th scope="row">Weight Capacity</th>
                 <td>Not published</td>
                 <td>50 lbs</td>
                 <td>22 lb on the spec table; a description line says 240 lb</td>
@@ -219,7 +223,7 @@
                 <td>Not published</td>
             </tr>
             <tr>
-                <td>Under-Shelf Clearance</td>
+                <th scope="row">Under-Shelf Clearance</th>
                 <td>Not published</td>
                 <td>5-6 in</td>
                 <td>4.8 in</td>
@@ -228,7 +232,7 @@
                 <td>Not published</td>
             </tr>
             <tr>
-                <td>Cable Management</td>
+                <th scope="row">Cable Management</th>
                 <td>Not published</td>
                 <td>None</td>
                 <td>Storage underneath</td>
@@ -237,7 +241,7 @@
                 <td>Not published</td>
             </tr>
             <tr>
-                <td>Width</td>
+                <th scope="row">Width</th>
                 <td>42 in</td>
                 <td>43 in</td>
                 <td>42.9 in</td>
@@ -247,24 +251,24 @@
             </tr>
         </table></div>
 
-        <div class="table-scroll" tabindex="0"><table>
+        <div class="table-scroll" tabindex="0"><table><caption>Comparison</caption>
             <tr>
-                <th>Price Tier</th>
-                <th>Best Pick</th>
-                <th>Why</th>
+                <th scope="col">Price Tier</th>
+                <th scope="col">Best Pick</th>
+                <th scope="col">Why</th>
             </tr>
             <tr>
-                <td>Premium ($80-120)</td>
+                <th scope="row">Premium (Check live price)</th>
                 <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0GKXZS8DQ?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">COREMINDED Walnut Shelf</a></td>
                 <td>42-inch solid-wood walnut dual monitor riser</td>
             </tr>
             <tr>
-                <td>Mid ($35-65)</td>
+                <th scope="row">Mid (Check live price)</th>
                 <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B08P1V75GB?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">Aothia</a></td>
                 <td>43-inch stand, black walnut finish, cork legs</td>
             </tr>
             <tr>
-                <td>Budget ($25-40)</td>
+                <th scope="row">Budget (Check live price)</th>
                 <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B082MLXSJD?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1);">3-Height Riser</a></td>
                 <td>Adjustable legs, functional cable clips, lowest cost</td>
             </tr>
@@ -275,14 +279,14 @@
 
         <div class="pros-cons">
             <div class="pros">
-                <h4>THE UPGRADES (PROS)</h4>
+                <h3>THE UPGRADES (PROS)</h3>
                 <ul>
                     <li>Solid wood with a walnut finish</li>
                     <li>42-inch span for two monitors</li>
                 </ul>
             </div>
             <div class="cons">
-                <h4>THE TRADEOFFS (CONS)</h4>
+                <h3>THE TRADEOFFS (CONS)</h3>
                 <ul>
                     <li>42 inches needs a desk at least that wide</li>
                     <li>Under-shelf clearance is not published</li>
@@ -290,7 +294,7 @@
             </div>
         </div>
         
-        <p><a href="https://www.amazon.com/dp/B0GKXZS8DQ?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check COREMINDED Walnut Shelf on Amazon (Opens in a new tab)">COREMINDED Walnut Shelf</a></p>
+        <p><a href="https://www.amazon.com/dp/B0GKXZS8DQ?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — COREMINDED Walnut Shelf" data-product="COREMINDED Walnut Shelf">Check price on Amazon</a></p>
 
         <h2>03 // Best Value: Aothia Large Monitor Stand</h2>
         <p>The Aothia is a 43-inch dual monitor stand with a black walnut finish and cork legs. The extra width is the reason to pick it when two screens need to sit on one shelf.</p>
@@ -300,7 +304,7 @@
 
         <div class="pros-cons">
             <div class="pros">
-                <h4>THE UPGRADES (PROS)</h4>
+                <h3>THE UPGRADES (PROS)</h3>
                 <ul>
                     <li>Best-in-class under-shelf clearance at 5-6 inches</li>
                     <li>Bamboo surface looks premium without the premium price</li>
@@ -308,7 +312,7 @@
                 </ul>
             </div>
             <div class="cons">
-                <h4>THE TRADEOFFS (CONS)</h4>
+                <h3>THE TRADEOFFS (CONS)</h3>
                 <ul>
                     <li>No built-in cable management ,  you'll need <a href="/articles/standing-desk-cable-management-guide-2026.html" style="color: var(--accent1);">external routing</a></li>
                     <li>Bamboo can vary batch-to-batch in color tone</li>
@@ -316,14 +320,14 @@
             </div>
         </div>
 
-        <p><a href="https://www.amazon.com/dp/B08P1V75GB?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check Aothia Monitor Stand stock (Opens in a new tab)">CHECK AOTHIA STOCK</a></p>
+        <p><a href="https://www.amazon.com/dp/B08P1V75GB?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — Aothia Monitor Stand" data-product="Aothia Monitor Stand">Check price on Amazon</a></p>
 
         <h2>04 // Budget Pick: 3-Height Monitor Riser</h2>
         <p>The budget riser is a monitor stand with three adjustable heights. It lifts a laptop or a monitor off the desktop without a wood shelf. Use it when the goal is eye-level height and the walnut shelves are more shelf than you need.</p>
 
         <div class="pros-cons">
             <div class="pros">
-                <h4>THE UPGRADES (PROS)</h4>
+                <h3>THE UPGRADES (PROS)</h3>
                 <ul>
                     <li>Adjustable legs let you fine-tune monitor height</li>
                     <li>Lowest barrier to entry ,  under $30 shipped</li>
@@ -331,7 +335,7 @@
                 </ul>
             </div>
             <div class="cons">
-                <h4>THE TRADEOFFS (CONS)</h4>
+                <h3>THE TRADEOFFS (CONS)</h3>
                 <ul>
                     <li>MDF + laminate feels cheap compared to wood or aluminum</li>
                     <li>Edge finish prone to peeling after 1-2 years of heavy use</li>
@@ -339,41 +343,41 @@
             </div>
         </div>
 
-        <p><a href="https://www.amazon.com/dp/B082MLXSJD?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check the 3-height monitor riser on Amazon (Opens in a new tab)">3-Height Monitor Riser</a></p>
+        <p><a href="https://www.amazon.com/dp/B082MLXSJD?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — the 3-height monitor riser" data-product="the 3-height monitor riser">Check price on Amazon</a></p>
 
         <h2>05 // How to Choose: Shelf vs Arm vs Nothing</h2>
         <p>The decision tree is simpler than most buyers think. If your desk has a solid edge and you want floating-panel articulation, <a href="/articles/best-monitor-arms-2026.html" style="color: var(--accent1);">a monitor arm is the superior choice</a> ,  it frees 100% of the desk surface and lets you pull the screen forward for focused work. But if you have a glass desk, a thin IKEA top, or a rental desk you can't modify, a shelf is your only ergonomic upgrade path that doesn't involve replacing the entire desk.</p>
 
-        <div class="table-scroll" tabindex="0"><table>
+        <div class="table-scroll" tabindex="0"><table><caption>How to Choose: Shelf vs Arm vs Nothing</caption>
             <tr>
-                <th>Feature</th>
-                <th>Desk Shelf / Riser</th>
-                <th>Monitor Arm</th>
+                <th scope="col">Feature</th>
+                <th scope="col">Desk Shelf / Riser</th>
+                <th scope="col">Monitor Arm</th>
             </tr>
             <tr>
-                <td>Desk Compatibility</td>
+                <th scope="row">Desk Compatibility</th>
                 <td>Any surface ,  glass, IKEA, hollow-core</td>
                 <td>Needs 1.5 in overhang or grommet hole</td>
             </tr>
             <tr>
-                <td>Installation</td>
+                <th scope="row">Installation</th>
                 <td>Zero ,  set it down and go</td>
                 <td>10-15 minutes, clamp or drill required</td>
             </tr>
             <tr>
-                <td>Desk Space Freed</td>
+                <th scope="row">Desk Space Freed</th>
                 <td>Adds usable storage underneath</td>
                 <td>Frees 100% of desk surface under monitor</td>
             </tr>
             <tr>
-                <td>Adjustability</td>
+                <th scope="row">Adjustability</th>
                 <td>Fixed height (some have adjustable legs)</td>
                 <td>Full articulation ,  tilt, swivel, depth</td>
             </tr>
             <tr>
-                <td>Price Range</td>
-                <td>$25-120</td>
-                <td>$35-200+</td>
+                <th scope="row">Price Range</th>
+                <td>Check live price</td>
+                <td>Check live price</td>
             </tr>
         </table></div>
 
@@ -382,7 +386,7 @@
         <div class="calc-promo">
             <h3>DON'T GUESS YOUR MONITOR HEIGHT</h3>
             <p style="color: var(--subtext); margin-bottom: 20px;">Your ideal shelf height depends on your body, not the product specs. Enter your height and screen size into the Ergonomic Calculator to see exactly how many inches of lift you need ,  then pick a shelf with matching clearance.</p>
-            <a href="/calculator.html" style="display: inline-block; background: linear-gradient(90deg, var(--accent1), var(--accent2)); color: #000; padding: 14px 32px; text-decoration: none; border-radius: 4px; font-weight: 800; font-family: 'Montserrat', sans-serif; letter-spacing: 1px;">RUN THE CALCULATOR</a>
+            <a href="/calculator.html" style="display: inline-block; background: linear-gradient(90deg, var(--accent1), var(--accent2)); color: #000; padding: 14px 32px;  border-radius: 4px; font-weight: 800; font-family: 'Montserrat', sans-serif; letter-spacing: 1px;">RUN THE CALCULATOR</a>
         </div>
 
         <h2>06 // Final Verdict</h2>
@@ -393,41 +397,17 @@
         <section class="related-reading" style="margin-top: 50px; padding-top: 30px; border-top: 2px solid rgba(255,255,255,0.1);">
             <h2 style="font-size: 1.3em; border-bottom: none; margin-bottom: 20px;">RELATED READING</h2>
             <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px;">
-                <a href="/articles/complete-amazon-desk-setup-under-500-cyber-monday-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em; transition: all 0.2s;">Complete Amazon Desk Setup Under $500 (Cyber Monday 2026)</a>
-                <a href="/articles/best-desk-mats-mousepads-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em; transition: all 0.2s;">Best Desk Mats & Mousepads 2026</a>
-                <a href="/articles/best-desk-lamps-task-lighting-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em; transition: all 0.2s;">Best Desk Lamps & Task Lighting 2026</a>
-                <a href="/articles/best-under-desk-pc-mounts-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em; transition: all 0.2s;">Best Under-Desk PC Mounts 2026: VIVO vs Dezctop</a>
+                <a href="/articles/complete-amazon-desk-setup-under-500-cyber-monday-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em; transition: all 0.2s;">Complete Amazon Desk Setup Under $500 (Cyber Monday 2026)</a>
+                <a href="/articles/best-desk-mats-mousepads-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em; transition: all 0.2s;">Best Desk Mats & Mousepads 2026</a>
+                <a href="/articles/best-desk-lamps-task-lighting-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em; transition: all 0.2s;">Best Desk Lamps & Task Lighting 2026</a>
+                <a href="/articles/best-under-desk-pc-mounts-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em; transition: all 0.2s;">Best Under-Desk PC Mounts 2026: VIVO vs Dezctop</a>
             </div>
         </section>
 
-    </main>
-<footer style="background: var(--surface); padding: 40px 20px; text-align: center; border-top: 1px solid rgba(255,255,255,0.05); margin-top: 60px;">
-    <p style="color: var(--subtext); font-size: 0.9em; max-width: 800px; margin: 0 auto 20px; line-height: 1.6;">
-        <strong>Affiliate Disclosure:</strong> SmartDeskDojo.com is a participant in the Amazon Services LLC Associates Program. As an Amazon Associate I earn from qualifying purchases. We also participate in other affiliate programs and are compensated for referring traffic and business to these companies.
-    </p>
-    <p style="color: var(--subtext); font-size: 0.85em; margin: 0;">&copy; 2026 SmartDeskDojo. Built for the Grind. | <a href='/privacy.html' style='color: var(--accent1); text-decoration: none;'>Privacy Policy</a></p>
-<div style="max-width: 500px; margin: 0 auto 20px; background: rgba(0,242,254,0.03); border: 1px solid rgba(0,242,254,0.15); border-radius: 8px; padding: 20px; text-align: center;">
-    <p style="color: var(--accent1); font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 0.9em; margin: 0 0 8px; text-transform: uppercase; letter-spacing: 1px;">Join the Dojo</p>
-    <p style="color: var(--subtext); font-size: 0.85em; margin: 0 0 15px;">Weekly battlestation gear picks. No spam, ever.</p>
-    <script src="https://f.convertkit.com/ckjs/ck.5.js"></script>
-    <form action="https://app.kit.com/forms/9480715/subscriptions" class="seva-form formkit-form" method="post" data-sv-form="9480715" data-uid="d163dc87e2" data-format="inline" data-version="5" data-options="{&quot;settings&quot;:{&quot;after_subscribe&quot;:{&quot;action&quot;:&quot;message&quot;,&quot;success_message&quot;:&quot;Success! Now check your email to confirm your subscription.&quot;},&quot;recaptcha&quot;:{&quot;enabled&quot;:false}}}" style="max-width: 500px; margin: 0 auto; width: 100%;">
-        <div data-style="full" style="display: block; width: 100%;">
-            <div data-element="column" class="formkit-column" style="padding: 0;">
-                <ul class="formkit-alert formkit-alert-error" data-element="errors" data-group="alert"></ul>
-                <div data-element="fields" class="seva-fields formkit-fields" style="display: flex; gap: 8px; justify-content: center; flex-wrap: wrap;">
-                    <div class="formkit-field" style="flex: 1; min-width: 160px;">
-                        <input class="formkit-input" name="email_address" aria-label="Email Address" placeholder="Your email" required type="email" style="width: 100%; padding: 10px 14px; background: var(--bg); border: 1px solid rgba(255,255,255,0.15); border-radius: 4px; color: var(--text); font-size: 0.9em; font-family: 'Inter', sans-serif;">
-                    </div>
-                    <button data-element="submit" class="formkit-submit" style="padding: 10px 20px; background: linear-gradient(90deg, var(--accent1), var(--accent2)); color: #000; border: none; border-radius: 4px; font-weight: 800; font-size: 0.85em; font-family: 'Montserrat', sans-serif; text-transform: uppercase; cursor: pointer; white-space: nowrap;">
-                        <div class="formkit-spinner" style="display: none;"><div></div><div></div><div></div></div>
-                        <span>Subscribe</span>
-                    </button>
-                </div>
-            </div>
-        </div>
-    </form>
-</div>
-</footer>
+    </div>
+</main>
+{% include site-footer.html %}
+
 
     <script src="/js/affiliate-tracking.js"></script>
     <script src="/js/search.js"></script>

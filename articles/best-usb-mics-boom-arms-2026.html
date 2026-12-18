@@ -1,3 +1,6 @@
+---
+layout: null
+---
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -120,57 +123,66 @@
       ]
     }
     </script>
+    <link rel="stylesheet" href="/assets/css/site.css">
 </head>
 <body>
-    <nav style="display: flex; justify-content: space-between; align-items: center; padding: 20px 40px; background: var(--surface); border-bottom: 1px solid rgba(255,255,255,0.05); flex-wrap: wrap; gap: 20px;">
-    <a href="/index.html" style="display: flex; align-items: center; gap: 15px; font-family: 'Montserrat', sans-serif; font-size: 1.5em; font-weight: 900; color: var(--text); text-decoration: none; letter-spacing: 1px;">
-        <img src="/logo-nav.webp" alt="SmartDeskDojo Logo" style="height: 40px; border-radius: 8px;" onerror="this.style.display='none'">
-        <span>SMARTDESK<span style="color: var(--accent1);">DOJO</span></span>
-    </a>
-    <div style="display: flex; gap: 20px; flex-wrap: wrap;">
-        <a href="/index.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Home</a>
-        <a href="/reviews.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Reviews</a>
-        <a href="/guides.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Guides</a>
-        <a href="/calculator.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">Calculator</a>
-        <a href="/about.html" style="color: var(--subtext); text-decoration: none; font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s;">About</a>
-    </div>
-</nav>
-    <div class="hero"><img src="/usb-mic-boom-arm-hero.jpg" alt="Best USB Mics &amp; Boom Arms for WFH 2026: Your Webcam Is Fine. Your Laptop Mic Isn't." width="1280" height="720" fetchpriority="high"></div>
-    <main>
-        <h1>BEST USB MICS &amp; BOOM ARMS FOR WFH 2026: YOUR WEBCAM IS FINE. YOUR LAPTOP MIC ISN'T.</h1>
-        <p style="color: var(--subtext); font-weight: 600; text-transform: uppercase; font-size: 0.85em; letter-spacing: 1px;">
-            DEPLOYED: NOVEMBER 2026 &bull; SECTOR: AUDIO/VIDEO GEAR<br>
-            <span style="color: var(--accent1); margin-top: 5px; display: block;">BY: <a href="/about.html" style="color: var(--accent1); text-decoration: underline;">SMARTDESKDOJO</a></span>
-        </p>
-        <p class="affiliate-note">As an Amazon Associate I earn from qualifying purchases.</p>
+    {% include site-header.html %}
 
-                <aside class="quick-picks" aria-label="Quick picks">
-            <span class="qp-kicker">Quick Picks</span>
-            <div class="qp-row">
-                <div class="qp-copy">
-                    <span class="qp-badge">Best Overall</span>
-                    <p class="qp-name">Shure MV7+</p>
-                    <p class="qp-why">Dynamic cardioid with Auto Level and a real-time denoiser for untreated rooms.</p>
-                </div>
-                <a href="https://www.amazon.com/dp/B0CTJ7PVN1?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Shure MV7+" data-placement="quick_picks" aria-label="Check Shure MV7+ on Amazon (Opens in a new tab)">View on Amazon</a>
-            </div>
-            <div class="qp-row">
-                <div class="qp-copy">
-                    <span class="qp-badge">Best Value</span>
-                    <p class="qp-name">RØDE PodMic USB</p>
-                    <p class="qp-why">The value dynamic at about $185, with USB-C, XLR, and APHEX DSP.</p>
-                </div>
-                <a href="https://www.amazon.com/dp/B0BQM4TKF7?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="RØDE PodMic USB" data-placement="quick_picks" aria-label="Check RØDE PodMic USB on Amazon (Opens in a new tab)">View on Amazon</a>
-            </div>
-            <div class="qp-row">
-                <div class="qp-copy">
-                    <span class="qp-badge">Best for Streamers</span>
-                    <p class="qp-name">Elgato Wave:3 MK.2</p>
-                    <p class="qp-why">Wave Link routing, with Clipguard 2.0 and Auto Gain, for quiet-room streams.</p>
-                </div>
-                <a href="https://www.amazon.com/dp/B0GGYLFHPS?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Elgato Wave:3 MK.2" data-placement="quick_picks" aria-label="Check Elgato Wave:3 MK.2 on Amazon (Opens in a new tab)">View on Amazon</a>
-            </div>
-        </aside>
+    
+    <main id="main-content" class="site-main">
+<div class="hero"><img src="/usb-mic-boom-arm-hero.jpg" alt="Off the desk, close to the mouth, and below the webcam line. That is the whole geometry." width="1280" height="720" fetchpriority="high"></div>
+<div class="article-body">
+        <h1>BEST USB MICS &amp; BOOM ARMS FOR WFH 2026: YOUR WEBCAM IS FINE. YOUR LAPTOP MIC ISN'T.</h1>
+        <p class="byline">By <a href="/about.html">SmartDeskDojo</a> · Updated November 2026</p>
+        <p class="affiliate-note">As an Amazon Associate I earn from qualifying purchases.</p>
+<aside class="quick-picks" aria-label="Quick Picks">
+<h2 class="qp-kicker">Quick Picks</h2>
+<article class="qp-card qp-card-best">
+<img class="qp-thumb" src="/usb-mic-boom-arm-hero.jpg" alt="" width="640" height="400">
+<div class="qp-copy">
+<span class="qp-badge">Best Overall</span>
+<h3 class="qp-name">Shure MV7+</h3>
+<p class="qp-why">Dynamic cardioid with Auto Level and a real-time denoiser for untreated rooms.</p>
+<ul class="qp-specs">
+<li>Dynamic cardioid</li>
+<li>USB-C + XLR</li>
+<li>Auto Level, real-time denoiser</li>
+</ul>
+</div>
+<a href="https://www.amazon.com/dp/B0CTJ7PVN1?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Shure MV7+" data-placement="quick_picks" aria-label="Check price on Amazon — Shure MV7+">Check price on Amazon</a>
+</article>
+<article class="qp-card">
+<img class="qp-thumb" src="/usb-mic-boom-arm-hero.jpg" alt="" width="640" height="400">
+<div class="qp-copy">
+<span class="qp-badge">Best Value</span>
+<h3 class="qp-name">RØDE PodMic USB</h3>
+<p class="qp-why">The value dynamic at about with USB-C, XLR, and APHEX DSP.</p>
+<ul class="qp-specs">
+<li>Dynamic cardioid</li>
+<li>USB-C + XLR</li>
+<li>APHEX</li>
+</ul>
+</div>
+<a href="https://www.amazon.com/dp/B0BQM4TKF7?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="RØDE PodMic USB" data-placement="quick_picks" aria-label="Check price on Amazon — RØDE PodMic USB">Check price on Amazon</a>
+</article>
+<article class="qp-card">
+<img class="qp-thumb" src="/usb-mic-boom-arm-hero.jpg" alt="" width="640" height="400">
+<div class="qp-copy">
+<span class="qp-badge">Best for Streamers</span>
+<h3 class="qp-name">Elgato Wave:3 MK.2</h3>
+<p class="qp-why">Wave Link routing, with Clipguard 2.0 and Auto Gain, for quiet-room streams.</p>
+<ul class="qp-specs">
+<li>Cardioid condenser</li>
+<li>USB-C</li>
+<li>Clipguard 2.0, Auto Gain, Wave Link</li>
+</ul>
+</div>
+<a href="https://www.amazon.com/dp/B0GGYLFHPS?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Elgato Wave:3 MK.2" data-placement="quick_picks" aria-label="Check price on Amazon — Elgato Wave:3 MK.2">Check price on Amazon</a>
+</article>
+</aside>
+
+
+                
 
 
         <p>Your webcam is fine. Your laptop mic is not. A $200 4K camera still sounds like a laptop when the capsule lives in the keyboard deck, a foot from the keys and a yard from your mouth. Zoom, Teams, Discord, and a stream all get the same mix: HVAC, key clatter, and a voice that never quite arrives.</p>
@@ -192,7 +204,7 @@
 
         <div class="pros-cons">
             <div class="pros">
-                <h4>THE UPGRADES (PROS)</h4>
+                <h3>THE UPGRADES (PROS)</h3>
                 <ul>
                     <li>Dynamics reject keyboard, HVAC, and room echo in untreated offices</li>
                     <li>A boom puts the capsule 4-8 inches out, off the desk, and out of frame</li>
@@ -200,7 +212,7 @@
                 </ul>
             </div>
             <div class="cons">
-                <h4>THE TRADEOFFS (CONS)</h4>
+                <h3>THE TRADEOFFS (CONS)</h3>
                 <ul>
                     <li>Condensers need a quiet, soft room or they broadcast the space</li>
                     <li>Heavy dynamics (the PodMic USB is 900 g) punish a cheap arm</li>
@@ -212,46 +224,46 @@
         <h2>02 // USB MIC COMPARISON TABLE</h2>
         <p>Four mics, one job: make the outgoing channel sound like a person in the room instead of a person inside a laptop. Price is the street number as of this deploy. The Amazon search link is the live check.</p>
 
-        <div class="table-scroll" tabindex="0"><table>
+        <div class="table-scroll" tabindex="0"><table><caption>USB MIC COMPARISON TABLE</caption>
             <tr>
-                <th>Mic</th>
-                <th>Type</th>
-                <th>I/O</th>
-                <th>DSP</th>
-                <th>Weight</th>
-                <th>Approx. Price</th>
+                <th scope="col">Mic</th>
+                <th scope="col">Type</th>
+                <th scope="col">I/O</th>
+                <th scope="col">DSP</th>
+                <th scope="col">Weight</th>
+                <th scope="col">Approx. Price</th>
             </tr>
             <tr>
-                <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0CTJ7PVN1?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1); text-decoration: none;">Shure MV7+</a></td>
+                <th scope="row"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0CTJ7PVN1?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1); ">Shure MV7+</a></th>
                 <td>Dynamic cardioid</td>
                 <td>USB-C + XLR</td>
                 <td>Auto Level, real-time denoiser</td>
                 <td>573.5 g</td>
-                <td>~$255</td>
+                <td>Check live price</td>
             </tr>
             <tr>
-                <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0BQM4TKF7?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1); text-decoration: none;">R&Oslash;DE PodMic USB</a></td>
+                <th scope="row"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0BQM4TKF7?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1); ">R&Oslash;DE PodMic USB</a></th>
                 <td>Dynamic cardioid</td>
                 <td>USB-C + XLR</td>
                 <td>APHEX</td>
                 <td>900 g</td>
-                <td>~$185</td>
+                <td>Check live price</td>
             </tr>
             <tr>
-                <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0GGYLFHPS?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1); text-decoration: none;">Elgato Wave:3 MK.2</a></td>
+                <th scope="row"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0GGYLFHPS?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1); ">Elgato Wave:3 MK.2</a></th>
                 <td>Cardioid condenser</td>
                 <td>USB-C</td>
                 <td>Clipguard 2.0, Auto Gain, Wave Link</td>
                 <td>250 g</td>
-                <td>~$134-145</td>
+                <td>Check live price</td>
             </tr>
             <tr>
-                <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0D9MCK4R8?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1); text-decoration: none;">HyperX QuadCast 2</a></td>
+                <th scope="row"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0D9MCK4R8?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1); ">HyperX QuadCast 2</a></th>
                 <td>Condenser, 4 patterns</td>
                 <td>USB</td>
                 <td>Tap-to-mute</td>
                 <td>335 g</td>
-                <td>~$119</td>
+                <td>Check live price</td>
             </tr>
         </table></div>
 
@@ -263,7 +275,7 @@
 
         <div class="pros-cons">
             <div class="pros">
-                <h4>THE UPGRADES (PROS)</h4>
+                <h3>THE UPGRADES (PROS)</h3>
                 <ul>
                     <li>Auto Level and a real-time denoiser built for untreated rooms</li>
                     <li>USB-C plus XLR, LED touch mute, and 3.5 mm monitoring</li>
@@ -271,7 +283,7 @@
                 </ul>
             </div>
             <div class="cons">
-                <h4>THE TRADEOFFS (CONS)</h4>
+                <h3>THE TRADEOFFS (CONS)</h3>
                 <ul>
                     <li>~$255 black (list $299) is the spend in this roundup</li>
                     <li>50 Hz-16 kHz is voice-focused, not a 20 kHz condenser bandwidth</li>
@@ -280,7 +292,7 @@
             </div>
         </div>
 
-        <p><a href="https://www.amazon.com/dp/B0CTJ7PVN1?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check Shure MV7+ stock (Opens in a new tab)">CHECK MV7+ STOCK</a></p>
+        <p><a href="https://www.amazon.com/dp/B0CTJ7PVN1?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — Shure MV7+" data-product="Shure MV7+">Check price on Amazon</a></p>
 
         <h2>04 // DEEP DIVE: R&Oslash;DE PODMIC USB (BEST VALUE)</h2>
         <p>The PodMic USB is the value dynamic. About $185, cardioid, USB-C and XLR, 20 Hz-20 kHz, 24-bit/48 kHz. APHEX DSP is the onboard processing. The internal pop filter and internal shock mount are built for close talk, and the swing mount is how the body actually aims at a mouth instead of the ceiling. On paper this is the mic you buy when $255 for the MV7+ is the wrong number and a condenser is the wrong physics.</p>
@@ -292,7 +304,7 @@
 
         <div class="pros-cons">
             <div class="pros">
-                <h4>THE UPGRADES (PROS)</h4>
+                <h3>THE UPGRADES (PROS)</h3>
                 <ul>
                     <li>Dynamic cardioid rejection at about $185</li>
                     <li>USB-C plus XLR, APHEX DSP, 24-bit/48 kHz, 20 Hz-20 kHz</li>
@@ -300,7 +312,7 @@
                 </ul>
             </div>
             <div class="cons">
-                <h4>THE TRADEOFFS (CONS)</h4>
+                <h3>THE TRADEOFFS (CONS)</h3>
                 <ul>
                     <li>900 g punishes undersized arms and shows up in sag reports</li>
                     <li>The right arm is part of the price, not an optional extra</li>
@@ -309,7 +321,7 @@
             </div>
         </div>
 
-        <p><a href="https://www.amazon.com/dp/B0BQM4TKF7?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check Rode PodMic USB stock (Opens in a new tab)">CHECK PODMIC USB STOCK</a></p>
+        <p><a href="https://www.amazon.com/dp/B0BQM4TKF7?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — Rode PodMic USB" data-product="Rode PodMic USB">Check price on Amazon</a></p>
 
         <h2>05 // STREAMER AND GAMER PICKS</h2>
         <p>These two are condensers. Read section 01 again before you add either one to an untreated room. They are the right tools when the room is quiet, the content is a stream or a game, and you want software routing or polar patterns more than you want the mic to ignore a mechanical keyboard.</p>
@@ -317,12 +329,12 @@
         <h3>Elgato Wave:3 MK.2 (Best for Streamers)</h3>
         <p>The Wave:3 MK.2 is the stream mic. Cardioid condenser, 24-bit/48 kHz, 70 Hz-20 kHz, USB-C. Street price is about $134-145 against a $169.99 list. Clipguard 2.0 and Auto Gain are the onboard DSP. Wave Link is the routing layer: mic, game, chat, and music on separate faders instead of one sad system slider. The mic itself is 250 g. With the included stand it is 570 g. On a boom you lose the stand, so the arm sees 250 g, which is light work for either Elgato arm.</p>
         <p>The published response starts at 70 Hz, so the deepest desk rumble never makes it in. That is not the same as rejecting the room. A condenser in a bare office still sounds like a condenser in a bare office, just with less HVAC thump under it.</p>
-        <p><a href="https://www.amazon.com/dp/B0GGYLFHPS?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check Elgato Wave:3 MK.2 stock (Opens in a new tab)">CHECK WAVE:3 MK.2 STOCK</a></p>
+        <p><a href="https://www.amazon.com/dp/B0GGYLFHPS?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — Elgato Wave:3 MK.2" data-product="Elgato Wave:3 MK.2">Check price on Amazon</a></p>
 
         <h3>HyperX QuadCast 2 (Best Gamer Kit)</h3>
         <p>The QuadCast 2 is the kit. About $119 against a $149.99 list. Four polar patterns on the body: cardioid, omni, bidirectional, and stereo. 24-bit/96 kHz, 20 Hz-20 kHz, tap-to-mute, and a shock mount plus desk stand in the box. 335 g. If you record with someone across the desk, bidirectional and omni are the reason to own it. If you are one person on a call, you will live in cardioid and wonder why you paid for the other three.</p>
         <p>The stand is convenient and it is also the problem. A desk stand puts a condenser on the surface that your keyboard is hammering. Move it to a boom if the stand is in the webcam shot or if you can hear the keys. Same room caveat as the Wave:3. Pattern switches do not soundproof an apartment.</p>
-        <p><a href="https://www.amazon.com/dp/B0D9MCK4R8?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check HyperX QuadCast 2 stock (Opens in a new tab)">CHECK QUADCAST 2 STOCK</a></p>
+        <p><a href="https://www.amazon.com/dp/B0D9MCK4R8?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — HyperX QuadCast 2" data-product="HyperX QuadCast 2">Check price on Amazon</a></p>
 
         <div class="feature-block">
             <strong>Condenser caveat, said once so it sticks:</strong> the Wave:3 MK.2 and the QuadCast 2 need a quiet, soft-furnished room. In a live home office they will hear the keyboard, the HVAC, and the echo the dynamics were built to ignore. Cheaper is not the upgrade if the room is untreated. Buy the PodMic USB.
@@ -331,39 +343,39 @@
         <h2>06 // BOOM ARMS</h2>
         <p>The mic is half the purchase. The arm is the placement. You want the capsule 4 to 8 inches out, off the desk, and below the shoulder line so <a href="/articles/best-webcams-video-lighting-2026.html" style="color: var(--accent1);">the webcam</a> does not frame a foam ball next to your forehead. Two Elgato arms cover that job. They are not interchangeable once the mic weighs 900 g or the desk moves.</p>
 
-        <div class="table-scroll" tabindex="0"><table>
+        <div class="table-scroll" tabindex="0"><table><caption>BOOM ARMS</caption>
             <tr>
-                <th>Arm</th>
-                <th>Reach</th>
-                <th>Capacity</th>
-                <th>Clamp / Mount</th>
-                <th>Approx. Price</th>
+                <th scope="col">Arm</th>
+                <th scope="col">Reach</th>
+                <th scope="col">Capacity</th>
+                <th scope="col">Clamp / Mount</th>
+                <th scope="col">Approx. Price</th>
             </tr>
             <tr>
-                <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B097376LKF?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1); text-decoration: none;">Elgato Wave Mic Arm LP</a></td>
+                <th scope="row"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B097376LKF?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1); ">Elgato Wave Mic Arm LP</a></th>
                 <td>740 mm / 29.1 in horizontal</td>
                 <td>Up to 2 kg</td>
                 <td>1/4, 3/8, and 5/8 in adapters</td>
-                <td>~$70-100</td>
+                <td>Check live price</td>
             </tr>
             <tr>
-                <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0FLQLRZ3G?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1); text-decoration: none;">Elgato Wave Mic Arm MK.2</a></td>
+                <th scope="row"><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0FLQLRZ3G?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1); ">Elgato Wave Mic Arm MK.2</a></th>
                 <td>950 mm horizontal / 850 mm vertical</td>
                 <td>200-1,200 g (0.4-2.6 lb)</td>
                 <td>Clamp up to 60 mm / 2.4 in</td>
-                <td>~$90 ($89.99)</td>
+                <td>Check live price</td>
             </tr>
         </table></div>
 
         <h3>Elgato Wave Mic Arm LP (Best Arm for Video Calls)</h3>
         <p>The LP is the call arm. Low-profile, all-metal, and built to sit below the shoulder line so it stays out of a webcam frame. Magnetic cable channels keep the USB lead from swinging into shot or slapping the desktop. Horizontal reach is 740 mm, 29.1 inches, which is enough to come from a rear corner to a mouth on a normal desk. Capacity is up to 2 kg. Thread adapters cover 1/4, 3/8, and 5/8 inch, so you are not hunting a mystery screw the night before a standup.</p>
         <p>Street price runs about $70-100. On sale it has been $69.99 against a $99.99 MSRP. The catch is sag. Some owners report the arm drooping on heavier mics over time. A 250 g Wave:3 or a 335 g QuadCast 2 is not that story. A 900 g PodMic USB is. A 573.5 g MV7+ is the middle, and the LP is still the arm we would hang it on when the webcam frame is the constraint, with the sag note filed under "check it in a month."</p>
-        <p><a href="https://www.amazon.com/dp/B097376LKF?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check Elgato Wave Mic Arm LP stock (Opens in a new tab)">CHECK WAVE MIC ARM LP STOCK</a></p>
+        <p><a href="https://www.amazon.com/dp/B097376LKF?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — Elgato Wave Mic Arm LP" data-product="Elgato Wave Mic Arm LP">Check price on Amazon</a></p>
 
         <h3>Elgato Wave Mic Arm MK.2 (Best High-Reach Arm)</h3>
         <p>The MK.2 is the arm that rises over a monitor or drops low. About $90 at $89.99. Capacity is 200-1,200 g, which is 0.4-2.6 lb. Horizontal reach is 950 mm, vertical reach is 850 mm, and a 150 mm riser is in the box. Silent joints matter on a mic that lives next to a mouth. The clamp opens to 60 mm, 2.4 inches.</p>
         <p>That reach is why it belongs on an ultrawide and on a sit-stand desk. A 49-inch panel eats the space a short arm needed. <a href="/articles/depth-dilemma-ultrawide-desks.html" style="color: var(--accent1);">Desk depth for ultrawides</a> is its own problem, and the MK.2's 950 mm horizontal is how the mic still arrives at your mouth after the panel does. On a sit-stand, the arm can clear the monitors at sitting height and drop back down when you stand, instead of living at one compromise angle. The 200 g floor means a tiny mic can float. The Wave:3 at 250 g, stand removed, clears it. The PodMic at 900 g sits inside the range with headroom, which is the entire reason to pair them.</p>
-        <p><a href="https://www.amazon.com/dp/B0FLQLRZ3G?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check Elgato Wave Mic Arm MK.2 stock (Opens in a new tab)">CHECK WAVE MIC ARM MK.2 STOCK</a></p>
+        <p><a href="https://www.amazon.com/dp/B0FLQLRZ3G?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — Elgato Wave Mic Arm MK.2" data-product="Elgato Wave Mic Arm MK.2">Check price on Amazon</a></p>
 
         <div class="feature-block">
             <strong>Clamp, weight, channels, slack.</strong> The MK.2 jaw opens to 60 mm / 2.4 in, which covers a typical sit-stand top (usually under 32 mm) and does not cover a butcher block past 2.4 in. Measure the LP's jaw against your top before you order. The LP does not publish that number here. Both clamps lose if a <a href="/articles/best-monitor-arms-2026.html" style="color: var(--accent1);">monitor arm</a> already owns the rear edge. The LP's magnetic channels are the clean cable path. On the MK.2, route the lead along the arm anyway. Then leave standing-desk slack: when the top rises, a cable pinned tight to a dock or a floor PC yanks the arm or unplugs the mic. <a href="/articles/standing-desk-cable-management-guide-2026.html" style="color: var(--accent1);">The cable management guide</a> is the slack math. A service loop is the whole trick.
@@ -372,42 +384,42 @@
         <div class="calc-promo">
             <h3>GET THE CLAMP GEOMETRY RIGHT</h3>
             <p>A boom arm and a monitor arm fight for the same rear edge. Desk depth, monitor distance, and top thickness decide whether the mic lands 4 to 8 inches from your mouth or in the webcam frame.</p>
-            <a href="/calculator.html" class="buy-btn">LAUNCH ERGONOMIC CALCULATOR</a>
+            <a href="/calculator.html" class="btn-table">LAUNCH ERGONOMIC CALCULATOR</a>
         </div>
 
         <h2>07 // THE VERDICT</h2>
         <p>Buy the loadout, not a loose mic. The room picks the capsule. The webcam frame and the weight pick the arm.</p>
 
-        <div class="table-scroll" tabindex="0"><table>
+        <div class="table-scroll" tabindex="0"><table><caption>THE VERDICT</caption>
             <tr>
-                <th>Loadout</th>
-                <th>Mic</th>
-                <th>Arm</th>
-                <th>Why</th>
+                <th scope="col">Loadout</th>
+                <th scope="col">Mic</th>
+                <th scope="col">Arm</th>
+                <th scope="col">Why</th>
             </tr>
             <tr>
-                <td>Default WFH calls</td>
-                <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0CTJ7PVN1?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1); text-decoration: none;">Shure MV7+</a></td>
-                <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B097376LKF?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1); text-decoration: none;">Wave Mic Arm LP</a></td>
-                <td>Dynamic, denoiser, and a low arm that stays out of frame. ~$255 + ~$70-100.</td>
+                <th scope="row">Default WFH calls</th>
+                <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0CTJ7PVN1?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1); ">Shure MV7+</a></td>
+                <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B097376LKF?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1); ">Wave Mic Arm LP</a></td>
+                <td>Dynamic, denoiser, and a low arm that stays out of frame. Check live price.</td>
             </tr>
             <tr>
-                <td>Best value</td>
-                <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0BQM4TKF7?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1); text-decoration: none;">R&Oslash;DE PodMic USB</a></td>
-                <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0FLQLRZ3G?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1); text-decoration: none;">Wave Mic Arm MK.2</a></td>
-                <td>900 g sits inside the MK.2's 200-1,200 g spring. ~$185 + $89.99.</td>
+                <th scope="row">Best value</th>
+                <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0BQM4TKF7?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1); ">R&Oslash;DE PodMic USB</a></td>
+                <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0FLQLRZ3G?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1); ">Wave Mic Arm MK.2</a></td>
+                <td>900 g sits inside the MK.2's 200-1,200 g spring. Check live price.</td>
             </tr>
             <tr>
-                <td>Quiet-room stream</td>
-                <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0GGYLFHPS?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1); text-decoration: none;">Wave:3 MK.2</a></td>
+                <th scope="row">Quiet-room stream</th>
+                <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0GGYLFHPS?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1); ">Wave:3 MK.2</a></td>
                 <td>LP or MK.2</td>
-                <td>Wave Link routing, 250 g, condenser caveat. ~$134-145.</td>
+                <td>Wave Link routing, 250 g, condenser caveat. Check live price.</td>
             </tr>
             <tr>
-                <td>Gamer kit</td>
-                <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0D9MCK4R8?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1); text-decoration: none;">QuadCast 2</a></td>
+                <th scope="row">Gamer kit</th>
+                <td><a class="buy-btn text-link" href="https://www.amazon.com/dp/B0D9MCK4R8?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" style="color: var(--accent1); ">QuadCast 2</a></td>
                 <td>LP if the stand is in frame</td>
-                <td>Four patterns, shock mount and stand in the box. Same condenser caveat. ~$119.</td>
+                <td>Four patterns, shock mount and stand in the box. Same condenser caveat. Check live price.</td>
             </tr>
         </table></div>
 
@@ -420,42 +432,18 @@
         <section class="related-reading" style="margin-top: 50px; padding-top: 30px; border-top: 2px solid rgba(255,255,255,0.1);">
             <h2 style="font-size: 1.3em; border-bottom: none; margin-bottom: 20px;">RELATED READING</h2>
             <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px;">
-                <a href="/articles/best-webcams-video-lighting-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em; transition: all 0.2s;">Best Webcams &amp; Video Lighting 2026: Look Sharp on Every Zoom</a>
-                <a href="/articles/desktop-speakers-vs-headphones-wfh-audio.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em; transition: all 0.2s;">Desktop Speakers or Headphones: WFH Audio Decision</a>
-                <a href="/articles/best-noise-canceling-headphones-wfh-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em; transition: all 0.2s;">Best ANC Headphones 2026: Sony XM6 vs Bose vs AirPods Max</a>
-                <a href="/articles/best-monitor-arms-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em; transition: all 0.2s;">Best Monitor Arms 2026</a>
-                <a href="/articles/standing-desk-cable-management-guide-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext); text-decoration: none; font-size: 0.9em; transition: all 0.2s;">Standing Desk Cable Management 2026 Guide</a>
+                <a href="/articles/best-webcams-video-lighting-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em; transition: all 0.2s;">Best Webcams &amp; Video Lighting 2026: Look Sharp on Every Zoom</a>
+                <a href="/articles/desktop-speakers-vs-headphones-wfh-audio.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em; transition: all 0.2s;">Desktop Speakers or Headphones: WFH Audio Decision</a>
+                <a href="/articles/best-noise-canceling-headphones-wfh-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em; transition: all 0.2s;">Best ANC Headphones 2026: Sony XM6 vs Bose vs AirPods Max</a>
+                <a href="/articles/best-monitor-arms-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em; transition: all 0.2s;">Best Monitor Arms 2026</a>
+                <a href="/articles/standing-desk-cable-management-guide-2026.html" style="display: block; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); color: var(--subtext);  font-size: 0.9em; transition: all 0.2s;">Standing Desk Cable Management 2026 Guide</a>
             </div>
         </section>
 
-    </main>
-<footer style="background: var(--surface); padding: 40px 20px; text-align: center; border-top: 1px solid rgba(255,255,255,0.05); margin-top: 60px;">
-    <p style="color: var(--subtext); font-size: 0.9em; max-width: 800px; margin: 0 auto 20px; line-height: 1.6;">
-        <strong>Affiliate Disclosure:</strong> SmartDeskDojo.com is a participant in the Amazon Services LLC Associates Program. As an Amazon Associate I earn from qualifying purchases. We also participate in other affiliate programs and are compensated for referring traffic and business to these companies.
-    </p>
-    <p style="color: var(--subtext); font-size: 0.85em; margin: 0;">&copy; 2026 SmartDeskDojo. Built for the Grind. | <a href='/privacy.html' style='color: var(--accent1); text-decoration: none;'>Privacy Policy</a></p>
-<div style="max-width: 500px; margin: 0 auto 20px; background: rgba(0,242,254,0.03); border: 1px solid rgba(0,242,254,0.15); border-radius: 8px; padding: 20px; text-align: center;">
-    <p style="color: var(--accent1); font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 0.9em; margin: 0 0 8px; text-transform: uppercase; letter-spacing: 1px;">Join the Dojo</p>
-    <p style="color: var(--subtext); font-size: 0.85em; margin: 0 0 15px;">Weekly battlestation gear picks. No spam, ever.</p>
-    <script src="https://f.convertkit.com/ckjs/ck.5.js"></script>
-    <form action="https://app.kit.com/forms/9480715/subscriptions" class="seva-form formkit-form" method="post" data-sv-form="9480715" data-uid="d163dc87e2" data-format="inline" data-version="5" data-options="{&quot;settings&quot;:{&quot;after_subscribe&quot;:{&quot;action&quot;:&quot;message&quot;,&quot;success_message&quot;:&quot;Success! Now check your email to confirm your subscription.&quot;},&quot;recaptcha&quot;:{&quot;enabled&quot;:false}}}" style="max-width: 500px; margin: 0 auto; width: 100%;">
-        <div data-style="full" style="display: block; width: 100%;">
-            <div data-element="column" class="formkit-column" style="padding: 0;">
-                <ul class="formkit-alert formkit-alert-error" data-element="errors" data-group="alert"></ul>
-                <div data-element="fields" class="seva-fields formkit-fields" style="display: flex; gap: 8px; justify-content: center; flex-wrap: wrap;">
-                    <div class="formkit-field" style="flex: 1; min-width: 160px;">
-                        <input class="formkit-input" name="email_address" aria-label="Email Address" placeholder="Your email" required type="email" style="width: 100%; padding: 10px 14px; background: var(--bg); border: 1px solid rgba(255,255,255,0.15); border-radius: 4px; color: var(--text); font-size: 0.9em; font-family: 'Inter', sans-serif;">
-                    </div>
-                    <button data-element="submit" class="formkit-submit" style="padding: 10px 20px; background: linear-gradient(90deg, var(--accent1), var(--accent2)); color: #000; border: none; border-radius: 4px; font-weight: 800; font-size: 0.85em; font-family: 'Montserrat', sans-serif; text-transform: uppercase; cursor: pointer; white-space: nowrap;">
-                        <div class="formkit-spinner" style="display: none;"><div></div><div></div><div></div></div>
-                        <span>Subscribe</span>
-                    </button>
-                </div>
-            </div>
-        </div>
-    </form>
-</div>
-</footer>
+    </div>
+</main>
+{% include site-footer.html %}
+
 
     <script src="/js/affiliate-tracking.js"></script>
     <script src="/js/search.js"></script>
