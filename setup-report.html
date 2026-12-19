@@ -8,15 +8,12 @@ layout: null
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="canonical" href="https://smartdeskdojo.com/setup-report.html">
     <title>Your Personalized Ergonomic Setup Report - SmartDeskDojo</title>
-    <meta name="description" content="Your custom battlestation ergonomic report: optimal desk height, chair specs, monitor arm positioning, cable slack based on your measurements.">
+    <meta name="description" content="Your personalized setup report: starting desk and chair heights, monitor distance, cable slack, and named product picks based on your measurements.">
     <link rel="stylesheet" href="/assets/css/fonts.css">
     <style>
         :root { --bg: #09090b; --surface: #18181b; --text: #f4f4f5; --subtext: #d4d4d8; --accent1: #00f2fe; --accent2: #4facfe; }
         body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--text); margin: 0; padding: 0; line-height: 1.8; }
         h1, h2, h3, th { font-family: 'Montserrat', sans-serif; text-transform: uppercase; }
-        nav { display: flex; justify-content: space-between; align-items: center; padding: 20px 40px; background: var(--surface); border-bottom: 1px solid rgba(255,255,255,0.05); flex-wrap: wrap; gap: 20px; }
-        nav a { color: var(--subtext);  font-weight: 600; font-size: 0.9em; text-transform: uppercase; transition: color 0.2s; }
-        nav a:hover { color: var(--accent1); }
         main { max-width: 800px; margin: 50px auto; padding: 50px; background: var(--surface); border-radius: 12px; box-shadow: 0 20px 40px rgba(0,0,0,0.5); border: 1px solid rgba(255,255,255,0.05); }
         h1 { font-size: 2.2em; font-weight: 900; margin-top: 0; line-height: 1.2; letter-spacing: -1px; }
         h2 { margin-top: 45px; padding-bottom: 10px; font-weight: 800; border-bottom: 2px solid rgba(255,255,255,0.1); letter-spacing: 1px; }
@@ -43,17 +40,47 @@ layout: null
         .upgrade-pick { margin-top: 36px; padding: 18px 18px 8px; border: 1px solid rgba(0,242,254,0.28); border-radius: 12px; background: rgba(0,0,0,0.25); }
         .upgrade-pick h2 { margin-top: 0; font-size: 1em; }
         .upgrade-pick p { color: var(--subtext); }
+        .pick-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin: 20px 0 8px; }
+        .pick-card { background: rgba(0,0,0,0.3); border: 1px solid rgba(255,255,255,0.08); border-radius: 8px; padding: 18px; }
+        .pick-card h3 { margin: 0 0 8px; font-size: 1.05em; text-transform: none; color: var(--text); }
+        .pick-card p { color: var(--subtext); margin: 0 0 14px; }
+        .pick-card .buy-btn { width: 100%; box-sizing: border-box; }
         a { color: var(--accent1); }
-        @media (max-width: 768px) {
-            nav { padding: 15px; justify-content: center; }
-            main { padding: 25px; margin: 20px; }
+        .rec-stack { margin: 20px 0; }
+        .rec-stack th[scope="row"] { white-space: nowrap; }
+        .rec-stack .buy-btn { white-space: nowrap; }
+        @media (max-width: 800px) {
+            main { padding: 25px 16px; margin: 20px 12px; }
             h1 { font-size: 1.6em; }
             .big-num { font-size: 2.4em; }
             .results-grid { grid-template-columns: 1fr 1fr; }
             .copy-link-row { align-items: stretch; }
             .copy-link-row .btn-outline { text-align: center; }
+            .rec-stack,
+            .rec-stack table,
+            .rec-stack thead,
+            .rec-stack tbody,
+            .rec-stack tr,
+            .rec-stack th,
+            .rec-stack td {
+                display: block;
+                width: 100% !important;
+                min-width: 0 !important;
+                max-width: 100% !important;
+                position: static !important;
+                box-shadow: none !important;
+            }
+            .rec-stack thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); }
+            .rec-stack table { margin: 12px 0; }
+            .rec-stack, .rec-stack table, .rec-stack tr, .rec-stack th, .rec-stack td { box-sizing: border-box; }
+            .rec-stack { overflow-x: hidden; }
+            .rec-stack tr { margin: 0 0 12px; padding: 14px; border: 1px solid rgba(255,255,255,0.08); border-radius: 8px; background: rgba(255,255,255,0.02); }
+            .rec-stack th, .rec-stack td { border: none; padding: 4px 0; background: transparent; }
+            .rec-stack td[data-label]::before,
+            .rec-stack th[data-label]::before { content: attr(data-label); display: block; color: var(--accent1); font-size: 0.75em; font-family: 'Montserrat', sans-serif; letter-spacing: 0.04em; text-transform: uppercase; margin-bottom: 2px; }
+            .rec-stack th[scope="row"] { white-space: normal; }
+            .rec-stack .buy-btn { width: 100%; box-sizing: border-box; margin-top: 8px; white-space: normal; }
         }
-            /* Search Bar */
         #dojo-search { position: relative; min-width: 240px; max-width: 320px; width: 100%; }
         .ds-wrap { display: flex; align-items: center; background: var(--bg); border: 1px solid rgba(255,255,255,0.1); border-radius: 8px; padding: 0 12px; transition: border-color 0.2s; }
         .ds-wrap:focus-within { border-color: var(--accent1); box-shadow: 0 0 12px rgba(0,242,254,0.12); }
@@ -76,14 +103,12 @@ layout: null
         @media (max-width: 768px) {
             #dojo-search { min-width: 0; max-width: none; width: 100%; order: 3; margin-top: 8px; }
         }
-
     </style>
     <link rel="icon" type="image/png" href="/favicon-32.png">
 
-    <!-- Open Graph / Social Media Previews -->
     <meta property="og:type" content="website">
     <meta property="og:title" content="Your Personalized Ergonomic Setup Report - SmartDeskDojo">
-    <meta property="og:description" content="Your custom battlestation ergonomic report: optimal desk height, chair specs, monitor arm positioning, cable slack based on your measurements.">
+    <meta property="og:description" content="Your personalized setup report: starting desk and chair heights, monitor distance, cable slack, and named product picks based on your measurements.">
     <meta property="og:url" content="https://smartdeskdojo.com/setup-report.html">
     <meta property="og:image" content="https://smartdeskdojo.com/setup-report-hero.jpg">
     <meta property="og:image:width" content="1200">
@@ -91,10 +116,9 @@ layout: null
     <meta property="twitter:card" content="summary_large_image">
     <meta property="twitter:url" content="https://smartdeskdojo.com/setup-report.html">
     <meta property="twitter:title" content="Your Personalized Ergonomic Setup Report - SmartDeskDojo">
-    <meta property="twitter:description" content="Your custom battlestation ergonomic report: optimal desk height, chair specs, monitor arm positioning, cable slack based on your measurements.">
+    <meta property="twitter:description" content="Your personalized setup report: starting desk and chair heights, monitor distance, cable slack, and named product picks based on your measurements.">
     <meta property="twitter:image" content="https://smartdeskdojo.com/setup-report-hero.jpg">
 
-    <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-CRVBLPKT84"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
@@ -111,19 +135,105 @@ layout: null
         <h1>Your Ergonomic Setup Report</h1>
         <img src="/setup-report-hero.jpg" alt="Walnut standing desk at standing height with a monitor on an arm, a black mesh ergonomic chair, and a footrest in a dusk home office" width="1200" height="675" fetchpriority="high" style="width: 100%; height: auto; display: block; border-radius: 8px; margin-bottom: 24px;">
         <div id="report"></div>
-        <aside class="upgrade-pick" aria-label="Upgrade pick">
-            <h2>Upgrade pick</h2>
-            <p><strong>FlexiSpot E7 Pro, 48×30.</strong> A 3-stage dual-motor desk with a solid slab, height 22.8–48.4 in, up to 355 lb, and under 45 dB. Three memory heights. Frame and motors carry a 5-year warranty.</p>
-            <p><a href="https://www.amazon.com/dp/B08B3SNBF8?tag=smartdeskdojo-20" class="buy-btn btn" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — FlexiSpot E7 Pro" data-product="FlexiSpot E7 Pro">Check price on Amazon</a></p>
-            <p><strong>Steelcase Series 1.</strong> A black mesh chair with carpet casters, adjustable seat depth, and a seat height of 16.5–21.5 in. The arms adjust for height.</p>
-            <p><a href="https://www.amazon.com/dp/B095MR9M99?tag=smartdeskdojo-20" class="buy-btn btn" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — Steelcase Series 1" data-product="Steelcase Series 1">Check price on Amazon</a></p>
+        <aside class="upgrade-pick" id="upgradePick" aria-label="Product picks">
+            <h2>Product picks</h2>
+            <p>Open this report from the calculator to see desk, chair, and monitor-arm picks that match your measurements.</p>
+            <p><a href="/calculator.html" class="btn">Open calculator</a></p>
         </aside>
 
     </main>
     {% include site-footer.html %}
 
-
     <script>
+    function amazonUrl(asin) {
+        return 'https://www.amazon.com/dp/' + asin + '?tag=smartdeskdojo-20';
+    }
+
+    function buyLink(product) {
+        return '<a href="' + amazonUrl(product.asin) + '" class="buy-btn" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — ' + product.name + '" data-product="' + product.name + '">Check price on Amazon</a>';
+    }
+
+    function chairPick(h, w) {
+        if (w > 325) {
+            return {
+                fits: false,
+                name: 'Chair guide',
+                summary: 'Entered weight is above the published rating of the chairs listed here',
+                why: 'Your entered weight of ' + w + ' lb is above the published rating of the chairs listed here. Haworth rates the Breck for 325 lb. See the chair guide for other options.'
+            };
+        }
+        if (h <= 62) {
+            return {
+                fits: true,
+                name: 'Haworth Breck',
+                asin: 'B0D9HYZ2TG',
+                summary: 'Haworth Breck (seat height about 15.4–20.5 in, 325 lb)',
+                why: 'A shorter seat range helps your feet reach the floor. Haworth lists the Breck seat from about 15.4 to 20.5 inches, with adjustable seat depth, and rates it for 325 lb. If your feet still dangle, add a footrest.'
+            };
+        }
+        if (h >= 73) {
+            return {
+                fits: true,
+                name: 'Haworth Breck',
+                asin: 'B0D9HYZ2TG',
+                summary: 'Haworth Breck (adjustable seat depth, 325 lb, 12-year warranty)',
+                why: 'Taller users usually need seat-depth adjustment so the thighs are supported without pressure behind the knees. The Haworth Breck includes that adjustment, a 325 lb rating, and a 12-year warranty.'
+            };
+        }
+        return {
+            fits: true,
+            name: 'Haworth Breck',
+            asin: 'B0D9HYZ2TG',
+            summary: 'Haworth Breck (weight-activated recline, 325 lb, 12-year warranty)',
+            why: 'Your height and weight fit a fully adjustable ergonomic chair. The Haworth Breck has adjustable seat height and depth, 4D arms, a 325 lb rating, and a 12-year warranty.'
+        };
+    }
+
+    function deskPick(deskStand) {
+        if (parseFloat(deskStand) >= 45) {
+            return {
+                name: 'Uplift V3',
+                asin: 'B07RVD52XW',
+                summary: 'Uplift V3 (3-stage, 355 lb capacity)',
+                why: 'Your standing desk height is ' + deskStand + ' inches. A 3-stage frame that covers that height is the safer match. The Uplift V3 is a 3-stage dual-motor desk with a 15-year warranty.'
+            };
+        }
+        return {
+            name: 'FlexiSpot E7 Pro',
+            asin: 'B08B3SNBF8',
+            summary: 'FlexiSpot E7 Pro (3-stage dual motor, 48×30, 22.8–48.4 in)',
+            why: 'Your standing desk height is ' + deskStand + ' inches. The FlexiSpot E7 Pro is a 3-stage dual-motor desk listed at 22.8–48.4 inches, which covers this starting height.'
+        };
+    }
+
+    function armPick() {
+        return {
+            name: 'HUANUO FlowLift',
+            asin: 'B07T3KCQ94',
+            summary: 'HUANUO FlowLift (13–32 in monitors)',
+            why: 'For a typical single monitor, the HUANUO FlowLift is a clamp or grommet arm listed for 13 to 32 inch screens. If you use a heavy ultrawide of 28–42 lb, the Ergotron HX HD pivot is an option for that screen weight.'
+        };
+    }
+
+    function chairCard(product) {
+        if (product.fits === false) {
+            return '<div class="pick-card"><h3>Chair</h3><p>' + product.why + '</p><a href="/articles/best-ergonomic-chairs-under-500-2026.html">Open the chair guide</a></div>';
+        }
+        return '<div class="pick-card"><h3>' + product.name + '</h3><p>' + product.why + '</p>' + buyLink(product) + '</div>';
+    }
+
+    function recRow(component, product, guideHref, guideLabel) {
+        var action = product.fits === false
+            ? '<a href="/articles/best-ergonomic-chairs-under-500-2026.html">Chair guide</a>'
+            : buyLink(product);
+        return '<tr>' +
+            '<th scope="row" data-label="Component">' + component + '</th>' +
+            '<td data-label="Best match">' + product.summary + '</td>' +
+            '<td data-label="Buy">' + action + '</td>' +
+            '<td data-label="Guide"><a href="' + guideHref + '">' + guideLabel + '</a></td>' +
+            '</tr>';
+    }
+
     const params = new URLSearchParams(window.location.search);
     const h = parseFloat(params.get('h'));
     const w = parseFloat(params.get('w'));
@@ -132,7 +242,7 @@ layout: null
         document.getElementById('report').innerHTML = `
             <div class="no-data">
                 <p style="font-size: 2em; font-family: 'Montserrat', sans-serif; font-weight: 900; color: var(--accent1); margin-bottom: 10px;">NO DATA RECEIVED</p>
-                <p>This report requires your biometric measurements from the Ergonomic Calculator.</p>
+                <p>This report needs height in inches and weight in pounds from the ergonomic calculator.</p>
                 <p style="margin-top: 30px;"><a href="/calculator.html" class="btn">Open Calculator</a></p>
             </div>`;
     } else {
@@ -140,35 +250,35 @@ layout: null
         const deskSeated = (h * 0.40).toFixed(1);
         const deskStand = (h * 0.62).toFixed(1);
         const cableSlack = (parseFloat(deskStand) - parseFloat(deskSeated) + 12).toFixed(0);
-        const tallStandingHeight = parseFloat(deskStand) >= 45;
-        const monitorArm = tallStandingHeight
-            ? {
-                text: 'Ergotron HX or monTEK Ultrawide arm',
-                url: 'https://www.amazon.com/dp/B0959D7XDM?tag=smartdeskdojo-20',
-                label: 'Check price on Amazon'
-            }
-            : {
-                text: 'HUANUO FlowLift monitor arm',
-                url: 'https://www.amazon.com/dp/B07T3KCQ94?tag=smartdeskdojo-20',
-                label: 'Check price on Amazon'
-            };
-        const tallDesk = parseFloat(deskStand) >= 45;
-        const deskType = tallDesk ? 'Uplift V3 (3-stage, 535 lb capacity, crossbar)' : 'FlexiSpot E7 Pro (3-stage dual motor, 48×30, 22.8–48.4 in, up to 355 lb)';
-        const deskUrl = tallDesk
-            ? 'https://www.amazon.com/dp/B07RVD52XW?tag=smartdeskdojo-20'
-            : 'https://www.amazon.com/dp/B08B3SNBF8?tag=smartdeskdojo-20';
-        const chairType = w >= 260 ? 'Haworth Breck (weight-activated recline, 12-year warranty)' : 'Haworth Breck or Steelcase Series 1';
+        const deskTravel = (parseFloat(deskStand) - parseFloat(deskSeated)).toFixed(1);
+        const chairProduct = chairPick(h, w);
+        const deskProduct = deskPick(deskStand);
+        const armProduct = armPick();
+        const ergotronHx = { name: 'Ergotron HX HD pivot', asin: 'B0959D7XDM' };
+        const cableTray = { name: 'Steel under-desk cable tray', asin: 'B09L62NFJ2', summary: 'Steel under-desk tray + velcro ties' };
+        const keyboard = { name: 'Royal Kludge C98 HE', asin: 'B0FF8YDXVR', summary: 'Royal Kludge C98 HE' };
+        const mouse = { name: 'Logitech MX Master 3S', asin: 'B0FB21526X', summary: 'Logitech MX Master 3S' };
+
+        document.getElementById('upgradePick').style.display = 'none';
 
         document.getElementById('report').innerHTML = `
             <p style="color: var(--subtext); font-weight: 600; text-transform: uppercase; font-size: 0.8em; letter-spacing: 1px; margin-bottom: 5px;">PERSONALIZED SETUP REPORT</p>
-            <h2>YOUR BATTLE<span class="highlight">STATION</span> BLUEPRINT</h2>
+            <h2>YOUR SETUP <span class="highlight">PLAN</span></h2>
             <div class="copy-link-row">
                 <button type="button" class="btn-outline" id="copy-report-link">Copy link</button>
                 <p id="copy-report-status" class="copy-status" role="status" aria-live="polite"></p>
             </div>
-            <p style="color: var(--subtext);">Based on your ${h}" height and ${w} lb weight. Every number below is derived from your exact anthropometric measurements using established ergonomic formulas. No guesswork.</p>
+            <p style="color: var(--subtext);">Based on your ${h}" height and ${w} lb weight. The numbers below are starting estimates from those measurements. Adjust the chair and desk until your feet are flat and your elbows are near 90 degrees.</p>
 
-            <h2>YOUR OPTIMAL DIMENSIONS</h2>
+            <h2>SHOP THESE PICKS</h2>
+            <div class="pick-grid">
+                <div class="pick-card"><h3>${deskProduct.name}</h3><p>${deskProduct.why}</p>${buyLink(deskProduct)}</div>
+                ${chairCard(chairProduct)}
+                <div class="pick-card"><h3>${armProduct.name}</h3><p>${armProduct.why}</p>${buyLink(armProduct)}</div>
+            </div>
+            <p>Heavy ultrawide option: the <a href="${amazonUrl(ergotronHx.asin)}" class="buy-btn text-link" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — Ergotron HX HD pivot" data-product="Ergotron HX HD pivot">Ergotron HX HD pivot</a>, listed for 28–42 lb screens.</p>
+
+            <h2>YOUR STARTING DIMENSIONS</h2>
             <div class="results-grid">
                 <div class="result-card">
                     <span class="big-num-label">Chair Height</span>
@@ -178,7 +288,7 @@ layout: null
                 <div class="result-card">
                     <span class="big-num-label">Seated Desk</span>
                     <span class="big-num">${deskSeated}"</span>
-                    <span style="color: var(--subtext); font-size: 0.8em;">Elbows at 90&deg;</span>
+                    <span style="color: var(--subtext); font-size: 0.8em;">Elbows near 90°</span>
                 </div>
                 <div class="result-card">
                     <span class="big-num-label">Standing Desk</span>
@@ -187,71 +297,45 @@ layout: null
                 </div>
                 <div class="result-card">
                     <span class="big-num-label">Monitor Distance</span>
-                    <span class="big-num">20-28"</span>
+                    <span class="big-num">20-30"</span>
                     <span style="color: var(--subtext); font-size: 0.8em;">Eye to screen</span>
                 </div>
             </div>
 
-            <h2>CABLE SLACK MATH FOR YOUR DESK</h2>
-            <p>Your desk travels from ${deskSeated}" to ${deskStand}" — a ${cableSlack}" vertical range. Every cable crossing below the desk surface needs at least ${cableSlack}" of managed slack plus 6 inches of strain relief at each end. That means:</p>
-            <div class="table-scroll" tabindex="0"><table><caption>CABLE SLACK MATH FOR YOUR DESK</caption>
-                <tr><th scope="col">Cable</th><th scope="col">Minimum Length</th><th scope="col">Why</th></tr>
-                <tr><th scope="row">Power strip cord</th><td>${parseInt(cableSlack) + 30}"</td><td>Wall outlet to under-desk tray at full standing height</td></tr>
-                <tr><th scope="row">Monitor power + display</th><td>${parseInt(cableSlack) + 18}"</td><td>Monitor arm cable channel to under-desk power strip</td></tr>
-                <tr><th scope="row">PC power cord</th><td>${parseInt(cableSlack) + 24}"</td><td>Floor PC to under-desk tray at full standing height</td></tr>
-                <tr><th scope="row">USB hub / dock</th><td>${parseInt(cableSlack) + 12}"</td><td>Desktop to under-desk mounting point</td></tr>
+            <h2>CABLE SLACK FOR YOUR DESK</h2>
+            <p>Your desk moves from ${deskSeated}" seated to ${deskStand}" standing, about ${deskTravel}" of travel. Leave about ${cableSlack}" of managed slack so cables can follow that travel, plus extra length for routing. The ${cableSlack}" figure is slack, not the desk's travel. Every cable crossing below the desk surface needs at least that much managed slack, plus a little extra at each end for strain relief.</p>
+            <div class="rec-stack"><table><caption>Cable slack for your desk</caption>
+                <thead><tr><th scope="col">Cable</th><th scope="col">Minimum Length</th><th scope="col">Why</th></tr></thead>
+                <tbody>
+                <tr><th scope="row" data-label="Cable">Power strip cord</th><td data-label="Minimum Length">${parseInt(cableSlack, 10) + 30}"</td><td data-label="Why">Wall outlet to under-desk tray at full standing height</td></tr>
+                <tr><th scope="row" data-label="Cable">Monitor power + display</th><td data-label="Minimum Length">${parseInt(cableSlack, 10) + 18}"</td><td data-label="Why">Monitor arm cable channel to under-desk power strip</td></tr>
+                <tr><th scope="row" data-label="Cable">PC power cord</th><td data-label="Minimum Length">${parseInt(cableSlack, 10) + 24}"</td><td data-label="Why">Floor PC to under-desk tray at full standing height</td></tr>
+                <tr><th scope="row" data-label="Cable">USB hub / dock</th><td data-label="Minimum Length">${parseInt(cableSlack, 10) + 12}"</td><td data-label="Why">Desktop to under-desk mounting point</td></tr>
+                </tbody>
             </table></div>
-            <p>Mount your power strip in a <a class="buy-btn text-link" href="https://www.amazon.com/dp/B09L62NFJ2?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored">Steel Cable Tray</a> so it rises with the desk. Only one cable crosses to the wall. For the complete cable management breakdown: <a href="/articles/standing-desk-cable-management-guide-2026.html">Standing Desk Cable Management Guide</a>.</p>
+            <p>Mount your power strip in a <a class="buy-btn text-link" href="https://www.amazon.com/dp/B09L62NFJ2?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — Steel under-desk cable tray" data-product="Steel under-desk cable tray">steel under-desk cable tray</a> so it rises with the desk. Only one cable crosses to the wall. For the complete cable management breakdown: <a href="/articles/standing-desk-cable-management-guide-2026.html">Standing Desk Cable Management Guide</a>.</p>
 
             <h2>YOUR RECOMMENDED HARDWARE</h2>
-            <div class="table-scroll" tabindex="0"><table><caption>YOUR RECOMMENDED HARDWARE</caption>
-                <tr><th scope="col">Component</th><th scope="col">Best Match</th><th scope="col" style="text-align: center;">Buy</th><th scope="col">Guide</th></tr>
-                <tr>
-                    <th scope="row" style="color: var(--text); font-weight: 600;">Desk</th>
-                    <td>${deskType}</td>
-                    <td style="text-align: center;"><a href="${deskUrl}" target="_blank" rel="noopener sponsored" class="btn-table btn-outline" style="font-size: 0.8em; padding: 8px 16px;">Check price on Amazon</a></td>
-                    <td><a href="/articles/standing-desk-revolution-2026.html">Full Guide</a></td>
-                </tr>
-                <tr>
-                    <th scope="row" style="color: var(--text); font-weight: 600;">Chair</th>
-                    <td>${chairType}</td>
-                    <td style="text-align: center;"><a href="https://www.amazon.com/dp/B0D9HYZ2TG?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" class="buy-btn btn-outline" style="font-size: 0.8em; padding: 8px 16px;" aria-label="Check price on Amazon — Haworth Breck" data-product="Haworth Breck">Check price on Amazon</a></td>
-                    <td><a href="/articles/best-ergonomic-chairs-under-500-2026.html">Full Guide</a></td>
-                </tr>
-                <tr>
-                    <th scope="row" style="color: var(--text); font-weight: 600;">Monitor Arm</th>
-                    <td>${monitorArm.text}</td>
-                    <td style="text-align: center;"><a href="${monitorArm.url}" target="_blank" rel="noopener sponsored" class="btn-table btn-outline" style="font-size: 0.8em; padding: 8px 16px;">${monitorArm.label}</a></td>
-                    <td><a href="/articles/best-monitor-arms-2026.html">Full Guide</a></td>
-                </tr>
-                <tr>
-                    <th scope="row" style="color: var(--text); font-weight: 600;">Cable Management</th>
-                    <td>Steel under-desk tray + velcro ties</td>
-                    <td style="text-align: center;"><a href="https://www.amazon.com/dp/B09L62NFJ2?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" class="buy-btn btn-outline" style="font-size: 0.8em; padding: 8px 16px;">Check price on Amazon</a></td>
-                    <td><a href="/articles/standing-desk-cable-management-guide-2026.html">Full Guide</a></td>
-                </tr>
-                <tr>
-                    <th scope="row" style="color: var(--text); font-weight: 600;">Keyboard</th>
-                    <td>Royal Kludge C98 Magnetic</td>
-                    <td style="text-align: center;"><a href="https://www.amazon.com/dp/B0FF8YDXVR?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" class="buy-btn btn-outline" style="font-size: 0.8em; padding: 8px 16px;">Check price on Amazon</a></td>
-                    <td><a href="/articles/hall-effect-keyboards-productivity-2026.html">Full Guide</a></td>
-                </tr>
-                <tr>
-                    <th scope="row" style="color: var(--text); font-weight: 600;">Mouse</th>
-                    <td>Logitech MX Master 3S</td>
-                    <td style="text-align: center;"><a href="https://www.amazon.com/dp/B0FB21526X?tag=smartdeskdojo-20" target="_blank" rel="noopener sponsored" class="buy-btn btn-outline" style="font-size: 0.8em; padding: 8px 16px;">Check price on Amazon</a></td>
-                    <td><a href="/articles/ai-mice-vs-traditional-productivity-2026.html">Full Guide</a></td>
-                </tr>
+            <div class="rec-stack"><table><caption>Your recommended hardware</caption>
+                <thead><tr><th scope="col">Component</th><th scope="col">Best Match</th><th scope="col">Buy</th><th scope="col">Guide</th></tr></thead>
+                <tbody>
+                ${recRow('Desk', deskProduct, '/articles/standing-desk-revolution-2026.html', 'Full Guide')}
+                ${recRow('Chair', chairProduct, '/articles/best-ergonomic-chairs-under-500-2026.html', 'Full Guide')}
+                ${recRow('Monitor Arm', armProduct, '/articles/best-monitor-arms-2026.html', 'Full Guide')}
+                ${recRow('Cable Management', cableTray, '/articles/standing-desk-cable-management-guide-2026.html', 'Full Guide')}
+                ${recRow('Keyboard', keyboard, '/articles/hall-effect-keyboards-productivity-2026.html', 'Full Guide')}
+                ${recRow('Mouse', mouse, '/articles/ai-mice-vs-traditional-productivity-2026.html', 'Full Guide')}
+                </tbody>
             </table></div>
 
             <h2>DEPTH CHECK: IS YOUR DESK DEEP ENOUGH?</h2>
-            <p>With a monitor at 20-28 inches from your eyes, a standard 24-inch deep desk puts the back of your monitor nearly flush with the front edge. That leaves no room for a keyboard, wrists, or anything else.</p>
-            <p><strong>At your required focal distance, you need at least a 30-inch deep desk</strong> if using a monitor arm, and 36+ inches if using a stock monitor stand. Most standing desks ship at 24 or 30 inches — verify before buying. Full breakdown: <a href="/articles/depth-dilemma-ultrawide-desks.html">The Depth Dilemma</a>.</p>
+            <p>With a monitor 20–30 inches from your eyes, a standard 24-inch deep desk puts the back of your monitor nearly flush with the front edge. That leaves little room for a keyboard, wrists, or anything else.</p>
+            <p><strong>At that viewing distance, aim for at least a 30-inch deep desk</strong> if you use a monitor arm, and 36 inches or more if you use a stock monitor stand. Most standing desks ship at 24 or 30 inches, so check the listing before you buy. Full breakdown: <a href="/articles/depth-dilemma-ultrawide-desks.html">The Depth Dilemma</a>.</p>
 
-            ${parseFloat(deskStand) >= 45 ? `<div style="background: rgba(239,68,68,0.05); border: 1px solid rgba(239,68,68,0.2); border-radius: 8px; padding: 20px; margin: 25px 0;"><strong style="color: #f87171; font-family: 'Montserrat', sans-serif; text-transform: uppercase; font-size: 0.9em;">⚠ Stability Warning</strong><p style="margin: 10px 0 0; color: var(--subtext);">At ${deskStand}" standing height, a 2-stage desk frame will wobble noticeably during typing. You need a 3-stage frame with a crossbar. The Uplift V3 is the gold standard here — 535 lb capacity and a 15-year warranty.</p></div>` : ''}
+            ${parseFloat(deskStand) >= 45 ? `<div style="background: rgba(239,68,68,0.05); border: 1px solid rgba(239,68,68,0.2); border-radius: 8px; padding: 20px; margin: 25px 0;"><strong style="color: #f87171; font-family: 'Montserrat', sans-serif; text-transform: uppercase; font-size: 0.9em;">Taller standing height</strong><p style="margin: 10px 0 0; color: var(--subtext);">At ${deskStand}" standing height, look for a 3-stage desk that stays steady while you type. The Uplift V3 listing is a 3-stage dual-motor desk with a 15-year warranty.</p></div>` : ''}
 
             <div style="text-align: center; margin: 40px 0;">
-                <p style="color: var(--subtext); margin-bottom: 20px;">Want to dial in your exact setup with precise brands and pricing?</p>
+                <p style="color: var(--subtext); margin-bottom: 20px;">Compare more desks and chairs before you buy.</p>
                 <a href="/articles/standing-desk-revolution-2026.html" class="btn">View the Full Desk Guide</a>
                 &nbsp;
                 <a href="/calculator.html" class="btn-outline">Recalculate</a>
