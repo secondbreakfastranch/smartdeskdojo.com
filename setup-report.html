@@ -154,35 +154,38 @@ layout: null
     }
 
     function chairPick(h, w) {
-        if (w >= 260) {
+        if (w > 325) {
             return {
-                name: 'Steelcase Series 1',
-                asin: 'B095MR9M99',
-                summary: 'Steelcase Series 1 (400 lb rating, adjustable seat depth)',
-                why: 'At ' + w + ' lb, choose a chair with a published rating above your weight. The Steelcase Series 1 listing rates this model for 400 lb and includes adjustable seat depth.'
+                fits: false,
+                name: 'Chair guide',
+                summary: 'Entered weight is above the published rating of the chairs listed here',
+                why: 'Your entered weight of ' + w + ' lb is above the published rating of the chairs listed here. Haworth rates the Breck for 325 lb. See the chair guide for other options.'
             };
         }
         if (h <= 62) {
             return {
+                fits: true,
                 name: 'Haworth Breck',
                 asin: 'B0D9HYZ2TG',
-                summary: 'Haworth Breck (seat height about 15.4–20.5 in)',
-                why: 'A shorter seat range helps your feet reach the floor. Haworth lists the Breck seat from about 15.4 to 20.5 inches, with adjustable seat depth. If your feet still dangle, add a footrest.'
+                summary: 'Haworth Breck (seat height about 15.4–20.5 in, 325 lb)',
+                why: 'A shorter seat range helps your feet reach the floor. Haworth lists the Breck seat from about 15.4 to 20.5 inches, with adjustable seat depth, and rates it for 325 lb. If your feet still dangle, add a footrest.'
             };
         }
         if (h >= 73) {
             return {
+                fits: true,
                 name: 'Haworth Breck',
                 asin: 'B0D9HYZ2TG',
-                summary: 'Haworth Breck (adjustable seat depth, 12-year warranty)',
-                why: 'Taller users usually need seat-depth adjustment so the thighs are supported without pressure behind the knees. The Haworth Breck includes that adjustment and a 12-year warranty.'
+                summary: 'Haworth Breck (adjustable seat depth, 325 lb, 12-year warranty)',
+                why: 'Taller users usually need seat-depth adjustment so the thighs are supported without pressure behind the knees. The Haworth Breck includes that adjustment, a 325 lb rating, and a 12-year warranty.'
             };
         }
         return {
+            fits: true,
             name: 'Haworth Breck',
             asin: 'B0D9HYZ2TG',
-            summary: 'Haworth Breck (weight-activated recline, 12-year warranty)',
-            why: 'Your height and weight fit a fully adjustable ergonomic chair. The Haworth Breck has adjustable seat height and depth, 4D arms, and a 12-year warranty.'
+            summary: 'Haworth Breck (weight-activated recline, 325 lb, 12-year warranty)',
+            why: 'Your height and weight fit a fully adjustable ergonomic chair. The Haworth Breck has adjustable seat height and depth, 4D arms, a 325 lb rating, and a 12-year warranty.'
         };
     }
 
@@ -191,7 +194,7 @@ layout: null
             return {
                 name: 'Uplift V3',
                 asin: 'B07RVD52XW',
-                summary: 'Uplift V3 (3-stage, 535 lb capacity)',
+                summary: 'Uplift V3 (3-stage, 355 lb capacity)',
                 why: 'Your standing desk height is ' + deskStand + ' inches. A 3-stage frame that covers that height is the safer match. The Uplift V3 is a 3-stage dual-motor desk with a 15-year warranty.'
             };
         }
@@ -203,28 +206,30 @@ layout: null
         };
     }
 
-    function armPick(deskStand) {
-        if (parseFloat(deskStand) >= 45) {
-            return {
-                name: 'Ergotron HX HD pivot',
-                asin: 'B0959D7XDM',
-                summary: 'Ergotron HX HD pivot (28–42 lb, 10-year warranty)',
-                why: 'A taller standing height benefits from a heavy-duty arm that can lift the screen to eye level. This listing is the Ergotron HX with HD pivot.'
-            };
-        }
+    function armPick() {
         return {
             name: 'HUANUO FlowLift',
             asin: 'B07T3KCQ94',
             summary: 'HUANUO FlowLift (13–32 in monitors)',
-            why: 'For a typical single monitor, the HUANUO FlowLift is a clamp or grommet arm listed for 13 to 32 inch screens.'
+            why: 'For a typical single monitor, the HUANUO FlowLift is a clamp or grommet arm listed for 13 to 32 inch screens. If you use a heavy ultrawide of 28–42 lb, the Ergotron HX HD pivot is an option for that screen weight.'
         };
     }
 
+    function chairCard(product) {
+        if (product.fits === false) {
+            return '<div class="pick-card"><h3>Chair</h3><p>' + product.why + '</p><a href="/articles/best-ergonomic-chairs-under-500-2026.html">Open the chair guide</a></div>';
+        }
+        return '<div class="pick-card"><h3>' + product.name + '</h3><p>' + product.why + '</p>' + buyLink(product) + '</div>';
+    }
+
     function recRow(component, product, guideHref, guideLabel) {
+        var action = product.fits === false
+            ? '<a href="/articles/best-ergonomic-chairs-under-500-2026.html">Chair guide</a>'
+            : buyLink(product);
         return '<tr>' +
             '<th scope="row" data-label="Component">' + component + '</th>' +
             '<td data-label="Best match">' + product.summary + '</td>' +
-            '<td data-label="Buy">' + buyLink(product) + '</td>' +
+            '<td data-label="Buy">' + action + '</td>' +
             '<td data-label="Guide"><a href="' + guideHref + '">' + guideLabel + '</a></td>' +
             '</tr>';
     }
@@ -248,7 +253,8 @@ layout: null
         const deskTravel = (parseFloat(deskStand) - parseFloat(deskSeated)).toFixed(1);
         const chairProduct = chairPick(h, w);
         const deskProduct = deskPick(deskStand);
-        const armProduct = armPick(deskStand);
+        const armProduct = armPick();
+        const ergotronHx = { name: 'Ergotron HX HD pivot', asin: 'B0959D7XDM' };
         const cableTray = { name: 'Steel under-desk cable tray', asin: 'B09L62NFJ2', summary: 'Steel under-desk tray + velcro ties' };
         const keyboard = { name: 'Royal Kludge C98 HE', asin: 'B0FF8YDXVR', summary: 'Royal Kludge C98 HE' };
         const mouse = { name: 'Logitech MX Master 3S', asin: 'B0FB21526X', summary: 'Logitech MX Master 3S' };
@@ -267,9 +273,10 @@ layout: null
             <h2>SHOP THESE PICKS</h2>
             <div class="pick-grid">
                 <div class="pick-card"><h3>${deskProduct.name}</h3><p>${deskProduct.why}</p>${buyLink(deskProduct)}</div>
-                <div class="pick-card"><h3>${chairProduct.name}</h3><p>${chairProduct.why}</p>${buyLink(chairProduct)}</div>
+                ${chairCard(chairProduct)}
                 <div class="pick-card"><h3>${armProduct.name}</h3><p>${armProduct.why}</p>${buyLink(armProduct)}</div>
             </div>
+            <p>Heavy ultrawide option: the <a href="${amazonUrl(ergotronHx.asin)}" class="buy-btn text-link" target="_blank" rel="noopener sponsored" aria-label="Check price on Amazon — Ergotron HX HD pivot" data-product="Ergotron HX HD pivot">Ergotron HX HD pivot</a>, listed for 28–42 lb screens.</p>
 
             <h2>YOUR STARTING DIMENSIONS</h2>
             <div class="results-grid">
