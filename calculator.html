@@ -8,65 +8,88 @@ layout: null
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="canonical" href="https://smartdeskdojo.com/calculator.html">
     <title>Ergonomic Desk & Monitor Calculator - SmartDeskDojo</title>
-    <meta name="description" content="Calculate your mathematically optimal desk height, chair position, and monitor distance. Stop guessing — end back pain with biometric precision.">
+    <meta name="description" content="Calculate starting desk, chair, and monitor heights from your height and weight, then shop named desk, chair, and monitor-arm picks that match those numbers.">
     <link rel="stylesheet" href="/assets/css/fonts.css">
     <style>
         :root { --bg: #09090b; --surface: #18181b; --text: #f4f4f5; --subtext: #d4d4d8; --accent1: #00f2fe; --accent2: #4facfe; }
         body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--text); margin: 0; padding: 0; line-height: 1.6; }
-        nav a:hover { color: var(--accent1) !important; }
         main { max-width: 800px; margin: 50px auto; padding: 40px; background: var(--surface); border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.5); border: 1px solid rgba(255,255,255,0.05); }
         h1, h2, h3 { font-family: 'Montserrat', sans-serif; text-transform: uppercase; }
         h1 { font-size: 2.2em; margin-top: 0; color: var(--text); }
         p.desc { color: var(--subtext); font-size: 1.1em; margin-bottom: 30px; }
-        
-        .grid-inputs { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 20px; }
+
+        .grid-inputs { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 12px; }
         @media(max-width: 600px) { .grid-inputs { grid-template-columns: 1fr; } }
-        
+
         .input-group { margin-bottom: 10px; }
         label { display: block; margin-bottom: 8px; font-weight: 600; color: var(--subtext); }
         input { width: 100%; box-sizing: border-box; padding: 15px; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); color: white; border-radius: 6px; font-size: 1.1em; font-family: 'Inter', sans-serif; }
         input:focus { outline: none; border-color: var(--accent1); }
-        
+        .hint { display: block; margin-top: 6px; color: var(--subtext); font-size: 0.88em; font-weight: 400; }
+        .form-error { display: none; margin: 12px 0 0; padding: 12px 14px; border-radius: 6px; background: rgba(239,68,68,0.12); border: 1px solid rgba(239,68,68,0.35); color: #fecaca; }
+        .form-error.is-visible { display: block; }
+
         .btn { width: 100%; padding: 18px; background: linear-gradient(90deg, var(--accent1), var(--accent2)); color: black; border: none; font-weight: 800; font-family: 'Montserrat', sans-serif; font-size: 1.2em; text-transform: uppercase; border-radius: 6px; cursor: pointer; margin-top: 20px; transition: opacity 0.2s; }
         .btn:hover { opacity: 0.9; }
-        
+
         .results { margin-top: 40px; padding: 30px; background: rgba(0,242,254,0.05); border-left: 4px solid var(--accent1); display: none; }
         .result-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; }
         .result-item label { color: var(--text); font-size: 1.1em; margin-bottom: 5px; }
         .result-value { font-family: 'Montserrat', sans-serif; font-size: 2.2em; font-weight: 800; color: var(--accent1); display: block; }
-        
-        /* Dynamic Gear Cards */
-        .recs-container { margin-top: 40px; display: none; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 30px; }
-        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
-        .card { background: rgba(0,0,0,0.3); border: 1px solid rgba(255,255,255,0.05); border-radius: 8px; padding: 20px; text-align: center; display: flex; flex-direction: column; justify-content: space-between;}
-        .card h4 { margin: 0 0 10px 0; color: var(--accent2); font-size: 1.1em; }
+        .estimate-note { color: var(--subtext); margin: 18px 0 0; font-size: 0.98em; }
+
+        .recs-container { margin-top: 28px; display: none; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+        .card { background: rgba(0,0,0,0.3); border: 1px solid rgba(255,255,255,0.05); border-radius: 8px; padding: 20px; text-align: center; display: flex; flex-direction: column; justify-content: space-between; }
+        .card h3 { margin: 0 0 10px 0; color: var(--accent2); font-size: 1.1em; text-transform: none; font-family: 'Montserrat', sans-serif; }
         .card p { font-size: 0.95em; color: var(--subtext); margin-bottom: 20px; line-height: 1.5; }
-        .btn-sm { display: inline-block; background: transparent; border: 2px solid var(--accent1); color: white; padding: 12px 20px;  border-radius: 4px; font-weight: 700; font-family: 'Montserrat', sans-serif; text-transform: uppercase; font-size: 0.9em; transition: background 0.2s; margin-top: auto; }
-        .btn-sm:hover { background: rgba(0, 242, 254, 0.1); }
-    
-        /* Mobile & Tablet Responsiveness */
-        @media (max-width: 768px) {
-            nav { padding: 15px 15px !important; justify-content: center !important; }
-            nav > a:first-child { font-size: 1.1em !important; margin-bottom: 10px; width: 100%; justify-content: center; }
-            nav > a:first-child img { height: 32px !important; }
-            nav > div { width: 100%; justify-content: center; gap: 15px !important; }
-            h1.hero-title, h1 { font-size: 2.2em !important; line-height: 1.2 !important; }
-            h2.section-title { font-size: 1.6em !important; }
-            p.subtitle, p.desc { font-size: 1em !important; }
-            .trust-badges { gap: 10px !important; flex-wrap: wrap; }
-            .badge { padding: 6px 12px !important; font-size: 0.75em !important; }
-            main { padding: 0 15px !important; margin: 30px auto !important; }
-            .calc-promo { padding: 25px 15px !important; }
-            .author-box { flex-direction: column; text-align: center; }
-            .pros-cons { flex-direction: column; }
-            th, td { padding: 12px 10px !important; font-size: 0.85em; }
-            .btn-table { padding: 8px 12px !important; font-size: 0.8em !important; }
+        .card .buy-btn { width: 100%; box-sizing: border-box; }
+        .guide-links { text-align: center; margin-top: 20px; }
+        .guide-links a { display: inline-block; margin: 6px; color: var(--accent1); }
+
+        .cable-block { margin-top: 30px; }
+        .depth-check { background: rgba(0,0,0,0.3); padding: 20px; border-left: 4px solid var(--accent2); margin: 20px 0; border-radius: 0 8px 8px 0; }
+        .stability-note { background: rgba(239,68,68,0.05); border: 1px solid rgba(239,68,68,0.2); border-radius: 8px; padding: 20px; margin: 20px 0; }
+        .report-cta { text-align: center; margin-top: 30px; padding: 25px; background: rgba(0,242,254,0.05); border: 1px solid rgba(0,242,254,0.25); border-radius: 10px; }
+
+        .rec-stack { margin: 20px 0; }
+        .rec-stack table { width: 100%; border-collapse: collapse; background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.05); }
+        .rec-stack th, .rec-stack td { padding: 12px; text-align: left; border-bottom: 1px solid rgba(255,255,255,0.05); vertical-align: middle; }
+        .rec-stack caption { caption-side: top; text-align: left; color: var(--subtext); margin-bottom: 8px; }
+        .rec-stack th[scope='row'] { white-space: nowrap; width: 8.5rem; }
+        .rec-stack .buy-btn { white-space: nowrap; }
+
+        @media (max-width: 800px) {
+            main { padding: 24px 15px !important; margin: 30px auto !important; }
+            h1 { font-size: 1.7em !important; line-height: 1.2 !important; }
+            p.desc { font-size: 1em !important; }
+            .results { padding: 20px 16px; }
+            .result-value { font-size: 1.8em; }
+            .rec-stack,
+            .rec-stack table,
+            .rec-stack thead,
+            .rec-stack tbody,
+            .rec-stack tr,
+            .rec-stack th,
+            .rec-stack td {
+                display: block;
+                width: 100% !important;
+                min-width: 0 !important;
+                max-width: 100% !important;
+                position: static !important;
+                box-shadow: none !important;
+            }
+            .rec-stack thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); }
+            .rec-stack, .rec-stack table, .rec-stack tr, .rec-stack th, .rec-stack td { box-sizing: border-box; }
+            .rec-stack { overflow-x: hidden; }
+            .rec-stack tr { margin: 0 0 12px; padding: 14px; border: 1px solid rgba(255,255,255,0.08); border-radius: 8px; background: rgba(255,255,255,0.02); }
+            .rec-stack th, .rec-stack td { border: none; padding: 4px 0; }
+            .rec-stack td[data-label]::before,
+            .rec-stack th[data-label]::before { content: attr(data-label); display: block; color: var(--accent1); font-size: 0.75em; font-family: 'Montserrat', sans-serif; letter-spacing: 0.04em; text-transform: uppercase; margin-bottom: 2px; }
+            .rec-stack th[scope='row'] { white-space: normal; width: auto; }
+            .rec-stack .buy-btn { width: 100%; box-sizing: border-box; margin-top: 8px; white-space: normal; }
         }
-        @media (max-width: 480px) {
-            nav > a:first-child span { font-size: 0.9em !important; }
-            h1.hero-title { font-size: 1.8em !important; }
-        }
-            /* Search Bar */
+
         #dojo-search { position: relative; min-width: 240px; max-width: 320px; width: 100%; }
         .ds-wrap { display: flex; align-items: center; background: var(--bg); border: 1px solid rgba(255,255,255,0.1); border-radius: 8px; padding: 0 12px; transition: border-color 0.2s; }
         .ds-wrap:focus-within { border-color: var(--accent1); box-shadow: 0 0 12px rgba(0,242,254,0.12); }
@@ -89,14 +112,11 @@ layout: null
         @media (max-width: 768px) {
             #dojo-search { min-width: 0; max-width: none; width: 100%; order: 3; margin-top: 8px; }
         }
-
     </style>
 
-    <!-- Favicon -->
     <link rel="icon" type="image/png" href="/favicon-32.png">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-    
-    <!-- Open Graph / Social Media Previews -->
+
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://smartdeskdojo.com/">
     <meta property="og:title" content="SmartDeskDojo - Premium WFH & Battlestation Gear">
@@ -108,7 +128,6 @@ layout: null
     <meta property="twitter:description" content="Build the ultimate battlestation. Researched picks and spec comparisons for WFH professionals, developers, and gamers.">
     <meta property="twitter:image" content="https://smartdeskdojo.com/standing-desk-hero.jpg">
 
-    <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-CRVBLPKT84"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
@@ -122,22 +141,28 @@ layout: null
     {% include site-header.html %}
 
     <main id="main-content" class="site-main">
-        <h1>Advanced Biometric Toolkit</h1>
-        <p class="desc">Structural hardware failure is caused by utilizing standard gear for out-of-spec dimensions. Enter your exact height and weight to generate your custom battlestation loadout and hardware requirements.</p>
-        
-        <div class="grid-inputs">
-            <div class="input-group">
-                <label for="heightInput">Total Height (Inches)</label>
-                <input type="number" id="heightInput" aria-required="true" placeholder="e.g., 70 (for 5'10&quot;)">
+        <h1>Ergonomic desk calculator</h1>
+        <p class="desc">Enter your height and weight to get starting chair, desk, and monitor numbers, plus named product picks you can check on Amazon. These figures are estimates. Adjust until your feet are flat and your elbows are near 90 degrees.</p>
+
+        <form id="calcForm" novalidate>
+            <div class="grid-inputs">
+                <div class="input-group">
+                    <label for="heightInput">Height (inches)</label>
+                    <input type="number" id="heightInput" name="height" aria-required="true" min="40" max="90" step="0.1" inputmode="decimal" placeholder="e.g., 70" aria-describedby="heightHint heightError">
+                    <span class="hint" id="heightHint">Use total inches. Example: 5'10" = 70 in.</span>
+                </div>
+                <div class="input-group">
+                    <label for="weightInput">Weight (pounds)</label>
+                    <input type="number" id="weightInput" name="weight" aria-required="true" min="50" max="450" step="0.1" inputmode="decimal" placeholder="e.g., 185" aria-describedby="weightHint weightError">
+                    <span class="hint" id="weightHint">Enter weight in pounds, not kilograms.</span>
+                </div>
             </div>
-            <div class="input-group">
-                <label for="weightInput">Total Weight (lbs)</label>
-                <input type="number" id="weightInput" aria-required="true" placeholder="e.g., 185">
-            </div>
-        </div>
-        
-        <button class="btn" onclick="calculate()">Analyze Biometrics</button>
-        
+            <p class="form-error" id="formError" role="alert"></p>
+            <p class="form-error" id="heightError" hidden></p>
+            <p class="form-error" id="weightError" hidden></p>
+            <button class="btn" type="submit">Calculate my setup</button>
+        </form>
+
         <div class="results" id="resultsPanel" aria-live="polite">
             <div class="result-grid">
                 <div class="result-item">
@@ -153,141 +178,242 @@ layout: null
                     <span class="result-value" id="deskStandRes">--</span>
                 </div>
                  <div class="result-item">
-                    <label>Focal Distance</label>
+                    <label>Monitor Distance</label>
                     <span class="result-value" id="monitorRes">--</span>
                 </div>
             </div>
+            <p class="estimate-note">These are starting estimates from height. Sit with your feet flat, then raise or lower the chair and desk until your elbows rest near 90 degrees. Place the monitor about 20–30 inches from your eyes.</p>
         </div>
-        
-        <div id="diagramContainer" style="display: none; margin: 30px 0; background: var(--bg); border-radius: 12px; border: 1px solid rgba(255,255,255,0.08); padding: 10px; overflow-x: auto;">
-            <canvas id="ergoCanvas" width="700" height="420" style="display: block; max-width: 100%; height: auto;"></canvas>
-        </div>
-        
+
         <div class="recs-container" id="gearRecs" aria-live="polite">
             <!-- JS Injection -->
+        </div>
+
+        <div id="diagramContainer" style="display: none; margin: 30px 0; background: var(--bg); border-radius: 12px; border: 1px solid rgba(255,255,255,0.08); padding: 10px; overflow-x: auto;">
+            <canvas id="ergoCanvas" width="700" height="420" role="img" aria-labelledby="diagramAlt" style="display: block; max-width: 100%; height: auto;"></canvas>
+            <p id="diagramAlt" class="visually-hidden">Diagram comparing seated and standing desk heights for your measurements.</p>
         </div>
     </main>
     {% include site-footer.html %}
 
-
     <script>
+        function amazonUrl(asin) {
+            return 'https://www.amazon.com/dp/' + asin + '?tag=smartdeskdojo-20';
+        }
+
+        function buyLink(product) {
+            return "<a href='" + amazonUrl(product.asin) + "' class='buy-btn' target='_blank' rel='noopener sponsored' aria-label='Check price on Amazon — " + product.name + "' data-product='" + product.name + "'>Check price on Amazon</a>";
+        }
+
+        function chairPick(h, w) {
+            if (w >= 260) {
+                return {
+                    name: 'Steelcase Series 1',
+                    asin: 'B095MR9M99',
+                    summary: 'Steelcase Series 1 (400 lb rating, adjustable seat depth)',
+                    why: 'At ' + w + ' lb, choose a chair with a published rating above your weight. The Steelcase Series 1 listing rates this model for 400 lb and includes adjustable seat depth.'
+                };
+            }
+            if (h <= 62) {
+                return {
+                    name: 'Haworth Breck',
+                    asin: 'B0D9HYZ2TG',
+                    summary: 'Haworth Breck (seat height about 15.4–20.5 in)',
+                    why: 'A shorter seat range helps your feet reach the floor. Haworth lists the Breck seat from about 15.4 to 20.5 inches, with adjustable seat depth. If your feet still dangle, add a footrest.'
+                };
+            }
+            if (h >= 73) {
+                return {
+                    name: 'Haworth Breck',
+                    asin: 'B0D9HYZ2TG',
+                    summary: 'Haworth Breck (adjustable seat depth, 12-year warranty)',
+                    why: 'Taller users usually need seat-depth adjustment so the thighs are supported without pressure behind the knees. The Haworth Breck includes that adjustment and a 12-year warranty.'
+                };
+            }
+            return {
+                name: 'Haworth Breck',
+                asin: 'B0D9HYZ2TG',
+                summary: 'Haworth Breck (weight-activated recline, 12-year warranty)',
+                why: 'Your height and weight fit a fully adjustable ergonomic chair. The Haworth Breck has adjustable seat height and depth, 4D arms, and a 12-year warranty.'
+            };
+        }
+
+        function deskPick(deskStand) {
+            if (parseFloat(deskStand) >= 45) {
+                return {
+                    name: 'Uplift V3',
+                    asin: 'B07RVD52XW',
+                    summary: 'Uplift V3 (3-stage, 535 lb capacity)',
+                    why: 'Your standing desk height is ' + deskStand + ' inches. A 3-stage frame with a published range that covers that height is the safer match. The Uplift V3 is a 3-stage dual-motor desk with a 15-year warranty.'
+                };
+            }
+            return {
+                name: 'FlexiSpot E7 Pro',
+                asin: 'B08B3SNBF8',
+                summary: 'FlexiSpot E7 Pro (3-stage dual motor, 48×30)',
+                why: 'Your standing desk height is ' + deskStand + ' inches. The FlexiSpot E7 Pro is a 3-stage dual-motor desk listed at 22.8–48.4 inches, which covers this starting height.'
+            };
+        }
+
+        function armPick(deskStand) {
+            if (parseFloat(deskStand) >= 45) {
+                return {
+                    name: 'Ergotron HX HD pivot',
+                    asin: 'B0959D7XDM',
+                    summary: 'Ergotron HX HD pivot (28–42 lb, 10-year warranty)',
+                    why: 'A taller standing height benefits from a heavy-duty arm that can lift the screen to eye level. This listing is the Ergotron HX with HD pivot.'
+                };
+            }
+            return {
+                name: 'HUANUO FlowLift',
+                asin: 'B07T3KCQ94',
+                summary: 'HUANUO FlowLift (13–32 in monitors)',
+                why: 'For a typical single monitor, the HUANUO FlowLift is a clamp or grommet arm listed for 13 to 32 inch screens.'
+            };
+        }
+
+        var cableTray = { name: 'Steel under-desk cable tray', asin: 'B09L62NFJ2', summary: 'Steel under-desk tray + velcro ties' };
+        var keyboard = { name: 'Royal Kludge C98 HE', asin: 'B0FF8YDXVR', summary: 'Royal Kludge C98 HE' };
+        var mouse = { name: 'Logitech MX Master 3S', asin: 'B0FB21526X', summary: 'Logitech MX Master 3S' };
+
+        function hideResults() {
+            document.getElementById('resultsPanel').style.display = 'none';
+            document.getElementById('diagramContainer').style.display = 'none';
+            document.getElementById('gearRecs').style.display = 'none';
+            document.getElementById('gearRecs').innerHTML = '';
+            document.getElementById('chairRes').innerText = '--';
+            document.getElementById('deskSeatedRes').innerText = '--';
+            document.getElementById('deskStandRes').innerText = '--';
+            document.getElementById('monitorRes').innerText = '--';
+        }
+
+        function showError(message) {
+            var box = document.getElementById('formError');
+            box.textContent = message;
+            box.classList.add('is-visible');
+            hideResults();
+        }
+
+        function clearError() {
+            var box = document.getElementById('formError');
+            box.textContent = '';
+            box.classList.remove('is-visible');
+        }
+
+        function productCard(product, why) {
+            return "<div class='card'><h3>" + product.name + "</h3><p>" + why + "</p>" + buyLink(product) + "</div>";
+        }
+
+        function recRow(component, product) {
+            return "<tr><th scope='row' data-label='Component'>" + component + "</th><td data-label='Best match'>" + product.summary + "</td><td data-label='Buy'>" + buyLink(product) + "</td></tr>";
+        }
+
         function calculate() {
             const h = parseFloat(document.getElementById('heightInput').value);
             const w = parseFloat(document.getElementById('weightInput').value);
-            
-            if(!h || h < 40 || h > 90) return alert("Please enter a valid height in inches (between 40 and 90).");
-            if(!w || w < 50 || w > 450) return alert("Please enter a valid weight in lbs (between 50 and 450).");
-            
+
+            if (!h || h < 40 || h > 90) {
+                showError('Please enter a valid height in inches (between 40 and 90). Example: 5\'10" = 70 in.');
+                return;
+            }
+            if (!w || w < 50 || w > 450) {
+                showError('Please enter a valid weight in pounds (between 50 and 450). Use pounds, not kilograms.');
+                return;
+            }
+
+            clearError();
+
             const chair = (h * 0.25).toFixed(1);
             const deskSeated = (h * 0.40).toFixed(1);
             const deskStand = (h * 0.62).toFixed(1);
-            
+
             document.getElementById('chairRes').innerText = chair + '"';
             document.getElementById('deskSeatedRes').innerText = deskSeated + '"';
             document.getElementById('deskStandRes').innerText = deskStand + '"';
             document.getElementById('monitorRes').innerText = '20" - 30"';
-            
+
             document.getElementById('resultsPanel').style.display = 'block';
             document.getElementById('diagramContainer').style.display = 'block';
+            document.getElementById('diagramAlt').textContent = 'Starting estimates for a ' + h + ' inch user: chair seat ' + chair + ' inches, seated desk ' + deskSeated + ' inches, standing desk ' + deskStand + ' inches. Adjust so feet are flat and elbows are near 90 degrees.';
             drawDiagram(parseFloat(chair), parseFloat(deskSeated), parseFloat(deskStand), h);
-            
-            // Advanced Biometric Affiliate Logic
-            let recsHTML = "<h3>REQUIRED HARDWARE TOLERANCES</h3><div class='grid'>";
-            
-            // Chair Logic (Combining Height and Weight)
-            if (w >= 260 && h >= 73) {
-                 recsHTML += "<div class='card'><h4>Big & Tall Flagship Spec</h4><p>Your biometric profile (" + h + " inches, " + w + " lbs) mandates a reinforced steel wheelbase, a Class-4 heavy-duty gas cylinder, and an extended seat pan. Standard sub-250lb chairs will suffer hydraulic failure within a year.</p><a href='https://www.amazon.com/dp/B0BRY78N5V?tag=smartdeskdojo-20' target='_blank' rel='noopener sponsored' class='buy-btn btn-sm' aria-label='Check price on Amazon — Big & Tall Flagship Spec' data-product='Big & Tall Flagship Spec'>Check price on Amazon</a></div>";
-            } else if (w >= 260) {
-                 recsHTML += "<div class='card'><h4>High-Capacity Cylinder Spec</h4><p>At " + w + " lbs, standard nylon wheelbases and Class-3 lifts will degrade rapidly. You require a chair rated for 300+ lbs utilizing a reinforced pneumatic cylinder to prevent sinking over time.</p><a href='https://www.amazon.com/dp/B0HS3VHRDC?tag=smartdeskdojo-20' target='_blank' rel='noopener sponsored' class='buy-btn btn-sm' aria-label='Check price on Amazon — High-Capacity Cylinder Spec' data-product='High-Capacity Cylinder Spec'>Check price on Amazon</a></div>";
-            } else if (h >= 73) {
-                 recsHTML += "<div class='card'><h4>Extended Femur Spec</h4><p>Your height requires a chair with an adjustable seat pan depth. Sitting in a standard chair will cut off circulation to your lower legs during extended sessions.</p><a href='https://www.amazon.com/dp/B0H6GYH65W?tag=smartdeskdojo-20' target='_blank' rel='noopener sponsored' class='buy-btn btn-sm'>Check price on Amazon</a></div>";
-            } else if (h <= 62) {
-                 recsHTML += "<div class='card'><h4>Petite Frame Spec</h4><p>Standard gas cylinders will not drop low enough for your feet to plant flat. You require a petite-cylinder chair or a highly adjustable ergonomic footrest to maintain lumbar support.</p><a href='https://www.amazon.com/dp/B08DHMMBFF?tag=smartdeskdojo-20' target='_blank' rel='noopener sponsored' class='buy-btn btn-sm'>Check price on Amazon</a></div>";
-            } else {
-                 recsHTML += "<div class='card'><h4>Standard Ergonomic Spec</h4><p>Your physical dimensions fall perfectly within the optimal tolerances for standard-grade premium ergonomic chairs equipped with Class 4 gas lifts.</p><a href='https://www.amazon.com/dp/B0FTK185K4?tag=smartdeskdojo-20' target='_blank' rel='noopener sponsored' class='buy-btn btn-sm'>Check price on Amazon</a></div>";
-            }
-            
-            // Desk Logic
-            if (deskStand >= 45) {
-                 recsHTML += "<div class='card'><h4>3-Stage Frame Requirement</h4><p>Warning: A standard 2-stage standing desk will suffer extreme lateral wobble when elevated to your required " + deskStand + " inches. You absolutely require a robust 3-Stage motorized frame to maintain monitor stability.</p><a href='https://www.amazon.com/dp/B0F48LS69C?tag=smartdeskdojo-20' target='_blank' rel='noopener sponsored' class='buy-btn btn-sm'>Check price on Amazon</a></div>";
-            } else {
-                 recsHTML += "<div class='card'><h4>2-Stage Frame Spec</h4><p>Your standing focal height of " + deskStand + " inches is perfectly supported by standard, highly-stable 2-stage motorized dual-motor frames.</p><a href='https://www.amazon.com/dp/B08B3SNBF8?tag=smartdeskdojo-20' target='_blank' rel='noopener sponsored' class='buy-btn btn-sm'>Check price on Amazon</a></div>";
-            }
-            
-            recsHTML += "</div>";  // close grid
-            
-            // Cable Slack Math
+
+            var chairProduct = chairPick(h, w);
+            var deskProduct = deskPick(deskStand);
+            var armProduct = armPick(deskStand);
             const cableSlack = (parseFloat(deskStand) - parseFloat(deskSeated) + 12).toFixed(0);
-            const deskType = deskStand >= 45 ? 'Uplift V3 (3-stage, 535 lb capacity)' : 'FlexiSpot E7 Pro (dual-motor, 2-stage)';
-            const chairType = w >= 260 ? 'Haworth Breck (heavy-duty, 12-year warranty)' : 'Haworth Breck (weight-activated recline, 12-year warranty)';
-            const armType = deskStand >= 45 ? 'Ergotron HX (42 lb capacity)' : 'HUANUO Dual Arm (gas-spring, USB)';
-            
-            recsHTML += "<div style='margin-top: 30px;'>";
-            recsHTML += "<h3>CABLE SLACK MATH FOR YOUR " + deskStand + "\" STANDING DESK</h3>";
-            recsHTML += "<p style='color: var(--subtext); font-size: 0.95em;'>Your desk travels " + cableSlack + "\" from seated to standing. Every cable needs at least that much managed slack.</p>";
-            recsHTML += "<div class='table-scroll' tabindex='0'><table style='width: 100%; border-collapse: collapse; margin: 20px 0; background: rgba(255,255,255,0.02); border-radius: 8px; overflow: hidden; border: 1px solid rgba(255,255,255,0.05);'><caption>Comparison</caption>";
-            recsHTML += "<tr style='background: rgba(0,242,254,0.1);'><th scope='col' style='padding: 12px; text-align: left; color: var(--accent1); font-family: Montserrat, sans-serif; font-size: 0.85em;'>Cable</th><th scope='col' style='padding: 12px; text-align: left; color: var(--accent1); font-family: Montserrat, sans-serif; font-size: 0.85em;'>Min Length</th></tr>";
-            recsHTML += "<tr><th scope='row' style='padding: 10px 12px; border-bottom: 1px solid rgba(255,255,255,0.05);'>Power strip to wall</th><td style='padding: 10px 12px; border-bottom: 1px solid rgba(255,255,255,0.05); color: var(--accent1); font-weight: 600;'>" + (parseInt(cableSlack) + 30) + "\"</td></tr>";
-            recsHTML += "<tr><th scope='row' style='padding: 10px 12px; border-bottom: 1px solid rgba(255,255,255,0.05);'>Monitor power + display</th><td style='padding: 10px 12px; border-bottom: 1px solid rgba(255,255,255,0.05); color: var(--accent1); font-weight: 600;'>" + (parseInt(cableSlack) + 18) + "\"</td></tr>";
-            recsHTML += "<tr><th scope='row' style='padding: 10px 12px; border-bottom: 1px solid rgba(255,255,255,0.05);'>PC power cord</th><td style='padding: 10px 12px; border-bottom: 1px solid rgba(255,255,255,0.05); color: var(--accent1); font-weight: 600;'>" + (parseInt(cableSlack) + 24) + "\"</td></tr>";
-            recsHTML += "<tr><th scope='row' style='padding: 10px 12px;'>USB hub / dock</th><td style='padding: 10px 12px; color: var(--accent1); font-weight: 600;'>" + (parseInt(cableSlack) + 12) + "\"</td></tr>";
-            recsHTML += "</table></div></div>";
-            
-            // Hardware Recommendations Table
-            recsHTML += "<h3>YOUR RECOMMENDED BATTLE<span style='color: var(--accent1);'>STATION</span></h3>";
-            recsHTML += "<div class='table-scroll' tabindex='0'><table style='width: 100%; border-collapse: collapse; margin: 20px 0; background: rgba(255,255,255,0.02); border-radius: 8px; overflow: hidden; border: 1px solid rgba(255,255,255,0.05);'><caption>Comparison</caption>";
-            recsHTML += "<tr style='background: rgba(0,242,254,0.1);'><th scope='col' style='padding: 12px; text-align: left; color: var(--accent1); font-family: Montserrat, sans-serif; font-size: 0.85em;'>Component</th><th scope='col' style='padding: 12px; text-align: left; color: var(--accent1); font-family: Montserrat, sans-serif; font-size: 0.85em;'>Best Match</th><th scope='col' style='padding: 12px; text-align: center; color: var(--accent1); font-family: Montserrat, sans-serif; font-size: 0.85em;'>Action</th></tr>";
-            recsHTML += "<tr><th scope='row' style='padding: 10px 12px; border-bottom: 1px solid rgba(255,255,255,0.05); font-weight: 600;'>Desk</th><td style='padding: 10px 12px; border-bottom: 1px solid rgba(255,255,255,0.05); color: var(--subtext);'>" + deskType + "</td><td style='padding: 10px 12px; border-bottom: 1px solid rgba(255,255,255,0.05); text-align: center;'><a class='buy-btn' href='https://www.amazon.com/dp/B07RVD52XW?tag=smartdeskdojo-20' target='_blank' rel='noopener sponsored' style='display: inline-block; background: transparent; border: 2px solid var(--accent1); color: var(--text); padding: 6px 14px;  border-radius: 4px; font-weight: 700; font-family: Montserrat, sans-serif; text-transform: uppercase; font-size: 0.75em;'>Check price on Amazon</a></td></tr>";
-            recsHTML += "<tr><th scope='row' style='padding: 10px 12px; border-bottom: 1px solid rgba(255,255,255,0.05); font-weight: 600;'>Chair</th><td style='padding: 10px 12px; border-bottom: 1px solid rgba(255,255,255,0.05); color: var(--subtext);'>" + chairType + "</td><td style='padding: 10px 12px; border-bottom: 1px solid rgba(255,255,255,0.05); text-align: center;'><a class='buy-btn' href='https://www.amazon.com/dp/B0D9HYZ2TG?tag=smartdeskdojo-20' target='_blank' rel='noopener sponsored' style='display: inline-block; background: transparent; border: 2px solid var(--accent1); color: var(--text); padding: 6px 14px;  border-radius: 4px; font-weight: 700; font-family: Montserrat, sans-serif; text-transform: uppercase; font-size: 0.75em;'>Check price on Amazon</a></td></tr>";
-            recsHTML += "<tr><th scope='row' style='padding: 10px 12px; border-bottom: 1px solid rgba(255,255,255,0.05); font-weight: 600;'>Monitor Arm</th><td style='padding: 10px 12px; border-bottom: 1px solid rgba(255,255,255,0.05); color: var(--subtext);'>" + armType + "</td><td style='padding: 10px 12px; border-bottom: 1px solid rgba(255,255,255,0.05); text-align: center;'><a class='buy-btn' href='https://www.amazon.com/dp/B0959D7XDM?tag=smartdeskdojo-20' target='_blank' rel='noopener sponsored' style='display: inline-block; background: transparent; border: 2px solid var(--accent1); color: var(--text); padding: 6px 14px;  border-radius: 4px; font-weight: 700; font-family: Montserrat, sans-serif; text-transform: uppercase; font-size: 0.75em;'>Check price on Amazon</a></td></tr>";
-            recsHTML += "<tr><th scope='row' style='padding: 10px 12px; border-bottom: 1px solid rgba(255,255,255,0.05); font-weight: 600;'>Cable Mgmt</th><td style='padding: 10px 12px; border-bottom: 1px solid rgba(255,255,255,0.05); color: var(--subtext);'>Steel under-desk tray + velcro ties</td><td style='padding: 10px 12px; border-bottom: 1px solid rgba(255,255,255,0.05); text-align: center;'><a class='buy-btn' href='https://www.amazon.com/dp/B09L62NFJ2?tag=smartdeskdojo-20' target='_blank' rel='noopener sponsored' style='display: inline-block; background: transparent; border: 2px solid var(--accent1); color: var(--text); padding: 6px 14px;  border-radius: 4px; font-weight: 700; font-family: Montserrat, sans-serif; text-transform: uppercase; font-size: 0.75em;'>Check price on Amazon</a></td></tr>";
-            recsHTML += "<tr><th scope='row' style='padding: 10px 12px; border-bottom: 1px solid rgba(255,255,255,0.05); font-weight: 600;'>Keyboard</th><td style='padding: 10px 12px; border-bottom: 1px solid rgba(255,255,255,0.05); color: var(--subtext);'>Royal Kludge C98 Magnetic</td><td style='padding: 10px 12px; border-bottom: 1px solid rgba(255,255,255,0.05); text-align: center;'><a class='buy-btn' href='https://www.amazon.com/dp/B0FF8YDXVR?tag=smartdeskdojo-20' target='_blank' rel='noopener sponsored' style='display: inline-block; background: transparent; border: 2px solid var(--accent1); color: var(--text); padding: 6px 14px;  border-radius: 4px; font-weight: 700; font-family: Montserrat, sans-serif; text-transform: uppercase; font-size: 0.75em;'>Check price on Amazon</a></td></tr>";
-            recsHTML += "<tr><th scope='row' style='padding: 10px 12px; font-weight: 600;'>Mouse</th><td style='padding: 10px 12px; color: var(--subtext);'>Logitech MX Master 3S</td><td style='padding: 10px 12px; text-align: center;'><a class='buy-btn' href='https://www.amazon.com/dp/B0FB21526X?tag=smartdeskdojo-20' target='_blank' rel='noopener sponsored' style='display: inline-block; background: transparent; border: 2px solid var(--accent1); color: var(--text); padding: 6px 14px;  border-radius: 4px; font-weight: 700; font-family: Montserrat, sans-serif; text-transform: uppercase; font-size: 0.75em;'>Check price on Amazon</a></td></tr>";
-            recsHTML += "</table></div>";
-            
-            // Depth Check
-            recsHTML += "<div style='background: rgba(0,0,0,0.3); padding: 20px; border-left: 4px solid var(--accent2); margin: 20px 0; border-radius: 0 8px 8px 0;'>";
-            recsHTML += "<strong style='color: var(--accent2); font-family: Montserrat, sans-serif;'>DEPTH CHECK</strong>";
-            recsHTML += "<p style='color: var(--subtext); margin: 8px 0 0; font-size: 0.95em;'>With a monitor at 20-28\" from your eyes, a standard 24\" desk is too shallow. You need at least <strong>30\" of depth</strong> if using a monitor arm, and 36\"+ with a stock stand. <a href='/articles/depth-dilemma-ultrawide-desks.html' style='color: var(--accent1);'>Full depth breakdown.</a></p>";
+            const deskTravel = (parseFloat(deskStand) - parseFloat(deskSeated)).toFixed(1);
+
+            let recsHTML = "<h2>Shop these picks</h2><p class='estimate-note'>Named products that match this height and weight. Check the live listing for size, color, and current availability.</p><div class='grid'>";
+            recsHTML += productCard(deskProduct, deskProduct.why);
+            recsHTML += productCard(chairProduct, chairProduct.why);
+            recsHTML += productCard(armProduct, armProduct.why);
             recsHTML += "</div>";
-            
-            // Tall warning
-            if (deskStand >= 45) {
-                recsHTML += "<div style='background: rgba(239,68,68,0.05); border: 1px solid rgba(239,68,68,0.2); border-radius: 8px; padding: 20px; margin: 20px 0;'>";
-                recsHTML += "<strong style='color: #f87171; font-family: Montserrat, sans-serif; text-transform: uppercase; font-size: 0.9em;'>⚠ Stability Warning</strong>";
-                recsHTML += "<p style='margin: 10px 0 0; color: var(--subtext); font-size: 0.95em;'>At " + deskStand + "\" standing height, a 2-stage desk will wobble during typing. You need a 3-stage frame with a crossbar. The Uplift V3 is the gold standard — 535 lb capacity, 15-year warranty.</p>";
+
+            recsHTML += "<div class='cable-block'>";
+            recsHTML += "<h2>Cable slack for your desk</h2>";
+            recsHTML += "<p class='estimate-note'>Your desk moves about " + deskTravel + " inches from seated to standing. Leave about " + cableSlack + " inches of managed slack so cables can follow that travel, plus extra length for routing. The " + cableSlack + " inch figure is slack, not the desk's travel.</p>";
+            recsHTML += "<div class='rec-stack'><table><caption>Minimum cable lengths</caption><thead><tr><th scope='col'>Cable</th><th scope='col'>Min Length</th></tr></thead><tbody>";
+            recsHTML += "<tr><th scope='row' data-label='Cable'>Power strip to wall</th><td data-label='Min Length'>" + (parseInt(cableSlack, 10) + 30) + "\"</td></tr>";
+            recsHTML += "<tr><th scope='row' data-label='Cable'>Monitor power + display</th><td data-label='Min Length'>" + (parseInt(cableSlack, 10) + 18) + "\"</td></tr>";
+            recsHTML += "<tr><th scope='row' data-label='Cable'>PC power cord</th><td data-label='Min Length'>" + (parseInt(cableSlack, 10) + 24) + "\"</td></tr>";
+            recsHTML += "<tr><th scope='row' data-label='Cable'>USB hub / dock</th><td data-label='Min Length'>" + (parseInt(cableSlack, 10) + 12) + "\"</td></tr>";
+            recsHTML += "</tbody></table></div></div>";
+
+            recsHTML += "<h2>Recommended products</h2>";
+            recsHTML += "<div class='rec-stack'><table><caption>Recommended products for your measurements</caption><thead><tr><th scope='col'>Component</th><th scope='col'>Best Match</th><th scope='col'>Action</th></tr></thead><tbody>";
+            recsHTML += recRow('Desk', deskProduct);
+            recsHTML += recRow('Chair', chairProduct);
+            recsHTML += recRow('Monitor Arm', armProduct);
+            recsHTML += recRow('Cable Mgmt', cableTray);
+            recsHTML += recRow('Keyboard', keyboard);
+            recsHTML += recRow('Mouse', mouse);
+            recsHTML += "</tbody></table></div>";
+
+            recsHTML += "<div class='depth-check'>";
+            recsHTML += "<strong>Desk depth</strong>";
+            recsHTML += "<p>With a monitor 20–30 inches from your eyes, a 24 inch desk is often too shallow. Aim for at least 30 inches of depth with a monitor arm, and 36 inches or more with a stock stand. <a href='/articles/depth-dilemma-ultrawide-desks.html'>Full depth breakdown.</a></p>";
+            recsHTML += "</div>";
+
+            if (parseFloat(deskStand) >= 45) {
+                recsHTML += "<div class='stability-note'>";
+                recsHTML += "<strong>Taller standing height</strong>";
+                recsHTML += "<p>At " + deskStand + " inches standing, look for a 3-stage desk that stays steady while you type. The Uplift V3 listing is a 3-stage dual-motor desk with a 15-year warranty.</p>";
                 recsHTML += "</div>";
             }
-            
-            // Guide links
-            recsHTML += "<div style='text-align: center; margin-top: 20px;'>";
-            recsHTML += "<a href='/articles/standing-desk-revolution-2026.html' class='btn-sm'>Full Desk Guide</a> &nbsp;";
-            recsHTML += "<a href='/articles/best-ergonomic-chairs-under-500-2026.html' class='btn-sm'>Full Chair Guide</a>";
+
+            recsHTML += "<div class='guide-links'>";
+            recsHTML += "<a href='/articles/standing-desk-revolution-2026.html'>Full desk guide</a>";
+            recsHTML += "<a href='/articles/best-ergonomic-chairs-under-500-2026.html'>Full chair guide</a>";
             recsHTML += "</div>";
-            
-            recsHTML += "<div style='text-align: center; margin-top: 30px; padding: 25px; background: rgba(0,242,254,0.05); border: 1px solid rgba(0,242,254,0.25); border-radius: 10px;'>";
-            recsHTML += "<p style='color: var(--accent1); font-family: Montserrat, sans-serif; font-weight: 800; text-transform: uppercase; letter-spacing: 1px; margin: 0 0 10px;'>Want This as a Shareable Report?</p>";
-            recsHTML += "<p style='color: var(--subtext); font-size: 0.95em; margin: 0 0 15px;'>Bookmark your personalized setup page with all these results.</p>";
-            recsHTML += "<a href='/setup-report.html?h=" + h + "&w=" + w + "' class='btn-sm' style='font-size: 1em; padding: 14px 28px;'>Open Shareable Report</a>";
+
+            recsHTML += "<div class='report-cta'>";
+            recsHTML += "<p>Want this as a shareable report?</p>";
+            recsHTML += "<p>Open a personalized setup page with these same results and product picks.</p>";
+            recsHTML += "<a href='/setup-report.html?h=" + h + "&w=" + w + "' class='btn-outline'>Open shareable report</a>";
             recsHTML += "</div>";
-            
+
             document.getElementById('gearRecs').innerHTML = recsHTML;
             document.getElementById('gearRecs').style.display = 'block';
         }
-        
+
+        document.getElementById('calcForm').addEventListener('submit', function (event) {
+            event.preventDefault();
+            calculate();
+        });
+
         function drawDiagram(chairH, deskSeatedH, deskStandH, totalH) {
             const canvas = document.getElementById('ergoCanvas');
             const ctx = canvas.getContext('2d');
             const W = 700, H = 440;
             canvas.height = H;
             ctx.clearRect(0, 0, W, H);
-            
+
             const floorY = 400;
             const scale = 340 / totalH;
             const cxSit = 210, cxStand = 510;
-            
+
             function y(inches) { return floorY - (inches * scale); }
-            
+
             const seatY = y(chairH);
             const deskSY = y(deskSeatedH);
             const deskY2 = y(deskStandH);
@@ -295,12 +421,10 @@ layout: null
             const deskW = 50;
             const sDeskX = cxStand + 24;
             const sDeskW = 50;
-            
-            // Background
+
             ctx.fillStyle = '#09090b';
             ctx.fillRect(0, 0, W, H);
-            
-            // Floor gradient
+
             const grad = ctx.createLinearGradient(0, floorY, 0, floorY + 8);
             grad.addColorStop(0, 'rgba(255,255,255,0.08)');
             grad.addColorStop(1, 'rgba(255,255,255,0)');
@@ -312,26 +436,22 @@ layout: null
             ctx.moveTo(0, floorY);
             ctx.lineTo(W, floorY);
             ctx.stroke();
-            
-            // Load and draw images on top of background
+
             const sitImg = new Image();
             const standImg = new Image();
             let loaded = 0;
-            
+
             function drawAll() {
                 if (loaded < 2) return;
-                
-                // Seated image - positioned above floor, scaled to person height
+
                 const sitH = totalH * scale;
                 const sitW = sitH * (sitImg.width / sitImg.height);
                 ctx.drawImage(sitImg, cxSit - sitW / 2, floorY - sitH, sitW, sitH);
-                
-                // Standing image
+
                 const standH = totalH * scale * 1.05;
                 const standW = standH * (standImg.width / standImg.height);
                 ctx.drawImage(standImg, cxStand - standW / 2, floorY - standH, standW, standH);
-                
-                // --- DIMENSION LINES ---
+
                 function dimLine(x, y1, y2, label, color, offset) {
                     const midY = (y1 + y2) / 2;
                     ctx.strokeStyle = color;
@@ -356,24 +476,23 @@ layout: null
                     const lw = ctx.measureText(label).width;
                     ctx.fillText(label, offset ? x - lw - 8 : x + 8, midY + 4);
                 }
-                
-                dimLine(cxSit - 60, floorY, seatY, chairH.toFixed(1) + '\"', 'rgba(255,255,255,0.5)', true);
-                dimLine(deskX + deskW + 35, floorY, deskSY, deskSeatedH.toFixed(1) + '\"', '#4facfe', false);
-                dimLine(sDeskX + sDeskW + 35, floorY, deskY2, deskStandH.toFixed(1) + '\"', '#00f2fe', false);
-                
-                // Labels
+
+                dimLine(cxSit - 60, floorY, seatY, chairH.toFixed(1) + '"', 'rgba(255,255,255,0.5)', true);
+                dimLine(deskX + deskW + 35, floorY, deskSY, deskSeatedH.toFixed(1) + '"', '#4facfe', false);
+                dimLine(sDeskX + sDeskW + 35, floorY, deskY2, deskStandH.toFixed(1) + '"', '#00f2fe', false);
+
                 ctx.fillStyle = '#fff';
                 ctx.font = 'bold 14px Montserrat, sans-serif';
                 ctx.textAlign = 'center';
-                ctx.fillText('YOUR ERGONOMIC BLUEPRINT', W/2, 26);
+                ctx.fillText('YOUR STARTING HEIGHTS', W/2, 26);
                 ctx.fillStyle = '#4facfe';
                 ctx.font = '11px Inter, sans-serif';
-                ctx.fillText('SEATED — ' + deskSeatedH.toFixed(1) + '\"', cxSit, floorY + 18);
+                ctx.fillText('SEATED — ' + deskSeatedH.toFixed(1) + '"', cxSit, floorY + 18);
                 ctx.fillStyle = '#00f2fe';
-                ctx.fillText('STANDING — ' + deskStandH.toFixed(1) + '\"', cxStand, floorY + 18);
+                ctx.fillText('STANDING — ' + deskStandH.toFixed(1) + '"', cxStand, floorY + 18);
                 ctx.textAlign = 'start';
             }
-            
+
             sitImg.onload = function() { loaded++; drawAll(); };
             standImg.onload = function() { loaded++; drawAll(); };
             sitImg.src = 'https://www.image2url.com/r2/default/images/1779671743396-daa1854b-6412-4fb4-96c6-eb8d37e308cd.jpg';
