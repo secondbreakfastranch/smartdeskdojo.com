@@ -18,7 +18,12 @@ layout: null
       "url": "https://smartdeskdojo.com/",
       "logo": "https://smartdeskdojo.com/apple-touch-icon.png",
       "description": "Research-based buyer's guides for standing desks, ergonomic chairs, and work-from-home gear. Recommendations are drawn from manufacturer specifications, aggregated owner reviews, and published expert sources.",
-      "knowsAbout": ["Ergonomics", "Standing Desks", "Work From Home Setups", "Battlestation Gear"]
+      "knowsAbout": ["Ergonomics", "Standing Desks", "Work From Home Setups", "Battlestation Gear"],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "email": "npvdspmq@mail.grokbot.com",
+        "contactType": "editorial and corrections"
+      }
     }
     </script>
     <link rel="stylesheet" href="/assets/css/fonts.css">
@@ -36,7 +41,9 @@ layout: null
         .author-info p.title { color: var(--accent1); font-weight: 800; font-family: 'Montserrat', sans-serif; margin: 0; letter-spacing: 1px; }
         
         h2 { margin-top: 40px; font-weight: 800; color: var(--text); border-left: 4px solid var(--accent2); padding-left: 15px; }
-        p { color: var(--subtext); font-size: 1.05em; }
+        p, li { color: var(--subtext); font-size: 1.05em; }
+        ol { padding-left: 1.3em; }
+        a { color: var(--accent1); }
         
         .manifesto-box { background: rgba(0, 242, 254, 0.05); padding: 30px; border-radius: 8px; border: 1px solid rgba(0, 242, 254, 0.1); margin: 40px 0; }
         .manifesto-box h3 { color: var(--accent1); margin-top: 0; }
@@ -132,12 +139,21 @@ layout: null
         </div>
 
         <h2 id="how-we-research">How we research</h2>
-        <p>The guides are research, not a lab notebook. We read manufacturer specifications and official product pages, then check them against aggregated owner reviews and reporting from established outlets. Where those sources disagree, the guide says so, and the product link is there so you can confirm the current listing.</p>
+        <p>The guides are research, not a lab notebook. Rankings follow published specs and the pattern in owner reports. The SmartDeskDojo Editorial Team uses this order on every guide:</p>
+        <ol>
+            <li><strong>Manufacturer spec sheets first.</strong> Official product pages, spec tables, and manuals are the primary source for dimensions, weight ratings, wattage, and other published figures.</li>
+            <li><strong>Amazon listing specs and “Customers say” summaries.</strong> The live Amazon listing is checked for the current title, listed specs, and the on-page “Customers say” summary of owner reports.</li>
+            <li><strong>Named expert outlets.</strong> Established publications are used when they name a measurement, a ranking, or a tradeoff that the spec sheet does not settle.</li>
+        </ol>
+        <p>Each source is recorded with the date it was checked. If sources disagree, the manufacturer spec sheet wins. If there is no manufacturer figure, or two manufacturer pages disagree, the guide flags the discrepancy and leaves the product link so you can confirm the current listing.</p>
         <p>We do not run long-term tests, and we do not publish personal measurements, invented timelines, or a fictional reviewer. A number in a guide is a manufacturer figure or a figure from a named published source. If we cannot verify a claim, it does not go on the page.</p>
-        <p>Prices, colors, and stock change. The comparison is there to narrow the field. The link is there so you can check the details that were true on the day you read it.</p>
+        <p>Guides are rechecked when a listing, spec, or ranking changes, and at least once a quarter for pages that still carry a current recommendation. Prices, colors, and stock change. The comparison is there to narrow the field. The link is there so you can check the details that were true on the day you read it. The full ranking rules are on the <a href="/editorial-policy.html">editorial policy</a> page.</p>
 
         <h2>Why we use affiliate links</h2>
-        <p>SmartDeskDojo is reader-supported. As an Amazon Associate I earn from qualifying purchases. A recommendation is not a paid placement from the manufacturer. Brand-site buttons go to the brand and are not tagged with an affiliate code.</p>
+        <p>SmartDeskDojo is reader-supported. As an Amazon Associate, SmartDeskDojo earns from qualifying purchases. A recommendation is not a paid placement from the manufacturer. Brand-site buttons go to the brand and are not tagged with an affiliate code. SmartDeskDojo participates in the Amazon Associates program only.</p>
+
+        <h2>Corrections and contact</h2>
+        <p>If a spec, ranking, or disclosure on this site is wrong, email the SmartDeskDojo Editorial Team at <a href="mailto:npvdspmq@mail.grokbot.com">npvdspmq@mail.grokbot.com</a>. Include the page URL and the source that shows the correction. Confirmed errors are updated on the page.</p>
     </main>
 {% include site-footer.html %}
 
