@@ -74,6 +74,21 @@ layout: null
     <link rel="stylesheet" href="/assets/css/article.css">
     <style>
         :root { --hero-image: url('/desk-shelf-hero.jpg'); }
+        .shelf-buy-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin: 16px 0 8px;
+        }
+        .shelf-buy-row a.buy-btn {
+            margin-top: 0;
+            max-width: 100%;
+            box-sizing: border-box;
+        }
+        @media (max-width: 600px) {
+            .shelf-buy-row { flex-direction: column; }
+            .shelf-buy-row a.buy-btn { width: 100%; text-align: center; }
+        }
     </style>
 
     <link rel="icon" type="image/png" href="/favicon-32.png">
@@ -279,12 +294,12 @@ layout: null
         </table></div>
 
         <h2>Best Grovemade Alternatives on Amazon</h2>
-        <p>Grovemade sells a premium wood desk shelf off Amazon. The Amazon wood and dual-width picks already on this page are the COREMINDED 42-inch walnut riser, the Aothia 43-inch dual monitor stand with a black walnut finish and cork legs, and the Samdi 42.9-inch walnut shelf. Use those three when you want a wood shelf that can carry two screens. Check the live price on each listing.</p>
-        <p>
-            <a href="https://www.amazon.com/dp/B0GKXZS8DQ?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="COREMINDED Walnut Shelf" data-placement="article_body" aria-label="Check price on Amazon — COREMINDED Walnut Shelf">Check price on Amazon</a>
-            <a href="https://www.amazon.com/dp/B08P1V75GB?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Aothia dual monitor stand" data-placement="article_body" aria-label="Check price on Amazon — Aothia dual monitor stand">Check price on Amazon</a>
-            <a href="https://www.amazon.com/dp/B088W8VWZN?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Samdi walnut shelf" data-placement="article_body" aria-label="Check price on Amazon — Samdi walnut shelf">Check price on Amazon</a>
-        </p>
+        <p>Grovemade sells a premium wood desk shelf off Amazon. Three wood and dual-width picks on Amazon worth comparing are the COREMINDED 42-inch walnut riser, the Aothia 43-inch dual monitor stand with a black walnut finish and cork legs, and the Samdi 42.9-inch walnut shelf. Use those three when you want a wood shelf that can carry two screens. Check the live price on each listing.</p>
+        <div class="shelf-buy-row">
+            <a href="https://www.amazon.com/dp/B0GKXZS8DQ?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="COREMINDED Walnut Shelf" data-placement="article_body" aria-label="Check price on Amazon — COREMINDED 42 inch walnut shelf">COREMINDED 42" on Amazon</a>
+            <a href="https://www.amazon.com/dp/B08P1V75GB?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Aothia dual monitor stand" data-placement="article_body" aria-label="Check price on Amazon — Aothia 43 inch dual monitor stand">Aothia 43" on Amazon</a>
+            <a href="https://www.amazon.com/dp/B088W8VWZN?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Samdi walnut shelf" data-placement="article_body" aria-label="Check price on Amazon — Samdi 42.9 inch walnut shelf">Samdi 42.9" on Amazon</a>
+        </div>
 
         <h2>02 // Walnut Shelf: COREMINDED 42-Inch Riser</h2>
         <p>The COREMINDED shelf is a 42-inch solid-wood dual monitor riser in walnut. It is the wide wood pick next to the Aothia and the metal risers.</p>
