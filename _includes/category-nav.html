@@ -10,13 +10,20 @@
 </nav>
 <script>
 (function () {
-    var nav = document.querySelector('.category-nav');
-    if (!nav) return;
-    nav.querySelectorAll('a[href^="#"]').forEach(function (link) {
-        var id = link.getAttribute('href').slice(1);
-        if (!document.getElementById(id)) {
-            link.setAttribute('href', '/reviews.html#' + id);
-        }
-    });
+    function retargetMissing() {
+        var nav = document.querySelector('.category-nav');
+        if (!nav) return;
+        nav.querySelectorAll('a[href^="#"]').forEach(function (link) {
+            var id = link.getAttribute('href').slice(1);
+            if (!document.getElementById(id)) {
+                link.setAttribute('href', '/reviews.html#' + id);
+            }
+        });
+    }
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', retargetMissing);
+    } else {
+        retargetMissing();
+    }
 })();
 </script>
