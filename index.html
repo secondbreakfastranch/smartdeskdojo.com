@@ -12,177 +12,6 @@ layout: null
     <title>Smart Desk Dojo | Best Standing Desks & Ergonomic Setups 2026</title>
     <meta name="description" content="Build the ultimate battlestation. Research-based guides to standing desks, ergonomic chairs, and WFH setups for 2026.">
     <link rel="stylesheet" href="/assets/css/fonts.css">
-    <style>
-        :root { --bg: #09090b; --surface: #18181b; --text: #f4f4f5; --subtext: #d4d4d8; --accent1: #00f2fe; --accent2: #4facfe; --neon: rgba(0, 242, 254, 0.5); }
-        body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--text); margin: 0; padding: 0; }
-        h1, h2, h3, th { font-family: 'Montserrat', sans-serif; text-transform: uppercase; }
-        nav a:hover { color: var(--accent1) !important; }
-        .home-hero { 
-            position: relative;
-            background: linear-gradient(rgba(9, 9, 11, 0.85), rgba(9, 9, 11, 0.95)), url('https://images.unsplash.com/photo-1593640408182-31c70c8268f5?q=80&w=1920&auto=format&fit=crop') center/cover;
-            padding: 100px 20px; 
-            text-align: center; 
-            border-bottom: 2px solid #00f2fe;
-            box-shadow: 0 4px 30px var(--neon);
-        }
-        h1.hero-title { margin: 0; font-size: 3.5em; font-weight: 900; letter-spacing: 2px; background: -webkit-linear-gradient(0deg, var(--accent1), var(--accent2)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
-        p.subtitle { font-size: 1.2em; color: var(--subtext); max-width: 700px; margin: 20px auto; line-height: 1.6; font-family: 'Montserrat', sans-serif; font-weight: 700; letter-spacing: 1px; }
-        .trust-badges { display: flex; justify-content: center; gap: 30px; margin-top: 40px; color: var(--text); font-size: 0.85em; font-family: 'Montserrat', sans-serif; font-weight: 700; letter-spacing: 1px; flex-wrap: wrap; }
-        .badge { display: flex; align-items: center; gap: 8px; background: rgba(255,255,255,0.05); padding: 8px 16px; border-radius: 20px; border: 1px solid rgba(255,255,255,0.1); backdrop-filter: blur(5px); }
-        .badge svg { color: var(--accent1); }
-        main { max-width: 1000px; margin: 60px auto; padding: 0 20px; }
-        h2.section-title { font-size: 2.2em; font-weight: 800; border-left: 4px solid var(--accent1); padding-left: 15px; margin-bottom: 30px; letter-spacing: 1px; }
-        
-        /* Calculator Promo */
-        .calc-promo { background: rgba(0, 242, 254, 0.05); border: 1px solid rgba(0, 242, 254, 0.3); border-radius: 12px; padding: 40px; text-align: center; margin-bottom: 60px; box-shadow: 0 10px 30px rgba(0, 242, 254, 0.1); }
-        .calc-promo h2 { margin-top: 0; color: var(--accent1); font-size: 2em; }
-        .calc-promo p { font-size: 1.1em; color: var(--subtext); max-width: 700px; margin: 0 auto 25px; line-height: 1.6; }
-        
-        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; margin-bottom: 60px; }
-        .card { background: var(--surface); border-radius: 12px; overflow: hidden; border: 1px solid rgba(255,255,255,0.05); transition: all 0.3s ease; display: block; }
-        .card:hover { transform: translateY(-5px); border-color: var(--accent1); box-shadow: 0 10px 30px rgba(0, 242, 254, 0.15); }
-        .card-img { height: 220px; background-position: center; background-size: cover; border-bottom: 1px solid rgba(255,255,255,0.1); }
-        .card-content { padding: 25px; }
-        h3 { color: var(--text); margin-top: 0; font-weight: 800; font-size: 1.2em; line-height: 1.4; transition: color 0.2s; }
-        .card:hover h3 { color: var(--accent1); }
-        p.card-desc { color: var(--subtext); line-height: 1.6; margin: 0; font-size: 0.95em; font-family: 'Inter', sans-serif; text-transform: none; }
-
-        /* Editor's Picks - Featured Grid */
-        .featured-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 25px; margin-bottom: 60px; }
-        .featured-card { background: var(--surface); border-radius: 12px; overflow: hidden; border: 1px solid rgba(0, 242, 254, 0.15); transition: all 0.3s ease; display: flex; flex-direction: column; }
-        .featured-card:hover { transform: translateY(-4px); border-color: var(--accent1); box-shadow: 0 12px 35px rgba(0, 242, 254, 0.2); }
-        .featured-img { height: 200px; background-position: center; background-size: cover; }
-        .featured-content { padding: 28px; flex: 1; display: flex; flex-direction: column; }
-        .featured-content h3 { margin: 0 0 10px 0; font-weight: 800; font-size: 1.3em; line-height: 1.3; }
-        .featured-content h3 a { color: var(--text); transition: color 0.2s; }
-        .featured-content h3 a:hover { color: var(--accent1); }
-        .featured-content p { color: var(--subtext); font-size: 0.95em; line-height: 1.6; margin: 0 0 18px 0; flex: 1; }
-        .featured-badge { display: inline-block; background: rgba(0, 242, 254, 0.12); color: var(--accent1); font-family: 'Montserrat', sans-serif; font-size: 0.7em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; padding: 4px 12px; border-radius: 4px; margin-bottom: 12px; width: fit-content; }
-
-        /* Browse All CTA */
-        .browse-all { text-align: center; margin: 10px 0 60px; }
-        .btn-outline { display: inline-block; border: 2px solid rgba(0, 242, 254, 0.3); color: var(--accent1); padding: 14px 32px; border-radius: 6px; font-weight: 800; font-size: 0.95em; font-family: 'Montserrat', sans-serif; text-transform: uppercase; transition: all 0.2s; letter-spacing: 1px; }
-        .btn-outline:hover { border-color: var(--accent1); background: rgba(0, 242, 254, 0.08); box-shadow: 0 0 20px rgba(0, 242, 254, 0.15); }
-
-        .table-wrapper { overflow-x: auto; margin-bottom: 60px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.05); background: var(--surface); }
-        table { width: 100%; border-collapse: collapse; min-width: 600px; }
-        th, td { padding: 15px 20px; text-align: left; border-bottom: 1px solid rgba(255,255,255,0.05); }
-        th { background: rgba(0, 242, 254, 0.05); color: var(--accent1); font-weight: 800; letter-spacing: 1px; }
-        td { color: var(--subtext); }
-        td.highlight { color: var(--text); font-weight: 700; font-family: 'Montserrat', sans-serif; }
-        
-        .btn-table { display: inline-block; background: linear-gradient(90deg, var(--accent1), var(--accent2)); color: #000; padding: 12px 24px; border-radius: 4px; font-weight: 800; font-size: 0.95em; font-family: 'Montserrat', sans-serif; text-transform: uppercase; transition: transform 0.2s; white-space: nowrap; }
-        .btn-table:hover { transform: scale(1.05); box-shadow: 0 0 15px rgba(0, 242, 254, 0.4); }
-    
-        /* Mobile & Tablet Responsiveness */
-        @media (max-width: 768px) {
-            nav { padding: 15px 15px !important; justify-content: center !important; }
-            nav > a:first-child { font-size: 1.1em !important; margin-bottom: 10px; width: 100%; justify-content: center; }
-            nav > a:first-child img { height: 32px !important; }
-            nav > div { width: 100%; justify-content: center; gap: 15px !important; }
-            .home-hero { padding: 60px 15px !important; }
-            h1.hero-title, h1 { font-size: 2.2em !important; line-height: 1.2 !important; }
-            h2.section-title { font-size: 1.6em !important; }
-            p.subtitle, p.desc { font-size: 1em !important; }
-            .trust-badges { gap: 10px !important; flex-wrap: wrap; }
-            .badge { padding: 6px 12px !important; font-size: 0.75em !important; }
-            main { padding: 0 15px !important; margin: 30px auto !important; }
-            .calc-promo { padding: 25px 15px !important; }
-            .author-box { flex-direction: column; text-align: center; }
-            .pros-cons { flex-direction: column; }
-            th, td { padding: 12px 10px !important; font-size: 0.85em; }
-            .btn-table { padding: 8px 12px !important; font-size: 0.8em !important; }
-            .featured-grid { grid-template-columns: 1fr; }
-            .featured-img { height: 140px; }
-        }
-        @media (max-width: 480px) {
-            nav > a:first-child span { font-size: 0.9em !important; }
-            h1.hero-title { font-size: 1.8em !important; }
-        }
-
-        /* Search Bar */
-        #dojo-search { position: relative; min-width: 240px; max-width: 320px; width: 100%; }
-        .ds-wrap { display: flex; align-items: center; background: var(--bg); border: 1px solid rgba(255,255,255,0.1); border-radius: 8px; padding: 0 12px; transition: border-color 0.2s; }
-        .ds-wrap:focus-within { border-color: var(--accent1); box-shadow: 0 0 12px rgba(0,242,254,0.12); }
-        .ds-icon { color: var(--subtext); flex-shrink: 0; opacity: 0.6; }
-        .ds-input { flex: 1; padding: 10px 8px; background: transparent; border: none; color: var(--text); font-family: 'Inter', sans-serif; font-size: 0.9em; outline: none; }
-        .ds-input::placeholder { color: rgba(212,212,216,0.4); }
-        .ds-clear { display: none; align-items: center; justify-content: center; background: none; border: none; color: var(--subtext); font-size: 1.2em; cursor: pointer; padding: 0 4px; line-height: 1; opacity: 0.5; transition: opacity 0.15s; flex-shrink: 0; }
-        .ds-clear:hover { opacity: 1; color: var(--accent1); }
-        .ds-drop { display: none; position: absolute; top: calc(100% + 6px); left: 0; right: 0; background: var(--surface); border: 1px solid rgba(0,242,254,0.2); border-radius: 10px; max-height: 340px; overflow-y: auto; z-index: 1000; box-shadow: 0 12px 40px rgba(0,0,0,0.5); }
-        .ds-item { display: block; padding: 14px 16px; border-bottom: 1px solid rgba(255,255,255,0.04); transition: background 0.12s; cursor: pointer; }
-        .ds-item:last-child { border-bottom: none; }
-        .ds-item:hover, .ds-sel { background: rgba(0,242,254,0.06); }
-        .ds-sel { border-left: 3px solid var(--accent1); padding-left: 13px; }
-        .ds-t { display: block; color: var(--text); font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 0.85em; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 3px; }
-        .ds-item:hover .ds-t, .ds-sel .ds-t { color: var(--accent1); }
-        .ds-d { display: block; color: var(--subtext); font-size: 0.8em; line-height: 1.4; }
-        .ds-none { padding: 20px; text-align: center; color: var(--subtext); font-size: 0.85em; }
-        .ds-drop mark { background: rgba(0,242,254,0.2); color: var(--accent1); padding: 0 2px; border-radius: 2px; }
-
-        @media (max-width: 768px) {
-            #dojo-search { min-width: 0; max-width: none; width: 100%; order: 3; margin-top: 8px; }
-        }
-
-        /* ── Trusted Hardware Accordion ── */
-        .hw-accordion { margin-bottom: 60px; }
-        .hw-item { border: 1px solid rgba(0,242,254,0.10); border-radius: 8px; margin-bottom: 6px; background: var(--surface); overflow: hidden; transition: border-color 0.25s; }
-        .hw-item.open { border-color: rgba(0,242,254,0.30); }
-        .hw-item.open { box-shadow: 0 0 18px rgba(0,242,254,0.06); }
-        .hw-header { width: 100%; display: flex; align-items: center; justify-content: space-between; padding: 15px 20px; background: none; border: none; color: var(--text); font-family: 'Montserrat',sans-serif; font-size: 0.9em; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; cursor: pointer; transition: color 0.2s; text-align: left; }
-        .hw-header:hover { color: var(--accent1); }
-        .hw-item.open .hw-header { color: var(--accent1); }
-        .hw-header-left { display: flex; align-items: center; gap: 10px; }
-        .hw-count { font-size: 0.68em; font-weight: 800; background: rgba(0,242,254,0.10); color: var(--accent1); padding: 2px 10px; border-radius: 10px; letter-spacing: 0; }
-        .hw-chevron { transition: transform 0.3s ease; opacity: 0.4; font-size: 0.75em; }
-        .hw-item.open .hw-chevron { transform: rotate(180deg); opacity: 1; color: var(--accent1); }
-        .hw-panel { max-height: 0; overflow: hidden; transition: max-height 0.35s ease; }
-        .hw-panel-inner { padding: 0 20px 16px; display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 12px; }
-        .hw-card { background: var(--bg); border: 1px solid rgba(255,255,255,0.04); border-radius: 8px; padding: 18px; transition: border-color 0.25s, transform 0.2s; display: flex; flex-direction: column; }
-        .hw-card:hover { border-color: rgba(0,242,254,0.22); transform: translateY(-2px); }
-        .hw-card-name { font-family: 'Montserrat',sans-serif; font-weight: 800; font-size: 0.88em; color: var(--text); margin: 0 0 5px; text-transform: uppercase; letter-spacing: 0.5px; }
-        .hw-card-adv { font-size: 0.80em; color: var(--subtext); line-height: 1.5; margin: 0 0 14px; flex: 1; }
-        .hw-card .btn-table { font-size: 0.73em; padding: 6px 14px; align-self: flex-start; }
-        @media (max-width: 600px) {
-            .hw-header { padding: 13px 16px; font-size: 0.82em; }
-            .hw-panel-inner { padding: 0 12px 14px; grid-template-columns: 1fr; }
-        }
-
-        /* Home office pick */
-        .sale-weekend { display: flex; gap: 22px; align-items: center; margin: 0 0 48px; padding: 16px; background: var(--surface); border: 1px solid rgba(0, 242, 254, 0.22); border-radius: 12px; }
-        .sale-weekend-media { flex: 0 0 280px; aspect-ratio: 16 / 9; border-radius: 8px; overflow: hidden; display: block; }
-        .sale-weekend-media img { width: 100%; height: 100%; object-fit: cover; display: block; }
-        .sale-weekend-copy { min-width: 0; }
-        .sale-weekend-copy h2 { margin: 0 0 8px; font-size: 1.25em; line-height: 1.3; letter-spacing: 0.4px; }
-        .sale-weekend-copy h2 a { color: var(--text); }
-        .sale-weekend-copy h2 a:hover { color: var(--accent1); }
-        .sale-weekend-copy p { margin: 0 0 14px; color: var(--subtext); font-size: 0.95em; line-height: 1.55; font-family: 'Inter', sans-serif; text-transform: none; }
-        @media (max-width: 768px) {
-            .sale-weekend { flex-direction: column; align-items: stretch; padding: 12px; }
-            .sale-weekend-media { flex: none; width: 100%; }
-        }
-
-        /* Hero CTAs */
-        .hero-ctas { display: flex; justify-content: center; align-items: center; gap: 14px; margin-top: 36px; flex-wrap: wrap; }
-        .hero-ctas .btn-table { font-size: 1em; padding: 16px 28px; }
-        .hero-ctas .btn-outline { background: rgba(9, 9, 11, 0.45); }
-        #dojo-essentials, #latest-intel { scroll-margin-top: 24px; }
-
-        /* Latest Intel filters */
-        .filter-bar { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 28px; }
-        .filter-chip { appearance: none; background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.12); color: var(--subtext); font-family: 'Montserrat', sans-serif; font-size: 0.72em; font-weight: 800; letter-spacing: 0.8px; text-transform: uppercase; padding: 8px 14px; border-radius: 999px; cursor: pointer; transition: border-color 0.2s, color 0.2s, background 0.2s, box-shadow 0.2s; }
-        .filter-chip:hover { border-color: var(--accent1); color: var(--accent1); }
-        .filter-chip.active { background: rgba(0, 242, 254, 0.12); border-color: var(--accent1); color: var(--accent1); box-shadow: 0 0 16px rgba(0, 242, 254, 0.15); }
-        .filter-chip:focus-visible { outline: 2px solid var(--accent1); outline-offset: 2px; }
-        .grid .card.is-hidden { display: none; }
-        .intel-empty { color: var(--subtext); text-align: center; margin: 0 0 40px; }
-        .intel-empty[hidden] { display: none; }
-
-        @media (max-width: 480px) {
-            .hero-ctas { flex-direction: column; align-items: stretch; width: 100%; max-width: 320px; margin-left: auto; margin-right: auto; }
-            .hero-ctas .btn-table, .hero-ctas .btn-outline { text-align: center; }
-        }
-    </style>
 
     <!-- Favicon -->
     <link rel="icon" type="image/png" href="/favicon-32.png">
@@ -239,13 +68,10 @@ layout: null
     </script>
     <link rel="stylesheet" href="/assets/css/site.css">
 </head>
-<body>
+<body class="editorial-page">
     {% include site-header.html %}
-
-    
-    <main id="main-content" class="site-main">
 <div class="home-hero">
-        <h1 class="hero-title">SMARTDESK<span style="color: var(--text);">DOJO</span></h1>
+        <h1 class="hero-title">SMARTDESK<span class="hero-title-rest">DOJO</span></h1>
         <p class="subtitle">BATTLESTATION HQ: RESEARCHED PICKS FOR WFH PROS, DEVS, & GAMERS.</p>
         <div class="trust-badges">
             <div class="badge"><svg width="18" height="18" aria-hidden="true" fill="currentColor" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg> RESEARCHED PICKS</div>
@@ -257,13 +83,16 @@ layout: null
             <a href="/setup-report.html" class="btn-outline">Setup Report</a>
         </div>
     </div>
-        <aside class="sale-weekend" id="december-gift-pick" aria-label="Home office pick: monitor light bars">
-            <a class="sale-weekend-media" href="/articles/best-monitor-light-bars-2026.html">
-                <img src="/monitor-light-bar-hero.webp" alt="Dual-monitor desk with a laptop, keyboard, and boom microphone" width="1600" height="900">
+            {% include category-nav.html %}
+
+    
+    <main id="main-content" class="site-main editorial-main">
+<aside class="sale-weekend" id="december-gift-pick" aria-label="Home office pick: monitor light bars">
+            <a class="sale-weekend-media" href="/articles/best-monitor-light-bars-2026.html"><picture><source type="image/webp" srcset="/images/r/monitor-light-bar-hero-480.webp 480w, /images/r/monitor-light-bar-hero-960.webp 960w, /images/r/monitor-light-bar-hero.webp 1600w" sizes="(max-width: 980px) 100vw, 50vw"><img src="/monitor-light-bar-hero.webp" alt="Dual-monitor desk with a laptop, keyboard, and boom microphone" width="1600" height="900" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='/standing-desk-hero.jpg'"></picture>
             </a>
             <div class="sale-weekend-copy">
-                <span class="featured-badge">Home office pick</span>
-                <h2><a href="/articles/best-monitor-light-bars-2026.html">Best monitor light bars, compared on specs</a></h2>
+                <span class="featured-badge home-pick">Home office pick</span>
+                <h2><a class="title-link" href="/articles/best-monitor-light-bars-2026.html">Best monitor light bars, compared on specs</a></h2>
                 <p>Seven bars compared on published CRI, color temperature, stated lux, clamp fit, and USB power. A small desk light that clips to the monitor. The <a href="/articles/cyber-monday-monitor-light-bar-deals-2026.html" style="color: var(--accent1);">2027 buyer guide</a> covers clamp fit, USB power, and curve. Check the live Amazon price.</p>
                 <a href="/articles/best-monitor-light-bars-2026.html" class="btn-table">Read the guide</a>
             </div>
@@ -272,46 +101,46 @@ layout: null
         <p style="color: var(--subtext); margin-bottom: 25px;">Start here. These are the pieces every battlestation builder should read, our most referenced, most shared, highest-impact work.</p>
         <div class="featured-grid">
             <div class="featured-card">
-                <div class="featured-img" style="background-image: url('/desk-lamp-hero.jpg');"></div>
+                <div class="card-media"><picture><source type="image/webp" srcset="/images/r/desk-lamp-hero-480.webp 480w, /images/r/desk-lamp-hero-960.webp 960w, /images/r/desk-lamp-hero.webp 1600w" sizes="(max-width: 680px) 100vw, (max-width: 980px) 50vw, 33vw"><img src="/desk-lamp-hero.jpg" alt="Best Desk Lamps &amp; Task Lighting" loading="lazy" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='/standing-desk-hero.jpg'"></picture></div>
                 <div class="featured-content">
-                    <span class="featured-badge">Home office pick</span>
-                    <h3><a href="/articles/best-desk-lamps-task-lighting-2026.html">Best Desk Lamps &amp; Task Lighting</a></h3>
+                    <span class="featured-badge home-pick">Home office pick</span>
+                    <h3><a class="title-link" href="/articles/best-desk-lamps-task-lighting-2026.html">Best Desk Lamps &amp; Task Lighting</a></h3>
                     <p>Desk lamps compared on CRI, color temperature, and coverage, using manufacturer specs and published reviews.</p>
                     <a href="/articles/best-desk-lamps-task-lighting-2026.html" class="btn-table">Read the Guide</a>
                 </div>
             </div>
             <div class="featured-card">
-                <div class="featured-img" style="background-image: url('/ergonomic-chair-hero.jpg');"></div>
+                <div class="card-media"><picture><source type="image/webp" srcset="/images/r/ergonomic-chair-hero-480.webp 480w, /images/r/ergonomic-chair-hero-960.webp 960w, /images/r/ergonomic-chair-hero.webp 1600w" sizes="(max-width: 680px) 100vw, (max-width: 980px) 50vw, 33vw"><img src="/ergonomic-chair-hero.jpg" alt="Best Office Chairs Under $500 (2026): Ergonomic Picks" loading="lazy" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='/standing-desk-hero.jpg'"></picture></div>
                 <div class="featured-content">
                     <span class="featured-badge">MOST POPULAR</span>
-                    <h3><a href="/articles/best-ergonomic-chairs-under-500-2026.html">Best Office Chairs Under $500 (2026): Ergonomic Picks</a></h3>
+                    <h3><a class="title-link" href="/articles/best-ergonomic-chairs-under-500-2026.html">Best Office Chairs Under $500 (2026): Ergonomic Picks</a></h3>
                     <p>Haworth Breck, Steelcase Series 1, and Sihoo Doro C300 Pro compared on adjustments, warranty, and weight capacity. A buyer's guide for this chair budget.</p>
                     <a href="/articles/best-ergonomic-chairs-under-500-2026.html" class="btn-table">Read the Guide</a>
                 </div>
             </div>
             <div class="featured-card">
-                <div class="featured-img" style="background-image: url('/standing-desk-hero.jpg');"></div>
+                <div class="card-media"><picture><source type="image/webp" srcset="/images/r/standing-desk-hero-480.webp 480w, /images/r/standing-desk-hero-960.webp 960w, /images/r/standing-desk-hero.webp 1920w" sizes="(max-width: 680px) 100vw, (max-width: 980px) 50vw, 33vw"><img src="/standing-desk-hero.jpg" alt="The Standing Desk Revolution" loading="lazy" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='/standing-desk-hero.jpg'"></picture></div>
                 <div class="featured-content">
                     <span class="featured-badge">DEFINITIVE OVERVIEW</span>
-                    <h3><a href="/articles/standing-desk-revolution-2026.html">The Standing Desk Revolution</a></h3>
+                    <h3><a class="title-link" href="/articles/standing-desk-revolution-2026.html">The Standing Desk Revolution</a></h3>
                     <p>The market crossed 9.1 billion dollars. 67% of Fortune 500 deploy sit-stand workstations. Here's the data, the science, and the 3 desks worth your money.</p>
                     <a href="/articles/standing-desk-revolution-2026.html" class="btn-table">Read the Guide</a>
                 </div>
             </div>
             <div class="featured-card">
-                <div class="featured-img" style="background-image: url('/monitor-arm-hero.jpg');"></div>
+                <div class="card-media"><picture><source type="image/webp" srcset="/images/r/monitor-arm-hero-480.webp 480w, /images/r/monitor-arm-hero-960.webp 960w, /images/r/monitor-arm-hero.webp 1200w" sizes="(max-width: 680px) 100vw, (max-width: 980px) 50vw, 33vw"><img src="/monitor-arm-hero.jpg" alt="Best Monitor Arms 2026: Single, Dual &amp; Ultrawide by Weight" loading="lazy" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='/standing-desk-hero.jpg'"></picture></div>
                 <div class="featured-content">
                     <span class="featured-badge">STAFF PICK</span>
-                    <h3><a href="/articles/best-monitor-arms-2026.html">Best Monitor Arms 2026: Single, Dual &amp; Ultrawide by Weight</a></h3>
+                    <h3><a class="title-link" href="/articles/best-monitor-arms-2026.html">Best Monitor Arms 2026: Single, Dual &amp; Ultrawide by Weight</a></h3>
                     <p>Single, dual, and ultrawide monitor arms compared by listed weight and budget. Picks: HUANUO FlowLift, HUANUO Dual, Ergotron LX, and a 59 lb ultrawide arm.</p>
                     <a href="/articles/best-monitor-arms-2026.html" class="btn-table">Read the Guide</a>
                 </div>
             </div>
             <div class="featured-card">
-                <div class="featured-img" style="background-image: url('https://www.image2url.com/r2/default/images/1779644606536-ef5c0057-2a4a-4c32-ba9c-9ac7372c4458.jpg');"></div>
+                <div class="card-media"><img src="https://www.image2url.com/r2/default/images/1779644606536-ef5c0057-2a4a-4c32-ba9c-9ac7372c4458.jpg" alt="Complete Cable Management Guide" loading="lazy" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='/standing-desk-hero.jpg'"></div>
                 <div class="featured-content">
                     <span class="featured-badge">HIGHEST UTILITY</span>
-                    <h3><a href="/articles/standing-desk-cable-management-guide-2026.html">Complete Cable Management Guide</a></h3>
+                    <h3><a class="title-link" href="/articles/standing-desk-cable-management-guide-2026.html">Complete Cable Management Guide</a></h3>
                     <p>From zip ties to enclosed raceway systems: hide every cable on your sit-stand desk with slack math so nothing disconnects at standing height.</p>
                     <a href="/articles/standing-desk-cable-management-guide-2026.html" class="btn-table">Read the Guide</a>
                 </div>
@@ -327,325 +156,352 @@ layout: null
             <button type="button" class="filter-chip" data-filter="keyboards" aria-pressed="false">Keyboards &amp; Mice</button>
             <button type="button" class="filter-chip" data-filter="lighting" aria-pressed="false">Lighting &amp; Cables</button>
         </div>
-        <div class="grid" id="intel-grid">
-            <a href="/articles/benq-screenbar-halo-2-vs-quntis-2026.html" class="card" data-category="lighting">
-                <div class="card-img" style="background-image: url('/benq-halo-2-vs-quntis-hero.jpg');"></div>
-                <div class="card-content">
-                    <h3>BENQ SCREENBAR HALO 2 VS QUNTIS SCREENLINEAR PRO (2026)</h3>
-                    <p class="card-desc">Halo 2 for a rear backlight, wireless puck, and 15W USB-C. Quntis ScreenLinear Pro for a 24–27 inch touch bar that can run from a monitor USB port.</p>
-                </div>
-            </a>
-            <a href="/articles/sony-wh-1000xm6-vs-bose-qc-ultra-2-wfh-2026.html" class="card" data-category="audio">
-                <div class="card-img" style="background-image: url('/sony-xm6-vs-bose-qc-ultra-2-hero.jpg');"></div>
-                <div class="card-content">
-                    <h3>SONY WH-1000XM6 VS BOSE QUIETCOMFORT ULTRA (2ND GEN) (2026): BEST ANC HEADPHONES FOR WFH?</h3>
-                    <p class="card-desc">Sony WH-1000XM6 for call mic clarity. Bose QuietComfort Ultra (2nd Gen) for all-day desk comfort and lossless wired USB-C audio from a laptop or dock.</p>
-                </div>
-            </a>
-            <a href="/articles/thunderbolt-4-vs-thunderbolt-5-docks-2026.html" class="card" data-category="lighting">
-                <div class="card-img" style="background-image: url('/thunderbolt-4-vs-thunderbolt-5-docks-hero.jpg');"></div>
-                <div class="card-content">
-                    <h3>THUNDERBOLT 4 VS THUNDERBOLT 5 DOCKS (2026): WHICH SHOULD YOU BUY FOR WFH?</h3>
-                    <p class="card-desc">Stay on Thunderbolt 4 for dual 4K 60Hz and 100W charging. Step up to Thunderbolt 5 for 80/120 Gbps, 140W, and 6K or high-refresh screens.</p>
-                </div>
-            </a>
-            <a href="/articles/ergotron-lx-vs-hx-monitor-arm-2026.html" class="card" data-category="monitors">
-                <div class="card-img" style="background-image: url('/ergotron-lx-vs-hx-hero.jpg');"></div>
-                <div class="card-content">
-                    <h3>ERGOTRON LX VS HX (2026): WHICH ARM HOLDS YOUR ULTRAWIDE?</h3>
-                    <p class="card-desc">Pick by panel weight. The LX holds 7–25 lb up to 34 inches. The HX holds 20–42 lb up to 49 inches. The HD pivot is for a deep 1000R screen such as the Odyssey G9.</p>
-                </div>
-            </a>
-            <a href="/articles/portable-desk-setup-work-from-anywhere-2026.html" class="card" data-category="desks">
-                <div class="card-img" style="background-image: url('/portable-desk-setup-hero.webp');"></div>
-                <div class="card-content">
+                <div id="intel-grid">
+        <section class="intel-section" id="desks-chairs">
+            <h2 class="cat-header">Desks &amp; Chairs</h2>
+            <div class="card-grid">
+            <a href="/articles/portable-desk-setup-work-from-anywhere-2026.html" class="card" data-category="desks" data-hub="desks-chairs">
+                <div class="card-media"><picture><source type="image/webp" srcset="/images/r/portable-desk-setup-hero-480.webp 480w, /images/r/portable-desk-setup-hero-960.webp 960w, /images/r/portable-desk-setup-hero.webp 1600w" sizes="(max-width: 680px) 100vw, (max-width: 980px) 50vw, 33vw"><img src="/portable-desk-setup-hero.webp" alt="PORTABLE DESK SETUP 2026: HOW TO WORK FROM ANYWHERE" loading="lazy" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='/standing-desk-hero.jpg'"></picture></div>
+                <div class="card-body">
                     <h3>PORTABLE DESK SETUP 2026: HOW TO WORK FROM ANYWHERE</h3>
                     <p class="card-desc">A light kit for a kitchen table or hotel desk: an eye-level stand, a second screen, and one charger for the week you are away.</p>
                 </div>
             </a>
-            <a href="/articles/best-monitors-work-from-home-coding-2026.html" class="card" data-category="monitors">
-                <div class="card-img" style="background-image: url('/best-monitors-wfh-coding-hero.webp');"></div>
-                <div class="card-content">
-                    <h3>BEST MONITORS FOR WORKING FROM HOME &amp; CODING (2026): ONE-CABLE USB-C PICKS</h3>
-                    <p class="card-desc">Prices checked December 10, 2026. Seven USB-C and Thunderbolt monitors, sorted by charging watts, text sharpness, and the job: dock, code, budget, ultrawide, or QD-OLED.</p>
-                </div>
-            </a>
-            <a href="/articles/best-under-desk-heaters-cold-home-office-2026.html" class="card" data-category="desks">
-                <div class="card-img" style="background-image: url('/best-under-desk-heaters-hero.webp');"></div>
-                <div class="card-content">
+            <a href="/articles/best-under-desk-heaters-cold-home-office-2026.html" class="card" data-category="desks" data-hub="desks-chairs">
+                <div class="card-media"><picture><source type="image/webp" srcset="/images/r/best-under-desk-heaters-hero-480.webp 480w, /images/r/best-under-desk-heaters-hero-960.webp 960w, /images/r/best-under-desk-heaters-hero.webp 1600w" sizes="(max-width: 680px) 100vw, (max-width: 980px) 50vw, 33vw"><img src="/best-under-desk-heaters-hero.webp" alt="COLD HOME OFFICE? BEST UNDER-DESK HEATERS &amp; HEATED DESK GEAR (2026)" loading="lazy" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='/standing-desk-hero.jpg'"></picture></div>
+                <div class="card-body">
                     <h3>COLD HOME OFFICE? BEST UNDER-DESK HEATERS &amp; HEATED DESK GEAR (2026)</h3>
                     <p class="card-desc">Warm the person, not the room: panels, footrests, and a heated desk pad, plus why a 1500W heater stays off the PC power strip.</p>
                 </div>
             </a>
-            <a href="/articles/best-budget-hall-effect-keyboards-under-100-2026.html" class="card" data-category="keyboards">
-                <div class="card-img" style="background-image: url('/budget-hall-effect-keyboards-hero.jpg');"></div>
-                <div class="card-content">
-                    <h3>BEST BUDGET HALL EFFECT KEYBOARDS UNDER $100 (2026)</h3>
-                    <p class="card-desc">Prices checked December 3, 2026. Seven budget Amazon magnetic keyboards, from a wired 60% to a tri-mode 75%. Check the live price.</p>
-                </div>
-            </a>
-            <a href="/articles/best-budget-standing-desks-under-300-2026.html" class="card" data-category="desks">
-                <div class="card-img" style="background-image: url('/budget-standing-desks-hero.jpg');"></div>
-                <div class="card-content">
+            <a href="/articles/best-budget-standing-desks-under-300-2026.html" class="card" data-category="desks" data-hub="desks-chairs">
+                <div class="card-media"><picture><source type="image/webp" srcset="/images/r/budget-standing-desks-hero-480.webp 480w, /images/r/budget-standing-desks-hero-960.webp 960w, /images/r/budget-standing-desks-hero.webp 1600w" sizes="(max-width: 680px) 100vw, (max-width: 980px) 50vw, 33vw"><img src="/budget-standing-desks-hero.jpg" alt="BEST BUDGET STANDING DESKS ON AMAZON (UNDER $300) FOR 2026" loading="lazy" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='/standing-desk-hero.jpg'"></picture></div>
+                <div class="card-body">
                     <h3>BEST BUDGET STANDING DESKS ON AMAZON (UNDER $300) FOR 2026</h3>
                     <p class="card-desc">Six budget standing desks: FlexiSpot EN1, ErGear, E6 Essential, SHW L-desk, and VIVO.</p>
                 </div>
             </a>
-            <a href="/articles/cyber-monday-monitor-light-bar-deals-2026.html" class="card" data-category="lighting">
-                <div class="card-img" style="background-image: url('/cyber-monday-monitor-light-bar-hero.webp');"></div>
-                <div class="card-content">
-                    <h3>MONITOR LIGHT BARS 2027: HOME OFFICE BUYER GUIDE</h3>
-                    <p class="card-desc">BenQ, Quntis, Yeelight, Xiaomi, and ONWAY compared on clamp fit, USB power, and curve. Check the live price.</p>
-                </div>
-            </a>
-            <a href="/articles/logitech-mx-vertical-vs-protoarc-em11-nl-2026.html" class="card" data-category="keyboards">
-                <div class="card-img" style="background-image: url('/mx-vertical-vs-protoarc-em11-hero.jpg'); background-position: center 60%;"></div>
-                <div class="card-content">
-                    <h3>LOGITECH MX VERTICAL VS PROTOARC EM11 NL</h3>
-                    <p class="card-desc">57&deg; full-size Logitech versus the smaller 58&deg; EM11 NL. Hand size decides it, and large hands should look at the EM11 Pro.</p>
-                </div>
-            </a>
-            <a href="/articles/complete-amazon-desk-setup-under-500-cyber-monday-2026.html" class="card" data-category="desks">
-                <div class="card-img" style="background-image: url('/desk-setup-under-500-hero.jpg');"></div>
-                <div class="card-content">
+            <a href="/articles/complete-amazon-desk-setup-under-500-cyber-monday-2026.html" class="card" data-category="desks" data-hub="desks-chairs">
+                <div class="card-media"><picture><source type="image/webp" srcset="/images/r/desk-setup-under-500-hero-480.webp 480w, /images/r/desk-setup-under-500-hero-960.webp 960w, /images/r/desk-setup-under-500-hero.webp 1600w" sizes="(max-width: 680px) 100vw, (max-width: 980px) 50vw, 33vw"><img src="/desk-setup-under-500-hero.jpg" alt="2027 HOME OFFICE: COMPLETE AMAZON DESK SETUP UNDER $500" loading="lazy" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='/standing-desk-hero.jpg'"></picture></div>
+                <div class="card-body">
                     <h3>2027 HOME OFFICE: COMPLETE AMAZON DESK SETUP UNDER $500</h3>
                     <p class="card-desc">FlexiSpot EN1, Ticova chair, and accessories with a lead cart. Converter path available. Check the live price.</p>
                 </div>
             </a>
-            <a href="/articles/cushion-lab-vs-everlasting-comfort-seat-cushion-2026.html" class="card" data-category="chairs">
-                <div class="card-img" style="background-image: url('/cushion-lab-vs-everlasting-comfort-hero.jpg');"></div>
-                <div class="card-content">
-                    <h3>CUSHION LAB VS EVERLASTING COMFORT SEAT CUSHION</h3>
-                    <p class="card-desc">Contoured 18-inch cradle versus a 14-inch U-cutout pad. Listed size, foam, and covers, matched to the chair you already own.</p>
-                </div>
-            </a>
-            <a href="/articles/keychron-k2-he-vs-q1-he-2026.html" class="card" data-category="keyboards">
-                <div class="card-img" style="background-image: url('/keychron-k2-he-vs-q1-he-hero.jpg');"></div>
-                <div class="card-content">
-                    <h3>KEYCHRON K2 HE VS Q1 HE</h3>
-                    <p class="card-desc">Same 75% magnetic-switch idea, different case. A 1 kg tray-mount board versus a 1.7 kg aluminum gasket keyboard with a knob.</p>
-                </div>
-            </a>
-            <a href="/articles/best-usb-mics-boom-arms-2026.html" class="card" data-category="audio">
-                <div class="card-img" style="background-image: url('/usb-mic-boom-arm-hero.jpg');"></div>
-                <div class="card-content">
-                    <h3>BEST USB MICS &amp; BOOM ARMS FOR WFH 2026: YOUR WEBCAM IS FINE. YOUR LAPTOP MIC ISN'T.</h3>
-                    <p class="card-desc">A 4K webcam still sounds like a laptop if the mic is in the keyboard. Shure MV7+ vs R&Oslash;DE PodMic USB vs Elgato Wave:3 MK.2 vs HyperX QuadCast 2, plus the boom arms that keep them out of frame.</p>
-                </div>
-            </a>
-
-            <a href="/articles/under-desk-keyboard-trays-guide.html" class="card" data-category="keyboards">
-                <div class="card-img" style="background-image: url('/keyboard-tray-hero.jpg');"></div>
-                <div class="card-content">
-                    <h3>UNDER-DESK KEYBOARD TRAYS: FIX YOUR STANDING DESK HEIGHT, KILL THE ARM PAIN</h3>
-                    <p class="card-desc">VIVO vs HUANUO vs Fellowes vs Humanscale: which under-desk keyboard tray actually fixes your standing desk height and kills arm pain for good?</p>
-                </div>
-            </a>
-
-            <a href="/articles/best-ergonomic-keyboards-2026.html" class="card" data-category="keyboards">
-                <div class="card-img" style="background-image: url('/ergonomic-keyboard-hero.jpg');"></div>
-                <div class="card-content">
-                    <h3>BEST ERGONOMIC KEYBOARDS 2026: SPLIT, WAVE AND WIRELESS</h3>
-                    <p class="card-desc">Ergo K860 vs Wave Keys vs HP 960 vs Keychron Q11: 7 ergonomic keyboards compared for wrist pain relief and split vs wave design. Budget, mid-range, and pro tiers.</p>
-                </div>
-            </a>
-
-            <a href="/articles/desk-power-management-guide.html" class="card" data-category="lighting">
-                <div class="card-img" style="background-image: url('/desk-power-hero.jpg');"></div>
-                <div class="card-content">
-                    <h3>DESK POWER MANAGEMENT: MOUNT YOUR POWER AND KILL THE CABLE CLUTTER</h3>
-                    <p class="card-desc">Mount your power strip at the desk edge instead of the floor. Anker Nano clamp vs Tessan vs Tripp Lite: desk-clamp power, joule ratings, cable routing.</p>
-                </div>
-            </a>
-            <a href="/articles/best-vertical-ergonomic-mice-2026.html" class="card" data-category="keyboards">
-                <div class="card-img" style="background-image: url('/ergonomic-mouse-hero.jpg');"></div>
-                <div class="card-content">
-                    <h3>BEST ERGONOMIC MICE 2026: VERTICAL MOUSE COMPARISON</h3>
-                    <p class="card-desc">Logitech MX Vertical vs Lift vs Razer Pro Click V2 vs Keychron M5 vs Anker: 6 ergonomic mice compared for wrist pain relief. Budget, mid-range, and pro tiers.</p>
-                </div>
-            </a>
-            <a href="/articles/office-chair-mats-hardwood-vs-carpet-guide.html" class="card" data-category="chairs">
-                <div class="card-img" style="background-image: url('/chair-mat-hero.jpg');"></div>
-                <div class="card-content">
+            <a href="/articles/office-chair-mats-hardwood-vs-carpet-guide.html" class="card" data-category="chairs" data-hub="desks-chairs">
+                <div class="card-media"><picture><source type="image/webp" srcset="/images/r/chair-mat-hero-480.webp 480w, /images/r/chair-mat-hero-960.webp 960w, /images/r/chair-mat-hero.webp 1600w" sizes="(max-width: 680px) 100vw, (max-width: 980px) 50vw, 33vw"><img src="/chair-mat-hero.jpg" alt="BEST OFFICE CHAIR MATS FOR HARDWOOD &amp; CARPET (2026)" loading="lazy" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='/standing-desk-hero.jpg'"></picture></div>
+                <div class="card-body">
                     <h3>BEST OFFICE CHAIR MATS FOR HARDWOOD &amp; CARPET (2026)</h3>
                     <p class="card-desc">Hardwood floors need polycarbonate. Carpet needs studded vinyl. Polycarbonate vs PVC, sizing, thickness, and what actually protects your floor.</p>
                 </div>
             </a>
-            <a href="/articles/monitor-arm-weight-capacity-guide.html" class="card" data-category="monitors">
-                <div class="card-img" style="background-image: url('/monitor-arm-weight-hero.jpg');"></div>
-                <div class="card-content">
-                    <h3>MONITOR ARM WEIGHT CAPACITY: WILL IT HOLD YOUR ULTRAWIDE? (2026)</h3>
-                    <p class="card-desc">Rated for 17 lbs but sagging at 15? Real-world weight capacity guide covering VESA standards, actual monitor weights by size, and why rated limits don't tell the full story.</p>
-                </div>
-            </a>
-            <a href="/articles/desktop-speakers-vs-headphones-wfh-audio.html" class="card" data-category="audio">
-                <div class="card-img" style="background-image: url('/speaker-hero.jpg');"></div>
-                <div class="card-content">
-                    <h3>DESKTOP SPEAKERS OR HEADPHONES: THE WFH AUDIO DECISION</h3>
-                    <p class="card-desc">Headset fatigue is real. Creative Pebble vs Edifier R1280T vs Klipsch ProMedia: which desktop speakers replace your headphones at moderate volume.</p>
-                </div>
-            </a>
-            <a href="/articles/best-desk-lamps-task-lighting-2026.html" class="card" data-category="lighting">
-                <div class="card-img" style="background-image: url('/desk-lamp-hero.jpg');"></div>
-                <div class="card-content">
-                    <h3>BEST DESK LAMPS &amp; TASK LIGHTING 2026: TAOTRONICS VS BENQ VS LEPOWER</h3>
-                    <p class="card-desc">TaoTronics vs BenQ vs LEPOWER vs OttLite: 6 LED desk lamps compared on published CRI, color temperature, and coverage. Budget, mid-range, and pro tiers.</p>
-                </div>
-            </a>
-            <a href="/articles/standing-desk-wobble-stability-fixes.html" class="card" data-category="desks">
-                <div class="card-img" style="background-image: url('/wobble-fix-hero.jpg');"></div>
-                <div class="card-content">
+            <a href="/articles/standing-desk-wobble-stability-fixes.html" class="card" data-category="desks" data-hub="desks-chairs">
+                <div class="card-media"><picture><source type="image/webp" srcset="/images/r/wobble-fix-hero-480.webp 480w, /images/r/wobble-fix-hero-960.webp 960w, /images/r/wobble-fix-hero.webp 1200w" sizes="(max-width: 680px) 100vw, (max-width: 980px) 50vw, 33vw"><img src="/wobble-fix-hero.jpg" alt="STANDING DESK WOBBLE: 7 STABILITY FIXES THAT ACTUALLY WORK" loading="lazy" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='/standing-desk-hero.jpg'"></picture></div>
+                <div class="card-body">
                     <h3>STANDING DESK WOBBLE: 7 STABILITY FIXES THAT ACTUALLY WORK</h3>
                     <p class="card-desc">Your desk shakes at max height? 7 fixes ranked by cost and floor type. Leveling feet, crossbars, wall anchors, and when to replace the whole desk.</p>
                 </div>
             </a>
-            <a href="/articles/best-seat-cushions-lumbar-support-2026.html" class="card" data-category="chairs">
-                <div class="card-img" style="background-image: url('/seat-cushion-hero.jpg');"></div>
-                <div class="card-content">
-                    <h3>BEST SEAT CUSHIONS & LUMBAR SUPPORTS 2026: CUSHION LAB VS EVERLASTING COMFORT VS COMFILIFE</h3>
-                    <p class="card-desc">Cushion Lab vs Everlasting Comfort vs ComfiLife vs Purple Double: 6 seat cushions compared on cutout shape, foam density, and strap fit. Budget, mid-range, and pro tiers.</p>
-                </div>
-            </a>
-            <a href="/articles/best-desk-shelves-monitor-risers-2026.html" class="card" data-category="monitors">
-                <div class="card-img" style="background-image: url('/desk-shelf-hero.jpg');"></div>
-                <div class="card-content">
-                    <h3>BEST DESK SHELVES &amp; MONITOR RISERS 2026: WALNUT &amp; BAMBOO</h3>
-                    <p class="card-desc">Walnut, bamboo, and budget dual-monitor desk shelves and risers compared on width, under-shelf clearance, and rated load for a best desk shelf buy.</p>
-                </div>
-            </a>
-            <a href="/articles/best-under-desk-exercise-equipment-2026.html" class="card" data-category="desks">
-                <div class="card-img" style="background-image: url('/under-desk-exercise-hero.jpg');"></div>
-                <div class="card-content">
+            <a href="/articles/best-under-desk-exercise-equipment-2026.html" class="card" data-category="desks" data-hub="desks-chairs">
+                <div class="card-media"><picture><source type="image/webp" srcset="/images/r/under-desk-exercise-hero-480.webp 480w, /images/r/under-desk-exercise-hero-960.webp 960w, /images/r/under-desk-exercise-hero.webp 1200w" sizes="(max-width: 680px) 100vw, (max-width: 980px) 50vw, 33vw"><img src="/under-desk-exercise-hero.jpg" alt="BEST UNDER-DESK BIKES &amp; ELLIPTICALS 2026: STAY ACTIVE DURING MEETINGS" loading="lazy" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='/standing-desk-hero.jpg'"></picture></div>
+                <div class="card-body">
                     <h3>BEST UNDER-DESK BIKES & ELLIPTICALS 2026: STAY ACTIVE DURING MEETINGS</h3>
                     <p class="card-desc">DeskCycle 2 vs Cubii Move vs FlexCycle Plus vs Yosuda: magnetic vs friction resistance, real noise levels during Zoom calls, and which under-desk exerciser you'll actually use daily.</p>
                 </div>
             </a>
-                        <a href="/articles/best-standing-desk-converters-2026.html" class="card" data-category="desks">
-                <div class="card-img" style="background-image: url('/standing-desk-converter-hero.jpg');"></div>
-                <div class="card-content">
+            <a href="/articles/best-standing-desk-converters-2026.html" class="card" data-category="desks" data-hub="desks-chairs">
+                <div class="card-media"><picture><source type="image/webp" srcset="/images/r/standing-desk-converter-hero-480.webp 480w, /images/r/standing-desk-converter-hero-960.webp 960w, /images/r/standing-desk-converter-hero.webp 1200w" sizes="(max-width: 680px) 100vw, (max-width: 980px) 50vw, 33vw"><img src="/standing-desk-converter-hero.jpg" alt="BEST STANDING DESK CONVERTERS 2026: VARIDESK ALTERNATIVES COMPARED" loading="lazy" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='/standing-desk-hero.jpg'"></picture></div>
+                <div class="card-body">
                     <h3>BEST STANDING DESK CONVERTERS 2026: VARIDESK ALTERNATIVES COMPARED</h3>
                     <p class="card-desc">Varidesk Pro Plus 36 versus FlexiSpot, VIVO, and Ergotron WorkFit-T. Compared on width, lift, and capacity.</p>
                 </div>
             </a>
-            <a href="/articles/walking-pad-30-day-data-results.html" class="card" data-category="desks">
-                <div class="card-img" style="background-image: url('/walking-pad-30day-hero.jpg');"></div>
-                <div class="card-content">
+            <a href="/articles/walking-pad-30-day-data-results.html" class="card" data-category="desks" data-hub="desks-chairs">
+                <div class="card-media"><picture><source type="image/webp" srcset="/images/r/walking-pad-30day-hero-480.webp 480w, /images/r/walking-pad-30day-hero-960.webp 960w, /images/r/walking-pad-30day-hero.webp 1200w" sizes="(max-width: 680px) 100vw, (max-width: 980px) 50vw, 33vw"><img src="/walking-pad-30day-hero.jpg" alt="WALKING PAD AFTER A MONTH: NOISE, NOVELTY, AND BELT TRACKING" loading="lazy" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='/standing-desk-hero.jpg'"></picture></div>
+                <div class="card-body">
                     <h3>WALKING PAD AFTER A MONTH: NOISE, NOVELTY, AND BELT TRACKING</h3>
                     <p class="card-desc">What a month with a walking pad tends to look like: the novelty drop, call noise, belt tracking, and which models fit a standing desk.</p>
                 </div>
             </a>
-            <a href="/articles/best-noise-canceling-headphones-wfh-2026.html" class="card" data-category="audio">
-                <div class="card-img" style="background-image: url('/headphones-hero.jpg');"></div>
-                <div class="card-content">
-                    <h3>BEST NOISE-CANCELING HEADPHONES FOR WFH 2026: SONY XM6 VS BOSE VS AIRPODS MAX 2</h3>
-                    <p class="card-desc">Sony WH-1000XM6 vs Bose QC Ultra 2 vs AirPods Max 2 vs Momentum 5: which ANC headphones crush leaf blowers, kids, and construction noise? Prime Day deal targets inside.</p>
-                </div>
-            </a>
-            <a href="/articles/best-usb-c-docking-stations-thunderbolt-2026.html" class="card" data-category="lighting">
-                <div class="card-img" style="background-image: url('/docking-station-hero.webp');"></div>
-                <div class="card-content">
-                    <h3>Best Thunderbolt Hub 2026: TB4, TB5 and USB-C Dock Picks</h3>
-                    <p class="card-desc">Compare Thunderbolt 4, Thunderbolt 5, and budget USB-C docking stations and hubs across budget, mid-range, and pro tiers by ports, 4K, and charging.</p>
-                </div>
-            </a>
-            <a href="/articles/dual-monitor-setup-measurements-ergonomics.html" class="card" data-category="monitors">
-                <div class="card-img" style="background-image: url('/dual-monitor-hero.jpg');"></div>
-                <div class="card-content">
-                    <h3>DUAL MONITOR SETUP: EXACT MEASUREMENTS FOR ERGONOMICS</h3>
-                    <p class="card-desc">Stop guessing at arm's length. Exact dual monitor specs for 24, 27, and 32-inch screens: viewing distance, screen angle, desk depth minimums, and the monitor arms that make it all work.</p>
-                </div>
-            </a>
-            <a href="/articles/best-webcams-video-lighting-2026.html" class="card" data-category="lighting">
-                <div class="card-img" style="background-image: url('/webcam-lighting-hero.jpg');"></div>
-                <div class="card-content">
-                    <h3>BEST WEBCAMS WITH LIGHT 2026: RING LIGHT &amp; VIDEO LIGHTING</h3>
-                    <p class="card-desc">Best webcam with light: NexiGo N930AF built-in ring light, plus Logitech MX Brio, Insta360 Link 2 Pro, and desk video lighting.</p>
-                </div>
-            </a>
-            <a href="/articles/best-anti-fatigue-mats-footrests-2026.html" class="card" data-category="desks">
-                <div class="card-img" style="background-image: url('/anti-fatigue-mat-hero.jpg');"></div>
-                <div class="card-content">
-                    <h3>BEST ANTI-FATIGUE MATS & FOOTRESTS 2026: TOPO VS COMFILIFE VS CUSHION LAB</h3>
-                    <p class="card-desc">Seven mats and footrests compared. The Topo's contoured surface is the premium standing-desk pick, and the ComfiLife is the budget mat owners keep.</p>
-                </div>
-            </a>
-            <a href="/articles/best-macropads-stream-decks-2026.html" class="card" data-category="keyboards">
-                <div class="card-img" style="background-image: url('/macropad-stream-deck-hero.jpg');"></div>
-                <div class="card-content">
-                    <h3>BEST MACROPADS & STREAM DECKS 2026: ELGATO VS MOUNTAIN VS QMK</h3>
-                    <p class="card-desc">Elgato Stream Deck MK.2, Megalodon triple knob, and the Double Knob KB16. LCD keys or mechanical switches.</p>
-                </div>
-            </a>
-            <a href="/articles/best-desk-mats-mousepads-2026.html" class="card" data-category="keyboards">
-                <div class="card-img" style="background-image: url('/desk-mat-hero.webp');"></div>
-                <div class="card-content">
-                    <h3>BEST DESK MATS &amp; MOUSEPADS 2026: WOOL, XL CLOTH</h3>
-                    <p class="card-desc">Graf Lantz merino wool (31 by 19.5 in), Orbitkey vegan leather, and the Razer Gigantus V2 3XL cloth pad. Size and material notes.</p>
-                </div>
-            </a>
-            <a href="/articles/best-monitor-light-bars-2026.html" class="card" data-category="lighting">
-                <div class="card-img" style="background-image: url('/monitor-light-bar-hero.webp');"></div>
-                <div class="card-content">
-                    <h3>Best Monitor Light Bar 2026: No Screen Glare</h3>
-                    <p class="card-desc">Halo 2 adds a backlight and a motion sensor. Quntis is the touch bar with auto-dimming. Compare CRI and whether the beam lights the desk or the screen.</p>
-                </div>
-            </a>
-            <a href="/articles/best-under-desk-pc-mounts-2026.html" class="card" data-category="desks">
-                <div class="card-img" style="background-image: url('/pc-mount-hero.jpg');"></div>
-                <div class="card-content">
-                    <h3>BEST UNDER-DESK PC MOUNTS 2026: VIVO VS DEZCTOP VS KENDALL HOWARD</h3>
-                    <p class="card-desc">Five mounts compared on weight capacity, clearance, and installation. The VIVO mount is the budget holder; the Dezctop adds a sliding adjustment.</p>
-                </div>
-            </a>
-            <a href="/articles/active-workstation-walking-pads-2026.html" class="card" data-category="desks">
-                <div class="card-img" style="background-image: url('/walking-pad-hero.jpg');"></div>
-                <div class="card-content">
+            <a href="/articles/active-workstation-walking-pads-2026.html" class="card" data-category="desks" data-hub="desks-chairs">
+                <div class="card-media"><picture><source type="image/webp" srcset="/images/r/walking-pad-hero-480.webp 480w, /images/r/walking-pad-hero-960.webp 960w, /images/r/walking-pad-hero.webp 1168w" sizes="(max-width: 680px) 100vw, (max-width: 980px) 50vw, 33vw"><img src="/walking-pad-hero.jpg" alt="ACTIVE WORKSTATIONS &amp; WALKING PADS 2026: WALK WHILE YOU WORK" loading="lazy" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='/standing-desk-hero.jpg'"></picture></div>
+                <div class="card-body">
                     <h3>ACTIVE WORKSTATIONS & WALKING PADS 2026: WALK WHILE YOU WORK</h3>
                     <p class="card-desc">WalkingPad A1 Pro vs LifeSpan TR1200 vs Egofit Walker Pro compared on published noise, belt size, and standing-desk clearance.</p>
                 </div>
             </a>
-            <a href="/articles/ai-mice-vs-traditional-productivity-2026.html" class="card" data-category="keyboards">
-                <div class="card-img" style="background-image: url('/ai-mouse-hero.jpg');"></div>
-                <div class="card-content">
-                    <h3>AI MICE VS TRADITIONAL: DO SMART MICE ACTUALLY SAVE TIME?</h3>
-                    <p class="card-desc">Logitech Signature AI versus ordinary productivity mice: what the voice and shortcut features actually add, from published specs and owner reports.</p>
-                </div>
-            </a>
-            <a href="/articles/depth-dilemma-ultrawide-desks.html" class="card" data-category="desks">
-                <div class="card-img" style="background-image: url('/depth-dilemma-ultrawide.jpg');"></div>
-                <div class="card-content">
-                    <h3>BEST DESK DEPTH FOR ULTRAWIDE MONITORS 2026: 24 INCHES FAILS</h3>
-                    <p class="card-desc">A 24-inch desk leaves a 49-inch ultrawide too close. Ergotron HX, a VIVO 49-inch arm, and a 15-inch clamp-on shelf.</p>
-                </div>
-            </a>
-            <a href="/articles/hall-effect-keyboards-productivity-2026.html" class="card" data-category="keyboards">
-                <div class="card-img" style="background-image: url('/hall-effect-keyboard-hero.webp');"></div>
-                <div class="card-content">
-                    <h3>Best Hall Effect Keyboard 2026: Set Actuation</h3>
-                    <p class="card-desc">Looking for the best hall effect keyboard? Set actuation from about 0.1 mm. It will not make you type faster. Check the layout and the driver for your OS.</p>
-                </div>
-            </a>
-            <a href="/articles/laptop-screen-extenders-2026.html" class="card" data-category="monitors">
-                <div class="card-img" style="background-image: url('/screen-extender-hero.jpg');"></div>
-                <div class="card-content">
-                    <h3>Best Laptop Screen Extender 2026: Dual to Quad</h3>
-                    <p class="card-desc">A laptop screen extender hangs on the lid. Compare a one-cable dual, 14-inch triples, and a 15.6-inch quad on panel size, power draw, and hinge design.</p>
-                </div>
-            </a>
-            <a href="/articles/ultimate-ergonomic-desk-setup.html" class="card" data-category="desks">
-                <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1598550476439-6847785fcea6?q=80&w=1200&auto=format&fit=crop');"></div>
-                <div class="card-content">
-                    <h3>THE ULTIMATE ERGONOMIC DESK SETUP: EVERY COMPONENT, EVERY BUDGET</h3>
-                    <p class="card-desc">Complete ergonomic desk build guide: chair, desk, monitor arm, lighting, mats, and cable management at budget, mid-range, and pro setup tiers.</p>
-                </div>
-            </a>
-            <a href="/articles/under-desk-treadmills-walking-pads-standing-desk.html" class="card" data-category="desks">
-                <div class="card-img" style="background-image: url('/walking-pad-under-desk-hero.jpg');"></div>
-                <div class="card-content">
+            <a href="/articles/under-desk-treadmills-walking-pads-standing-desk.html" class="card" data-category="desks" data-hub="desks-chairs">
+                <div class="card-media"><picture><source type="image/webp" srcset="/images/r/walking-pad-under-desk-hero-480.webp 480w, /images/r/walking-pad-under-desk-hero-960.webp 960w, /images/r/walking-pad-under-desk-hero.webp 1200w" sizes="(max-width: 680px) 100vw, (max-width: 980px) 50vw, 33vw"><img src="/walking-pad-under-desk-hero.jpg" alt="UNDER-DESK TREADMILLS &amp; WALKING PADS: STANDING DESK CLEARANCE GUIDE 2026" loading="lazy" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='/standing-desk-hero.jpg'"></picture></div>
+                <div class="card-body">
                     <h3>UNDER-DESK TREADMILLS &amp; WALKING PADS: STANDING DESK CLEARANCE GUIDE 2026</h3>
                     <p class="card-desc">Goplus vs WalkingPad A1 Pro vs UREVO Strol Air: which under-desk treadmill fits under your standing desk? Clearance specs, noise data, typing-while-walking tradeoffs, and the desk-height math Wirecutter misses.</p>
                 </div>
             </a>
+            </div>
+        </section>
+        <section class="intel-section" id="monitors-lighting">
+            <h2 class="cat-header">Monitors &amp; Lighting</h2>
+            <div class="card-grid">
+            <a href="/articles/best-monitors-work-from-home-coding-2026.html" class="card" data-category="monitors" data-hub="monitors-lighting">
+                <div class="card-media"><picture><source type="image/webp" srcset="/images/r/best-monitors-wfh-coding-hero-480.webp 480w, /images/r/best-monitors-wfh-coding-hero-960.webp 960w, /images/r/best-monitors-wfh-coding-hero.webp 1600w" sizes="(max-width: 680px) 100vw, (max-width: 980px) 50vw, 33vw"><img src="/best-monitors-wfh-coding-hero.webp" alt="BEST MONITORS FOR WORKING FROM HOME &amp; CODING (2026): ONE-CABLE USB-C PICKS" loading="lazy" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='/standing-desk-hero.jpg'"></picture></div>
+                <div class="card-body">
+                    <h3>BEST MONITORS FOR WORKING FROM HOME &amp; CODING (2026): ONE-CABLE USB-C PICKS</h3>
+                    <p class="card-desc">Prices checked December 10, 2026. Seven USB-C and Thunderbolt monitors, sorted by charging watts, text sharpness, and the job: dock, code, budget, ultrawide, or QD-OLED.</p>
+                </div>
+            </a>
+            <a href="/articles/cyber-monday-monitor-light-bar-deals-2026.html" class="card" data-category="lighting" data-hub="monitors-lighting">
+                <div class="card-media"><picture><source type="image/webp" srcset="/images/r/cyber-monday-monitor-light-bar-hero-480.webp 480w, /images/r/cyber-monday-monitor-light-bar-hero-960.webp 960w, /images/r/cyber-monday-monitor-light-bar-hero.webp 1600w" sizes="(max-width: 680px) 100vw, (max-width: 980px) 50vw, 33vw"><img src="/cyber-monday-monitor-light-bar-hero.webp" alt="MONITOR LIGHT BARS 2027: HOME OFFICE BUYER GUIDE" loading="lazy" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='/standing-desk-hero.jpg'"></picture></div>
+                <div class="card-body">
+                    <h3>MONITOR LIGHT BARS 2027: HOME OFFICE BUYER GUIDE</h3>
+                    <p class="card-desc">BenQ, Quntis, Yeelight, Xiaomi, and ONWAY compared on clamp fit, USB power, and curve. Check the live price.</p>
+                </div>
+            </a>
+            <a href="/articles/desk-power-management-guide.html" class="card" data-category="lighting" data-hub="monitors-lighting">
+                <div class="card-media"><picture><source type="image/webp" srcset="/images/r/desk-power-hero-480.webp 480w, /images/r/desk-power-hero-960.webp 960w, /images/r/desk-power-hero.webp 1200w" sizes="(max-width: 680px) 100vw, (max-width: 980px) 50vw, 33vw"><img src="/desk-power-hero.jpg" alt="DESK POWER MANAGEMENT: MOUNT YOUR POWER AND KILL THE CABLE CLUTTER" loading="lazy" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='/standing-desk-hero.jpg'"></picture></div>
+                <div class="card-body">
+                    <h3>DESK POWER MANAGEMENT: MOUNT YOUR POWER AND KILL THE CABLE CLUTTER</h3>
+                    <p class="card-desc">Mount your power strip at the desk edge instead of the floor. Anker Nano clamp vs Tessan vs Tripp Lite: desk-clamp power, joule ratings, cable routing.</p>
+                </div>
+            </a>
+            <a href="/articles/monitor-arm-weight-capacity-guide.html" class="card" data-category="monitors" data-hub="monitors-lighting">
+                <div class="card-media"><picture><source type="image/webp" srcset="/images/r/monitor-arm-weight-hero-480.webp 480w, /images/r/monitor-arm-weight-hero-960.webp 960w, /images/r/monitor-arm-weight-hero.webp 1200w" sizes="(max-width: 680px) 100vw, (max-width: 980px) 50vw, 33vw"><img src="/monitor-arm-weight-hero.jpg" alt="MONITOR ARM WEIGHT CAPACITY: WILL IT HOLD YOUR ULTRAWIDE? (2026)" loading="lazy" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='/standing-desk-hero.jpg'"></picture></div>
+                <div class="card-body">
+                    <h3>MONITOR ARM WEIGHT CAPACITY: WILL IT HOLD YOUR ULTRAWIDE? (2026)</h3>
+                    <p class="card-desc">Rated for 17 lbs but sagging at 15? Real-world weight capacity guide covering VESA standards, actual monitor weights by size, and why rated limits don't tell the full story.</p>
+                </div>
+            </a>
+            <a href="/articles/best-desk-shelves-monitor-risers-2026.html" class="card" data-category="monitors" data-hub="monitors-lighting">
+                <div class="card-media"><picture><source type="image/webp" srcset="/images/r/desk-shelf-hero-480.webp 480w, /images/r/desk-shelf-hero-960.webp 960w, /images/r/desk-shelf-hero.webp 1200w" sizes="(max-width: 680px) 100vw, (max-width: 980px) 50vw, 33vw"><img src="/desk-shelf-hero.jpg" alt="BEST DESK SHELVES &amp; MONITOR RISERS 2026: WALNUT &amp; BAMBOO" loading="lazy" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='/standing-desk-hero.jpg'"></picture></div>
+                <div class="card-body">
+                    <h3>BEST DESK SHELVES &amp; MONITOR RISERS 2026: WALNUT &amp; BAMBOO</h3>
+                    <p class="card-desc">Walnut, bamboo, and budget dual-monitor desk shelves and risers compared on width, under-shelf clearance, and rated load for a best desk shelf buy.</p>
+                </div>
+            </a>
+            <a href="/articles/best-webcams-video-lighting-2026.html" class="card" data-category="lighting" data-hub="monitors-lighting">
+                <div class="card-media"><picture><source type="image/webp" srcset="/images/r/webcam-lighting-hero-480.webp 480w, /images/r/webcam-lighting-hero-960.webp 960w, /images/r/webcam-lighting-hero.webp 1600w" sizes="(max-width: 680px) 100vw, (max-width: 980px) 50vw, 33vw"><img src="/webcam-lighting-hero.jpg" alt="BEST WEBCAMS WITH LIGHT 2026: RING LIGHT &amp; VIDEO LIGHTING" loading="lazy" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='/standing-desk-hero.jpg'"></picture></div>
+                <div class="card-body">
+                    <h3>BEST WEBCAMS WITH LIGHT 2026: RING LIGHT &amp; VIDEO LIGHTING</h3>
+                    <p class="card-desc">Best webcam with light: NexiGo N930AF built-in ring light, plus Logitech MX Brio, Insta360 Link 2 Pro, and desk video lighting.</p>
+                </div>
+            </a>
+            <a href="/articles/best-monitor-light-bars-2026.html" class="card" data-category="lighting" data-hub="monitors-lighting">
+                <div class="card-media"><picture><source type="image/webp" srcset="/images/r/monitor-light-bar-hero-480.webp 480w, /images/r/monitor-light-bar-hero-960.webp 960w, /images/r/monitor-light-bar-hero.webp 1600w" sizes="(max-width: 680px) 100vw, (max-width: 980px) 50vw, 33vw"><img src="/monitor-light-bar-hero.webp" alt="Best Monitor Light Bar 2026: No Screen Glare" loading="lazy" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='/standing-desk-hero.jpg'"></picture></div>
+                <div class="card-body">
+                    <h3>Best Monitor Light Bar 2026: No Screen Glare</h3>
+                    <p class="card-desc">Halo 2 adds a backlight and a motion sensor. Quntis is the touch bar with auto-dimming. Compare CRI and whether the beam lights the desk or the screen.</p>
+                </div>
+            </a>
+            <a href="/articles/depth-dilemma-ultrawide-desks.html" class="card" data-category="desks" data-hub="monitors-lighting">
+                <div class="card-media"><picture><source type="image/webp" srcset="/images/r/depth-dilemma-ultrawide-480.webp 480w, /images/r/depth-dilemma-ultrawide-960.webp 960w, /images/r/depth-dilemma-ultrawide.webp 1168w" sizes="(max-width: 680px) 100vw, (max-width: 980px) 50vw, 33vw"><img src="/depth-dilemma-ultrawide.jpg" alt="BEST DESK DEPTH FOR ULTRAWIDE MONITORS 2026: 24 INCHES FAILS" loading="lazy" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='/standing-desk-hero.jpg'"></picture></div>
+                <div class="card-body">
+                    <h3>BEST DESK DEPTH FOR ULTRAWIDE MONITORS 2026: 24 INCHES FAILS</h3>
+                    <p class="card-desc">A 24-inch desk leaves a 49-inch ultrawide too close. Ergotron HX, a VIVO 49-inch arm, and a 15-inch clamp-on shelf.</p>
+                </div>
+            </a>
+            <a href="/articles/laptop-screen-extenders-2026.html" class="card" data-category="monitors" data-hub="monitors-lighting">
+                <div class="card-media"><picture><source type="image/webp" srcset="/images/r/screen-extender-hero-480.webp 480w, /images/r/screen-extender-hero-960.webp 960w, /images/r/screen-extender-hero.webp 1200w" sizes="(max-width: 680px) 100vw, (max-width: 980px) 50vw, 33vw"><img src="/screen-extender-hero.jpg" alt="Best Laptop Screen Extender 2026: Dual to Quad" loading="lazy" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='/standing-desk-hero.jpg'"></picture></div>
+                <div class="card-body">
+                    <h3>Best Laptop Screen Extender 2026: Dual to Quad</h3>
+                    <p class="card-desc">A laptop screen extender hangs on the lid. Compare a one-cable dual, 14-inch triples, and a 15.6-inch quad on panel size, power draw, and hinge design.</p>
+                </div>
+            </a>
+            </div>
+        </section>
+        <section class="intel-section" id="keyboards-mice">
+            <h2 class="cat-header">Keyboards &amp; Mice</h2>
+            <div class="card-grid">
+            <a href="/articles/best-budget-hall-effect-keyboards-under-100-2026.html" class="card" data-category="keyboards" data-hub="keyboards-mice">
+                <div class="card-media"><picture><source type="image/webp" srcset="/images/r/budget-hall-effect-keyboards-hero-480.webp 480w, /images/r/budget-hall-effect-keyboards-hero-960.webp 960w, /images/r/budget-hall-effect-keyboards-hero.webp 1600w" sizes="(max-width: 680px) 100vw, (max-width: 980px) 50vw, 33vw"><img src="/budget-hall-effect-keyboards-hero.jpg" alt="BEST BUDGET HALL EFFECT KEYBOARDS UNDER $100 (2026)" loading="lazy" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='/standing-desk-hero.jpg'"></picture></div>
+                <div class="card-body">
+                    <h3>BEST BUDGET HALL EFFECT KEYBOARDS UNDER $100 (2026)</h3>
+                    <p class="card-desc">Prices checked December 3, 2026. Seven budget Amazon magnetic keyboards, from a wired 60% to a tri-mode 75%. Check the live price.</p>
+                </div>
+            </a>
+            <a href="/articles/under-desk-keyboard-trays-guide.html" class="card" data-category="keyboards" data-hub="keyboards-mice">
+                <div class="card-media"><picture><source type="image/webp" srcset="/images/r/keyboard-tray-hero-480.webp 480w, /images/r/keyboard-tray-hero-960.webp 960w, /images/r/keyboard-tray-hero.webp 1200w" sizes="(max-width: 680px) 100vw, (max-width: 980px) 50vw, 33vw"><img src="/keyboard-tray-hero.jpg" alt="UNDER-DESK KEYBOARD TRAYS: FIX YOUR STANDING DESK HEIGHT, KILL THE ARM PAIN" loading="lazy" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='/standing-desk-hero.jpg'"></picture></div>
+                <div class="card-body">
+                    <h3>UNDER-DESK KEYBOARD TRAYS: FIX YOUR STANDING DESK HEIGHT, KILL THE ARM PAIN</h3>
+                    <p class="card-desc">VIVO vs HUANUO vs Fellowes vs Humanscale: which under-desk keyboard tray actually fixes your standing desk height and kills arm pain for good?</p>
+                </div>
+            </a>
+            <a href="/articles/best-desk-mats-mousepads-2026.html" class="card" data-category="keyboards" data-hub="keyboards-mice">
+                <div class="card-media"><picture><source type="image/webp" srcset="/images/r/desk-mat-hero-480.webp 480w, /images/r/desk-mat-hero-960.webp 960w, /images/r/desk-mat-hero.webp 1200w" sizes="(max-width: 680px) 100vw, (max-width: 980px) 50vw, 33vw"><img src="/desk-mat-hero.webp" alt="BEST DESK MATS &amp; MOUSEPADS 2026: WOOL, XL CLOTH" loading="lazy" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='/standing-desk-hero.jpg'"></picture></div>
+                <div class="card-body">
+                    <h3>BEST DESK MATS &amp; MOUSEPADS 2026: WOOL, XL CLOTH</h3>
+                    <p class="card-desc">Graf Lantz merino wool (31 by 19.5 in), Orbitkey vegan leather, and the Razer Gigantus V2 3XL cloth pad. Size and material notes.</p>
+                </div>
+            </a>
+            <a href="/articles/hall-effect-keyboards-productivity-2026.html" class="card" data-category="keyboards" data-hub="keyboards-mice">
+                <div class="card-media"><picture><source type="image/webp" srcset="/images/r/hall-effect-keyboard-hero-480.webp 480w, /images/r/hall-effect-keyboard-hero-960.webp 960w, /images/r/hall-effect-keyboard-hero.webp 1600w" sizes="(max-width: 680px) 100vw, (max-width: 980px) 50vw, 33vw"><img src="/hall-effect-keyboard-hero.webp" alt="Best Hall Effect Keyboard 2026: Set Actuation" loading="lazy" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='/standing-desk-hero.jpg'"></picture></div>
+                <div class="card-body">
+                    <h3>Best Hall Effect Keyboard 2026: Set Actuation</h3>
+                    <p class="card-desc">Looking for the best hall effect keyboard? Set actuation from about 0.1 mm. It will not make you type faster. Check the layout and the driver for your OS.</p>
+                </div>
+            </a>
+            </div>
+        </section>
+        <section class="intel-section" id="audio-mics">
+            <h2 class="cat-header">Audio &amp; Mics</h2>
+            <div class="card-grid">
+            <a href="/articles/best-usb-mics-boom-arms-2026.html" class="card" data-category="audio" data-hub="audio-mics">
+                <div class="card-media"><picture><source type="image/webp" srcset="/images/r/usb-mic-boom-arm-hero-480.webp 480w, /images/r/usb-mic-boom-arm-hero-960.webp 960w, /images/r/usb-mic-boom-arm-hero.webp 1280w" sizes="(max-width: 680px) 100vw, (max-width: 980px) 50vw, 33vw"><img src="/usb-mic-boom-arm-hero.jpg" alt="BEST USB MICS &amp; BOOM ARMS FOR WFH 2026: YOUR WEBCAM IS FINE. YOUR LAPTOP MIC ISN&#x27;T." loading="lazy" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='/standing-desk-hero.jpg'"></picture></div>
+                <div class="card-body">
+                    <h3>BEST USB MICS &amp; BOOM ARMS FOR WFH 2026: YOUR WEBCAM IS FINE. YOUR LAPTOP MIC ISN'T.</h3>
+                    <p class="card-desc">A 4K webcam still sounds like a laptop if the mic is in the keyboard. Shure MV7+ vs R&Oslash;DE PodMic USB vs Elgato Wave:3 MK.2 vs HyperX QuadCast 2, plus the boom arms that keep them out of frame.</p>
+                </div>
+            </a>
+            <a href="/articles/best-ergonomic-keyboards-2026.html" class="card" data-category="keyboards" data-hub="audio-mics">
+                <div class="card-media"><picture><source type="image/webp" srcset="/images/r/ergonomic-keyboard-hero-480.webp 480w, /images/r/ergonomic-keyboard-hero-960.webp 960w, /images/r/ergonomic-keyboard-hero.webp 1200w" sizes="(max-width: 680px) 100vw, (max-width: 980px) 50vw, 33vw"><img src="/ergonomic-keyboard-hero.jpg" alt="BEST ERGONOMIC KEYBOARDS 2026: SPLIT, WAVE AND WIRELESS" loading="lazy" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='/standing-desk-hero.jpg'"></picture></div>
+                <div class="card-body">
+                    <h3>BEST ERGONOMIC KEYBOARDS 2026: SPLIT, WAVE AND WIRELESS</h3>
+                    <p class="card-desc">Ergo K860 vs Wave Keys vs HP 960 vs Keychron Q11: 7 ergonomic keyboards compared for wrist pain relief and split vs wave design. Budget, mid-range, and pro tiers.</p>
+                </div>
+            </a>
+            <a href="/articles/best-vertical-ergonomic-mice-2026.html" class="card" data-category="keyboards" data-hub="audio-mics">
+                <div class="card-media"><picture><source type="image/webp" srcset="/images/r/ergonomic-mouse-hero-480.webp 480w, /images/r/ergonomic-mouse-hero-960.webp 960w, /images/r/ergonomic-mouse-hero.webp 1600w" sizes="(max-width: 680px) 100vw, (max-width: 980px) 50vw, 33vw"><img src="/ergonomic-mouse-hero.jpg" alt="BEST ERGONOMIC MICE 2026: VERTICAL MOUSE COMPARISON" loading="lazy" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='/standing-desk-hero.jpg'"></picture></div>
+                <div class="card-body">
+                    <h3>BEST ERGONOMIC MICE 2026: VERTICAL MOUSE COMPARISON</h3>
+                    <p class="card-desc">Logitech MX Vertical vs Lift vs Razer Pro Click V2 vs Keychron M5 vs Anker: 6 ergonomic mice compared for wrist pain relief. Budget, mid-range, and pro tiers.</p>
+                </div>
+            </a>
+            <a href="/articles/desktop-speakers-vs-headphones-wfh-audio.html" class="card" data-category="audio" data-hub="audio-mics">
+                <div class="card-media"><picture><source type="image/webp" srcset="/images/r/speaker-hero-480.webp 480w, /images/r/speaker-hero-960.webp 960w, /images/r/speaker-hero.webp 1600w" sizes="(max-width: 680px) 100vw, (max-width: 980px) 50vw, 33vw"><img src="/speaker-hero.jpg" alt="DESKTOP SPEAKERS OR HEADPHONES: THE WFH AUDIO DECISION" loading="lazy" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='/standing-desk-hero.jpg'"></picture></div>
+                <div class="card-body">
+                    <h3>DESKTOP SPEAKERS OR HEADPHONES: THE WFH AUDIO DECISION</h3>
+                    <p class="card-desc">Headset fatigue is real. Creative Pebble vs Edifier R1280T vs Klipsch ProMedia: which desktop speakers replace your headphones at moderate volume.</p>
+                </div>
+            </a>
+            <a href="/articles/dual-monitor-setup-measurements-ergonomics.html" class="card" data-category="monitors" data-hub="audio-mics">
+                <div class="card-media"><picture><source type="image/webp" srcset="/images/r/dual-monitor-hero-480.webp 480w, /images/r/dual-monitor-hero-960.webp 960w, /images/r/dual-monitor-hero.webp 1280w" sizes="(max-width: 680px) 100vw, (max-width: 980px) 50vw, 33vw"><img src="/dual-monitor-hero.jpg" alt="DUAL MONITOR SETUP: EXACT MEASUREMENTS FOR ERGONOMICS" loading="lazy" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='/standing-desk-hero.jpg'"></picture></div>
+                <div class="card-body">
+                    <h3>DUAL MONITOR SETUP: EXACT MEASUREMENTS FOR ERGONOMICS</h3>
+                    <p class="card-desc">Stop guessing at arm's length. Exact dual monitor specs for 24, 27, and 32-inch screens: viewing distance, screen angle, desk depth minimums, and the monitor arms that make it all work.</p>
+                </div>
+            </a>
+            <a href="/articles/ultimate-ergonomic-desk-setup.html" class="card" data-category="desks" data-hub="audio-mics">
+                <div class="card-media"><img src="https://images.unsplash.com/photo-1598550476439-6847785fcea6?q=80&amp;w=1200&amp;auto=format&amp;fit=crop" alt="THE ULTIMATE ERGONOMIC DESK SETUP: EVERY COMPONENT, EVERY BUDGET" loading="lazy" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='/standing-desk-hero.jpg'"></div>
+                <div class="card-body">
+                    <h3>THE ULTIMATE ERGONOMIC DESK SETUP: EVERY COMPONENT, EVERY BUDGET</h3>
+                    <p class="card-desc">Complete ergonomic desk build guide: chair, desk, monitor arm, lighting, mats, and cable management at budget, mid-range, and pro setup tiers.</p>
+                </div>
+            </a>
+            </div>
+        </section>
+        <section class="intel-section" id="docks-accessories">
+            <h2 class="cat-header">Docks &amp; Accessories</h2>
+            <div class="card-grid">
+            <a href="/articles/best-usb-c-docking-stations-thunderbolt-2026.html" class="card" data-category="lighting" data-hub="docks-accessories">
+                <div class="card-media"><picture><source type="image/webp" srcset="/images/r/docking-station-hero-480.webp 480w, /images/r/docking-station-hero-960.webp 960w, /images/r/docking-station-hero.webp 1600w" sizes="(max-width: 680px) 100vw, (max-width: 980px) 50vw, 33vw"><img src="/docking-station-hero.webp" alt="Best Thunderbolt Hub 2026: TB4, TB5 and USB-C Dock Picks" loading="lazy" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='/standing-desk-hero.jpg'"></picture></div>
+                <div class="card-body">
+                    <h3>Best Thunderbolt Hub 2026: TB4, TB5 and USB-C Dock Picks</h3>
+                    <p class="card-desc">Compare Thunderbolt 4, Thunderbolt 5, and budget USB-C docking stations and hubs across budget, mid-range, and pro tiers by ports, 4K, and charging.</p>
+                </div>
+            </a>
+            </div>
+        </section>
+        <section class="intel-section" id="comparisons">
+            <h2 class="cat-header">Comparisons</h2>
+            <div class="card-grid">
+            <a href="/articles/benq-screenbar-halo-2-vs-quntis-2026.html" class="card" data-category="lighting" data-hub="comparisons">
+                <div class="card-media"><picture><source type="image/webp" srcset="/images/r/benq-halo-2-vs-quntis-hero-480.webp 480w, /images/r/benq-halo-2-vs-quntis-hero-960.webp 960w, /images/r/benq-halo-2-vs-quntis-hero.webp 1280w" sizes="(max-width: 680px) 100vw, (max-width: 980px) 50vw, 33vw"><img src="/benq-halo-2-vs-quntis-hero.jpg" alt="BENQ SCREENBAR HALO 2 VS QUNTIS SCREENLINEAR PRO (2026)" loading="lazy" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='/standing-desk-hero.jpg'"></picture></div>
+                <div class="card-body">
+                    <h3>BENQ SCREENBAR HALO 2 VS QUNTIS SCREENLINEAR PRO (2026)</h3>
+                    <p class="card-desc">Halo 2 for a rear backlight, wireless puck, and 15W USB-C. Quntis ScreenLinear Pro for a 24–27 inch touch bar that can run from a monitor USB port.</p>
+                </div>
+            </a>
+            <a href="/articles/sony-wh-1000xm6-vs-bose-qc-ultra-2-wfh-2026.html" class="card" data-category="audio" data-hub="comparisons">
+                <div class="card-media"><picture><source type="image/webp" srcset="/images/r/sony-xm6-vs-bose-qc-ultra-2-hero-480.webp 480w, /images/r/sony-xm6-vs-bose-qc-ultra-2-hero-960.webp 960w, /images/r/sony-xm6-vs-bose-qc-ultra-2-hero.webp 1280w" sizes="(max-width: 680px) 100vw, (max-width: 980px) 50vw, 33vw"><img src="/sony-xm6-vs-bose-qc-ultra-2-hero.jpg" alt="SONY WH-1000XM6 VS BOSE QUIETCOMFORT ULTRA (2ND GEN) (2026): BEST ANC HEADPHONES FOR WFH?" loading="lazy" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='/standing-desk-hero.jpg'"></picture></div>
+                <div class="card-body">
+                    <h3>SONY WH-1000XM6 VS BOSE QUIETCOMFORT ULTRA (2ND GEN) (2026): BEST ANC HEADPHONES FOR WFH?</h3>
+                    <p class="card-desc">Sony WH-1000XM6 for call mic clarity. Bose QuietComfort Ultra (2nd Gen) for all-day desk comfort and lossless wired USB-C audio from a laptop or dock.</p>
+                </div>
+            </a>
+            <a href="/articles/thunderbolt-4-vs-thunderbolt-5-docks-2026.html" class="card" data-category="lighting" data-hub="comparisons">
+                <div class="card-media"><picture><source type="image/webp" srcset="/images/r/thunderbolt-4-vs-thunderbolt-5-docks-hero-480.webp 480w, /images/r/thunderbolt-4-vs-thunderbolt-5-docks-hero-960.webp 960w, /images/r/thunderbolt-4-vs-thunderbolt-5-docks-hero.webp 1280w" sizes="(max-width: 680px) 100vw, (max-width: 980px) 50vw, 33vw"><img src="/thunderbolt-4-vs-thunderbolt-5-docks-hero.jpg" alt="THUNDERBOLT 4 VS THUNDERBOLT 5 DOCKS (2026): WHICH SHOULD YOU BUY FOR WFH?" loading="lazy" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='/standing-desk-hero.jpg'"></picture></div>
+                <div class="card-body">
+                    <h3>THUNDERBOLT 4 VS THUNDERBOLT 5 DOCKS (2026): WHICH SHOULD YOU BUY FOR WFH?</h3>
+                    <p class="card-desc">Stay on Thunderbolt 4 for dual 4K 60Hz and 100W charging. Step up to Thunderbolt 5 for 80/120 Gbps, 140W, and 6K or high-refresh screens.</p>
+                </div>
+            </a>
+            <a href="/articles/ergotron-lx-vs-hx-monitor-arm-2026.html" class="card" data-category="monitors" data-hub="comparisons">
+                <div class="card-media"><picture><source type="image/webp" srcset="/images/r/ergotron-lx-vs-hx-hero-480.webp 480w, /images/r/ergotron-lx-vs-hx-hero-960.webp 960w, /images/r/ergotron-lx-vs-hx-hero.webp 1280w" sizes="(max-width: 680px) 100vw, (max-width: 980px) 50vw, 33vw"><img src="/ergotron-lx-vs-hx-hero.jpg" alt="ERGOTRON LX VS HX (2026): WHICH ARM HOLDS YOUR ULTRAWIDE?" loading="lazy" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='/standing-desk-hero.jpg'"></picture></div>
+                <div class="card-body">
+                    <h3>ERGOTRON LX VS HX (2026): WHICH ARM HOLDS YOUR ULTRAWIDE?</h3>
+                    <p class="card-desc">Pick by panel weight. The LX holds 7–25 lb up to 34 inches. The HX holds 20–42 lb up to 49 inches. The HD pivot is for a deep 1000R screen such as the Odyssey G9.</p>
+                </div>
+            </a>
+            <a href="/articles/logitech-mx-vertical-vs-protoarc-em11-nl-2026.html" class="card" data-category="keyboards" data-hub="comparisons">
+                <div class="card-media"><picture><source type="image/webp" srcset="/images/r/mx-vertical-vs-protoarc-em11-hero-480.webp 480w, /images/r/mx-vertical-vs-protoarc-em11-hero-960.webp 960w, /images/r/mx-vertical-vs-protoarc-em11-hero.webp 1600w" sizes="(max-width: 680px) 100vw, (max-width: 980px) 50vw, 33vw"><img src="/mx-vertical-vs-protoarc-em11-hero.jpg" alt="LOGITECH MX VERTICAL VS PROTOARC EM11 NL" loading="lazy" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='/standing-desk-hero.jpg'" style="object-position: center 60%"></picture></div>
+                <div class="card-body">
+                    <h3>LOGITECH MX VERTICAL VS PROTOARC EM11 NL</h3>
+                    <p class="card-desc">57&deg; full-size Logitech versus the smaller 58&deg; EM11 NL. Hand size decides it, and large hands should look at the EM11 Pro.</p>
+                </div>
+            </a>
+            <a href="/articles/cushion-lab-vs-everlasting-comfort-seat-cushion-2026.html" class="card" data-category="chairs" data-hub="comparisons">
+                <div class="card-media"><picture><source type="image/webp" srcset="/images/r/cushion-lab-vs-everlasting-comfort-hero-480.webp 480w, /images/r/cushion-lab-vs-everlasting-comfort-hero-960.webp 960w, /images/r/cushion-lab-vs-everlasting-comfort-hero.webp 1600w" sizes="(max-width: 680px) 100vw, (max-width: 980px) 50vw, 33vw"><img src="/cushion-lab-vs-everlasting-comfort-hero.jpg" alt="CUSHION LAB VS EVERLASTING COMFORT SEAT CUSHION" loading="lazy" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='/standing-desk-hero.jpg'"></picture></div>
+                <div class="card-body">
+                    <h3>CUSHION LAB VS EVERLASTING COMFORT SEAT CUSHION</h3>
+                    <p class="card-desc">Contoured 18-inch cradle versus a 14-inch U-cutout pad. Listed size, foam, and covers, matched to the chair you already own.</p>
+                </div>
+            </a>
+            <a href="/articles/keychron-k2-he-vs-q1-he-2026.html" class="card" data-category="keyboards" data-hub="comparisons">
+                <div class="card-media"><picture><source type="image/webp" srcset="/images/r/keychron-k2-he-vs-q1-he-hero-480.webp 480w, /images/r/keychron-k2-he-vs-q1-he-hero-960.webp 960w, /images/r/keychron-k2-he-vs-q1-he-hero.webp 1600w" sizes="(max-width: 680px) 100vw, (max-width: 980px) 50vw, 33vw"><img src="/keychron-k2-he-vs-q1-he-hero.jpg" alt="KEYCHRON K2 HE VS Q1 HE" loading="lazy" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='/standing-desk-hero.jpg'"></picture></div>
+                <div class="card-body">
+                    <h3>KEYCHRON K2 HE VS Q1 HE</h3>
+                    <p class="card-desc">Same 75% magnetic-switch idea, different case. A 1 kg tray-mount board versus a 1.7 kg aluminum gasket keyboard with a knob.</p>
+                </div>
+            </a>
+            <a href="/articles/best-desk-lamps-task-lighting-2026.html" class="card" data-category="lighting" data-hub="comparisons">
+                <div class="card-media"><picture><source type="image/webp" srcset="/images/r/desk-lamp-hero-480.webp 480w, /images/r/desk-lamp-hero-960.webp 960w, /images/r/desk-lamp-hero.webp 1600w" sizes="(max-width: 680px) 100vw, (max-width: 980px) 50vw, 33vw"><img src="/desk-lamp-hero.jpg" alt="BEST DESK LAMPS &amp; TASK LIGHTING 2026: TAOTRONICS VS BENQ VS LEPOWER" loading="lazy" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='/standing-desk-hero.jpg'"></picture></div>
+                <div class="card-body">
+                    <h3>BEST DESK LAMPS &amp; TASK LIGHTING 2026: TAOTRONICS VS BENQ VS LEPOWER</h3>
+                    <p class="card-desc">TaoTronics vs BenQ vs LEPOWER vs OttLite: 6 LED desk lamps compared on published CRI, color temperature, and coverage. Budget, mid-range, and pro tiers.</p>
+                </div>
+            </a>
+            <a href="/articles/best-seat-cushions-lumbar-support-2026.html" class="card" data-category="chairs" data-hub="comparisons">
+                <div class="card-media"><picture><source type="image/webp" srcset="/images/r/seat-cushion-hero-480.webp 480w, /images/r/seat-cushion-hero-960.webp 960w, /images/r/seat-cushion-hero.webp 1200w" sizes="(max-width: 680px) 100vw, (max-width: 980px) 50vw, 33vw"><img src="/seat-cushion-hero.jpg" alt="BEST SEAT CUSHIONS &amp; LUMBAR SUPPORTS 2026: CUSHION LAB VS EVERLASTING COMFORT VS COMFILIFE" loading="lazy" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='/standing-desk-hero.jpg'"></picture></div>
+                <div class="card-body">
+                    <h3>BEST SEAT CUSHIONS & LUMBAR SUPPORTS 2026: CUSHION LAB VS EVERLASTING COMFORT VS COMFILIFE</h3>
+                    <p class="card-desc">Cushion Lab vs Everlasting Comfort vs ComfiLife vs Purple Double: 6 seat cushions compared on cutout shape, foam density, and strap fit. Budget, mid-range, and pro tiers.</p>
+                </div>
+            </a>
+            <a href="/articles/best-noise-canceling-headphones-wfh-2026.html" class="card" data-category="audio" data-hub="comparisons">
+                <div class="card-media"><picture><source type="image/webp" srcset="/images/r/headphones-hero-480.webp 480w, /images/r/headphones-hero-960.webp 960w, /images/r/headphones-hero.webp 1600w" sizes="(max-width: 680px) 100vw, (max-width: 980px) 50vw, 33vw"><img src="/headphones-hero.jpg" alt="BEST NOISE-CANCELING HEADPHONES FOR WFH 2026: SONY XM6 VS BOSE VS AIRPODS MAX 2" loading="lazy" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='/standing-desk-hero.jpg'"></picture></div>
+                <div class="card-body">
+                    <h3>BEST NOISE-CANCELING HEADPHONES FOR WFH 2026: SONY XM6 VS BOSE VS AIRPODS MAX 2</h3>
+                    <p class="card-desc">Sony WH-1000XM6 vs Bose QC Ultra 2 vs AirPods Max 2 vs Momentum 5: which ANC headphones crush leaf blowers, kids, and construction noise? Prime Day deal targets inside.</p>
+                </div>
+            </a>
+            <a href="/articles/best-anti-fatigue-mats-footrests-2026.html" class="card" data-category="desks" data-hub="comparisons">
+                <div class="card-media"><picture><source type="image/webp" srcset="/images/r/anti-fatigue-mat-hero-480.webp 480w, /images/r/anti-fatigue-mat-hero-960.webp 960w, /images/r/anti-fatigue-mat-hero.webp 983w" sizes="(max-width: 680px) 100vw, (max-width: 980px) 50vw, 33vw"><img src="/anti-fatigue-mat-hero.jpg" alt="BEST ANTI-FATIGUE MATS &amp; FOOTRESTS 2026: TOPO VS COMFILIFE VS CUSHION LAB" loading="lazy" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='/standing-desk-hero.jpg'"></picture></div>
+                <div class="card-body">
+                    <h3>BEST ANTI-FATIGUE MATS & FOOTRESTS 2026: TOPO VS COMFILIFE VS CUSHION LAB</h3>
+                    <p class="card-desc">Seven mats and footrests compared. The Topo's contoured surface is the premium standing-desk pick, and the ComfiLife is the budget mat owners keep.</p>
+                </div>
+            </a>
+            <a href="/articles/best-macropads-stream-decks-2026.html" class="card" data-category="keyboards" data-hub="comparisons">
+                <div class="card-media"><picture><source type="image/webp" srcset="/images/r/macropad-stream-deck-hero-480.webp 480w, /images/r/macropad-stream-deck-hero-960.webp 960w, /images/r/macropad-stream-deck-hero.webp 1600w" sizes="(max-width: 680px) 100vw, (max-width: 980px) 50vw, 33vw"><img src="/macropad-stream-deck-hero.jpg" alt="BEST MACROPADS &amp; STREAM DECKS 2026: ELGATO VS MOUNTAIN VS QMK" loading="lazy" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='/standing-desk-hero.jpg'"></picture></div>
+                <div class="card-body">
+                    <h3>BEST MACROPADS & STREAM DECKS 2026: ELGATO VS MOUNTAIN VS QMK</h3>
+                    <p class="card-desc">Elgato Stream Deck MK.2, Megalodon triple knob, and the Double Knob KB16. LCD keys or mechanical switches.</p>
+                </div>
+            </a>
+            <a href="/articles/best-under-desk-pc-mounts-2026.html" class="card" data-category="desks" data-hub="comparisons">
+                <div class="card-media"><picture><source type="image/webp" srcset="/images/r/pc-mount-hero-480.webp 480w, /images/r/pc-mount-hero-960.webp 960w, /images/r/pc-mount-hero.webp 1200w" sizes="(max-width: 680px) 100vw, (max-width: 980px) 50vw, 33vw"><img src="/pc-mount-hero.jpg" alt="BEST UNDER-DESK PC MOUNTS 2026: VIVO VS DEZCTOP VS KENDALL HOWARD" loading="lazy" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='/standing-desk-hero.jpg'"></picture></div>
+                <div class="card-body">
+                    <h3>BEST UNDER-DESK PC MOUNTS 2026: VIVO VS DEZCTOP VS KENDALL HOWARD</h3>
+                    <p class="card-desc">Five mounts compared on weight capacity, clearance, and installation. The VIVO mount is the budget holder; the Dezctop adds a sliding adjustment.</p>
+                </div>
+            </a>
+            <a href="/articles/ai-mice-vs-traditional-productivity-2026.html" class="card" data-category="keyboards" data-hub="comparisons">
+                <div class="card-media"><picture><source type="image/webp" srcset="/images/r/ai-mouse-hero-480.webp 480w, /images/r/ai-mouse-hero-960.webp 960w, /images/r/ai-mouse-hero.webp 1200w" sizes="(max-width: 680px) 100vw, (max-width: 980px) 50vw, 33vw"><img src="/ai-mouse-hero.jpg" alt="AI MICE VS TRADITIONAL: DO SMART MICE ACTUALLY SAVE TIME?" loading="lazy" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='/standing-desk-hero.jpg'"></picture></div>
+                <div class="card-body">
+                    <h3>AI MICE VS TRADITIONAL: DO SMART MICE ACTUALLY SAVE TIME?</h3>
+                    <p class="card-desc">Logitech Signature AI versus ordinary productivity mice: what the voice and shortcut features actually add, from published specs and owner reports.</p>
+                </div>
+            </a>
+            </div>
+        </section>
         </div>
 
         <p id="intel-empty" class="intel-empty" hidden>Nothing in this category yet. Pick another filter to keep browsing.</p>
@@ -655,7 +511,7 @@ layout: null
         </div>
 
         <!-- Email Signup -->
-        <div style="max-width: 600px; margin: 60px auto; background: rgba(0, 242, 254, 0.03); border: 1px solid rgba(0, 242, 254, 0.2); border-radius: 12px; padding: 40px; text-align: center;">
+        <div class="home-signup">
             <h2 style="font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 1.5em; color: var(--accent1); margin: 0 0 10px; text-transform: uppercase; letter-spacing: 1px;">JOIN THE DOJO</h2>
             <p style="color: var(--subtext); font-size: 1em; margin: 0 0 25px; line-height: 1.6;">Get weekly battlestation gear picks. One email, every Monday. Standing desk, chair, and accessory deals worth a look. No spam.</p>
             <script src="https://f.convertkit.com/ckjs/ck.5.js"></script>
@@ -864,6 +720,10 @@ layout: null
                 var ok = cat === 'all' || card.getAttribute('data-category') === cat;
                 card.classList.toggle('is-hidden', !ok);
                 if (ok) shown += 1;
+            });
+            grid.querySelectorAll('.intel-section').forEach(function (section) {
+                var visible = section.querySelectorAll('.card:not(.is-hidden)').length;
+                section.classList.toggle('is-empty', visible === 0);
             });
             if (empty) empty.hidden = shown !== 0;
             chips.forEach(function (chip) {

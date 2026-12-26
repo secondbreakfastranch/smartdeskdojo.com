@@ -1,0 +1,29 @@
+<nav class="category-nav" aria-label="Browse by category">
+    <div class="category-nav-inner">
+        <a href="#desks-chairs">Desks &amp; Chairs</a>
+        <a href="#monitors-lighting">Monitors &amp; Lighting</a>
+        <a href="#keyboards-mice">Keyboards &amp; Mice</a>
+        <a href="#audio-mics">Audio &amp; Mics</a>
+        <a href="#docks-accessories">Docks &amp; Accessories</a>
+        <a href="#comparisons">Comparisons</a>
+    </div>
+</nav>
+<script>
+(function () {
+    function retargetMissing() {
+        var nav = document.querySelector('.category-nav');
+        if (!nav) return;
+        nav.querySelectorAll('a[href^="#"]').forEach(function (link) {
+            var id = link.getAttribute('href').slice(1);
+            if (!document.getElementById(id)) {
+                link.setAttribute('href', '/reviews.html#' + id);
+            }
+        });
+    }
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', retargetMissing);
+    } else {
+        retargetMissing();
+    }
+})();
+</script>
