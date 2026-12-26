@@ -35,14 +35,21 @@ h1, h2, h3, h4, th {
     overflow: hidden;
     background: var(--bg);
 }
-.hero > img {
+.hero > img,
+.hero > picture {
     position: absolute;
     inset: 0;
     width: 100%;
     height: 100%;
+    z-index: 0;
+}
+.hero > picture img,
+.hero > img {
+    width: 100%;
+    height: 100%;
     object-fit: cover;
     object-position: center;
-    z-index: 0;
+    display: block;
 }
 .hero::after {
     content: "";
@@ -52,7 +59,7 @@ h1, h2, h3, h4, th {
     pointer-events: none;
     z-index: 1;
 }
-.hero > :not(img) {
+.hero > :not(img):not(picture) {
     position: relative;
     z-index: 2;
 }
@@ -612,6 +619,77 @@ a.buy-btn.text-link:hover {
 }
 .setup-report-error { margin: 10px 0 0; color: #f87171; }
 .setup-report-error[hidden] { display: none; }
+
+/* Related reading image cards */
+.related-reading {
+    margin-top: 48px;
+    padding-top: 28px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+.related-reading h2 {
+    margin: 0 0 18px;
+    padding: 0;
+    border: none;
+    font-size: 1.15rem;
+    letter-spacing: 0.08em;
+}
+.related-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+}
+.related-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    overflow: hidden;
+    background: rgba(0, 0, 0, 0.28);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 12px;
+    color: var(--text);
+    text-decoration: none;
+}
+.related-card:hover { border-color: rgba(0, 242, 254, 0.35); }
+.related-card-media {
+    display: block;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    background: #111114;
+}
+.related-card-media img,
+.related-card-media picture,
+.related-card picture {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+.related-card-media img {
+    object-fit: cover;
+    object-position: center;
+}
+.related-card h3 {
+    margin: 0;
+    padding: 12px 14px 14px;
+    color: var(--text);
+    font-size: 0.92rem;
+    font-weight: 800;
+    line-height: 1.35;
+    letter-spacing: 0.02em;
+    text-transform: none;
+}
+.related-card:hover h3 { color: var(--accent1); }
+.article-body picture.article-picture,
+.article-body picture.article-picture img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+@media (max-width: 800px) {
+    .related-grid { grid-template-columns: 1fr; }
+}
+@media (min-width: 801px) and (max-width: 1100px) {
+    .related-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
 @media (max-width: 480px) {
     .setup-report-box { margin: 4px 0 16px; padding: 14px 12px; }
     .setup-report-fields { grid-template-columns: 1fr; }
