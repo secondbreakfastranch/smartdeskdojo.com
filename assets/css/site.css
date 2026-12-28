@@ -534,6 +534,55 @@ a.buy-btn.text-link:hover {
     text-transform: uppercase;
 }
 
+/* Compact citable summary above Quick Picks */
+.quick-answer {
+    box-sizing: border-box;
+    max-width: 100%;
+    margin: 8px 0 20px;
+    padding: 16px 18px;
+    background: rgba(0, 0, 0, 0.32);
+    border: 1px solid rgba(0, 242, 254, 0.28);
+    border-left: 4px solid var(--accent1);
+    border-radius: 0 12px 12px 0;
+}
+
+.quick-answer-kicker {
+    margin: 0 0 8px;
+    color: var(--accent1);
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.78rem;
+    font-weight: 800;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+}
+
+.quick-answer p {
+    margin: 0 0 0.7em;
+    color: var(--subtext);
+    font-size: 1.02em;
+    line-height: 1.55;
+}
+
+.quick-answer p:last-child { margin-bottom: 0; }
+
+.article-faq {
+    margin: 36px 0 12px;
+}
+
+.article-faq h2 { margin-top: 0; }
+
+.article-faq h3 {
+    margin-top: 22px;
+    font-size: 1.05em;
+}
+
+.article-faq p { margin-bottom: 0; }
+
+@media (max-width: 480px) {
+    .quick-answer { margin: 8px 0 14px; padding: 12px 14px; }
+    .quick-answer p { font-size: 0.98em; }
+}
+
 .qp-card {
     display: grid;
     grid-template-columns: 112px minmax(0, 1fr) auto;
