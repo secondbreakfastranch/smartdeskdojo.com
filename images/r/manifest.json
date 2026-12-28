@@ -3598,5 +3598,30 @@
         "bytes": 90374
       }
     }
+  },
+  "best-kvm-switches-wfh-gaming-2027-hero.jpg": {
+    "src": "/best-kvm-switches-wfh-gaming-2027-hero.jpg",
+    "width": 1280,
+    "height": 720,
+    "variants": {
+      "480": {
+        "path": "/images/r/best-kvm-switches-wfh-gaming-2027-hero-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 8712
+      },
+      "960": {
+        "path": "/images/r/best-kvm-switches-wfh-gaming-2027-hero-960.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 28680
+      },
+      "full": {
+        "path": "/images/r/best-kvm-switches-wfh-gaming-2027-hero.webp",
+        "width": 1280,
+        "height": 720,
+        "bytes": 47464
+      }
+    }
   }
 }
