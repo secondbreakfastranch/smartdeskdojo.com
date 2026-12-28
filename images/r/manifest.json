@@ -3623,5 +3623,30 @@
         "bytes": 47464
       }
     }
+  },
+  "smartdesk-room-explorer.jpg": {
+    "src": "/images/smartdesk-room-explorer.jpg",
+    "width": 1280,
+    "height": 720,
+    "variants": {
+      "480": {
+        "path": "/images/r/smartdesk-room-explorer-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 12706
+      },
+      "960": {
+        "path": "/images/r/smartdesk-room-explorer-960.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 39432
+      },
+      "full": {
+        "path": "/images/r/smartdesk-room-explorer.webp",
+        "width": 1280,
+        "height": 720,
+        "bytes": 80664
+      }
+    }
   }
 }
