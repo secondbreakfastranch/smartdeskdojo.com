@@ -190,7 +190,8 @@ PINS = [
         "description": (
             "This guide compares wool felt, vegan leather, and cloth desk mats. The Graf Lantz "
             "Mosen Large is 100 percent merino wool felt, the Orbitkey is the wipe-clean vegan "
-            "leather pad, and cloth pads such as the FireBee are the speed-oriented surface."
+            "leather pad, and micro-weave cloth pads such as the Corsair MM700 RGB are the "
+            "speed-oriented surface."
         ),
         "pub": "Wed, 30 Dec 2026 17:00:00 GMT",
         "feed": "ergonomic",
@@ -1230,10 +1231,14 @@ def draw_tracked(
     widths = [text_width(draw, ch, font) for ch in text]
     total = sum(widths) + tracking * (len(text) - 1)
     x = (center_x - total / 2) if align == "center" else left
+    # One baseline for the whole string. Per-glyph "lt" tops lift commas
+    # up to the cap line; "ls" keeps punctuation on the same baseline.
+    string_box = draw.textbbox((0, 0), text, font=font, anchor="ls")
+    baseline = y - string_box[1]
     height = 0
     for ch, width in zip(text, widths):
-        box = draw.textbbox((x, y), ch, font=font, anchor="lt")
-        draw.text((x, y), ch, font=font, fill=fill, anchor="lt")
+        box = draw.textbbox((x, baseline), ch, font=font, anchor="ls")
+        draw.text((x, baseline), ch, font=font, fill=fill, anchor="ls")
         height = max(height, box[3] - y)
         x += width + tracking
     return int(height)
