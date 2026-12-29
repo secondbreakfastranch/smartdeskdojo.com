@@ -5,17 +5,8 @@
     <link>https://smartdeskdojo.com/</link>
     <description>Research guides to monitor light bars, monitor arms, USB-C monitors, laptop screen extenders, and hall effect keyboards from Smart Desk Dojo.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 19:44:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 11 Jan 2027 16:00:00 GMT</lastBuildDate>
     <atom:link href="https://smartdeskdojo.com/feeds/pinterest-wfh-battlestation.xml" rel="self" type="application/rss+xml"/>
-    <item>
-      <title>Explore the Interactive Smart Desk Room</title>
-      <link>https://smartdeskdojo.com/</link>
-      <guid isPermaLink="false">smartdeskdojo-pin-interactive-smart-desk-room-2026-20261228</guid>
-      <pubDate>Mon, 28 Dec 2026 19:44:00 GMT</pubDate>
-      <description>The Interactive Smart Desk Room has 12 clickable gear hotspots: monitors, light bar, monitor arm, standing desk, ergonomic chair, walking pad, dock, KVM switch, keyboard, mouse, mic, and headphones. Each hotspot opens the matching Smart Desk Dojo research guide.</description>
-      <enclosure url="https://smartdeskdojo.com/images/pins/pin-interactive-smart-desk-room-2026.jpg" length="106716" type="image/jpeg"/>
-      <media:content url="https://smartdeskdojo.com/images/pins/pin-interactive-smart-desk-room-2026.jpg" medium="image" type="image/jpeg" width="1000" height="1500"/>
-    </item>
     <item>
       <title>Wireless, but Not 8K?</title>
       <link>https://smartdeskdojo.com/articles/best-budget-hall-effect-keyboards-under-100-2026.html</link>
@@ -62,6 +53,15 @@
       <media:content url="https://smartdeskdojo.com/images/pins/pin-hall-effect-numpad-2026.jpg" medium="image" type="image/jpeg" width="1000" height="1500"/>
     </item>
     <item>
+      <title>Work Laptop + Gaming PC</title>
+      <link>https://smartdeskdojo.com/articles/best-kvm-switches-wfh-gaming-2027.html</link>
+      <guid isPermaLink="false">smartdeskdojo-pin-kvm-switches-laptop-gaming-2027-20261229</guid>
+      <pubDate>Sat, 02 Jan 2027 17:00:00 GMT</pubDate>
+      <description>A KVM lets a work laptop and a gaming PC share the monitors, keyboard, and mouse. The iDock C10 lists 60W USB-C charging, the TESmart DisplayPort 1.4 KVM lists dual 4K at 144Hz, and a USB-only switch fits monitors that already have two inputs.</description>
+      <enclosure url="https://smartdeskdojo.com/images/pins/pin-kvm-switches-laptop-gaming-2027.jpg" length="221034" type="image/jpeg"/>
+      <media:content url="https://smartdeskdojo.com/images/pins/pin-kvm-switches-laptop-gaming-2027.jpg" medium="image" type="image/jpeg" width="1000" height="1500"/>
+    </item>
+    <item>
       <title>Four Screens in a Backpack</title>
       <link>https://smartdeskdojo.com/articles/laptop-screen-extenders-2026.html</link>
       <guid isPermaLink="false">smartdeskdojo-pin-laptop-screen-extenders-quad-2026-20261222</guid>
@@ -69,6 +69,24 @@
       <description>The KYY X90G quad puts four 15.6-inch panels on a laptop, two on each side, and lists a weight of 4.8 lb. It draws up to 18W across all four panels, fits 15.6 to 17.3 inch laptops, and needs a powered USB-C hub for most laptops.</description>
       <enclosure url="https://smartdeskdojo.com/images/pins/pin-laptop-screen-extenders-quad-2026.jpg" length="259269" type="image/jpeg"/>
       <media:content url="https://smartdeskdojo.com/images/pins/pin-laptop-screen-extenders-quad-2026.jpg" medium="image" type="image/jpeg" width="1000" height="1500"/>
+    </item>
+    <item>
+      <title>Halo 2 vs Quntis ScreenLinear</title>
+      <link>https://smartdeskdojo.com/articles/benq-screenbar-halo-2-vs-quntis-2026.html</link>
+      <guid isPermaLink="false">smartdeskdojo-pin-benq-halo-2-vs-quntis-2026-20261229</guid>
+      <pubDate>Fri, 01 Jan 2027 16:00:00 GMT</pubDate>
+      <description>The BenQ ScreenBar Halo 2 is a 50 cm bar with a rear backlight and 5V/3A USB-C, up to 15W, for 27 to 34 inch screens. The Quntis ScreenLinear Pro is a 40 cm, 5W bar for 24 to 27 inch monitors, with no rear backlight.</description>
+      <enclosure url="https://smartdeskdojo.com/images/pins/pin-benq-halo-2-vs-quntis-2026.jpg" length="194370" type="image/jpeg"/>
+      <media:content url="https://smartdeskdojo.com/images/pins/pin-benq-halo-2-vs-quntis-2026.jpg" medium="image" type="image/jpeg" width="1000" height="1500"/>
+    </item>
+    <item>
+      <title>One Board for Work and Play</title>
+      <link>https://smartdeskdojo.com/articles/hall-effect-keyboards-productivity-2026.html</link>
+      <guid isPermaLink="false">smartdeskdojo-pin-hall-effect-work-gaming-actuation-2026-20261229</guid>
+      <pubDate>Thu, 31 Dec 2026 17:00:00 GMT</pubDate>
+      <description>Hall effect boards on this page list adjustable actuation, including 0.1 mm to 4.0 mm on the Wooting 60HE+. The decision matrix lists that board for gaming plus productivity, with rapid trigger that resets as the finger lifts.</description>
+      <enclosure url="https://smartdeskdojo.com/images/pins/pin-hall-effect-work-gaming-actuation-2026.jpg" length="233876" type="image/jpeg"/>
+      <media:content url="https://smartdeskdojo.com/images/pins/pin-hall-effect-work-gaming-actuation-2026.jpg" medium="image" type="image/jpeg" width="1000" height="1500"/>
     </item>
     <item>
       <title>Reading Paper at Your Desk?</title>
@@ -80,6 +98,24 @@
       <media:content url="https://smartdeskdojo.com/images/pins/pin-monitor-light-bars-document-work-2026.jpg" medium="image" type="image/jpeg" width="1000" height="1500"/>
     </item>
     <item>
+      <title>MacBook Ports for Extenders</title>
+      <link>https://smartdeskdojo.com/articles/laptop-screen-extenders-2026.html</link>
+      <guid isPermaLink="false">smartdeskdojo-pin-laptop-screen-extenders-macbook-ports-2026-20261229</guid>
+      <pubDate>Wed, 30 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Most laptop screen extenders on this page list Mac support, including the Hyangin Triple and the Cybotioe One-Cable. M1 and M2 MacBook Air models with two USB-C ports need a powered hub to charge, and the 14.2-inch dual is Windows only.</description>
+      <enclosure url="https://smartdeskdojo.com/images/pins/pin-laptop-screen-extenders-macbook-ports-2026.jpg" length="275008" type="image/jpeg"/>
+      <media:content url="https://smartdeskdojo.com/images/pins/pin-laptop-screen-extenders-macbook-ports-2026.jpg" medium="image" type="image/jpeg" width="1000" height="1500"/>
+    </item>
+    <item>
+      <title>Bias Lighting: Worth It?</title>
+      <link>https://smartdeskdojo.com/articles/best-monitor-light-bars-2026.html</link>
+      <guid isPermaLink="false">smartdeskdojo-pin-monitor-light-bars-bias-lighting-2026-20261229</guid>
+      <pubDate>Tue, 29 Dec 2026 17:00:00 GMT</pubDate>
+      <description>A monitor light bar throws asymmetric light onto the desk, which a desk lamp does not. The BenQ ScreenBar Halo 2 adds a rear backlight for the wall, while the Quntis ScreenLinear Pro is front light only.</description>
+      <enclosure url="https://smartdeskdojo.com/images/pins/pin-monitor-light-bars-bias-lighting-2026.jpg" length="279493" type="image/jpeg"/>
+      <media:content url="https://smartdeskdojo.com/images/pins/pin-monitor-light-bars-bias-lighting-2026.jpg" medium="image" type="image/jpeg" width="1000" height="1500"/>
+    </item>
+    <item>
       <title>K2 HE or Q1 HE? Check the Case</title>
       <link>https://smartdeskdojo.com/articles/keychron-k2-he-vs-q1-he-2026.html</link>
       <guid isPermaLink="false">smartdeskdojo-pin-keychron-k2-he-vs-q1-he-case-2026-20261222</guid>
@@ -87,6 +123,15 @@
       <description>The Keychron K2 HE and Q1 HE are both 75% wireless boards with magnetic switches and the Keychron Launcher web app. The K2 HE is a lighter tray-mount board around 1 kg, while the Q1 HE uses a gasket-mount aluminum case with a knob and weighs about 1.7 kg.</description>
       <enclosure url="https://smartdeskdojo.com/images/pins/pin-keychron-k2-he-vs-q1-he-case-2026.jpg" length="230381" type="image/jpeg"/>
       <media:content url="https://smartdeskdojo.com/images/pins/pin-keychron-k2-he-vs-q1-he-case-2026.jpg" medium="image" type="image/jpeg" width="1000" height="1500"/>
+    </item>
+    <item>
+      <title>Explore the Interactive Smart Desk Room</title>
+      <link>https://smartdeskdojo.com/</link>
+      <guid isPermaLink="false">smartdeskdojo-pin-interactive-smart-desk-room-2026-20261228</guid>
+      <pubDate>Mon, 28 Dec 2026 19:44:00 GMT</pubDate>
+      <description>The Interactive Smart Desk Room has 12 clickable gear hotspots: monitors, light bar, monitor arm, standing desk, ergonomic chair, walking pad, dock, KVM switch, keyboard, mouse, mic, and headphones. Each hotspot opens the matching Smart Desk Dojo research guide.</description>
+      <enclosure url="https://smartdeskdojo.com/images/pins/pin-interactive-smart-desk-room-2026.jpg" length="106716" type="image/jpeg"/>
+      <media:content url="https://smartdeskdojo.com/images/pins/pin-interactive-smart-desk-room-2026.jpg" medium="image" type="image/jpeg" width="1000" height="1500"/>
     </item>
     <item>
       <title>Will It Fit Your Laptop?</title>
