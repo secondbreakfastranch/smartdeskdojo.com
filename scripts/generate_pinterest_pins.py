@@ -62,8 +62,271 @@ SPEC_BANNED = ("our pick", "stars", "rating")
 
 # Explicit breaks reconstruct the pin title exactly when joined with spaces.
 # Widths were measured against Montserrat 900 at TITLE_SIZE.
-# setup-report.html has no hero and no og:image, so it is not pinned.
+# Later weekly batches added pins that were published in the feeds before
+# those definitions were copied back into this list. Keep every published
+# slug here so regenerating feeds cannot drop an existing item.
 PINS = [
+    {
+        "slug": "pin-monitor-light-bars-bias-lighting-2026",
+        "article": "articles/best-monitor-light-bars-2026.html",
+        "image": "monitor-light-bar-hero.webp",
+        "centering": (0.62, 0.42),
+        "photo_h": 760,
+        "layout": "ink",
+        "accent": "cyan",
+        "eyebrow": "BIAS LIGHTING",
+        "title": "Bias Lighting: Worth It?",
+        "lines": ["Bias Lighting:", "Worth It?"],
+        "bullets": [
+            "Asymmetric light, not a desk lamp",
+            "Halo 2 adds a rear backlight",
+            "Quntis Pro: front light only",
+            "Halo 2 spans 2700K to 6500K",
+        ],
+        "description": (
+            "A monitor light bar throws asymmetric light onto the desk, which a desk lamp "
+            "does not. The BenQ ScreenBar Halo 2 adds a rear backlight for the wall, while "
+            "the Quntis ScreenLinear Pro is front light only."
+        ),
+        "pub": "Tue, 29 Dec 2026 17:00:00 GMT",
+        "feed": "battlestation",
+        "guid": "smartdeskdojo-pin-monitor-light-bars-bias-lighting-2026-20261229",
+    },
+    {
+        "slug": "pin-laptop-screen-extenders-macbook-ports-2026",
+        "article": "articles/laptop-screen-extenders-2026.html",
+        "image": "screen-extender-hero.jpg",
+        "centering": (0.18, 0.55),
+        "photo_h": 600,
+        "layout": "rail",
+        "accent": "blue",
+        "eyebrow": "MACBOOK PORTS",
+        "title": "MacBook Ports for Extenders",
+        "lines": ["MacBook Ports", "for Extenders"],
+        "bullets": [
+            "Most listings include Mac support",
+            "M1/M2 Air: two USB-C ports",
+            "Charge plus extender needs a hub",
+            "14.2-inch dual: Windows only",
+        ],
+        "description": (
+            "Most laptop screen extenders on this page list Mac support, including the "
+            "Hyangin Triple and the Cybotioe One-Cable. M1 and M2 MacBook Air models with "
+            "two USB-C ports need a powered hub to charge, and the 14.2-inch dual is Windows only."
+        ),
+        "pub": "Wed, 30 Dec 2026 16:00:00 GMT",
+        "feed": "battlestation",
+        "guid": "smartdeskdojo-pin-laptop-screen-extenders-macbook-ports-2026-20261229",
+    },
+    {
+        "slug": "pin-hall-effect-work-gaming-actuation-2026",
+        "article": "articles/hall-effect-keyboards-productivity-2026.html",
+        "image": "hall-effect-keyboard-hero.webp",
+        "centering": (0.55, 0.42),
+        "photo_h": 700,
+        "layout": "band",
+        "accent": "cyan",
+        "eyebrow": "WORK AND GAMING",
+        "title": "One Board for Work and Play",
+        "lines": ["One Board for", "Work and Play"],
+        "bullets": [
+            "Actuation from 0.1 to 4.0 mm",
+            "Tune keys for coding or games",
+            "Wooting 60HE+: gaming plus work",
+            "Rapid trigger resets on lift",
+        ],
+        "description": (
+            "Hall effect boards on this page list adjustable actuation, including 0.1 mm to "
+            "4.0 mm on the Wooting 60HE+. The decision matrix lists that board for gaming plus "
+            "productivity, with rapid trigger that resets as the finger lifts."
+        ),
+        "pub": "Thu, 31 Dec 2026 17:00:00 GMT",
+        "feed": "battlestation",
+        "guid": "smartdeskdojo-pin-hall-effect-work-gaming-actuation-2026-20261229",
+    },
+    {
+        "slug": "pin-standing-desk-height-range-2026",
+        "article": "articles/standing-desk-revolution-2026.html",
+        "image": "standing-desk-person.jpg",
+        "centering": (0.38, 0.28),
+        "photo_h": 800,
+        "layout": "rail",
+        "accent": "cyan",
+        "eyebrow": "HEIGHT RANGE",
+        "title": "Tall or Short? Check Height",
+        "lines": ["Tall or Short?", "Check Height"],
+        "bullets": [
+            "V3 standing height: 46.5 in",
+            "Duo dual-stage: 47.7 in",
+            "Duo suits users up to 6 ft",
+            "Over 5 ft 8 in looks down",
+        ],
+        "description": (
+            "This page lists a 46.5-inch Uplift V3 standing height. The Branch Duo dual-stage "
+            "frame rises to 47.7 inches, enough for users up to 6 feet, while a single-stage "
+            "frame leaves anyone over 5 feet 8 inches looking down at the screen."
+        ),
+        "pub": "Tue, 29 Dec 2026 16:00:00 GMT",
+        "feed": "standing",
+        "guid": "smartdeskdojo-pin-standing-desk-height-range-2026-20261229",
+    },
+    {
+        "slug": "pin-desk-mats-felt-leather-cloth-2026",
+        "article": "articles/best-desk-mats-mousepads-2026.html",
+        "image": "desk-mat-hero.webp",
+        "centering": (0.78, 0.62),
+        "photo_h": 840,
+        "layout": "ink",
+        "accent": "blue",
+        "eyebrow": "FELT, LEATHER, CLOTH",
+        "title": "Felt vs Leather vs Cloth",
+        "lines": ["Felt vs Leather", "vs Cloth"],
+        "bullets": [
+            "Graf Lantz: merino wool felt",
+            "Orbitkey: vegan leather, wipe-clean",
+            "Cloth pads: speed-oriented glide",
+            "FireBee: stitched-edge cloth",
+        ],
+        "description": (
+            "This guide compares wool felt, vegan leather, and cloth desk mats. The Graf Lantz "
+            "Mosen Large is 100 percent merino wool felt, the Orbitkey is the wipe-clean vegan "
+            "leather pad, and micro-weave cloth pads such as the Corsair MM700 RGB are the "
+            "speed-oriented surface."
+        ),
+        "pub": "Wed, 30 Dec 2026 17:00:00 GMT",
+        "feed": "ergonomic",
+        "guid": "smartdeskdojo-pin-desk-mats-felt-leather-cloth-2026-20261229",
+    },
+    {
+        "slug": "pin-desk-shelves-width-load-2026",
+        "article": "articles/best-desk-shelves-monitor-risers-2026.html",
+        "image": "desk-shelf-hero.jpg",
+        "centering": (0.35, 0.45),
+        "photo_h": 600,
+        "layout": "band",
+        "accent": "blue",
+        "eyebrow": "SHELF SPECS",
+        "title": "Width, Clearance, and Load",
+        "lines": ["Width, Clearance,", "and Load"],
+        "bullets": [
+            "Dual 24-inch screens: 42-44 in",
+            "Aothia: 43 in, 50 lb, 5-6 in",
+            "BoYata 36 in is short of that",
+            "Samdi lists 22 lb on the table",
+        ],
+        "description": (
+            "Side-by-side 24-inch displays occupy about 42 to 44 inches. The Aothia stand lists "
+            "43 inches, 50 lb, and 5 to 6 inches of clearance. The 36-inch BoYata is short of "
+            "that dual-24 span, and the Samdi table lists 22 lb."
+        ),
+        "pub": "Thu, 31 Dec 2026 16:00:00 GMT",
+        "feed": "ergonomic",
+        "guid": "smartdeskdojo-pin-desk-shelves-width-load-2026-20261229",
+    },
+    {
+        "slug": "pin-benq-halo-2-vs-quntis-2026",
+        "article": "articles/benq-screenbar-halo-2-vs-quntis-2026.html",
+        "image": "benq-halo-2-vs-quntis-hero.jpg",
+        "centering": (0.50, 0.42),
+        "photo_h": 700,
+        "layout": "rail",
+        "accent": "cyan",
+        "eyebrow": "HALO 2 VS QUNTIS",
+        "title": "Halo 2 vs Quntis ScreenLinear",
+        "lines": ["Halo 2 vs Quntis", "ScreenLinear"],
+        "bullets": [
+            "Halo 2: 50 cm, rear backlight",
+            "Quntis Pro: 40 cm, 5W USB-C",
+            "Halo 2 needs 5V/3A, up to 15W",
+            "Quntis 24-27 in; Halo 2 27-34",
+        ],
+        "description": (
+            "The BenQ ScreenBar Halo 2 is a 50 cm bar with a rear backlight and 5V/3A USB-C, "
+            "up to 15W, for 27 to 34 inch screens. The Quntis ScreenLinear Pro is a 40 cm, 5W "
+            "bar for 24 to 27 inch monitors, with no rear backlight."
+        ),
+        "pub": "Fri, 01 Jan 2027 16:00:00 GMT",
+        "feed": "battlestation",
+        "guid": "smartdeskdojo-pin-benq-halo-2-vs-quntis-2026-20261229",
+    },
+    {
+        "slug": "pin-kvm-switches-laptop-gaming-2027",
+        "article": "articles/best-kvm-switches-wfh-gaming-2027.html",
+        "image": "best-kvm-switches-wfh-gaming-2027-hero.jpg",
+        "centering": (0.48, 0.50),
+        "photo_h": 700,
+        "layout": "ink",
+        "accent": "blue",
+        "eyebrow": "TWO COMPUTERS",
+        "title": "Work Laptop + Gaming PC",
+        "lines": ["Work Laptop +", "Gaming PC"],
+        "bullets": [
+            "Share monitors, keyboard, mouse",
+            "iDock C10: USB-C laptop, 60W",
+            "TESmart DP 1.4: dual 4K 144Hz",
+            "USB switch if screens have 2 inputs",
+        ],
+        "description": (
+            "A KVM lets a work laptop and a gaming PC share the monitors, keyboard, and mouse. "
+            "The iDock C10 lists 60W USB-C charging, the TESmart DisplayPort 1.4 KVM lists dual "
+            "4K at 144Hz, and a USB-only switch fits monitors that already have two inputs."
+        ),
+        "pub": "Sat, 02 Jan 2027 17:00:00 GMT",
+        "feed": "battlestation",
+        "guid": "smartdeskdojo-pin-kvm-switches-laptop-gaming-2027-20261229",
+    },
+    {
+        "slug": "pin-under-desk-bike-vs-walking-pad-2026",
+        "article": "articles/best-under-desk-exercise-equipment-2026.html",
+        "image": "under-desk-exercise-hero.jpg",
+        "centering": (0.55, 0.40),
+        "photo_h": 600,
+        "layout": "band",
+        "accent": "cyan",
+        "eyebrow": "ACTIVE WORKSTATION",
+        "title": "Walking Pad or Under-Desk Bike?",
+        "lines": ["Walking Pad or", "Under-Desk Bike?"],
+        "bullets": [
+            "Bikes: circular pedal motion",
+            "Ellipticals: walking-like glide",
+            "Units sit 8 to 10 inches tall",
+            "Cubii Move lists 8.5 inches",
+        ],
+        "description": (
+            "Walking pads are louder, larger, and more expensive. Under-desk bikes use a circular "
+            "pedal motion, ellipticals use a walking-like glide, most units are 8 to 10 inches "
+            "tall, and the Cubii Move lists 8.5 inches."
+        ),
+        "pub": "Fri, 01 Jan 2027 16:00:00 GMT",
+        "feed": "walking",
+        "guid": "smartdeskdojo-pin-under-desk-bike-vs-walking-pad-2026-20261229",
+    },
+    {
+        "slug": "pin-seat-cushions-office-chair-2026",
+        "article": "articles/best-seat-cushions-lumbar-support-2026.html",
+        "image": "seat-cushion-hero.jpg",
+        "centering": (0.78, 0.55),
+        "photo_h": 600,
+        "layout": "rail",
+        "accent": "blue",
+        "eyebrow": "CHAIR UPGRADE",
+        "title": "Upgrade an Uncomfortable Chair",
+        "lines": ["Upgrade an", "Uncomfortable Chair"],
+        "bullets": [
+            "Cushion Lab: 60 kg/m3 gel foam",
+            "U-shaped cutout for the tailbone",
+            "Everlasting: built-in lumbar strap",
+            "Most cushions: 17 to 18 in wide",
+        ],
+        "description": (
+            "A seat cushion can upgrade an uncomfortable office chair. Cushion Lab lists 60 kg/m3 "
+            "gel memory foam and a U-shaped coccyx cutout, Everlasting Comfort includes a lumbar "
+            "strap, and most cushions on this page are 17 to 18 inches wide."
+        ),
+        "pub": "Sun, 03 Jan 2027 17:00:00 GMT",
+        "feed": "ergonomic",
+        "guid": "smartdeskdojo-pin-seat-cushions-office-chair-2026-20261229",
+    },
     {
         "slug": "pin-budget-hall-effect-keyboards-2026",
         "article": "articles/best-budget-hall-effect-keyboards-under-100-2026.html",
@@ -563,6 +826,270 @@ PINS = [
         "pub": "Fri, 11 Dec 2026 12:00:00 GMT",
         "feed": "walking",
     },
+    {
+        "slug": "pin-budget-standing-desk-l-shaped-2026",
+        "article": "articles/best-budget-standing-desks-under-300-2026.html",
+        "eyebrow": "CORNER DESK",
+        "title": "Corner Desk for Two Screens?",
+        "description": (
+            "The SHW 55-inch L-shaped standing desk is the corner-top pick among standing desks under $300, with room for a multi-monitor layout. Its listed maximum height is 45 inches, and the listing does not state the motor count."
+        ),
+        "pub": "Sun, 10 Jan 2027 16:00:00 GMT",
+        "feed": "standing",
+        "guid": "smartdeskdojo-pin-budget-standing-desk-l-shaped-2026-20261222",
+    },
+    {
+        "slug": "pin-standing-desk-sit-stand-rhythm-2026",
+        "article": "articles/standing-desk-revolution-2026.html",
+        "eyebrow": "SIT-STAND RHYTHM",
+        "title": "Sit 30 Minutes, Stand 45",
+        "description": (
+            "Ergonomics research cited on this page points to 30 minutes sitting and 45 minutes standing, rather than the 50/50 split most people assume. Memory presets on desks like the FlexiSpot E7 Pro switch between calibrated heights with one tap."
+        ),
+        "pub": "Wed, 06 Jan 2027 16:00:00 GMT",
+        "feed": "standing",
+        "guid": "smartdeskdojo-pin-standing-desk-sit-stand-rhythm-2026-20261222",
+    },
+    {
+        "slug": "pin-standing-desk-heavy-setup-2026",
+        "article": "articles/standing-desk-revolution-2026.html",
+        "eyebrow": "HEAVY BATTLESTATIONS",
+        "title": "Built for a Heavy Setup",
+        "description": (
+            "The Uplift V3 lists a 535 lb lift capacity and a 15-year warranty, with an anti-collision sensor as standard. Its listed standing height is 46.5 inches, which suits heavy battlestations and dual ultrawide setups."
+        ),
+        "pub": "Fri, 01 Jan 2027 16:00:00 GMT",
+        "feed": "standing",
+        "guid": "smartdeskdojo-pin-standing-desk-heavy-setup-2026-20261222",
+    },
+    {
+        "slug": "pin-budget-standing-desk-small-space-2026",
+        "article": "articles/best-budget-standing-desks-under-300-2026.html",
+        "eyebrow": "SMALL ROOM",
+        "title": "Standing Desk, Small Room",
+        "description": (
+            "The FlexiSpot EN1 40x24 is the small-space pick among standing desks under $300. It has a one-piece 40-inch top, a single motor, four memory presets, and a listed height range of 28.6 to 46.5 inches."
+        ),
+        "pub": "Mon, 28 Dec 2026 16:00:00 GMT",
+        "feed": "standing",
+        "guid": "smartdeskdojo-pin-budget-standing-desk-small-space-2026-20261222",
+    },
+    {
+        "slug": "pin-budget-standing-desk-motors-2026",
+        "article": "articles/best-budget-standing-desks-under-300-2026.html",
+        "eyebrow": "MOTOR COUNT",
+        "title": "One Motor or Two?",
+        "description": (
+            "Most standing desks under $300 on this page use a single motor. The FlexiSpot E6 Essential is the dual-motor, 3-stage listing, with a 23.6 to 48.8 inch height range and a 220 lb listed capacity."
+        ),
+        "pub": "Thu, 24 Dec 2026 16:00:00 GMT",
+        "feed": "standing",
+        "guid": "smartdeskdojo-pin-budget-standing-desk-motors-2026-20261222",
+    },
+    {
+        "slug": "pin-setup-report-share-2026",
+        "article": "setup-report.html",
+        "eyebrow": "SETUP REPORT",
+        "title": "A Desk Setup Sized to You",
+        "description": (
+            "The personalized ergonomic setup report turns your height and weight into chair height, seated and standing desk heights, monitor distance, and cable slack. It also suggests hardware matched to your size, and a Copy link button lets you share the report."
+        ),
+        "pub": "Sat, 09 Jan 2027 16:00:00 GMT",
+        "feed": "ergonomic",
+        "guid": "smartdeskdojo-pin-setup-report-share-2026-20261222",
+    },
+    {
+        "slug": "pin-setup-report-cable-slack-2026",
+        "article": "setup-report.html",
+        "eyebrow": "CABLE SLACK",
+        "title": "How Much Cable Slack?",
+        "description": (
+            "The personalized setup report works out cable slack from your desk's seated-to-standing travel. It lists a minimum length for the power strip cord, monitor cables, PC power cord, and USB hub, and suggests mounting the power strip in a tray that rises with the desk."
+        ),
+        "pub": "Sun, 03 Jan 2027 16:00:00 GMT",
+        "feed": "ergonomic",
+        "guid": "smartdeskdojo-pin-setup-report-cable-slack-2026-20261222",
+    },
+    {
+        "slug": "pin-setup-report-desk-height-2026",
+        "article": "setup-report.html",
+        "eyebrow": "DESK HEIGHT",
+        "title": "Your Desk Height, From Your Height",
+        "description": (
+            "Enter your height and weight to get a personalized ergonomic setup report. It lists chair height, seated desk height, and standing desk height from your measurements, plus a 20 to 28 inch eye-to-screen monitor distance."
+        ),
+        "pub": "Wed, 30 Dec 2026 16:00:00 GMT",
+        "feed": "ergonomic",
+        "guid": "smartdeskdojo-pin-setup-report-desk-height-2026-20261222",
+    },
+    {
+        "slug": "pin-interactive-smart-desk-room-2026",
+        "article": "",
+        "eyebrow": "SMART DESK ROOM",
+        "title": "Explore the Interactive Smart Desk Room",
+        "description": (
+            "The Interactive Smart Desk Room has 12 clickable gear hotspots: monitors, light bar, monitor arm, standing desk, ergonomic chair, walking pad, dock, KVM switch, keyboard, mouse, mic, and headphones. Each hotspot opens the matching Smart Desk Dojo research guide."
+        ),
+        "pub": "Mon, 28 Dec 2026 19:44:00 GMT",
+        "feed": "battlestation",
+        "guid": "smartdeskdojo-pin-interactive-smart-desk-room-2026-20261228",
+    },
+    {
+        "slug": "pin-hall-effect-wireless-polling-2026",
+        "article": "articles/best-budget-hall-effect-keyboards-under-100-2026.html",
+        "eyebrow": "WIRELESS POLLING",
+        "title": "Wireless, but Not 8K?",
+        "description": (
+            "An 8000 Hz polling claim belongs to the connection mode the listing names. Amazon lists the MonsGeek FUN60 Pro Tri-Mode at 8K wired and 1K on 2.4 GHz, while MonsGeek's own page says 8K on wired or 2.4 GHz, and Bluetooth is for typing without the cable."
+        ),
+        "pub": "Mon, 11 Jan 2027 16:00:00 GMT",
+        "feed": "battlestation",
+        "guid": "smartdeskdojo-pin-hall-effect-wireless-polling-2026-20261222",
+    },
+    {
+        "slug": "pin-monitor-light-bars-color-temp-2026",
+        "article": "articles/best-monitor-light-bars-2026.html",
+        "eyebrow": "COLOR TEMPERATURE",
+        "title": "Warm Light or Cool Light?",
+        "description": (
+            "Monitor light bars differ in how warm or cool their light can go. The BenQ ScreenBar Halo 2 and ScreenBar Pro span 2700K to 6500K, the Quntis bars span 3000K to 6500K, and the SAMPHON RGB spans 2900K to 6000K."
+        ),
+        "pub": "Fri, 08 Jan 2027 16:00:00 GMT",
+        "feed": "battlestation",
+        "guid": "smartdeskdojo-pin-monitor-light-bars-color-temp-2026-20261222",
+    },
+    {
+        "slug": "pin-laptop-screen-extenders-hinges-2026",
+        "article": "articles/laptop-screen-extenders-2026.html",
+        "eyebrow": "HINGE BUILD",
+        "title": "Check the Hinges Before You Buy",
+        "description": (
+            "Screen extenders live or die by their clamp-and-hinge engineering. The Hyangin triple uses a dual-pivot friction mechanism with metal-core brackets, rated for 5,000+ open-close cycles, while plastic hinges on budget extenders are the build-quality risk."
+        ),
+        "pub": "Thu, 07 Jan 2027 16:00:00 GMT",
+        "feed": "battlestation",
+        "guid": "smartdeskdojo-pin-laptop-screen-extenders-hinges-2026-20261222",
+    },
+    {
+        "slug": "pin-monitor-light-bars-arm-clearance-2026",
+        "article": "articles/best-monitor-light-bars-2026.html",
+        "eyebrow": "ARM CLEARANCE",
+        "title": "Light Bar Meets Monitor Arm",
+        "description": (
+            "A light bar clamp and a monitor arm's VESA plate occupy the same narrow top edge of the monitor. On thin-bezel displays under 7 mm, offset the bar to one side to clear the arm bracket, and measure the bezel first."
+        ),
+        "pub": "Tue, 05 Jan 2027 16:00:00 GMT",
+        "feed": "battlestation",
+        "guid": "smartdeskdojo-pin-monitor-light-bars-arm-clearance-2026-20261222",
+    },
+    {
+        "slug": "pin-hall-effect-numpad-2026",
+        "article": "articles/best-budget-hall-effect-keyboards-under-100-2026.html",
+        "eyebrow": "NUMPAD LAYOUT",
+        "title": "Hall Effect With a Numpad",
+        "description": (
+            "The Royal Kludge C98 HE is the budget hall effect pick for work that needs a number pad. It is a 98-key board with a numpad and volume knob, wired USB-C with 8K polling, and actuation from 0.01 to 3.5 mm."
+        ),
+        "pub": "Mon, 04 Jan 2027 16:00:00 GMT",
+        "feed": "battlestation",
+        "guid": "smartdeskdojo-pin-hall-effect-numpad-2026-20261222",
+    },
+    {
+        "slug": "pin-laptop-screen-extenders-quad-2026",
+        "article": "articles/laptop-screen-extenders-2026.html",
+        "eyebrow": "QUAD EXTENDER",
+        "title": "Four Screens in a Backpack",
+        "description": (
+            "The KYY X90G quad puts four 15.6-inch panels on a laptop, two on each side, and lists a weight of 4.8 lb. It draws up to 18W across all four panels, fits 15.6 to 17.3 inch laptops, and needs a powered USB-C hub for most laptops."
+        ),
+        "pub": "Sat, 02 Jan 2027 16:00:00 GMT",
+        "feed": "battlestation",
+        "guid": "smartdeskdojo-pin-laptop-screen-extenders-quad-2026-20261222",
+    },
+    {
+        "slug": "pin-monitor-light-bars-document-work-2026",
+        "article": "articles/best-monitor-light-bars-2026.html",
+        "eyebrow": "DOCUMENT WORK",
+        "title": "Reading Paper at Your Desk?",
+        "description": (
+            "For document review and detail work, the BenQ ScreenBar Pro is the brighter bar, with 1000+ lux at the desk against about 800 lux for the Halo 2. The Pro uses touch controls on the bar and fits curved monitors up to 1500R."
+        ),
+        "pub": "Thu, 31 Dec 2026 16:00:00 GMT",
+        "feed": "battlestation",
+        "guid": "smartdeskdojo-pin-monitor-light-bars-document-work-2026-20261222",
+    },
+    {
+        "slug": "pin-keychron-k2-he-vs-q1-he-case-2026",
+        "article": "articles/keychron-k2-he-vs-q1-he-2026.html",
+        "eyebrow": "CASE CHECK",
+        "title": "K2 HE or Q1 HE? Check the Case",
+        "description": (
+            "The Keychron K2 HE and Q1 HE are both 75% wireless boards with magnetic switches and the Keychron Launcher web app. The K2 HE is a lighter tray-mount board around 1 kg, while the Q1 HE uses a gasket-mount aluminum case with a knob and weighs about 1.7 kg."
+        ),
+        "pub": "Tue, 29 Dec 2026 16:00:00 GMT",
+        "feed": "battlestation",
+        "guid": "smartdeskdojo-pin-keychron-k2-he-vs-q1-he-case-2026-20261222",
+    },
+    {
+        "slug": "pin-laptop-screen-extenders-fit-2026",
+        "article": "articles/laptop-screen-extenders-2026.html",
+        "eyebrow": "LAPTOP FIT",
+        "title": "Will It Fit Your Laptop?",
+        "description": (
+            "Screen extenders clamp to the laptop lid, and each model lists its own laptop size range. The Hyangin triple fits 13.3 to 17.3 inches, the Cybotioe 13 to 17 inches, the KYY X90G quad 15.6 to 17.3 inches, and the Breezy Life triple 13.3 to 16.5 inches."
+        ),
+        "pub": "Sun, 27 Dec 2026 16:00:00 GMT",
+        "feed": "battlestation",
+        "guid": "smartdeskdojo-pin-laptop-screen-extenders-fit-2026-20261222",
+    },
+    {
+        "slug": "pin-monitor-light-bars-usb-power-2026",
+        "article": "articles/best-monitor-light-bars-2026.html",
+        "eyebrow": "USB POWER",
+        "title": "Light Bar Flickering?",
+        "description": (
+            "The BenQ ScreenBar Halo 2 requires 5V/3A USB-C power. Older monitor USB ports deliver only 5V/1A, and plugging in there may cause flickering, so a dedicated USB-C adapter or a USB-C dock is the fix listed on this page."
+        ),
+        "pub": "Sat, 26 Dec 2026 16:00:00 GMT",
+        "feed": "battlestation",
+        "guid": "smartdeskdojo-pin-monitor-light-bars-usb-power-2026-20261222",
+    },
+    {
+        "slug": "pin-hall-effect-arrows-2026",
+        "article": "articles/best-budget-hall-effect-keyboards-under-100-2026.html",
+        "eyebrow": "ARROW KEYS",
+        "title": "Keep the Arrow Keys",
+        "description": (
+            "The MonsGeek FUN60 Pro is a 60% board with 61 keys and no arrow cluster or function row. The EPOMAKER HE68 Lite is a 65% board with 68 keys, so the arrow keys stay, and both list 8K wired polling."
+        ),
+        "pub": "Fri, 25 Dec 2026 16:00:00 GMT",
+        "feed": "battlestation",
+        "guid": "smartdeskdojo-pin-hall-effect-arrows-2026-20261222",
+    },
+    {
+        "slug": "pin-laptop-screen-extenders-one-cable-2026",
+        "article": "articles/laptop-screen-extenders-2026.html",
+        "eyebrow": "ONE CABLE",
+        "title": "One Cable, Three Screens",
+        "description": (
+            "The Cybotioe One-Cable is a 15.6-inch FHD triple screen extender that runs all three panels from a single USB-C cable with DisplayPort Alt Mode. It fits laptops from 13 to 17 inches and supports Windows, Mac, and ChromeOS."
+        ),
+        "pub": "Wed, 23 Dec 2026 16:00:00 GMT",
+        "feed": "battlestation",
+        "guid": "smartdeskdojo-pin-laptop-screen-extenders-one-cable-2026-20261222",
+    },
+    {
+        "slug": "pin-monitor-light-bars-curved-fit-2026",
+        "article": "articles/best-monitor-light-bars-2026.html",
+        "eyebrow": "CURVED FIT",
+        "title": "Curved Monitor? Fold the Light Bar",
+        "description": (
+            "On a 1000R curve, a straight light bar can touch in the center while the ends float and leak light onto the screen. Both BenQ bars fit curves up to 1500R, and the Quntis Curved RGB is a dual-bar foldable design for 1000R to 3000R."
+        ),
+        "pub": "Tue, 22 Dec 2026 16:00:00 GMT",
+        "feed": "battlestation",
+        "guid": "smartdeskdojo-pin-monitor-light-bars-curved-fit-2026-20261222",
+    },
 ]
 
 FEEDS = [
@@ -704,10 +1231,14 @@ def draw_tracked(
     widths = [text_width(draw, ch, font) for ch in text]
     total = sum(widths) + tracking * (len(text) - 1)
     x = (center_x - total / 2) if align == "center" else left
+    # One baseline for the whole string. Per-glyph "lt" tops lift commas
+    # up to the cap line; "ls" keeps punctuation on the same baseline.
+    string_box = draw.textbbox((0, 0), text, font=font, anchor="ls")
+    baseline = y - string_box[1]
     height = 0
     for ch, width in zip(text, widths):
-        box = draw.textbbox((x, y), ch, font=font, anchor="lt")
-        draw.text((x, y), ch, font=font, fill=fill, anchor="lt")
+        box = draw.textbbox((x, baseline), ch, font=font, anchor="ls")
+        draw.text((x, baseline), ch, font=font, fill=fill, anchor="ls")
         height = max(height, box[3] - y)
         x += width + tracking
     return int(height)
@@ -1006,7 +1537,9 @@ def xml_escape(text: str) -> str:
 
 
 def article_url(pin: dict) -> str:
-    article = pin["article"].lstrip("/")
+    article = pin.get("article", "").lstrip("/")
+    if not article:
+        return f"{SITE}/"
     return f"{SITE}/{article}"
 
 
@@ -1123,7 +1656,9 @@ def validate(feeds: list[Path]) -> None:
             media_el = item.find(f"{media}content")
             if not title or not link or guid is None or not pub or not description:
                 die(f"{feed_path.name} item is missing a required field")
-            if not link.startswith(f"{SITE}/") or not link.endswith(".html"):
+            if link != f"{SITE}/" and (
+                not link.startswith(f"{SITE}/") or not link.endswith(".html")
+            ):
                 die(f"bad link: {link}")
             gtext = (guid.text or "").strip()
             if gtext in seen_guids:
@@ -1278,15 +1813,15 @@ def main() -> None:
     images = {}
     for pin in PINS:
         dest = OUT_DIR / f"{pin['slug']}.jpg"
-        # Spec pins are new. Classic pins keep their committed JPEG so old
-        # enclosure lengths do not change.
-        if pin.get("bullets") is not None or not dest.is_file():
+        # Keep every committed JPEG so older enclosure lengths do not change.
+        # New slugs have no file yet, so those pins are generated.
+        if dest.is_file():
+            images[pin["slug"]] = dest
+            print(f"  keep {dest.relative_to(REPO)}")
+        else:
             images[pin["slug"]] = make_pin(
                 pin, title_font, subtitle_font, eyebrow_font, badge_font
             )
-        else:
-            images[pin["slug"]] = dest
-            print(f"  keep {dest.relative_to(REPO)}")
     print("feeds")
     feeds = write_feeds(images)
     validate(feeds)
