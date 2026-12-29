@@ -1,0 +1,244 @@
+---
+layout: null
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="canonical" href="https://smartdeskdojo.com/tools/monitor-distance-calculator.html">
+    <title>Monitor Distance Calculator | SmartDeskDojo</title>
+    <meta name="description" content="Free monitor distance calculator. Enter screen size, resolution, and aspect ratio to get a viewing-distance range, text-sharpness check, and monitor-arm reach note.">
+    <link rel="stylesheet" href="/assets/css/fonts.css">
+    <link rel="icon" type="image/png" href="/favicon-32.png">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://smartdeskdojo.com/tools/monitor-distance-calculator.html">
+    <meta property="og:title" content="Monitor Distance Calculator | SmartDeskDojo">
+    <meta property="og:description" content="Get a recommended viewing-distance range, pixels-per-degree sharpness check, and monitor-arm reach note from screen size, resolution, and aspect ratio.">
+    <meta property="og:image" content="https://smartdeskdojo.com/dual-monitor-hero.jpg">
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="Monitor Distance Calculator | SmartDeskDojo">
+    <meta property="twitter:description" content="Viewing distance, text sharpness, and monitor-arm reach from screen size and resolution.">
+    <meta property="twitter:image" content="https://smartdeskdojo.com/dual-monitor-hero.jpg">
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-CRVBLPKT84"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-CRVBLPKT84');
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "Monitor Distance Calculator",
+      "url": "https://smartdeskdojo.com/tools/monitor-distance-calculator.html",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "browserRequirements": "Requires JavaScript",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "SmartDeskDojo",
+        "url": "https://smartdeskdojo.com/"
+      }
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How far should a computer monitor be from my eyes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "OSHA's computer workstation eTool lists a preferred viewing distance of 20 to 40 inches (50 to 100 cm) from the eye to the front of the screen. This calculator starts in that band and moves larger or wider panels toward the far end so the full width stays easier to see."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does pixels per degree tell me about text sharpness?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pixels per degree is how many horizontal pixels fit in one degree of your field of view at the midpoint of the recommended distance. Around 60 or higher, text usually looks sharp. Between 40 and 60, text is usually acceptable. Under 40, pixels may be visible unless you raise resolution, sit farther back, or enlarge the type."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do ultrawide and 32:9 screens need more distance?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually yes. A wider panel fills more of your horizontal field of view at the same distance. The calculator uses screen width from the diagonal and aspect ratio, so a 34-inch 21:9 or 49-inch 32:9 screen gets a farther range than a 24-inch 16:9 panel."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "When do I need a monitor arm for viewing distance?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If the recommended distance is 28 inches or more, a 24-inch desk with a stock stand often leaves the screen too close. An arm clamped at the rear edge can recover that depth. Match the arm's listed weight and size to the panel."
+          }
+        }
+      ]
+    }
+    </script>
+    <link rel="stylesheet" href="/assets/css/site.css">
+    <link rel="stylesheet" href="/assets/css/tools.css">
+</head>
+<body class="tools-page">
+    {% include site-header.html %}
+    <main id="main-content" class="tools-main">
+        <h1>Monitor distance calculator</h1>
+        <p class="byline">By <a href="/editorial-policy.html">SmartDeskDojo Editorial Team</a> · Updated December 2026</p>
+        <p class="tools-lead">Enter screen size, resolution, and aspect ratio. The calculator returns a viewing-distance range, a text-sharpness check in pixels per degree, and a monitor-arm reach note.</p>
+
+        <form id="distanceCalcForm" class="tool-panel" novalidate>
+            <div class="tool-grid">
+                <div class="tool-field">
+                    <label for="screenSize">Screen size (diagonal inches)</label>
+                    <input type="number" id="screenSize" name="diagonal" min="13" max="65" step="0.1" inputmode="decimal" placeholder="27" aria-describedby="sizeHint" required>
+                    <span class="hint" id="sizeHint">Use the listed diagonal, not the width.</span>
+                </div>
+                <div class="tool-field">
+                    <label for="resolution">Resolution</label>
+                    <select id="resolution" name="resolution">
+                        <option value="1080p">1080p</option>
+                        <option value="1440p" selected>1440p</option>
+                        <option value="4K">4K</option>
+                    </select>
+                </div>
+                <div class="tool-field">
+                    <label for="aspect">Aspect ratio</label>
+                    <select id="aspect" name="aspect">
+                        <option value="16:9" selected>16:9</option>
+                        <option value="21:9">21:9</option>
+                        <option value="32:9">32:9</option>
+                    </select>
+                </div>
+            </div>
+            <p class="tool-error" id="distanceCalcError" role="alert" hidden></p>
+            <button class="tool-submit" type="submit">Calculate distance</button>
+
+            <div class="tool-results" id="distanceCalcResults" hidden>
+                <h2>Recommended viewing setup</h2>
+                <div class="result-grid">
+                    <div class="result-card">
+                        <span class="result-label">Viewing distance range</span>
+                        <span class="result-value" id="distanceValue">--</span>
+                    </div>
+                    <div class="result-card">
+                        <span class="result-label">Screen width × height and pixels</span>
+                        <span class="result-value" id="screenGeomValue">--</span>
+                    </div>
+                    <div class="result-card">
+                        <span class="result-label">Text sharpness</span>
+                        <span class="result-value" id="ppdValue">--</span>
+                    </div>
+                </div>
+                <p class="tool-note" id="sharpnessValue"></p>
+                <p class="tool-note" id="armNoteValue"></p>
+            </div>
+            <div id="distanceCalcLive" class="visually-hidden" aria-live="polite"></div>
+        </form>
+
+        <p class="disclaimer">These figures are general guidance for workstation setup, not medical advice. If you have eye strain, headaches, or a diagnosed condition, ask a qualified clinician.</p>
+
+        <h2>How we calculate this</h2>
+        <p>Width and height come from the diagonal and aspect ratio. Pixel counts use common desktop presets: 1920×1080, 2560×1440, and 3840×2160 on 16:9; 2560×1080, 3440×1440, and 5120×2160 on 21:9; 3840×1080, 5120×1440, and 7680×2160 on 32:9. Viewing distance starts from OSHA's preferred 20–40 inch band and scales with screen width so larger panels sit farther away. Very wide screens may extend a little past 40 inches so the edges stay readable without leaning in.</p>
+        <p>Pixels per degree is horizontal resolution divided by the horizontal visual angle at the midpoint of that range. <a href="https://www.osha.gov/etools/computer-workstations/components/monitors">OSHA's monitor guidance</a> says to sit where you can read the text with your head upright, generally 20 to 40 inches from the screen, and to enlarge text rather than lean forward. <a href="https://ergo.human.cornell.edu/ergoguide.html">Cornell University Ergonomics Web</a> uses an arm's-length starting distance and the same advice: if type looks small, increase the font instead of sitting closer. The top of the screen should still sit at or slightly below eye level.</p>
+
+        <h2>Recommended gear</h2>
+        <p>Once the distance is set, check panel sharpness and whether an arm can hold the screen at that range.</p>
+        <ul class="guide-list">
+            <li class="guide-item">
+                <h3><a href="/articles/best-monitors-work-from-home-coding-2026.html">Best monitors for WFH and coding</a></h3>
+                <p>Resolution, PPI, and one-cable USB-C notes for desk panels.</p>
+            </li>
+            <li class="guide-item">
+                <h3><a href="/articles/best-monitor-arms-2026.html">Best monitor arms 2026</a></h3>
+                <p>Single, dual, and ultrawide arms compared by listed weight.</p>
+            </li>
+            <li class="guide-item">
+                <h3><a href="/articles/dual-monitor-setup-measurements-ergonomics.html">Dual monitor measurements</a></h3>
+                <p>Distance, angle, and desk-depth numbers for two screens.</p>
+            </li>
+            <li class="guide-item">
+                <h3><a href="/articles/depth-dilemma-ultrawide-desks.html">Desk depth for ultrawide monitors</a></h3>
+                <p>Why a 24-inch desk often leaves a wide panel too close.</p>
+            </li>
+        </ul>
+        <ul class="gear-list">
+            <li class="gear-item">
+                <h3>HUANUO FlowLift</h3>
+                <p>Single monitor arm listing for 13–32 inch screens, useful when a stock stand eats desk depth. Check the live price.</p>
+                <a href="https://www.amazon.com/dp/B07T3KCQ94?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="HUANUO FlowLift" aria-label="Check price on Amazon — HUANUO FlowLift">Check price on Amazon</a>
+            </li>
+            <li class="gear-item">
+                <h3>Ergotron LX</h3>
+                <p>Single-arm listing for panels up to 34 inches and 7–25 lb. Check the live price.</p>
+                <a href="https://www.amazon.com/dp/B004VYMYI2?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Ergotron LX" aria-label="Check price on Amazon — Ergotron LX">Check price on Amazon</a>
+            </li>
+            <li class="gear-item">
+                <h3>Ergotron HX HD pivot</h3>
+                <p>Heavy-duty arm listing used on this site for large ultrawides, including 49-inch 32:9 panels. Check the live price.</p>
+                <a href="https://www.amazon.com/dp/B0959D7XDM?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Ergotron HX HD pivot" aria-label="Check price on Amazon — Ergotron HX HD pivot">Check price on Amazon</a>
+            </li>
+        </ul>
+        <p class="affiliate-note">As an Amazon Associate, SmartDeskDojo earns from qualifying purchases.</p>
+
+        <h2>FAQ</h2>
+        <div class="faq-list">
+            <details>
+                <summary>How far should a computer monitor be from my eyes?</summary>
+                <p>OSHA's computer workstation eTool lists a preferred viewing distance of 20 to 40 inches (50 to 100 cm) from the eye to the front of the screen. This calculator starts in that band and moves larger or wider panels toward the far end so the full width stays easier to see.</p>
+            </details>
+            <details>
+                <summary>What does pixels per degree tell me about text sharpness?</summary>
+                <p>Pixels per degree is how many horizontal pixels fit in one degree of your field of view at the midpoint of the recommended distance. Around 60 or higher, text usually looks sharp. Between 40 and 60, text is usually acceptable. Under 40, pixels may be visible unless you raise resolution, sit farther back, or enlarge the type.</p>
+            </details>
+            <details>
+                <summary>Do ultrawide and 32:9 screens need more distance?</summary>
+                <p>Usually yes. A wider panel fills more of your horizontal field of view at the same distance. The calculator uses screen width from the diagonal and aspect ratio, so a 34-inch 21:9 or 49-inch 32:9 screen gets a farther range than a 24-inch 16:9 panel.</p>
+            </details>
+            <details>
+                <summary>When do I need a monitor arm for viewing distance?</summary>
+                <p>If the recommended distance is 28 inches or more, a 24-inch desk with a stock stand often leaves the screen too close. An arm clamped at the rear edge can recover that depth. Match the arm's listed weight and size to the panel.</p>
+            </details>
+        </div>
+
+        <h2>Embed this calculator</h2>
+        <p>Paste this snippet on another site. The credit link points back to this page.</p>
+        <div class="embed-box">
+            <label class="visually-hidden" for="embedCode">Embed code</label>
+            <textarea id="embedCode" readonly>&lt;iframe src="https://smartdeskdojo.com/tools/monitor-distance-calculator.html" title="Monitor distance calculator from SmartDeskDojo" width="100%" height="780" loading="lazy"&gt;&lt;/iframe&gt;
+&lt;p&gt;Monitor distance calculator by &lt;a href="https://smartdeskdojo.com/tools/monitor-distance-calculator.html"&gt;SmartDeskDojo&lt;/a&gt;&lt;/p&gt;</textarea>
+            <button type="button" class="copy-btn" id="copyEmbed">Copy embed code</button>
+        </div>
+        <p>Also see the <a href="/tools/standing-desk-height-calculator.html">standing desk height calculator</a> and the <a href="/tools/">tools index</a>.</p>
+    </main>
+    {% include site-footer.html %}
+    <script src="/js/monitor-distance-calculator.js"></script>
+    <script>
+        document.getElementById('copyEmbed').addEventListener('click', function () {
+            var box = document.getElementById('embedCode');
+            box.select();
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(box.value);
+            } else {
+                document.execCommand('copy');
+            }
+            this.textContent = 'Copied';
+        });
+    </script>
+    <script src="/js/affiliate-tracking.js"></script>
+    <script src="/js/search.js"></script>
+</body>
+</html>

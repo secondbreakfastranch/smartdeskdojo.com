@@ -392,7 +392,7 @@ header.site-header nav.site-nav {
 }
 
 /* Links in prose, tables, and cards of text */
-main a:not(.buy-btn):not(.btn-table):not(.btn):not(.btn-outline):not(.card):not(.hub-card):not(.related-card):not(.ds-item):not(.sale-weekend-media):not(.title-link) {
+main a:not(.buy-btn):not(.btn-table):not(.btn):not(.btn-outline):not(.card):not(.hub-card):not(.related-card):not(.ds-item):not(.sale-weekend-media):not(.title-link):not(.tools-index-card) {
     color: var(--link);
     text-decoration: underline;
     text-underline-offset: 0.16em;

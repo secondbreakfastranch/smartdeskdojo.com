@@ -1,0 +1,258 @@
+---
+layout: null
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="canonical" href="https://smartdeskdojo.com/tools/standing-desk-height-calculator.html">
+    <title>Standing Desk Height Calculator | SmartDeskDojo</title>
+    <meta name="description" content="Free standing desk height calculator. Enter height in feet and inches or centimetres, plus optional shoe height, to get sitting desk, standing desk, chair, and monitor top-edge numbers.">
+    <link rel="stylesheet" href="/assets/css/fonts.css">
+    <link rel="icon" type="image/png" href="/favicon-32.png">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://smartdeskdojo.com/tools/standing-desk-height-calculator.html">
+    <meta property="og:title" content="Standing Desk Height Calculator | SmartDeskDojo">
+    <meta property="og:description" content="Get sitting desk, standing desk, chair seat, and monitor top-edge heights from your stature. Results in inches and centimetres.">
+    <meta property="og:image" content="https://smartdeskdojo.com/standing-desk-hero.jpg">
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="Standing Desk Height Calculator | SmartDeskDojo">
+    <meta property="twitter:description" content="Get sitting desk, standing desk, chair seat, and monitor top-edge heights from your stature.">
+    <meta property="twitter:image" content="https://smartdeskdojo.com/standing-desk-hero.jpg">
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-CRVBLPKT84"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-CRVBLPKT84');
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "Standing Desk Height Calculator",
+      "url": "https://smartdeskdojo.com/tools/standing-desk-height-calculator.html",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "browserRequirements": "Requires JavaScript",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "SmartDeskDojo",
+        "url": "https://smartdeskdojo.com/"
+      }
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What standing desk height should a 5 foot 10 inch person use?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "This calculator uses 62 percent of stature as a starting standing elbow height. For 5 ft 10 in (70 in) with no extra shoe height, that is 43.4 inches (110.2 cm). Fine-tune until the elbows rest near 90 degrees and the forearms stay parallel to the floor."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I add shoe height to the desk numbers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, if you stand or sit in those shoes while you work. Floor-to-elbow and floor-to-eye distances rise with the heel. Enter the shoe height and the calculator adds it to seat, desk, and monitor figures."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where should the top of the monitor sit?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "OSHA's computer workstation eTool places the top of the monitor at or slightly below eye level. This page estimates sitting and standing eye height from stature and reports that as the monitor top-edge starting point."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are these numbers a substitute for measuring my elbows?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Stature ratios are starting estimates. People with the same height can have different limb lengths. After you set the desk, check that your shoulders stay relaxed and your wrists stay straight. This is general guidance, not medical advice."
+          }
+        }
+      ]
+    }
+    </script>
+    <link rel="stylesheet" href="/assets/css/site.css">
+    <link rel="stylesheet" href="/assets/css/tools.css">
+</head>
+<body class="tools-page">
+    {% include site-header.html %}
+    <main id="main-content" class="tools-main">
+        <h1>Standing desk height calculator</h1>
+        <p class="byline">By <a href="/editorial-policy.html">SmartDeskDojo Editorial Team</a> · Updated December 2026</p>
+        <p class="tools-lead">Enter your height to get starting sitting desk, standing desk, chair seat, and monitor top-edge numbers. Aim for elbows near 90 degrees, forearms parallel to the floor, and the top of the screen at or slightly below eye level.</p>
+
+        <form id="heightCalcForm" class="tool-panel" novalidate>
+            <fieldset class="tool-fieldset">
+                <legend>Height units</legend>
+                <div class="unit-toggle">
+                    <label><input type="radio" name="unit" value="imperial" checked> Feet and inches</label>
+                    <label><input type="radio" name="unit" value="cm"> Centimetres</label>
+                </div>
+            </fieldset>
+
+            <div class="tool-grid" id="imperialFields">
+                <div class="tool-field">
+                    <label for="heightFeet">Height (feet)</label>
+                    <input type="number" id="heightFeet" name="feet" min="4" max="7" step="1" inputmode="numeric" placeholder="5" aria-describedby="heightHint">
+                </div>
+                <div class="tool-field">
+                    <label for="heightInches">Height (inches)</label>
+                    <input type="number" id="heightInches" name="inches" min="0" max="11.9" step="0.1" inputmode="decimal" placeholder="10" aria-describedby="heightHint">
+                </div>
+            </div>
+            <div class="tool-field" id="metricFields" hidden>
+                <label for="heightCm">Height (cm)</label>
+                <input type="number" id="heightCm" name="cm" min="122" max="213" step="0.1" inputmode="decimal" placeholder="178" aria-describedby="heightHint">
+            </div>
+            <p class="hint" id="heightHint">Use the height on your ID or a wall measure. Example: 5 ft 10 in = 178 cm.</p>
+
+            <div class="tool-field" style="margin-top: 16px;">
+                <label for="shoeHeight" id="shoeLabel">Shoe height (inches)</label>
+                <input type="number" id="shoeHeight" name="shoe" min="0" max="3" step="0.1" inputmode="decimal" placeholder="0" aria-describedby="shoeHint">
+                <span class="hint" id="shoeHint">Optional. Heel-to-floor thickness in inches. Leave blank for 0.</span>
+            </div>
+
+            <p class="tool-error" id="heightCalcError" role="alert" hidden></p>
+            <button class="tool-submit" type="submit">Calculate heights</button>
+
+            <div class="tool-results" id="heightCalcResults" hidden>
+                <h2>Recommended starting heights</h2>
+                <div class="result-grid">
+                    <div class="result-card">
+                        <span class="result-label">Chair seat height</span>
+                        <span class="result-value" id="seatValue">--</span>
+                    </div>
+                    <div class="result-card">
+                        <span class="result-label">Sitting desk height</span>
+                        <span class="result-value" id="sitDeskValue">--</span>
+                    </div>
+                    <div class="result-card">
+                        <span class="result-label">Standing desk height</span>
+                        <span class="result-value" id="standDeskValue">--</span>
+                    </div>
+                    <div class="result-card">
+                        <span class="result-label">Monitor top edge, sitting</span>
+                        <span class="result-value" id="sitMonitorValue">--</span>
+                    </div>
+                    <div class="result-card">
+                        <span class="result-label">Monitor top edge, standing</span>
+                        <span class="result-value" id="standMonitorValue">--</span>
+                    </div>
+                </div>
+                <p class="tool-note">These are starting points. Sit with feet supported, then raise or lower the chair and desk until the elbows rest near 90 degrees. Standing, keep the same elbow angle. Set the monitor so the top edge is at or slightly below eye level.</p>
+            </div>
+            <div id="heightCalcLive" class="visually-hidden" aria-live="polite"></div>
+        </form>
+
+        <p class="disclaimer">These figures are general guidance for workstation setup, not medical advice. If you have pain or a diagnosed condition, ask a qualified clinician.</p>
+
+        <h2>How we calculate this</h2>
+        <p>Seat height starts at 25 percent of stature, a common popliteal-height estimate so the feet can rest on the floor with thighs near parallel to the ground. Sitting desk height uses 40 percent of stature, and standing desk height uses 62 percent, both as elbow-height starting points. Monitor top-edge height uses estimated sitting eye height at 68 percent of stature and standing eye height at 93 percent. Shoe height, when entered, is added to every floor-based figure.</p>
+        <p>The posture targets come from widely cited workstation guidance: <a href="https://www.osha.gov/etools/computer-workstations">OSHA's computer workstation eTool</a> asks for relaxed shoulders, elbows near the body, and a work surface that lets the forearms stay parallel to the floor. The <a href="https://www.osha.gov/etools/computer-workstations/components/monitors">OSHA monitor page</a> places the top of the screen at or slightly below eye level. <a href="https://ergo.human.cornell.edu/ergoguide.html">Cornell University Ergonomics Web</a> likewise starts from a comfortable seated or standing posture and then adjusts the surface to the person. Ratios cannot capture every body. Measure elbow height if you can.</p>
+
+        <h2>Recommended gear</h2>
+        <p>Match a desk's published height range to the numbers above, then check chair and standing-mat guides if you split the day between sitting and standing.</p>
+        <ul class="guide-list">
+            <li class="guide-item">
+                <h3><a href="/articles/standing-desk-revolution-2026.html">Best standing desks 2026</a></h3>
+                <p>Lift range, capacity, and warranty notes for full sit-stand frames.</p>
+            </li>
+            <li class="guide-item">
+                <h3><a href="/articles/best-budget-standing-desks-under-300-2026.html">Budget standing desks under $300</a></h3>
+                <p>Height-range checks for lower-cost frames, including seated minimums.</p>
+            </li>
+            <li class="guide-item">
+                <h3><a href="/articles/best-ergonomic-chairs-under-500-2026.html">Ergonomic chairs under $500</a></h3>
+                <p>Seat-height and depth adjustments that help the sitting numbers work.</p>
+            </li>
+            <li class="guide-item">
+                <h3><a href="/articles/best-anti-fatigue-mats-footrests-2026.html">Anti-fatigue mats and footrests</a></h3>
+                <p>Floor support for standing sessions, plus a footrest if the seat is high.</p>
+            </li>
+        </ul>
+        <ul class="gear-list">
+            <li class="gear-item">
+                <h3>Uplift V3</h3>
+                <p>Three-stage standing desk listing used on this site for taller standing heights and heavier loads. Check the live price.</p>
+                <a href="https://www.amazon.com/dp/B07RVD52XW?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Uplift V3" aria-label="Check price on Amazon — Uplift V3">Check price on Amazon</a>
+            </li>
+            <li class="gear-item">
+                <h3>FlexiSpot E7 Pro</h3>
+                <p>Dual-motor standing desk listing with a published range that covers typical sitting and standing elbow heights. Check the live price.</p>
+                <a href="https://www.amazon.com/dp/B08B3SNBF8?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="FlexiSpot E7 Pro" aria-label="Check price on Amazon — FlexiSpot E7 Pro">Check price on Amazon</a>
+            </li>
+            <li class="gear-item">
+                <h3>Haworth Breck</h3>
+                <p>Ergonomic chair listing with adjustable seat height, used here when the sitting seat number needs a real adjustment range. Check the live price.</p>
+                <a href="https://www.amazon.com/dp/B0D9HYZ2TG?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Haworth Breck" aria-label="Check price on Amazon — Haworth Breck">Check price on Amazon</a>
+            </li>
+        </ul>
+        <p class="affiliate-note">As an Amazon Associate, SmartDeskDojo earns from qualifying purchases.</p>
+
+        <h2>FAQ</h2>
+        <div class="faq-list">
+            <details>
+                <summary>What standing desk height should a 5 foot 10 inch person use?</summary>
+                <p>This calculator uses 62 percent of stature as a starting standing elbow height. For 5 ft 10 in (70 in) with no extra shoe height, that is 43.4 inches (110.2 cm). Fine-tune until the elbows rest near 90 degrees and the forearms stay parallel to the floor.</p>
+            </details>
+            <details>
+                <summary>Should I add shoe height to the desk numbers?</summary>
+                <p>Yes, if you stand or sit in those shoes while you work. Floor-to-elbow and floor-to-eye distances rise with the heel. Enter the shoe height and the calculator adds it to seat, desk, and monitor figures.</p>
+            </details>
+            <details>
+                <summary>Where should the top of the monitor sit?</summary>
+                <p>OSHA's computer workstation eTool places the top of the monitor at or slightly below eye level. This page estimates sitting and standing eye height from stature and reports that as the monitor top-edge starting point.</p>
+            </details>
+            <details>
+                <summary>Are these numbers a substitute for measuring my elbows?</summary>
+                <p>No. Stature ratios are starting estimates. People with the same height can have different limb lengths. After you set the desk, check that your shoulders stay relaxed and your wrists stay straight. This is general guidance, not medical advice.</p>
+            </details>
+        </div>
+
+        <h2>Embed this calculator</h2>
+        <p>Paste this snippet on another site. The credit link points back to this page.</p>
+        <div class="embed-box">
+            <label class="visually-hidden" for="embedCode">Embed code</label>
+            <textarea id="embedCode" readonly>&lt;iframe src="https://smartdeskdojo.com/tools/standing-desk-height-calculator.html" title="Standing desk height calculator from SmartDeskDojo" width="100%" height="780" loading="lazy"&gt;&lt;/iframe&gt;
+&lt;p&gt;Standing desk height calculator by &lt;a href="https://smartdeskdojo.com/tools/standing-desk-height-calculator.html"&gt;SmartDeskDojo&lt;/a&gt;&lt;/p&gt;</textarea>
+            <button type="button" class="copy-btn" id="copyEmbed">Copy embed code</button>
+        </div>
+        <p>Also see the <a href="/tools/monitor-distance-calculator.html">monitor distance calculator</a> and the <a href="/tools/">tools index</a>.</p>
+    </main>
+    {% include site-footer.html %}
+    <script src="/js/standing-desk-height-calculator.js"></script>
+    <script>
+        document.getElementById('copyEmbed').addEventListener('click', function () {
+            var box = document.getElementById('embedCode');
+            box.select();
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(box.value);
+            } else {
+                document.execCommand('copy');
+            }
+            this.textContent = 'Copied';
+        });
+    </script>
+    <script src="/js/affiliate-tracking.js"></script>
+    <script src="/js/search.js"></script>
+</body>
+</html>
