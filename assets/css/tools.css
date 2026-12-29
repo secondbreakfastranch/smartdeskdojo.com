@@ -1,3 +1,7 @@
+.tools-page [hidden] {
+    display: none !important;
+}
+
 body.tools-page {
     font-family: 'Inter', sans-serif;
     background:

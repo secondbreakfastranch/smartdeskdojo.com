@@ -177,10 +177,10 @@ if (typeof document !== 'undefined') {
             run();
         });
         form.addEventListener('input', function () {
-            if (!results.hidden) run();
+            if (!results.hidden || errorBox.hidden === false) run();
         });
         form.addEventListener('change', function () {
-            if (!results.hidden) run();
+            if (!results.hidden || errorBox.hidden === false) run();
         });
     })();
 }

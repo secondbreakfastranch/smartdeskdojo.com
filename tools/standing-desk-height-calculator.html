@@ -68,7 +68,7 @@ layout: null
           "name": "Should I add shoe height to the desk numbers?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, if you stand or sit in those shoes while you work. Floor-to-elbow and floor-to-eye distances rise with the heel. Enter the shoe height and the calculator adds it to seat, desk, and monitor figures."
+            "text": "If you stand in shoes, enter their heel height. The calculator adds it to the standing desk and standing monitor heights. Seated measurements stay the same because they depend on your chair."
           }
         },
         {
@@ -128,7 +128,7 @@ layout: null
             <div class="tool-field" style="margin-top: 16px;">
                 <label for="shoeHeight" id="shoeLabel">Shoe height (inches)</label>
                 <input type="number" id="shoeHeight" name="shoe" min="0" max="3" step="0.1" inputmode="decimal" placeholder="0" aria-describedby="shoeHint">
-                <span class="hint" id="shoeHint">Optional. Heel-to-floor thickness in inches. Leave blank for 0.</span>
+                <span class="hint" id="shoeHint">Optional. Height added by your shoe heel, in inches. Leave blank for 0.</span>
             </div>
 
             <p class="tool-error" id="heightCalcError" role="alert" hidden></p>
@@ -166,7 +166,7 @@ layout: null
         <p class="disclaimer">These figures are general guidance for workstation setup, not medical advice. If you have pain or a diagnosed condition, ask a qualified clinician.</p>
 
         <h2>How we calculate this</h2>
-        <p>Seat height starts at 25 percent of stature, a common popliteal-height estimate so the feet can rest on the floor with thighs near parallel to the ground. Sitting desk height uses 40 percent of stature, and standing desk height uses 62 percent, both as elbow-height starting points. Monitor top-edge height uses estimated sitting eye height at 68 percent of stature and standing eye height at 93 percent. Shoe height, when entered, is added to every floor-based figure.</p>
+        <p>Seat height starts at 25 percent of stature, a common popliteal-height estimate so the feet can rest on the floor with thighs near parallel to the ground. Sitting desk height uses 40 percent of stature, and standing desk height uses 62 percent, both as elbow-height starting points. Monitor top-edge height uses estimated sitting eye height at 68 percent of stature and standing eye height at 93 percent. Shoe height, when entered, is added to the standing figures.</p>
         <p>The posture targets come from widely cited workstation guidance: <a href="https://www.osha.gov/etools/computer-workstations">OSHA's computer workstation eTool</a> asks for relaxed shoulders, elbows near the body, and a work surface that lets the forearms stay parallel to the floor. The <a href="https://www.osha.gov/etools/computer-workstations/components/monitors">OSHA monitor page</a> places the top of the screen at or slightly below eye level. <a href="https://ergo.human.cornell.edu/ergoguide.html">Cornell University Ergonomics Web</a> likewise starts from a comfortable seated or standing posture and then adjusts the surface to the person. Ratios cannot capture every body. Measure elbow height if you can.</p>
 
         <h2>Recommended gear</h2>
@@ -192,17 +192,17 @@ layout: null
         <ul class="gear-list">
             <li class="gear-item">
                 <h3>Uplift V3</h3>
-                <p>Three-stage standing desk listing used on this site for taller standing heights and heavier loads. Check the live price.</p>
+                <p>Three-stage standing desk for taller standing heights and heavier loads. Check the live price.</p>
                 <a href="https://www.amazon.com/dp/B07RVD52XW?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Uplift V3" aria-label="Check price on Amazon — Uplift V3">Check price on Amazon</a>
             </li>
             <li class="gear-item">
                 <h3>FlexiSpot E7 Pro</h3>
-                <p>Dual-motor standing desk listing with a published range that covers typical sitting and standing elbow heights. Check the live price.</p>
+                <p>Dual-motor standing desk with a published range that covers typical sitting and standing elbow heights. Check the live price.</p>
                 <a href="https://www.amazon.com/dp/B08B3SNBF8?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="FlexiSpot E7 Pro" aria-label="Check price on Amazon — FlexiSpot E7 Pro">Check price on Amazon</a>
             </li>
             <li class="gear-item">
                 <h3>Haworth Breck</h3>
-                <p>Ergonomic chair listing with adjustable seat height, used here when the sitting seat number needs a real adjustment range. Check the live price.</p>
+                <p>Ergonomic chair with an adjustable seat height. Check the live price.</p>
                 <a href="https://www.amazon.com/dp/B0D9HYZ2TG?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Haworth Breck" aria-label="Check price on Amazon — Haworth Breck">Check price on Amazon</a>
             </li>
         </ul>
@@ -216,7 +216,7 @@ layout: null
             </details>
             <details>
                 <summary>Should I add shoe height to the desk numbers?</summary>
-                <p>Yes, if you stand or sit in those shoes while you work. Floor-to-elbow and floor-to-eye distances rise with the heel. Enter the shoe height and the calculator adds it to seat, desk, and monitor figures.</p>
+                <p>If you stand in shoes, enter their heel height. The calculator adds it to the standing desk and standing monitor heights. Seated measurements stay the same because they depend on your chair.</p>
             </details>
             <details>
                 <summary>Where should the top of the monitor sit?</summary>
@@ -244,12 +244,19 @@ layout: null
         document.getElementById('copyEmbed').addEventListener('click', function () {
             var box = document.getElementById('embedCode');
             box.select();
+            var btn = this;
+            function copied() { btn.textContent = 'Copied'; }
+            function failed() { btn.textContent = 'Copy failed — select and copy the code'; }
             if (navigator.clipboard && navigator.clipboard.writeText) {
-                navigator.clipboard.writeText(box.value);
+                navigator.clipboard.writeText(box.value).then(copied).catch(failed);
             } else {
-                document.execCommand('copy');
+                try {
+                    if (document.execCommand('copy')) copied();
+                    else failed();
+                } catch (err) {
+                    failed();
+                }
             }
-            this.textContent = 'Copied';
         });
     </script>
     <script src="/js/affiliate-tracking.js"></script>

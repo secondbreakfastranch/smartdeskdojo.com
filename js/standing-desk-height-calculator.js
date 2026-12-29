@@ -37,13 +37,32 @@
             return isFinite(cm) ? cm * IN_PER_CM : NaN;
         }
         var feet = Number(input.feet);
-        var inches = Number(input.inches);
+        var inches = input.inches === '' || input.inches == null ? 0 : Number(input.inches);
         if (!isFinite(feet) || !isFinite(inches)) return NaN;
         return feet * 12 + inches;
     }
 
+    function isWholeNumber(raw) {
+        if (raw === '' || raw == null) return false;
+        var text = String(raw).trim();
+        if (!/^-?\d+$/.test(text)) return false;
+        var n = Number(text);
+        return isFinite(n) && n === Math.trunc(n);
+    }
+
     function validate(input) {
         var errors = [];
+        if (input.unit !== 'cm') {
+            if (!isWholeNumber(input.feet)) {
+                errors.push('Enter feet as a whole number.');
+            }
+            if (input.inches !== '' && input.inches != null) {
+                var inches = Number(input.inches);
+                if (!isFinite(inches) || inches < 0 || inches >= 12) {
+                    errors.push('Inches must be at least 0 and less than 12.');
+                }
+            }
+        }
         var heightIn = heightToInches(input);
         if (!isFinite(heightIn) || heightIn < 48 || heightIn > 84) {
             errors.push('Enter a height between 4 ft 0 in and 7 ft 0 in (122–213 cm).');
@@ -77,10 +96,10 @@
             ok: true,
             heightIn: round1(h),
             shoeIn: round1(s),
-            seat: measure(RATIOS.seat * h + s),
-            sitDesk: measure(RATIOS.sitDesk * h + s),
+            seat: measure(RATIOS.seat * h),
+            sitDesk: measure(RATIOS.sitDesk * h),
             standDesk: measure(RATIOS.standDesk * h + s),
-            sitMonitor: measure(RATIOS.sitEye * h + s),
+            sitMonitor: measure(RATIOS.sitEye * h),
             standMonitor: measure(RATIOS.standEye * h + s)
         };
     }
@@ -118,6 +137,54 @@ if (typeof document !== 'undefined') {
             return checked ? checked.value : 'imperial';
         }
 
+        var previousUnit = currentUnit();
+
+        function round1(n) {
+            return Math.round(n * 10) / 10;
+        }
+
+        function convertInputs(fromUnit, toUnit) {
+            if (fromUnit === toUnit) return;
+            var heightIn = NaN;
+            if (fromUnit === 'imperial') {
+                var feetRaw = document.getElementById('heightFeet').value;
+                var inchesRaw = document.getElementById('heightInches').value;
+                if (feetRaw !== '' || inchesRaw !== '') {
+                    var feet = feetRaw === '' ? 0 : Number(feetRaw);
+                    var inches = inchesRaw === '' ? 0 : Number(inchesRaw);
+                    if (isFinite(feet) && isFinite(inches)) heightIn = feet * 12 + inches;
+                }
+            } else {
+                var cmRaw = document.getElementById('heightCm').value;
+                if (cmRaw !== '') {
+                    var cm = Number(cmRaw);
+                    if (isFinite(cm)) heightIn = cm / 2.54;
+                }
+            }
+            if (isFinite(heightIn)) {
+                if (toUnit === 'cm') {
+                    document.getElementById('heightCm').value = round1(heightIn * 2.54).toFixed(1);
+                } else {
+                    var totalIn = round1(heightIn);
+                    var ft = Math.floor(totalIn / 12);
+                    var inch = round1(totalIn - ft * 12);
+                    if (inch >= 12) {
+                        ft += 1;
+                        inch = round1(inch - 12);
+                    }
+                    document.getElementById('heightFeet').value = String(ft);
+                    document.getElementById('heightInches').value = inch.toFixed(1);
+                }
+            }
+            if (shoeInput.value !== '') {
+                var shoe = Number(shoeInput.value);
+                if (isFinite(shoe)) {
+                    var converted = fromUnit === 'cm' ? shoe / 2.54 : shoe * 2.54;
+                    shoeInput.value = round1(converted).toFixed(1);
+                }
+            }
+        }
+
         function setUnit(unit) {
             var metric = unit === 'cm';
             imperialFields.hidden = metric;
@@ -128,8 +195,8 @@ if (typeof document !== 'undefined') {
             shoeInput.max = metric ? '8' : '3';
             shoeInput.step = metric ? '0.1' : '0.1';
             shoeHint.textContent = metric
-                ? 'Optional. Heel-to-floor thickness in centimetres. Leave blank for 0.'
-                : 'Optional. Heel-to-floor thickness in inches. Leave blank for 0.';
+                ? 'Optional. Height added by your shoe heel, in centimetres. Leave blank for 0.'
+                : 'Optional. Height added by your shoe heel, in inches. Leave blank for 0.';
             document.getElementById('shoeLabel').textContent = metric ? 'Shoe height (cm)' : 'Shoe height (inches)';
         }
 
@@ -182,7 +249,10 @@ if (typeof document !== 'undefined') {
 
         unitInputs.forEach(function (input) {
             input.addEventListener('change', function () {
-                setUnit(currentUnit());
+                var nextUnit = currentUnit();
+                convertInputs(previousUnit, nextUnit);
+                previousUnit = nextUnit;
+                setUnit(nextUnit);
                 if (!results.hidden || errorBox.hidden === false) run();
             });
         });
@@ -193,7 +263,7 @@ if (typeof document !== 'undefined') {
         });
 
         form.addEventListener('input', function () {
-            if (!results.hidden) run();
+            if (!results.hidden || errorBox.hidden === false) run();
         });
 
         setUnit(currentUnit());

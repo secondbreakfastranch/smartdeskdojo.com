@@ -178,17 +178,17 @@ layout: null
         <ul class="gear-list">
             <li class="gear-item">
                 <h3>HUANUO FlowLift</h3>
-                <p>Single monitor arm listing for 13–32 inch screens, useful when a stock stand eats desk depth. Check the live price.</p>
+                <p>Single monitor arm for 13–32 inch screens, useful when a stock stand takes up desk depth. Check the live price.</p>
                 <a href="https://www.amazon.com/dp/B07T3KCQ94?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="HUANUO FlowLift" aria-label="Check price on Amazon — HUANUO FlowLift">Check price on Amazon</a>
             </li>
             <li class="gear-item">
                 <h3>Ergotron LX</h3>
-                <p>Single-arm listing for panels up to 34 inches and 7–25 lb. Check the live price.</p>
+                <p>Single monitor arm for panels up to 34 inches and 7–25 lb. Check the live price.</p>
                 <a href="https://www.amazon.com/dp/B004VYMYI2?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Ergotron LX" aria-label="Check price on Amazon — Ergotron LX">Check price on Amazon</a>
             </li>
             <li class="gear-item">
                 <h3>Ergotron HX HD pivot</h3>
-                <p>Heavy-duty arm listing used on this site for large ultrawides, including 49-inch 32:9 panels. Check the live price.</p>
+                <p>Heavy-duty arm for large ultrawides, including 49-inch 32:9 panels. Check the live price.</p>
                 <a href="https://www.amazon.com/dp/B0959D7XDM?tag=smartdeskdojo-20" class="buy-btn" target="_blank" rel="noopener sponsored" data-product="Ergotron HX HD pivot" aria-label="Check price on Amazon — Ergotron HX HD pivot">Check price on Amazon</a>
             </li>
         </ul>
@@ -230,12 +230,19 @@ layout: null
         document.getElementById('copyEmbed').addEventListener('click', function () {
             var box = document.getElementById('embedCode');
             box.select();
+            var btn = this;
+            function copied() { btn.textContent = 'Copied'; }
+            function failed() { btn.textContent = 'Copy failed — select and copy the code'; }
             if (navigator.clipboard && navigator.clipboard.writeText) {
-                navigator.clipboard.writeText(box.value);
+                navigator.clipboard.writeText(box.value).then(copied).catch(failed);
             } else {
-                document.execCommand('copy');
+                try {
+                    if (document.execCommand('copy')) copied();
+                    else failed();
+                } catch (err) {
+                    failed();
+                }
             }
-            this.textContent = 'Copied';
         });
     </script>
     <script src="/js/affiliate-tracking.js"></script>
