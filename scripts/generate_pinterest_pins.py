@@ -524,13 +524,13 @@ PINS = [
         "bullets": [
             "V3 standing height: 46.5 in",
             "E7 Pro and Duo: dual motors",
-            "V3 535 lb, E7 355, Duo 275",
+            "V3 355 lb, E7 355, Duo 275",
             "Cheaper desks wobble above 43 in",
         ],
         "description": (
             "Check height, motors, capacity, stability, and desktop size. This page "
             "lists a 46.5-inch V3 standing height, dual motors on the 48-inch E7 Pro "
-            "and the 36-inch Duo, and lift figures of 535, 355, and 275 lb."
+            "and the 36-inch Duo, and lift figures of 355 lb for the V3 and E7 Pro, and 275 lb for the Duo."
         ),
         "pub": "Tue, 15 Dec 2026 16:00:00 GMT",
         "feed": "standing",
@@ -856,7 +856,7 @@ PINS = [
         "eyebrow": "HEAVY BATTLESTATIONS",
         "title": "Built for a Heavy Setup",
         "description": (
-            "The Uplift V3 lists a 535 lb lift capacity and a 15-year warranty, with an anti-collision sensor as standard. Its listed standing height is 46.5 inches, which suits heavy battlestations and dual ultrawide setups."
+            "The Uplift V3 lists a 355 lb lift capacity and a 15-year warranty, with an anti-collision sensor as standard. Its listed standing height is 46.5 inches, which suits heavy battlestations and dual ultrawide setups."
         ),
         "pub": "Fri, 01 Jan 2027 16:00:00 GMT",
         "feed": "standing",
