@@ -1,0 +1,3 @@
+# Articles that may share one hero file. One group per line, slugs separated by spaces.
+# Both pages cover monitor arms, so they use /ergotron-lx-vs-hx-hero.jpg.
+best-monitor-arms-2026 ergotron-lx-vs-hx-monitor-arm-2026

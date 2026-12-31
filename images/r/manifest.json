@@ -49,31 +49,6 @@
       }
     }
   },
-  "ai-coding-assistants-hero.jpg": {
-    "src": "/ai-coding-assistants-hero.jpg",
-    "width": 1200,
-    "height": 600,
-    "variants": {
-      "480": {
-        "path": "/images/r/ai-coding-assistants-hero-480.webp",
-        "width": 480,
-        "height": 240,
-        "bytes": 16692
-      },
-      "960": {
-        "path": "/images/r/ai-coding-assistants-hero-960.webp",
-        "width": 960,
-        "height": 480,
-        "bytes": 49730
-      },
-      "full": {
-        "path": "/images/r/ai-coding-assistants-hero.webp",
-        "width": 1200,
-        "height": 600,
-        "bytes": 77164
-      }
-    }
-  },
   "ai-mouse-hero.jpg": {
     "src": "/ai-mouse-hero.jpg",
     "width": 1200,
@@ -196,31 +171,6 @@
         "width": 1200,
         "height": 800,
         "bytes": 80448
-      }
-    }
-  },
-  "ai-productivity-tools-hero.jpg": {
-    "src": "/ai-productivity-tools-hero.jpg",
-    "width": 1200,
-    "height": 600,
-    "variants": {
-      "480": {
-        "path": "/images/r/ai-productivity-tools-hero-480.webp",
-        "width": 480,
-        "height": 240,
-        "bytes": 16692
-      },
-      "960": {
-        "path": "/images/r/ai-productivity-tools-hero-960.webp",
-        "width": 960,
-        "height": 480,
-        "bytes": 49730
-      },
-      "full": {
-        "path": "/images/r/ai-productivity-tools-hero.webp",
-        "width": 1200,
-        "height": 600,
-        "bytes": 77164
       }
     }
   },
@@ -446,31 +396,6 @@
         "width": 1200,
         "height": 1800,
         "bytes": 179796
-      }
-    }
-  },
-  "anti-fatigue-mat-hero.jpg": {
-    "src": "/anti-fatigue-mat-hero.jpg",
-    "width": 983,
-    "height": 600,
-    "variants": {
-      "480": {
-        "path": "/images/r/anti-fatigue-mat-hero-480.webp",
-        "width": 480,
-        "height": 293,
-        "bytes": 14454
-      },
-      "960": {
-        "path": "/images/r/anti-fatigue-mat-hero-960.webp",
-        "width": 960,
-        "height": 586,
-        "bytes": 38430
-      },
-      "full": {
-        "path": "/images/r/anti-fatigue-mat-hero.webp",
-        "width": 983,
-        "height": 600,
-        "bytes": 42012
       }
     }
   },
@@ -1174,56 +1099,6 @@
       }
     }
   },
-  "desk-shelf-body-01.jpg": {
-    "src": "/desk-shelf-body-01.jpg",
-    "width": 1200,
-    "height": 750,
-    "variants": {
-      "480": {
-        "path": "/images/r/desk-shelf-body-01-480.webp",
-        "width": 480,
-        "height": 300,
-        "bytes": 5570
-      },
-      "960": {
-        "path": "/images/r/desk-shelf-body-01-960.webp",
-        "width": 960,
-        "height": 600,
-        "bytes": 14102
-      },
-      "full": {
-        "path": "/images/r/desk-shelf-body-01.webp",
-        "width": 1200,
-        "height": 750,
-        "bytes": 19548
-      }
-    }
-  },
-  "desk-shelf-body-02.jpg": {
-    "src": "/desk-shelf-body-02.jpg",
-    "width": 1200,
-    "height": 800,
-    "variants": {
-      "480": {
-        "path": "/images/r/desk-shelf-body-02-480.webp",
-        "width": 480,
-        "height": 320,
-        "bytes": 5176
-      },
-      "960": {
-        "path": "/images/r/desk-shelf-body-02-960.webp",
-        "width": 960,
-        "height": 640,
-        "bytes": 13532
-      },
-      "full": {
-        "path": "/images/r/desk-shelf-body-02.webp",
-        "width": 1200,
-        "height": 800,
-        "bytes": 18260
-      }
-    }
-  },
   "desk-shelf-hero.jpg": {
     "src": "/desk-shelf-hero.jpg",
     "width": 1200,
@@ -1296,31 +1171,6 @@
         "width": 1200,
         "height": 691,
         "bytes": 93772
-      }
-    }
-  },
-  "docking-station-hero.webp": {
-    "src": "/docking-station-hero.webp",
-    "width": 1600,
-    "height": 2133,
-    "variants": {
-      "480": {
-        "path": "/images/r/docking-station-hero-480.webp",
-        "width": 480,
-        "height": 640,
-        "bytes": 28706
-      },
-      "960": {
-        "path": "/images/r/docking-station-hero-960.webp",
-        "width": 960,
-        "height": 1280,
-        "bytes": 102934
-      },
-      "full": {
-        "path": "/images/r/docking-station-hero.webp",
-        "width": 1600,
-        "height": 2133,
-        "bytes": 267928
       }
     }
   },
@@ -1924,31 +1774,6 @@
       }
     }
   },
-  "keyboard-tray-hero.jpg": {
-    "src": "/keyboard-tray-hero.jpg",
-    "width": 1200,
-    "height": 600,
-    "variants": {
-      "480": {
-        "path": "/images/r/keyboard-tray-hero-480.webp",
-        "width": 480,
-        "height": 240,
-        "bytes": 9568
-      },
-      "960": {
-        "path": "/images/r/keyboard-tray-hero-960.webp",
-        "width": 960,
-        "height": 480,
-        "bytes": 24400
-      },
-      "full": {
-        "path": "/images/r/keyboard-tray-hero.webp",
-        "width": 1200,
-        "height": 600,
-        "bytes": 34314
-      }
-    }
-  },
   "keychron-k2-he-vs-q1-he-hero.jpg": {
     "src": "/keychron-k2-he-vs-q1-he-hero.jpg",
     "width": 1600,
@@ -2424,31 +2249,6 @@
       }
     }
   },
-  "pc-mount-hero.jpg": {
-    "src": "/pc-mount-hero.jpg",
-    "width": 1200,
-    "height": 600,
-    "variants": {
-      "480": {
-        "path": "/images/r/pc-mount-hero-480.webp",
-        "width": 480,
-        "height": 240,
-        "bytes": 14104
-      },
-      "960": {
-        "path": "/images/r/pc-mount-hero-960.webp",
-        "width": 960,
-        "height": 480,
-        "bytes": 38094
-      },
-      "full": {
-        "path": "/images/r/pc-mount-hero.webp",
-        "width": 1200,
-        "height": 600,
-        "bytes": 52902
-      }
-    }
-  },
   "pending-custom-image-01.jpg": {
     "src": "/pending-custom-image-01.jpg",
     "width": 1168,
@@ -2849,106 +2649,6 @@
       }
     }
   },
-  "standing-desk-converter-body-01.jpg": {
-    "src": "/standing-desk-converter-body-01.jpg",
-    "width": 1200,
-    "height": 800,
-    "variants": {
-      "480": {
-        "path": "/images/r/standing-desk-converter-body-01-480.webp",
-        "width": 480,
-        "height": 320,
-        "bytes": 13568
-      },
-      "960": {
-        "path": "/images/r/standing-desk-converter-body-01-960.webp",
-        "width": 960,
-        "height": 640,
-        "bytes": 32528
-      },
-      "full": {
-        "path": "/images/r/standing-desk-converter-body-01.webp",
-        "width": 1200,
-        "height": 800,
-        "bytes": 42592
-      }
-    }
-  },
-  "standing-desk-converter-body-02.jpg": {
-    "src": "/standing-desk-converter-body-02.jpg",
-    "width": 1200,
-    "height": 800,
-    "variants": {
-      "480": {
-        "path": "/images/r/standing-desk-converter-body-02-480.webp",
-        "width": 480,
-        "height": 320,
-        "bytes": 12102
-      },
-      "960": {
-        "path": "/images/r/standing-desk-converter-body-02-960.webp",
-        "width": 960,
-        "height": 640,
-        "bytes": 29226
-      },
-      "full": {
-        "path": "/images/r/standing-desk-converter-body-02.webp",
-        "width": 1200,
-        "height": 800,
-        "bytes": 39014
-      }
-    }
-  },
-  "standing-desk-converter-body-03.jpg": {
-    "src": "/standing-desk-converter-body-03.jpg",
-    "width": 1200,
-    "height": 800,
-    "variants": {
-      "480": {
-        "path": "/images/r/standing-desk-converter-body-03-480.webp",
-        "width": 480,
-        "height": 320,
-        "bytes": 13362
-      },
-      "960": {
-        "path": "/images/r/standing-desk-converter-body-03-960.webp",
-        "width": 960,
-        "height": 640,
-        "bytes": 31838
-      },
-      "full": {
-        "path": "/images/r/standing-desk-converter-body-03.webp",
-        "width": 1200,
-        "height": 800,
-        "bytes": 41612
-      }
-    }
-  },
-  "standing-desk-converter-hero.jpg": {
-    "src": "/standing-desk-converter-hero.jpg",
-    "width": 1200,
-    "height": 600,
-    "variants": {
-      "480": {
-        "path": "/images/r/standing-desk-converter-hero-480.webp",
-        "width": 480,
-        "height": 240,
-        "bytes": 7548
-      },
-      "960": {
-        "path": "/images/r/standing-desk-converter-hero-960.webp",
-        "width": 960,
-        "height": 480,
-        "bytes": 18036
-      },
-      "full": {
-        "path": "/images/r/standing-desk-converter-hero.webp",
-        "width": 1200,
-        "height": 600,
-        "bytes": 24494
-      }
-    }
-  },
   "standing-desk-hero.jpg": {
     "src": "/standing-desk-hero.jpg",
     "width": 1920,
@@ -3074,56 +2774,6 @@
       }
     }
   },
-  "under-desk-exercise-body-01.jpg": {
-    "src": "/under-desk-exercise-body-01.jpg",
-    "width": 1200,
-    "height": 750,
-    "variants": {
-      "480": {
-        "path": "/images/r/under-desk-exercise-body-01-480.webp",
-        "width": 480,
-        "height": 300,
-        "bytes": 3508
-      },
-      "960": {
-        "path": "/images/r/under-desk-exercise-body-01-960.webp",
-        "width": 960,
-        "height": 600,
-        "bytes": 9076
-      },
-      "full": {
-        "path": "/images/r/under-desk-exercise-body-01.webp",
-        "width": 1200,
-        "height": 750,
-        "bytes": 12534
-      }
-    }
-  },
-  "under-desk-exercise-body-02.jpg": {
-    "src": "/under-desk-exercise-body-02.jpg",
-    "width": 1200,
-    "height": 700,
-    "variants": {
-      "480": {
-        "path": "/images/r/under-desk-exercise-body-02-480.webp",
-        "width": 480,
-        "height": 280,
-        "bytes": 4702
-      },
-      "960": {
-        "path": "/images/r/under-desk-exercise-body-02-960.webp",
-        "width": 960,
-        "height": 560,
-        "bytes": 11848
-      },
-      "full": {
-        "path": "/images/r/under-desk-exercise-body-02.webp",
-        "width": 1200,
-        "height": 700,
-        "bytes": 16898
-      }
-    }
-  },
   "under-desk-exercise-hero.jpg": {
     "src": "/under-desk-exercise-hero.jpg",
     "width": 1200,
@@ -3199,106 +2849,6 @@
       }
     }
   },
-  "walking-pad-30day-body-01.jpg": {
-    "src": "/walking-pad-30day-body-01.jpg",
-    "width": 1200,
-    "height": 800,
-    "variants": {
-      "480": {
-        "path": "/images/r/walking-pad-30day-body-01-480.webp",
-        "width": 480,
-        "height": 320,
-        "bytes": 12078
-      },
-      "960": {
-        "path": "/images/r/walking-pad-30day-body-01-960.webp",
-        "width": 960,
-        "height": 640,
-        "bytes": 29156
-      },
-      "full": {
-        "path": "/images/r/walking-pad-30day-body-01.webp",
-        "width": 1200,
-        "height": 800,
-        "bytes": 38804
-      }
-    }
-  },
-  "walking-pad-30day-body-02.jpg": {
-    "src": "/walking-pad-30day-body-02.jpg",
-    "width": 1200,
-    "height": 800,
-    "variants": {
-      "480": {
-        "path": "/images/r/walking-pad-30day-body-02-480.webp",
-        "width": 480,
-        "height": 320,
-        "bytes": 6160
-      },
-      "960": {
-        "path": "/images/r/walking-pad-30day-body-02-960.webp",
-        "width": 960,
-        "height": 640,
-        "bytes": 15500
-      },
-      "full": {
-        "path": "/images/r/walking-pad-30day-body-02.webp",
-        "width": 1200,
-        "height": 800,
-        "bytes": 21448
-      }
-    }
-  },
-  "walking-pad-30day-body-03.jpg": {
-    "src": "/walking-pad-30day-body-03.jpg",
-    "width": 1200,
-    "height": 800,
-    "variants": {
-      "480": {
-        "path": "/images/r/walking-pad-30day-body-03-480.webp",
-        "width": 480,
-        "height": 320,
-        "bytes": 5212
-      },
-      "960": {
-        "path": "/images/r/walking-pad-30day-body-03-960.webp",
-        "width": 960,
-        "height": 640,
-        "bytes": 13476
-      },
-      "full": {
-        "path": "/images/r/walking-pad-30day-body-03.webp",
-        "width": 1200,
-        "height": 800,
-        "bytes": 18226
-      }
-    }
-  },
-  "walking-pad-30day-hero.jpg": {
-    "src": "/walking-pad-30day-hero.jpg",
-    "width": 1200,
-    "height": 600,
-    "variants": {
-      "480": {
-        "path": "/images/r/walking-pad-30day-hero-480.webp",
-        "width": 480,
-        "height": 240,
-        "bytes": 12536
-      },
-      "960": {
-        "path": "/images/r/walking-pad-30day-hero-960.webp",
-        "width": 960,
-        "height": 480,
-        "bytes": 29974
-      },
-      "full": {
-        "path": "/images/r/walking-pad-30day-hero.webp",
-        "width": 1200,
-        "height": 600,
-        "bytes": 38666
-      }
-    }
-  },
   "walking-pad-hero.jpg": {
     "src": "/walking-pad-hero.jpg",
     "width": 1168,
@@ -3321,81 +2871,6 @@
         "width": 1168,
         "height": 784,
         "bytes": 38734
-      }
-    }
-  },
-  "walking-pad-under-desk-body-01.jpg": {
-    "src": "/walking-pad-under-desk-body-01.jpg",
-    "width": 1200,
-    "height": 800,
-    "variants": {
-      "480": {
-        "path": "/images/r/walking-pad-under-desk-body-01-480.webp",
-        "width": 480,
-        "height": 320,
-        "bytes": 6162
-      },
-      "960": {
-        "path": "/images/r/walking-pad-under-desk-body-01-960.webp",
-        "width": 960,
-        "height": 640,
-        "bytes": 15774
-      },
-      "full": {
-        "path": "/images/r/walking-pad-under-desk-body-01.webp",
-        "width": 1200,
-        "height": 800,
-        "bytes": 22222
-      }
-    }
-  },
-  "walking-pad-under-desk-body-02.jpg": {
-    "src": "/walking-pad-under-desk-body-02.jpg",
-    "width": 1200,
-    "height": 800,
-    "variants": {
-      "480": {
-        "path": "/images/r/walking-pad-under-desk-body-02-480.webp",
-        "width": 480,
-        "height": 320,
-        "bytes": 5218
-      },
-      "960": {
-        "path": "/images/r/walking-pad-under-desk-body-02-960.webp",
-        "width": 960,
-        "height": 640,
-        "bytes": 13662
-      },
-      "full": {
-        "path": "/images/r/walking-pad-under-desk-body-02.webp",
-        "width": 1200,
-        "height": 800,
-        "bytes": 19066
-      }
-    }
-  },
-  "walking-pad-under-desk-hero.jpg": {
-    "src": "/walking-pad-under-desk-hero.jpg",
-    "width": 1200,
-    "height": 600,
-    "variants": {
-      "480": {
-        "path": "/images/r/walking-pad-under-desk-hero-480.webp",
-        "width": 480,
-        "height": 240,
-        "bytes": 12528
-      },
-      "960": {
-        "path": "/images/r/walking-pad-under-desk-hero-960.webp",
-        "width": 960,
-        "height": 480,
-        "bytes": 30212
-      },
-      "full": {
-        "path": "/images/r/walking-pad-under-desk-hero.webp",
-        "width": 1200,
-        "height": 600,
-        "bytes": 40450
       }
     }
   },
@@ -3446,56 +2921,6 @@
         "width": 1200,
         "height": 800,
         "bytes": 45624
-      }
-    }
-  },
-  "webcam-lighting-body-03.jpg": {
-    "src": "/webcam-lighting-body-03.jpg",
-    "width": 1200,
-    "height": 1800,
-    "variants": {
-      "480": {
-        "path": "/images/r/webcam-lighting-body-03-480.webp",
-        "width": 480,
-        "height": 720,
-        "bytes": 16130
-      },
-      "960": {
-        "path": "/images/r/webcam-lighting-body-03-960.webp",
-        "width": 960,
-        "height": 1440,
-        "bytes": 41674
-      },
-      "full": {
-        "path": "/images/r/webcam-lighting-body-03.webp",
-        "width": 1200,
-        "height": 1800,
-        "bytes": 58000
-      }
-    }
-  },
-  "webcam-lighting-hero.jpg": {
-    "src": "/webcam-lighting-hero.jpg",
-    "width": 1600,
-    "height": 1067,
-    "variants": {
-      "480": {
-        "path": "/images/r/webcam-lighting-hero-480.webp",
-        "width": 480,
-        "height": 320,
-        "bytes": 26304
-      },
-      "960": {
-        "path": "/images/r/webcam-lighting-hero-960.webp",
-        "width": 960,
-        "height": 640,
-        "bytes": 75636
-      },
-      "full": {
-        "path": "/images/r/webcam-lighting-hero.webp",
-        "width": 1600,
-        "height": 1067,
-        "bytes": 162636
       }
     }
   },
@@ -3571,31 +2996,6 @@
         "width": 1200,
         "height": 800,
         "bytes": 102532
-      }
-    }
-  },
-  "wobble-fix-hero.jpg": {
-    "src": "/wobble-fix-hero.jpg",
-    "width": 1200,
-    "height": 600,
-    "variants": {
-      "480": {
-        "path": "/images/r/wobble-fix-hero-480.webp",
-        "width": 480,
-        "height": 240,
-        "bytes": 24788
-      },
-      "960": {
-        "path": "/images/r/wobble-fix-hero-960.webp",
-        "width": 960,
-        "height": 480,
-        "bytes": 67176
-      },
-      "full": {
-        "path": "/images/r/wobble-fix-hero.webp",
-        "width": 1200,
-        "height": 600,
-        "bytes": 90374
       }
     }
   },
