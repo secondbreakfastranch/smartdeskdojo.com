@@ -158,12 +158,12 @@ PINS = [
         "bullets": [
             "Actuation from 0.1 to 4.0 mm",
             "Tune keys for coding or games",
-            "Wooting 60HE+: gaming plus work",
+            "Wooting 80HE: gaming plus work",
             "Rapid trigger resets on lift",
         ],
         "description": (
             "Hall effect boards on this page list adjustable actuation, including 0.1 mm to "
-            "4.0 mm on the Wooting 60HE+. The decision matrix lists that board for gaming plus "
+            "4.0 mm on the Wooting 80HE. The decision matrix lists that board for gaming plus "
             "productivity, with rapid trigger that resets as the finger lifts."
         ),
         "pub": "Thu, 31 Dec 2026 17:00:00 GMT",
@@ -609,8 +609,8 @@ PINS = [
         "article": "articles/hall-effect-keyboards-productivity-2026.html",
         "image": "hall-effect-keyboard-hero.webp",
         "eyebrow": "HALL EFFECT KEYBOARDS",
-        "title": "Best Hall Effect Keyboards 2026",
-        "lines": ["Best Hall Effect", "Keyboards 2026"],
+        "title": "Best Hall Effect Keyboards 2027",
+        "lines": ["Best Hall Effect", "Keyboards 2027"],
         "subtitle": "Actuation range, layout, and software",
         "description": (
             "Hall effect keyboards compared on actuation range, layout, and software. "
@@ -673,8 +673,8 @@ PINS = [
         "article": "articles/best-vertical-ergonomic-mice-2026.html",
         "image": "ergonomic-mouse-hero.jpg",
         "eyebrow": "VERTICAL MICE",
-        "title": "Best Vertical & Ergonomic Mice 2026",
-        "lines": ["Best Vertical &", "Ergonomic Mice 2026"],
+        "title": "Best Vertical Ergonomic Mice 2027: Angle and Fit",
+        "lines": ["Best Vertical Ergonomic", "Mice 2027:", "Angle and Fit"],
         "subtitle": "Vertical angle, hand size, and DPI",
         "description": (
             "Vertical and ergonomic mice compared on vertical angle, hand size, and DPI. "
@@ -745,8 +745,8 @@ PINS = [
         "article": "articles/best-desk-mats-mousepads-2026.html",
         "image": "desk-mat-hero.webp",
         "eyebrow": "DESK MATS",
-        "title": "Best Desk Mats & Mousepads 2026: Size & Surface Guide",
-        "lines": ["Best Desk Mats &", "Mousepads 2026:", "Size & Surface Guide"],
+        "title": "Best Desk Mats & Mousepads 2027: Wool, XL Cloth",
+        "lines": ["Best Desk Mats &", "Mousepads 2027:", "Wool, XL Cloth"],
         "subtitle": "Size, surface, and edge construction",
         "description": (
             "Desk mat size, surface, and edge construction for a standard 24- to "
@@ -777,8 +777,8 @@ PINS = [
         "article": "articles/best-monitor-light-bars-2026.html",
         "image": "monitor-light-bar-hero.webp",
         "eyebrow": "LIGHT BARS",
-        "title": "Best Monitor Light Bars 2026: BenQ Halo 2 vs Quntis PRO+",
-        "lines": ["Best Monitor Light Bars", "2026: BenQ Halo 2", "vs Quntis PRO+"],
+        "title": "Best Monitor Light Bars 2027: ScreenBar Halo 2 vs Quntis",
+        "lines": ["Best Monitor Light Bars", "2027: ScreenBar Halo 2", "vs Quntis"],
         "subtitle": "Published CRI, temperature, and pattern",
         "description": (
             "BenQ ScreenBar Halo 2 and Quntis ScreenLinear PRO+ compared on published "
@@ -793,8 +793,8 @@ PINS = [
         "article": "articles/best-monitor-arms-2026.html",
         "image": "monitor-arm-hero.jpg",
         "eyebrow": "MONITOR ARMS",
-        "title": "Best Monitor Arms 2026: Ultrawide Weight & Stability Guide",
-        "lines": ["Best Monitor Arms 2026:", "Ultrawide Weight &", "Stability Guide"],
+        "title": "Best Monitor Arms 2027: Match Arm Weight to Panel",
+        "lines": ["Best Monitor Arms 2027:", "Match Arm Weight", "to Panel"],
         "subtitle": "Rated weight, sag, and range of motion",
         "description": (
             "Single, dual, and ultrawide monitor arms compared on rated weight, sag, "
@@ -825,8 +825,8 @@ PINS = [
         "article": "articles/laptop-screen-extenders-2026.html",
         "image": "screen-extender-hero.jpg",
         "eyebrow": "SCREEN EXTENDERS",
-        "title": "Turn One Laptop Into a Triple-Screen Setup (2026 Guide)",
-        "lines": ["Turn One Laptop Into", "a Triple-Screen Setup", "(2026 Guide)"],
+        "title": "Turn One Laptop Into a Triple-Screen Setup (2027 Guide)",
+        "lines": ["Turn One Laptop Into", "a Triple-Screen Setup", "(2027 Guide)"],
         "subtitle": "Panel size, power, and hinge design",
         "description": (
             "Dual, triple, and quad laptop screen extenders compared on panel size, "
