@@ -1,0 +1,21 @@
+name: Check images
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  check-images:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.2"
+      - name: Install Jekyll
+        run: gem install jekyll --no-document
+      - name: Build site
+        run: jekyll build
+      - name: Check images
+        run: python3 scripts/check-images.py --site _site
