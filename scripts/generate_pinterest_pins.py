@@ -158,12 +158,12 @@ PINS = [
         "bullets": [
             "Actuation from 0.1 to 4.0 mm",
             "Tune keys for coding or games",
-            "Wooting 60HE+: gaming plus work",
+            "Wooting 80HE: gaming plus work",
             "Rapid trigger resets on lift",
         ],
         "description": (
             "Hall effect boards on this page list adjustable actuation, including 0.1 mm to "
-            "4.0 mm on the Wooting 60HE+. The decision matrix lists that board for gaming plus "
+            "4.0 mm on the Wooting 80HE. The decision matrix lists that board for gaming plus "
             "productivity, with rapid trigger that resets as the finger lifts."
         ),
         "pub": "Thu, 31 Dec 2026 17:00:00 GMT",
@@ -609,8 +609,8 @@ PINS = [
         "article": "articles/hall-effect-keyboards-productivity-2026.html",
         "image": "hall-effect-keyboard-hero.webp",
         "eyebrow": "HALL EFFECT KEYBOARDS",
-        "title": "Best Hall Effect Keyboards 2026",
-        "lines": ["Best Hall Effect", "Keyboards 2026"],
+        "title": "Best Hall Effect Keyboards 2027",
+        "lines": ["Best Hall Effect", "Keyboards 2027"],
         "subtitle": "Actuation range, layout, and software",
         "description": (
             "Hall effect keyboards compared on actuation range, layout, and software. "
