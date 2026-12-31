@@ -67,6 +67,32 @@ SPEC_BANNED = ("our pick", "stars", "rating")
 # slug here so regenerating feeds cannot drop an existing item.
 PINS = [
     {
+        "slug": "pin-desk-organizers-home-office-2027",
+        "article": "articles/best-desk-organizers-home-office-2027.html",
+        "image": "best-desk-organizers-home-office-2027-hero.jpg",
+        "centering": (0.50, 0.48),
+        "photo_h": 700,
+        "layout": "ink",
+        "accent": "cyan",
+        "eyebrow": "CLEAN DESK",
+        "title": "Zone the Desk, Then Buy",
+        "lines": ["Zone the Desk,", "Then Buy"],
+        "bullets": [
+            "Riser with a drawer and pen holders",
+            "Stick-on drawers under the desktop",
+            "Cable box sized to the power strip",
+            "Pegboard is an optional upgrade",
+        ],
+        "description": (
+            "A clean home office starts by zone: a monitor riser with a drawer, stick-on "
+            "under-desk drawers, a cable box for the power strip, and drawer trays. "
+            "The VIVO clamp-on pegboard is an optional upgrade listed for 66 pounds."
+        ),
+        "pub": "Tue, 12 Jan 2027 16:00:00 GMT",
+        "feed": "battlestation",
+        "guid": "smartdeskdojo-pin-desk-organizers-home-office-2027-20261231",
+    },
+    {
         "slug": "pin-monitor-light-bars-bias-lighting-2026",
         "article": "articles/best-monitor-light-bars-2026.html",
         "image": "monitor-light-bar-hero.webp",

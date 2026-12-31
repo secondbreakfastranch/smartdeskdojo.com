@@ -7,6 +7,9 @@ Fails when:
   (b) two articles with different slugs use the same hero file, unless that
       pair is listed in scripts/hero-allowlist.txt
   (c) a card linking to /articles/X.html uses an image other than X's hero
+  (d) the same image file appears more than once as a qp-thumb or as a
+      product/pick card image on one page
+  (e) a qp-thumb has a missing or empty alt
 
 Usage:
   python3 scripts/check-images.py
@@ -210,6 +213,96 @@ def iter_cards(html: str) -> list[tuple[str, str]]:
     return cards
 
 
+PICK_CARD_CLASS = re.compile(
+    r"\b(?:qp-card|qp-row|hw-card|pick-card|product-card)\b",
+    re.I,
+)
+IMG_TAG = re.compile(r"<img\b[^>]*>", re.I)
+IMG_CLASS = re.compile(r"""\bclass=["']([^"']*)["']""", re.I)
+IMG_ALT = re.compile(r"""\balt=["']([^"']*)["']""", re.I)
+IMG_SRC_ATTR = re.compile(r"""\bsrc=["']([^"']+)["']""", re.I)
+
+
+class PickCardImageCollector(HTMLParser):
+    """Collect qp-thumb images and images inside product/pick cards."""
+
+    def __init__(self) -> None:
+        super().__init__()
+        self.thumbs: list[tuple[str, str | None]] = []
+        self.card_images: list[str] = []
+        self._card_depth = 0
+        self._stack: list[bool] = []
+
+    def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+        attr = {k.lower(): (v or "") for k, v in attrs}
+        classes = attr.get("class", "")
+        is_card = bool(PICK_CARD_CLASS.search(classes))
+        void = tag.lower() in {
+            "area", "base", "br", "col", "embed", "hr", "img", "input",
+            "link", "meta", "param", "source", "track", "wbr",
+        }
+        if not void:
+            self._stack.append(is_card)
+            if is_card:
+                self._card_depth += 1
+        if tag.lower() != "img":
+            return
+        src = attr.get("src", "").strip()
+        alt = attr.get("alt")
+        class_attr = classes
+        if re.search(r"\bqp-thumb\b", class_attr, re.I):
+            self.thumbs.append((src, alt))
+        if src and (self._card_depth > 0 or re.search(r"\bqp-thumb\b", class_attr, re.I)):
+            self.card_images.append(src)
+
+    def handle_endtag(self, tag: str) -> None:
+        if tag.lower() in {
+            "area", "base", "br", "col", "embed", "hr", "img", "input",
+            "link", "meta", "param", "source", "track", "wbr",
+        }:
+            return
+        if not self._stack:
+            return
+        was_card = self._stack.pop()
+        if was_card and self._card_depth:
+            self._card_depth -= 1
+
+
+def pick_card_problems(html: str) -> list[str]:
+    collector = PickCardImageCollector()
+    try:
+        collector.feed(html)
+    except Exception:
+        collector = PickCardImageCollector()
+        for tag in IMG_TAG.findall(html):
+            class_m = IMG_CLASS.search(tag)
+            classes = class_m.group(1) if class_m else ""
+            src_m = IMG_SRC_ATTR.search(tag)
+            src = src_m.group(1).strip() if src_m else ""
+            alt_m = IMG_ALT.search(tag)
+            alt = alt_m.group(1) if alt_m else None
+            if re.search(r"\bqp-thumb\b", classes, re.I):
+                collector.thumbs.append((src, alt))
+                if src:
+                    collector.card_images.append(src)
+
+    problems: list[str] = []
+    for src, alt in collector.thumbs:
+        if alt is None or not alt.strip():
+            label = src or "(missing src)"
+            problems.append(f"qp-thumb has empty alt: {label}")
+
+    counts: dict[str, int] = {}
+    for src in collector.card_images:
+        counts[local_name(src)] = counts.get(local_name(src), 0) + 1
+    for filename, count in sorted(counts.items()):
+        if count > 1:
+            problems.append(
+                f"image file {filename} appears {count} times as a qp-thumb or pick card image"
+            )
+    return problems
+
+
 def html_pages(site: Path) -> list[Path]:
     pages = []
     for path in site.rglob("*.html"):
@@ -274,6 +367,13 @@ def main() -> int:
                 errors.append(
                     f"{rel}: card for {href} uses {src}, expected {expected}"
                 )
+
+    # (d)(e) repeated pick-card images and empty qp-thumb alt
+    for page in html_pages(site):
+        html = page.read_text(errors="ignore")
+        rel = page.relative_to(site)
+        for problem in pick_card_problems(html):
+            errors.append(f"{rel}: {problem}")
 
     if errors:
         print(f"check-images: {len(errors)} problem(s)")
